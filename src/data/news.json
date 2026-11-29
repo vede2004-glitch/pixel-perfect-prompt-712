@@ -713,7 +713,7 @@
     "title_ro": "Starlink în conflictul din Orientul Mijlociu: Pentagonul contestă informațiile despre utilizarea iraniană",
     "lead_ro": "The Washington Post a relatat că Iranul ar fi folosit conexiuni Starlink pentru a sprijini operațiuni împotriva forțelor americane, iar armata SUA ar fi pilotat drone printr-un abonament mai ieftin decât cel destinat utilizării aeriene. Pentagonul afirmă că nu găsește în evidențe raportul CENTCOM menționat în articol, în timp ce presa relatează și despre plecarea a cel puțin doi directori SpaceX.",
     "content_ro": "• **Informații despre utilizarea rețelei de către Iran:** citând patru persoane familiarizate cu operațiunile, The Washington Post a scris că Teheranul ar fi apelat la Starlink în prima săptămână din martie pentru a susține acțiuni împotriva forțelor americane din regiune și pentru coordonarea activităților cu drone. În aceeași perioadă, SUA și Israelul au atacat Iranul, iar Teheranul a vizat baze americane.\n\n• **Pentagonul contestă existența unei raportări oficiale:** purtătorul de cuvânt Sean Parnell a declarat că evidențele ministerului nu indică transmiterea unui raport CENTCOM către biroul secretarului de război pe această temă. Potrivit Pentagonului, publicația fusese informată înainte de apariția articolului. Washington Post a invocat însă un document clasificat al CENTCOM, despre care a afirmat că i-ar fi fost prezentat vara aceasta lui Pete Hegseth.\n\n• **Este menționată și utilizarea americană a rețelei:** potrivit relatării, armata SUA ar fi controlat drone unidirecționale LUCAS prin Starshield, serviciul militar SpaceX, folosind un plan tarifar mai ieftin, destinat operațiunilor terestre. Publicația a mai relatat că cel puțin doi directori ai companiei ar fi plecat în urma acestor incidente.\n\n• **SpaceX a înăsprit condițiile de acces:** la 1 martie, un atac iranian cu drone în apropierea portului Shuaiba din Kuweit a ucis șase militari americani. La câteva ore după aceea, compania a introdus verificări suplimentare pentru conexiunile utilizate de vehicule care depășesc 161 km/h; tariful lunar a urcat de la 60 la 200 de dolari, iar identificarea utilizatorilor a devenit obligatorie. Programul de revânzare indirectă a fost suspendat, dar serviciul din Iran nu a fost oprit în totalitate.\n\n• **Au existat și alte suspiciuni privind utilizarea militară:** în ianuarie, Kievul a semnalat terminale Starlink pe drone rusești, iar SpaceX a introdus măsuri tehnice de restricționare. În noiembrie, președintele ucrainean a criticat limitele privind viteza terminalelor, susținând că acestea afectau operațiunile armatei ucrainene.",
-    "importance_score": 83.0,
+    "importance_score": 78.0,
     "top_rank": 8,
     "is_top_hero": false,
     "is_top_list": true
@@ -782,65 +782,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_a70af5b827",
-    "slug": "ho-viharos-szel-es-kemeny-fagy-sujtja-romaniat-es-lengyelorszagot-a70af5",
-    "tags": [
-      "idojaras",
-      "havazas",
-      "fagy",
-      "romania",
-      "lengyelorszag"
-    ],
-    "fingerprint": "fa043ca0f341325f7bd2a13314a40391",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 6,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Vreme deosebit de rece în aproape toată țara. Temperaturile vor coborî până la -18 grade | HARTĂ",
-        "link": "https://stirileprotv.ro/stiri/vremea/vreme-deosebit-de-rece-in-aproape-toata-tara-temperaturile-vor-cobori-pana-la-18-grade-harta.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Ger în Polonia: până la -17 grade în sudul țării",
-        "link": "https://www.mediafax.ro/externe/ger-in-polonia-pana-la-17-grade-in-sudul-tarii-23851711"
-      },
-      {
-        "source": "G4Media",
-        "title": "Ger în sudul Poloniei / Temperaturile pot coborî până la -17°C în văile montane",
-        "link": "https://www.g4media.ro/ger-sudul-poloniei-temperaturi-minus-17-grade.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Avertizare de ninsori viscolite și ger de la meteorologi. Care sunt zonele afectate",
-        "link": "https://www.digi24.ro/meteo/avertizare-de-ninsori-viscolite-si-ger-de-la-meteorologi-care-vor-fi-zonele-afectate-4056859"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Alerte de vreme rea. Ninsori, viscol, nopți geroase și strat de zăpadă de până la 25 cm în sudul țării",
-        "link": "https://hotnews.ro/alerte-de-vreme-rea-ninsori-viscol-nopti-geroase-si-strat-de-zapada-de-pana-la-25-cm-in-sudul-tarii-2416444"
-      },
-      {
-        "source": "Maszol",
-        "title": "Zord időjárás jön: 25 centiméter hó, erős szél és mínusz 16 fok várható",
-        "link": "https://maszol.ro/belfold/Zord-idojaras-jon-25-centimeter-ho-eros-szel-es-minusz-16-fok-varhato"
-      }
-    ],
-    "published_at": 1795969040,
-    "title_hu": "Hó, viharos szél és kemény fagy sújtja Romániát és Lengyelországot",
-    "lead_hu": "Romániában december 2-án, kedden délelőttig érvényesek a rendkívüli hidegre, fagyra és szélre vonatkozó meteorológiai figyelmeztetések. A hőmérséklet több térségben mínusz 18 fokig süllyedhet, Lengyelország déli részén pedig mínusz 17 fokos hideg is előfordulhat.",
-    "content_hu": "• **A déli térségekben vasárnap estig erős szél és hófúvás nehezítheti a közlekedést:** Dél-Moldvában, Dobrudzsában és Munténia nagy részén 50–70 km/órás széllökések várhatók, amelyek a már lehullott havat is felkavarhatják. A tengerparton hétfő délelőtt 10 óráig maradhat érvényben hasonló figyelmeztetés, délkelet más részein vasárnap éjjel 40–45 km/órás lökések lehetnek.\n\n• **Több déli megyében jelentős hó gyűlhet össze:** Mehedinți, Dolj, Olt és Teleorman egyes körzeteiben szombat délutántól vasárnap délelőttig jellemzően 15–20 centiméteres hótakaró alakulhat ki, helyenként ennél több hóval. Vrancea, Galați, Brăila, Giurgiu, Călărași, Ilfov, Ialomița és Constanța egyes részeire 5–10 centimétert jeleznek.\n\n• **Kedd délelőttig több romániai régióban tart a hidegriasztás:** Erdélyben, Moldvában, Máramarosban, Olténiában, Munténiában és a szárazföldi Dobrudzsában a minimumok általában mínusz 18 és mínusz 10 fok között lehetnek. A fagy vasárnapról hétfőre virradóan helyenként kezdődik, majd a következő éjszakákon nagyobb területen jelentkezhet; délen, keleten és helyenként középen napközben is fagypont alatt marad a hőmérséklet, a maximumok mínusz 7 és plusz 1 fok között alakulhatnak.\n\n• **Bukarestben hétfőn is fagypont alatti értékek várhatók:** Vasárnap a 50–60 km/órás széllökések fokozhatják a hidegérzetet, a nappali csúcs mínusz 2 és mínusz 1 fok között, az éjszakai minimum mínusz 8 és mínusz 5 fok között alakulhat. Hétfőn mínusz 9 és mínusz 6 fokos minimumot, illetve mínusz 2 és mínusz 1 fokos maximumot jeleznek; kedden is alacsony hőmérsékletekre számítanak.\n\n• **Lengyelország déli vidékein mínusz 17 fokig süllyedhet a hőmérséklet:** Vasárnapról hétfőre virradóan délen körülbelül mínusz 13, a Kárpátok völgyeiben akár mínusz 17 fok lehet. Az első fokozatú figyelmeztetés Alsó-Szilézia, Szilézia, Kis-Lengyelország és Kárpátalja egyes körzeteire hétfő reggel 8 óráig érvényes; hétfőn a nappali értékek keleten mínusz 2, nyugaton plusz 2 fokig emelkedhetnek.",
-    "title_ro": "Ninsori, vânt puternic și ger în România și Polonia",
-    "lead_ro": "În România, avertizările pentru frig, ger și intensificări ale vântului rămân în vigoare până marți, 2 decembrie, dimineața. Temperaturile pot coborî până la -18 grade în mai multe regiuni, iar în sudul Poloniei sunt posibile valori de până la -17 grade.",
-    "content_ro": "• **Vântul puternic poate viscoli zăpada în sudul României până duminică seara:** În sudul Moldovei, Dobrogea și cea mai mare parte a Munteniei sunt prognozate rafale de 50–70 km/h, care pot reduce vizibilitatea. Pe litoral, avertizarea pentru rafale similare se prelungește până luni la ora 10, iar în alte zone sud-estice sunt posibile intensificări de 40–45 km/h în noaptea de duminică spre luni.\n\n• **Mai multe județe din sud pot primi un strat consistent de zăpadă:** În unele zone din Mehedinți, Dolj, Olt și Teleorman, între sâmbătă după-amiază și duminică dimineață se pot acumula, de regulă, 15–20 de centimetri, local chiar mai mult. Pentru anumite areale din Vrancea, Galați, Brăila, Giurgiu, Călărași, Ilfov, Ialomița și Constanța sunt estimate depuneri de 5–10 centimetri.\n\n• **Avertizarea de frig pentru mai multe regiuni rămâne valabilă până marți dimineață:** În Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală, minimele se pot situa în general între -18 și -10 grade. Gerul se instalează local în noaptea de duminică spre luni, apoi este așteptat pe arii mai largi în nopțile următoare; în sud, est și local în centru, temperaturile pot rămâne negative și ziua, cu maxime între -7 și 1 grad.\n\n• **Bucureștiul va avea temperaturi sub zero și luni:** Duminică, rafalele de 50–60 km/h pot accentua senzația de frig, în timp ce maxima va fi de -2...-1 grad, iar minima de -8...-5 grade. Pentru luni sunt prognozate minime de -9...-6 grade și maxime de -2...-1 grad; vremea va rămâne rece și marți, fără valori precizate în prognoza disponibilă.\n\n• **În sudul Poloniei, gerul poate ajunge la -17 grade:** În noaptea de duminică spre luni, minimele sunt estimate la aproximativ -13 grade în sud și până la -17 grade în văile Carpaților. Avertizările de nivelul întâi, valabile până luni la ora 8, privesc unele districte din Silezia Inferioară, Silezia, Polonia Mică și Subcarpatia; luni, maximele pot urca de la -2 grade în est la 2 grade în vest.",
-    "importance_score": 73.0,
-    "top_rank": 10,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_6cbad718cc",
     "slug": "fagyos-ido-es-eros-szel-miatt-adott-ki-riasztast-az-anm-6cbad7",
     "tags": [
@@ -894,6 +835,65 @@
     "title_ro": "ANM avertizează asupra gerului și a vântului puternic",
     "lead_ro": "Administrația Națională de Meteorologie a emis avertizări de vreme rece pentru mai multe regiuni, valabile între 29 noiembrie și 2 decembrie. Temperaturile pot coborî până la minus 18 grade, iar rafalele de vânt și ninsoarea viscolită pot afecta circulația în sud-estul țării.",
     "content_ro": "• **Avertizarea de ger este valabilă din 29 noiembrie, ora 10:00, până în 2 decembrie, ora 10:00.** Sunt vizate Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală. Potrivit ANM, gerul se poate instala local în prima noapte, apoi în zone mai extinse.\n\n• **Minimele pot ajunge la valori cuprinse între -18 și -10 grade Celsius.** În sudul și estul țării, precum și în unele zone centrale, temperaturile pot rămâne negative și în timpul zilei. Maximele prognozate pentru aceste regiuni sunt între -7 și 1 grad.\n\n• **În 29 noiembrie, rafalele pot atinge 50–70 km/h** în sudul Moldovei, în Dobrogea și în cea mai mare parte a Munteniei. Vântul poate spulbera zăpada depusă și poate reduce vizibilitatea, ceea ce complică deplasările.\n\n• **Vântul va fi puternic și pe litoral,** unde sunt prognozate rafale de 50–70 km/h. Avertizarea pentru această zonă este valabilă până în dimineața zilei de 1 decembrie. Intensificări temporare ale vântului sunt posibile și în sud-est, inclusiv în timpul nopții.\n\n• **Vremea va fi rece și în București.** Pentru duminică, prognoza specială indica maxime de -2…-1 grad și minime de -8…-5 grade. Vântul poate accentua senzația de frig, iar autoritățile recomandă șoferilor să adapteze viteza la starea carosabilului și să circule cu autovehicule echipate pentru iarnă.",
+    "importance_score": 68.0,
+    "top_rank": 10,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a70af5b827",
+    "slug": "ho-viharos-szel-es-kemeny-fagy-sujtja-romaniat-es-lengyelorszagot-a70af5",
+    "tags": [
+      "idojaras",
+      "havazas",
+      "fagy",
+      "romania",
+      "lengyelorszag"
+    ],
+    "fingerprint": "fa043ca0f341325f7bd2a13314a40391",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Vreme deosebit de rece în aproape toată țara. Temperaturile vor coborî până la -18 grade | HARTĂ",
+        "link": "https://stirileprotv.ro/stiri/vremea/vreme-deosebit-de-rece-in-aproape-toata-tara-temperaturile-vor-cobori-pana-la-18-grade-harta.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Ger în Polonia: până la -17 grade în sudul țării",
+        "link": "https://www.mediafax.ro/externe/ger-in-polonia-pana-la-17-grade-in-sudul-tarii-23851711"
+      },
+      {
+        "source": "G4Media",
+        "title": "Ger în sudul Poloniei / Temperaturile pot coborî până la -17°C în văile montane",
+        "link": "https://www.g4media.ro/ger-sudul-poloniei-temperaturi-minus-17-grade.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Avertizare de ninsori viscolite și ger de la meteorologi. Care sunt zonele afectate",
+        "link": "https://www.digi24.ro/meteo/avertizare-de-ninsori-viscolite-si-ger-de-la-meteorologi-care-vor-fi-zonele-afectate-4056859"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Alerte de vreme rea. Ninsori, viscol, nopți geroase și strat de zăpadă de până la 25 cm în sudul țării",
+        "link": "https://hotnews.ro/alerte-de-vreme-rea-ninsori-viscol-nopti-geroase-si-strat-de-zapada-de-pana-la-25-cm-in-sudul-tarii-2416444"
+      },
+      {
+        "source": "Maszol",
+        "title": "Zord időjárás jön: 25 centiméter hó, erős szél és mínusz 16 fok várható",
+        "link": "https://maszol.ro/belfold/Zord-idojaras-jon-25-centimeter-ho-eros-szel-es-minusz-16-fok-varhato"
+      }
+    ],
+    "published_at": 1795969040,
+    "title_hu": "Hó, viharos szél és kemény fagy sújtja Romániát és Lengyelországot",
+    "lead_hu": "Romániában december 2-án, kedden délelőttig érvényesek a rendkívüli hidegre, fagyra és szélre vonatkozó meteorológiai figyelmeztetések. A hőmérséklet több térségben mínusz 18 fokig süllyedhet, Lengyelország déli részén pedig mínusz 17 fokos hideg is előfordulhat.",
+    "content_hu": "• **A déli térségekben vasárnap estig erős szél és hófúvás nehezítheti a közlekedést:** Dél-Moldvában, Dobrudzsában és Munténia nagy részén 50–70 km/órás széllökések várhatók, amelyek a már lehullott havat is felkavarhatják. A tengerparton hétfő délelőtt 10 óráig maradhat érvényben hasonló figyelmeztetés, délkelet más részein vasárnap éjjel 40–45 km/órás lökések lehetnek.\n\n• **Több déli megyében jelentős hó gyűlhet össze:** Mehedinți, Dolj, Olt és Teleorman egyes körzeteiben szombat délutántól vasárnap délelőttig jellemzően 15–20 centiméteres hótakaró alakulhat ki, helyenként ennél több hóval. Vrancea, Galați, Brăila, Giurgiu, Călărași, Ilfov, Ialomița és Constanța egyes részeire 5–10 centimétert jeleznek.\n\n• **Kedd délelőttig több romániai régióban tart a hidegriasztás:** Erdélyben, Moldvában, Máramarosban, Olténiában, Munténiában és a szárazföldi Dobrudzsában a minimumok általában mínusz 18 és mínusz 10 fok között lehetnek. A fagy vasárnapról hétfőre virradóan helyenként kezdődik, majd a következő éjszakákon nagyobb területen jelentkezhet; délen, keleten és helyenként középen napközben is fagypont alatt marad a hőmérséklet, a maximumok mínusz 7 és plusz 1 fok között alakulhatnak.\n\n• **Bukarestben hétfőn is fagypont alatti értékek várhatók:** Vasárnap a 50–60 km/órás széllökések fokozhatják a hidegérzetet, a nappali csúcs mínusz 2 és mínusz 1 fok között, az éjszakai minimum mínusz 8 és mínusz 5 fok között alakulhat. Hétfőn mínusz 9 és mínusz 6 fokos minimumot, illetve mínusz 2 és mínusz 1 fokos maximumot jeleznek; kedden is alacsony hőmérsékletekre számítanak.\n\n• **Lengyelország déli vidékein mínusz 17 fokig süllyedhet a hőmérséklet:** Vasárnapról hétfőre virradóan délen körülbelül mínusz 13, a Kárpátok völgyeiben akár mínusz 17 fok lehet. Az első fokozatú figyelmeztetés Alsó-Szilézia, Szilézia, Kis-Lengyelország és Kárpátalja egyes körzeteire hétfő reggel 8 óráig érvényes; hétfőn a nappali értékek keleten mínusz 2, nyugaton plusz 2 fokig emelkedhetnek.",
+    "title_ro": "Ninsori, vânt puternic și ger în România și Polonia",
+    "lead_ro": "În România, avertizările pentru frig, ger și intensificări ale vântului rămân în vigoare până marți, 2 decembrie, dimineața. Temperaturile pot coborî până la -18 grade în mai multe regiuni, iar în sudul Poloniei sunt posibile valori de până la -17 grade.",
+    "content_ro": "• **Vântul puternic poate viscoli zăpada în sudul României până duminică seara:** În sudul Moldovei, Dobrogea și cea mai mare parte a Munteniei sunt prognozate rafale de 50–70 km/h, care pot reduce vizibilitatea. Pe litoral, avertizarea pentru rafale similare se prelungește până luni la ora 10, iar în alte zone sud-estice sunt posibile intensificări de 40–45 km/h în noaptea de duminică spre luni.\n\n• **Mai multe județe din sud pot primi un strat consistent de zăpadă:** În unele zone din Mehedinți, Dolj, Olt și Teleorman, între sâmbătă după-amiază și duminică dimineață se pot acumula, de regulă, 15–20 de centimetri, local chiar mai mult. Pentru anumite areale din Vrancea, Galați, Brăila, Giurgiu, Călărași, Ilfov, Ialomița și Constanța sunt estimate depuneri de 5–10 centimetri.\n\n• **Avertizarea de frig pentru mai multe regiuni rămâne valabilă până marți dimineață:** În Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală, minimele se pot situa în general între -18 și -10 grade. Gerul se instalează local în noaptea de duminică spre luni, apoi este așteptat pe arii mai largi în nopțile următoare; în sud, est și local în centru, temperaturile pot rămâne negative și ziua, cu maxime între -7 și 1 grad.\n\n• **Bucureștiul va avea temperaturi sub zero și luni:** Duminică, rafalele de 50–60 km/h pot accentua senzația de frig, în timp ce maxima va fi de -2...-1 grad, iar minima de -8...-5 grade. Pentru luni sunt prognozate minime de -9...-6 grade și maxime de -2...-1 grad; vremea va rămâne rece și marți, fără valori precizate în prognoza disponibilă.\n\n• **În sudul Poloniei, gerul poate ajunge la -17 grade:** În noaptea de duminică spre luni, minimele sunt estimate la aproximativ -13 grade în sud și până la -17 grade în văile Carpaților. Avertizările de nivelul întâi, valabile până luni la ora 8, privesc unele districte din Silezia Inferioară, Silezia, Polonia Mică și Subcarpatia; luni, maximele pot urca de la -2 grade în est la 2 grade în vest.",
     "importance_score": 68.0,
     "top_rank": 11,
     "is_top_hero": false,
@@ -3390,7 +3390,7 @@
     "title_ro": "Robert Pattinson va fi următorul James Bond; regizoarea „Twilight” a fost surprinsă",
     "lead_ro": "Robert Pattinson a fost ales pentru rolul lui James Bond, iar Amazon MGM a făcut anunțul pe 16 noiembrie. Catherine Hardwicke, regizoarea primului film „Twilight”, a spus că vestea a luat-o prin surprindere, deși ea l-a distribuit pe actor în rolul care i-a adus consacrarea.",
     "content_ro": "• **Robert Pattinson a fost ales să îl interpreteze pe James Bond.** Amazon MGM a anunțat decizia pe 16 noiembrie, atribuindu-i actorului britanic rolul celebrului agent secret. Vestea a surprins-o și pe Catherine Hardwicke, regizoarea primului film „Twilight”.\n\n• **Hardwicke a contribuit la lansarea carierei lui Pattinson la Hollywood.** Ea l-a distribuit în rolul lui Edward Cullen în producția „Twilight” din 2008, în care Kristen Stewart a interpretat-o pe Bella Swan. Cei doi actori au apărut apoi și în celelalte patru filme din serie.\n\n• **Regizoarea a considerat neașteptată alegerea unui actor deja foarte cunoscut.** În discuția sa dintr-un podcast, Hardwicke a amintit că Pattinson a jucat și în „The Batman”, lansat în 2022. Ea a observat că producțiile Bond au preferat adesea interpreți mai puțin cunoscuți, ceea ce i-a făcut decizia actuală greu de anticipat.\n\n• **Anunțul i-a readus în minte regizoarei probele pentru „Twilight”.** Pattinson și Stewart au audiat împreună la locuința ei, iar Hardwicke a urmărit dacă între ei exista chimia potrivită pentru personaje. În timpul probei, Pattinson a căzut de pe pat; regizoarea a aflat despre noul său rol în timp ce se afla chiar în acel pat.\n\n• **Hardwicke l-a descris pe Pattinson drept un actor neobișnuit și intens.** În opinia ei, acesta are o personalitate originală și o viață interioară bogată, calități care îi dau o prezență aparte. Rolul lui Bond vine la aproape două decenii după ce interpretarea lui Edward Cullen l-a făcut cunoscut unui public larg.",
-    "importance_score": 28.0,
+    "importance_score": 25.0,
     "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
