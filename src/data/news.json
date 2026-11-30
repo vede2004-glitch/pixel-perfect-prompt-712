@@ -252,7 +252,7 @@
     "title_ro": "Partidul Popular a câștigat alegerile din Spania, iar Sánchez promite revenirea",
     "lead_ro": "Potrivit numărătorii finale, Partidul Popular a obținut 134 de locuri în parlamentul spaniol și ar putea guverna alături de Vox. Pedro Sánchez a acceptat rezultatul, l-a felicitat pe Alberto Núñez Feijóo și a promis revenirea socialiștilor, în timp ce Donald Trump a salutat înfrângerea acestora.",
     "content_ro": "• **Dreapta se pregătește să preia guvernarea:** Rezultatul final îi atribuie Partidului Popular 134 de mandate și 33% din voturi, iar formațiunii Vox 52 de locuri, cu 16,1% din sufragii. La numărarea a 97,67% dintre voturi, PP avea 133 de mandate, iar PSOE, 115. Împreună, cele două partide de dreapta pot forma o majoritate; extrema dreaptă ar intra astfel în guvernul central pentru prima dată după perioada Franco.\n\n• **Sánchez a acceptat rezultatul:** Premierul în funcție a recunoscut că forțele progresiste nu au reușit să obțină mai mult sprijin decât dreapta. Invocând încrederea în instituțiile electorale, a confirmat că acceptă verdictul urnelor și a descris seara drept una tristă.\n\n• **Liderul socialist a promis revenirea partidului:** Sánchez le-a mulțumit alegătorilor PSOE, a remarcat participarea ridicată și l-a sunat pe Feijóo pentru a-l felicita. El a transmis susținătorilor că socialiștii vor apăra rezultatele sociale obținute, vor continua opoziția față de dreapta și vor încerca să revină la guvernare.\n\n• **Trump a celebrat public înfrângerea lui Sánchez:** Președintele american a prezentat pierderea puterii de către premier drept un rezultat favorabil, apoi l-a felicitat pe Feijóo într-o postare pe Truth Social. Victoria PP a fost salutată și de președintele Argentinei, Javier Milei, și de politicianul columbian Abelardo de la Espriella.\n\n• **Disputa dintre Madrid și Washington privește apărarea și Iranul:** Spania nu a acceptat obiectivul de cheltuieli militare de 5% din PIB discutat la summitul NATO de la Haga din 2025; ulterior, Trump a sugerat reevaluarea apartenenței țării la alianță. În martie 2026, Madridul a refuzat accesul avioanelor americane la bazele Rota și Morón pentru operațiunile legate de Iran și a restricționat folosirea spațiului aerian. Trump a amenințat atunci cu oprirea relațiilor comerciale.",
-    "importance_score": 120.0,
+    "importance_score": 113.0,
     "top_rank": 2,
     "is_top_hero": false,
     "is_top_list": true
@@ -1170,33 +1170,36 @@
       "havazas",
       "fagy",
       "romania",
-      "lengyelorszag"
+      "vreme",
+      "ger",
+      "vant",
+      "anm"
     ],
-    "fingerprint": "fa043ca0f341325f7bd2a13314a40391",
-    "category": "Általános",
+    "fingerprint": "40bfa4b58f989ec6b42233ae339470de",
+    "category": "Bulvár",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 6,
+    "sources_count": 9,
     "sources": [
       {
+        "source": "Cancan.ro",
+        "title": "Meteorologii anunță -18 grade Celsius! România, sub cod galben de ger",
+        "link": "https://www.cancan.ro/meteorologii-anunta-18-grade-celsius-romania-sub-cod-galben-de-ger-21556564"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Ger de Sfântul Andrei, cu temperaturi de minus 18 grade. Cât va mai dura episodul de frig din România",
+        "link": "https://adevarul.ro/stiri-interne/meteo/ger-de-sfantul-andrei-cu-temperaturi-de-minus-18-2575458.html"
+      },
+      {
         "source": "ProTV Stiri",
-        "title": "Vreme deosebit de rece în aproape toată țara. Temperaturile vor coborî până la -18 grade | HARTĂ",
-        "link": "https://stirileprotv.ro/stiri/vremea/vreme-deosebit-de-rece-in-aproape-toata-tara-temperaturile-vor-cobori-pana-la-18-grade-harta.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Ger în Polonia: până la -17 grade în sudul țării",
-        "link": "https://www.mediafax.ro/externe/ger-in-polonia-pana-la-17-grade-in-sudul-tarii-23851711"
-      },
-      {
-        "source": "G4Media",
-        "title": "Ger în sudul Poloniei / Temperaturile pot coborî până la -17°C în văile montane",
-        "link": "https://www.g4media.ro/ger-sudul-poloniei-temperaturi-minus-17-grade.html"
+        "title": "Vremea azi, 30 noiembrie 2026. Gerul a pus stapânire pe România, iar temperaturile au coborât până la -18 grade",
+        "link": "https://stirileprotv.ro/stiri/vremea/vremea-azi-30-noiembrie-2026-gerul-a-pus-stapanire-pe-romania-iar-temperaturile-au-coborat-pana-la-18-grade.html"
       },
       {
         "source": "Digi24",
-        "title": "Avertizare de ninsori viscolite și ger de la meteorologi. Care sunt zonele afectate",
-        "link": "https://www.digi24.ro/meteo/avertizare-de-ninsori-viscolite-si-ger-de-la-meteorologi-care-vor-fi-zonele-afectate-4056859"
+        "title": "Ger și recorduri de frig în România. ANM anunță temperaturi de până la -19 grade Celsius și vânt puternic",
+        "link": "https://www.digi24.ro/meteo/ger-si-recorduri-de-frig-in-romania-anm-anunta-temperaturi-de-pana-la-19-grade-celsius-si-vant-puternic-4058271"
       },
       {
         "source": "HotNews.ro",
@@ -1565,7 +1568,7 @@
         "link": "https://stirileprotv.ro/stiri/international/comisia-europeana-a-aprobat-partial-cererea-de-6-miliarde-de-euro-din-pnrr-romania-a-indeplinit-34-din-cele-40-de-jaloane.html"
       }
     ],
-    "published_at": 1796037613,
+    "published_at": 1796037923,
     "title_hu": "Comisia Europeană aprobă parțial ultima cerere de plată a României prin PNRR. Câte jaloane au fost îndeplinite",
     "lead_hu": "Comisia Europeană a aprobat parțial cea de-a șasea și ultima cerere de plată depusă de România prin PNRR, în valoare de 6 miliarde de euro. Bruxelles-ul a constatat că țara noastră a îndeplinit satisf...",
     "content_hu": "Comisia Europeană a aprobat parțial cea de-a șasea și ultima cerere de plată depusă de România prin PNRR, în valoare de 6 miliarde de euro. Bruxelles-ul a constatat că țara noastră a îndeplinit satisfăcător 34 dintre cele 40 de jaloane și 47 dintre cele 64 de ținte, în timp ce alte 23 de obiective nu au fost realizate integral. România are la dispoziție două luni pentru a transmite observații înainte de evaluarea finală, iar suma acordată va depinde de rezultatul acestei proceduri.",
@@ -3111,40 +3114,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_a50aff3235",
-    "slug": "studiu-trei-sferturi-dintre-liderii-sectorului-financiar-european-considera-crim-a50aff",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/07/dreamstime_xl_354316818-scaled-e1782989271104.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "STUDIU: Trei sferturi dintre liderii sectorului financiar european consideră criminalitatea financiară facilitată de AI o ameninţare semnificativă",
-        "link": "https://www.g4media.ro/studiu-trei-sferturi-dintre-liderii-sectorului-financiar-european-considera-criminalitatea-financiara-facilitata-de-ai-o-amenintare-semnificativa.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Amenințarea din spatele tehnologiei: Trei sferturi dintre bancherii europeni se tem de fraudele făcute cu ajutorul AI",
-        "link": "https://www.g4media.ro/amenintarea-din-spatele-tehnologiei-trei-sferturi-dintre-bancherii-europeni-se-tem-de-fraudele-facute-cu-ajutorul-ai.html"
-      }
-    ],
-    "published_at": 1796027184,
-    "title_hu": "STUDIU: Trei sferturi dintre liderii sectorului financiar european consideră criminalitatea financiară facilitată de AI o ameninţare semnificativă",
-    "lead_hu": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe pia...",
-    "content_hu": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe piaţă, în timp ce 76% consideră criminalitatea financiară facilitată de Inteligenţa Artificială (AI) drept o ameninţare semnificativă, arată studiul CEE financial services: outlook 2026, publicat recent, scrie […] © G4Media.ro.",
-    "title_ro": "STUDIU: Trei sferturi dintre liderii sectorului financiar european consideră criminalitatea financiară facilitată de AI o ameninţare semnificativă",
-    "lead_ro": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe pia...",
-    "content_ro": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe piaţă, în timp ce 76% consideră criminalitatea financiară facilitată de Inteligenţa Artificială (AI) drept o ameninţare semnificativă, arată studiul CEE financial services: outlook 2026, publicat recent, scrie […] © G4Media.ro.",
-    "importance_score": 35.0,
-    "top_rank": 61,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_5c44ae72bb",
     "slug": "orosz-vagyonelkobzasokkal-is-enyhitenek-a-haboru-finanszirozasi-terheit-5c44ae",
     "tags": [
@@ -3184,7 +3153,7 @@
     "lead_ro": "Potrivit unor relatări de presă, statul rus confiscă tot mai multe bunuri ale unor oameni de afaceri considerați anterior apropiați de Kremlin. Măsurile au loc în contextul presiunii asupra finanțelor publice și al cheltuielilor militare ridicate.",
     "content_ro": "• **Confiscările vizează și membri ai mediului de afaceri:** potrivit The Wall Street Journal, statul rus preia tot mai des companii și alte bunuri ale unor antreprenori, în timp ce caută surse suplimentare pentru acoperirea costurilor războiului din Ucraina.\n\n• **Averea lui Vadim Moskovici era estimată la 7 miliarde de dolari:** fostul senator a fost trimis în judecată în iulie, fiind acuzat de fraudă și mită, iar bunurile sale au fost confiscate, relatează publicația. Moskovici fusese considerat mult timp un susținător loial al lui Vladimir Putin.\n\n• **Au fost afectate și bunurile lui Konstantin Strukov și Viktor Momotov:** activele companiei miniere de aur Iujuralzoloto, asociată cu Strukov, membru al partidului Rusia Unită, au fost confiscate anul trecut. În cazul fostului judecător al Curții Supreme Momotov, au fost preluate aproape o sută de proprietăți.\n\n• **Bugetul pentru apărare din 2027 ar putea atinge un nivel record:** Rusia intenționează să aloce 17,1 trilioane de ruble, echivalentul a aproximativ 202,6 miliarde de dolari. Conform unei relatări Reuters din septembrie, suma depășește cu circa 27% estimarea inițială și este cea mai mare prevăzută de la începutul invaziei din 2022.",
     "importance_score": 35.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3228,7 +3197,7 @@
     "lead_ro": "Fostul prezentator principal al știrilor BBC a acordat primul interviu de la condamnare, abordând recunoașterea vinovăției, lipsa unei sesizări la poliție și conflictul financiar cu postul. În 2024, Edwards a primit o pedeapsă cu suspendare pentru deținerea unor imagini ilegale cu minori.",
     "content_ro": "• **Huw Edwards a explicat că a recunoscut faptele ținând cont de suferința familiei sale.** În primul interviu de după condamnare, publicat de The Observer, fostul prezentator, în vârstă de 65 de ani, a spus că mama și ceilalți membri ai familiei treceau printr-o perioadă foarte dificilă. La acel moment, a considerat că încheierea situației era prioritară, deși uneori se întreabă dacă ar fi putut lua o altă decizie.\n\n• **În 2024, Edwards a fost condamnat la șase luni de închisoare, cu suspendare timp de doi ani.** El și-a recunoscut vinovăția pentru deținerea a 41 de imagini ilegale în care apăreau minori; șapte dintre acestea se aflau în categoria de gravitate maximă. Materialele îi fuseseră trimise prin WhatsApp de un bărbat care avea 19 ani la acel moment și care a fost ulterior condamnat pentru infracțiuni sexuale împotriva copiilor.\n\n• **Fostul prezentator a confirmat că nu a anunțat poliția despre expeditorul imaginilor.** El a afirmat că atunci nu s-a gândit să sesizeze autoritățile și că era preocupat să-și protejeze propria situație. Privind în urmă, consideră că ar fi trebuit să informeze poliția.\n\n• **BBC i-a cerut să restituie 200.000 de lire sterline.** Suma reprezintă salariul primit în cele cinci luni dintre arestarea sa, în noiembrie 2023, și demisia din aprilie 2024. Edwards a spus că nu va rambursa banii decât dacă postul public îi recunoaște contribuția profesională și readuce în arhivă emisiunile în care a apărut.\n\n• **Președintele BBC l-a criticat public în august 2024.** Samir Shah a susținut că Edwards a continuat să primească bani proveniți din taxa achitată de telespectatori, deși știa ce făcuse, și a calificat conduita sa drept lipsită de bună-credință. Interviul a readus în discuție atât condamnarea, cât și neînțelegerea cu BBC privind plata salariului.",
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3272,7 +3241,7 @@
     "lead_ro": "Fostul prezentator principal al știrilor BBC a acordat primul interviu de la condamnare, abordând recunoașterea vinovăției, lipsa unei sesizări la poliție și conflictul financiar cu postul. În 2024, Edwards a primit o pedeapsă cu suspendare pentru deținerea unor imagini ilegale cu minori.",
     "content_ro": "• **Huw Edwards a explicat că a recunoscut faptele ținând cont de suferința familiei sale.** În primul interviu de după condamnare, publicat de The Observer, fostul prezentator, în vârstă de 65 de ani, a spus că mama și ceilalți membri ai familiei treceau printr-o perioadă foarte dificilă. La acel moment, a considerat că încheierea situației era prioritară, deși uneori se întreabă dacă ar fi putut lua o altă decizie.\n\n• **În 2024, Edwards a fost condamnat la șase luni de închisoare, cu suspendare timp de doi ani.** El și-a recunoscut vinovăția pentru deținerea a 41 de imagini ilegale în care apăreau minori; șapte dintre acestea se aflau în categoria de gravitate maximă. Materialele îi fuseseră trimise prin WhatsApp de un bărbat care avea 19 ani la acel moment și care a fost ulterior condamnat pentru infracțiuni sexuale împotriva copiilor.\n\n• **Fostul prezentator a confirmat că nu a anunțat poliția despre expeditorul imaginilor.** El a afirmat că atunci nu s-a gândit să sesizeze autoritățile și că era preocupat să-și protejeze propria situație. Privind în urmă, consideră că ar fi trebuit să informeze poliția.\n\n• **BBC i-a cerut să restituie 200.000 de lire sterline.** Suma reprezintă salariul primit în cele cinci luni dintre arestarea sa, în noiembrie 2023, și demisia din aprilie 2024. Edwards a spus că nu va rambursa banii decât dacă postul public îi recunoaște contribuția profesională și readuce în arhivă emisiunile în care a apărut.\n\n• **Președintele BBC l-a criticat public în august 2024.** Samir Shah a susținut că Edwards a continuat să primească bani proveniți din taxa achitată de telespectatori, deși știa ce făcuse, și a calificat conduita sa drept lipsită de bună-credință. Interviul a readus în discuție atât condamnarea, cât și neînțelegerea cu BBC privind plata salariului.",
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3315,7 +3284,7 @@
     "lead_ro": "Grupul de lucru pentru demografie al Partidului Liberal Democrat, aflat la guvernare, propune acordarea a aproximativ zece milioane de yeni familiilor care au cel puțin trei copii. Pachetul include și extinderea serviciilor pentru copii, precum și revizuirea politicilor privind angajarea persoanelor în vârstă.",
     "content_ro": "• **Familiile ar putea primi aproximativ zece milioane de yeni pentru al treilea copil sau pentru fiecare copil următor.** Valoarea propusă este de circa 63.000 de dolari. Inițiativa aparține grupului de lucru pentru demografie al Partidului Liberal Democrat și urmărește să contracareze declinul natalității. Deocamdată, măsura este o propunere, nu o politică adoptată.\n\n• **Grupul dorește și înființarea unei noi instituții guvernamentale dedicate problemelor demografice.** Recomandările urmează să-i fie prezentate prim-ministrului Sanae Takaichi, înainte ca guvernul să adopte o strategie demografică amplă, așteptată până la sfârșitul anului.\n\n• **Serviciile gratuite de îngrijire a copiilor ar urma să fie disponibile și pentru vârste mai mici.** În prezent, acestea se adresează în principal copiilor între trei și cinci ani. Grupul propune totodată finanțare națională pentru servicii medicale, îngrijirea copiilor și mesele școlare, astfel încât cheltuielile să nu difere atât de mult de la o regiune la alta.\n\n• **Regulile de ocupare a persoanelor în vârstă ar putea fi revizuite, inclusiv prin majorarea vârstei de pensionare.** Potrivit grupului de lucru, reducerea populației ar putea continua să limiteze forța de muncă disponibilă și să sporească presiunea asupra sistemului de securitate socială.\n\n• **În primele șase luni ale anului s-au născut cu 0,4% mai mulți copii decât în aceeași perioadă cu un an înainte.** Datele guvernamentale consemnează 320.458 de nou-născuți între ianuarie și iunie. Este prima creștere pentru acest interval din ultimii 11 ani, iar cifrele au fost publicate în august.",
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3353,7 +3322,7 @@
     "lead_ro": "Două autoturisme s-au ciocnit luni dimineață pe autostrada A1 București–Pitești, în apropiere de Corbii Mari. Cinci persoane, între care trei copii, au fost rănite, iar circulația spre București a fost oprită.",
     "content_ro": "• **Cinci persoane au ajuns la spital după accident**, fiind vorba despre doi adulți și trei copii cu vârste între 10 și 15 ani. Răniții au fost transportați pentru îngrijiri medicale la unități din București și Târgoviște.\n\n• **Impactul dintre două autoturisme s-a produs pe A1**, în zona localității Corbii Mari, județul Dâmbovița. Accidentul a avut loc la kilometrul 49 al autostrăzii București–Pitești.\n\n• **Echipajele de intervenție au fost chemate în jurul orei 06:15.** La sosirea salvatorilor, una dintre cele cinci victime era inconștientă. Toate persoanele rănite au primit asistență la fața locului înainte de transportul la spital.\n\n• **Traficul pe direcția București a fost oprit.** Centrul Infotrafic al Poliției Române a informat că circulația nu se desfășura pe sensul către Capitală.\n\n• **La intervenție au participat pompieri și echipaje medicale din mai multe structuri.** Au fost mobilizate autospeciale de stingere și descarcerare, echipaje SMURD și ambulanțe din județele Dâmbovița și Giurgiu, precum și o unitate SMURD cu medic din București-Ilfov. Pompierii au luat și măsuri de prevenire a incendiilor.",
     "importance_score": 33.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3396,7 +3365,7 @@
     "lead_ro": "Formația din Galați s-a impus în fața echipei UTA Arad în etapa a 17-a din SuperLigă, grație golului marcat de Paul Iacob în minutul 17. Oțelul a câștigat din nou în campionat pentru prima dată după 24 august și a ajuns la 16 puncte.",
     "content_ro": "• **Oțelul Galați a câștigat pe teren propriu cu 1-0 partida disputată împotriva UTA Arad**, în etapa a 17-a din SuperLigă. Meciul a avut loc după ce la Galați a nins: organizatorii au îndepărtat de pe gazon un strat de aproximativ cinci centimetri, însă condițiile de iarnă au rămas vizibile atât pe teren, cât și în tribune.\n\n• **Paul Iacob a înscris golul decisiv în minutul 17.** În urma unei faze pornite de la un corner, mingea a ajuns de la Frunză la fundașul gălățenilor, care a șutat cu stângul în poartă. Oțelul a fost aproape să mărească diferența în minutul 32, când execuția lui Joao Paulino a trecut peste transversală.\n\n• **UTA a căutat egalarea după pauză, dar nu a găsit drumul spre gol.** Tzionis și Abdallah au încercat să îl surprindă pe Dur-Bozoancă prin șuturi de la distanță, însă portarul gazdelor a păstrat avantajul echipei sale. În ultimele minute, Patrick a mai avut o ocazie pentru Oțelul, care a încheiat partida fără să cedeze.\n\n• **Succesul este primul obținut de gălățeni cu Rui Duarte antrenor și primul lor în campionat după 24 august.** De la acea dată, formația nu mai câștigase în SuperLigă. După acest rezultat, Oțelul are 16 puncte și ocupă locul 14, iar UTA rămâne pe poziția a 12-a, cu 18 puncte.",
     "importance_score": 30.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3440,7 +3409,7 @@
     "lead_ro": "Kimi Antonelli a câștigat cursa de 57 de tururi de la Lusail, iar coechipierul său George Russell a încheiat pe locul al doilea. Un fragment ajuns pe circuit s-a prins sub monopostul britanicului și i-a creat probleme, inclusiv la oprirea la boxe.",
     "content_ro": "• **Antonelli a obținut victoria în Marele Premiu al Qatarului:** pilotul italian de la Mercedes a încheiat primul cursa de 57 de tururi de la Lusail, înaintea coechipierului George Russell. Cei doi au fost separați la sosire de 31,4 secunde, iar Antonelli a ajuns la zece victorii în acest sezon.\n\n• **Russell a păstrat conducerea după start, dar Antonelli s-a apropiat rapid.** În turul al patrulea, italianul ajunsese suficient de aproape pentru a pune presiune pe britanic. Echipa Mercedes le-a cerut ambilor piloți să evite o confruntare riscantă între monoposturile lor.\n\n• **Un contact între Arvid Lindblad și Liam Lawson a fost urmat de intervenția mașinii de siguranță virtuale.** Lindblad a ieșit de pe circuit, iar în urma incidentului o bucată din materialul unei plăci de semnalizare a ajuns pe pistă. Fragmentul s-a blocat ulterior sub mașina lui Russell și i-a afectat comportamentul.\n\n• **Oprirea lui Russell din turul 35 nu a eliminat complet cauza problemelor.** Mecanicii nu au reușit să scoată în întregime bucata prinsă sub monopost, iar timpul pierdut la boxe i-a redus și mai mult șansele la victorie. Antonelli a intrat la boxe în turul următor și a revenit pe circuit înaintea coechipierului său.\n\n• **Antonelli și-a mărit avantajul în ultimele tururi.** Diferența a depășit la un moment dat 20 de secunde, iar Mercedes nu i-a cerut italianului să-i cedeze poziția lui Russell. Britanicul a terminat al doilea, completând astfel primele două locuri pentru echipă.",
     "importance_score": 30.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3483,7 +3452,7 @@
     "lead_ro": "La Berlin, la sesiunea anuală a Adunării Parlamentare a NATO, Johann Wadephul a afirmat că pacea și stabilitatea Europei pot fi asigurate în opoziție cu Rusia. Mai mulți reprezentanți ai Moscovei au contestat poziția ministrului german, iar Rusia a propus în paralel discuții europene despre securitate.",
     "content_ro": "• **Discursul de luni al lui Wadephul, rostit la Berlin, a provocat reacții la Moscova.** La cea de-a 72-a sesiune anuală a Adunării Parlamentare a NATO, ministrul german de externe a prezentat evaluarea guvernului său: pacea și stabilitatea Europei ar putea fi menținute împotriva Rusiei, nu prin cooperare cu aceasta.\n\n• **Dmitri Peskov a criticat abordarea șefului diplomației germane.** Purtătorul de cuvânt al Kremlinului a calificat-o drept conflictuală, iar la televiziunea de stat rusă a susținut că declarațiile lui Wadephul indică lacune serioase de cunoaștere.\n\n• **Iuri Ușakov a pus sub semnul întrebării starea ministrului în momentul declarației.** Consilierul pentru politică externă al lui Vladimir Putin a ridicat această problemă duminică și a spus că formularea este neobișnuită pentru un ministru de externe.\n\n• **Maria Zaharova a invocat istoricul relațiilor dintre Germania și Rusia.** Purtătoarea de cuvânt a diplomației ruse a afirmat că perioadele de relații normale au fost în interesul ambelor state, în timp ce confruntările au dezavantajat Germania. Ea a mai susținut că Rusia este o parte importantă a Europei.\n\n• **Moscova a cerut discuții europene despre viitoarea arhitectură de securitate.** Propunerea Rusiei este ca subiectul să fie abordat în cadrul negocierilor pentru încheierea războiului împotriva Ucrainei; totodată, reprezentanții europeni au fost invitați la Moscova.",
     "importance_score": 30.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3527,7 +3496,7 @@
     "lead_ro": "Sâmbătă seara, un camion a îngreunat circulația pe sectorul DEx 12 dintre Balș și Craiova, iar duminică un accident grav a dus la închiderea unei alte porțiuni. Potrivit DRDP Craiova, două persoane au fost rănite în accidentul de duminică.",
     "content_ro": "• **Un camion a blocat circulația sâmbătă seara între Balș și Craiova:** vehiculul a derapat în timp ce tracta o semiremorcă, iar traficul pe sectorul respectiv al DEx 12 a fost oprit temporar.\n\n• **Utilajele de deszăpezire au rămas și ele blocate.** Potrivit administratorului drumului, acestea nu au putut înainta din cauza situației din trafic, în timp ce se încerca eliberarea carosabilului.\n\n• **În jurul orei 22, circulația a fost reluată pe o bandă.** Cele două vehicule de mare tonaj au fost semnalizate, după care mașinile au putut trece pe una dintre benzi. Lucrările de deszăpezire au continuat în zona Craiovei, aproape de limita județului Olt.\n\n• **Duminică, un alt accident grav a impus închiderea drumului expres.** DRDP Craiova a anunțat în cursul serii că evenimentul s-a produs la kilometrul 80 și că au fost implicate mai multe autovehicule.\n\n• **Două persoane au fost rănite în accidentul de duminică.** Primele informații indicau drept posibilă cauză oprirea pe carosabil a unui vehicul care transporta lemne. Traficul a fost închis între nodul rutier Albota și Negreni; comunicarea instituției nu a precizat când urma să fie redeschis drumul.",
     "importance_score": 30.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3570,7 +3539,7 @@
     "lead_ro": "Liderul USR a reacționat duminică, într-un videoclip publicat pe Facebook, la discursul susținut de Alice Weidel în Bundestag. Fritz a evidențiat contradicția dintre afirmațiile acesteia și a criticat propunerea privind remigrarea.",
     "content_ro": "• **Fritz a răspuns discursului rostit în Bundestag.** Liderul USR a publicat duminică un videoclip pe Facebook, în care a reluat declarațiile lui Alice Weidel despre familiile din România și Bulgaria. El a spus că s-a deplasat personal la parlamentul german pentru a răspunde comentariilor despre români.\n\n• **Weidel a criticat ajutoarele pentru copiii aflați în străinătate.** În discursul său, ea a afirmat că plățile s-au multiplicat de zece ori în câțiva ani și au depășit un miliard de euro. A pus sub semnul întrebării existența tuturor copiilor vizați, susținând totodată că familii din România și Bulgaria trăiesc bine din fonduri germane; ca soluție a menționat remigrarea.\n\n• **Fritz a semnalat o contradicție în argumentație.** Potrivit liderului USR, Weidel a contestat existența copiilor, dar a susținut și că familiile primesc bani pentru ei. Fritz a ilustrat problema printr-o formulare care arată cum aceeași afirmație poate nega și confirma simultan un lucru.\n\n• **A amintit valoarea ajutoarelor și salariul lui Weidel.** Fritz a declarat că alocația germană este de 259 de euro pe lună, iar în multe situații Germania achită doar diferența față de prestația românească. El a susținut că salariul lunar de 24.000 de euro al lui Weidel echivalează cu aproximativ 90 de alocații și este susținut și de contribuabili români din Germania; familia acesteia locuiește în Elveția.\n\n• **Fritz a criticat stigmatizarea lucrătorilor români.** El a estimat că aproximativ 500.000 de asistente, șoferi de camion și muncitori în construcții din România plătesc taxe în Germania. A invocat și situația familiei lui Weidel, cerând să nu fie condamnați părinții copiilor aflați peste hotare. Propunerea de remigrare a numit-o partea cea mai condamnabilă a discursului.",
     "importance_score": 30.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3614,6 +3583,40 @@
     "lead_ro": "România va semna acordul de constituire a Băncii pentru Apărare, Securitate și Reziliență și va contribui, în calitate de stat fondator, la definirea funcționării acesteia. Evenimentul este programat la Luxemburg în 29–30 noiembrie, iar Bucureștiul va găzdui biroul regional pentru flancul sudic.",
     "content_ro": "• **România intră în rândul statelor fondatoare:** Prin semnarea acordului, țara va participa la conturarea structurii instituționale, a conducerii și a sistemului de finanțare. DSRB este proiectată ca o instituție financiară multilaterală aflată în proprietatea unor state suverane.\n\n• **Ceremonia este programată în Luxemburg, în 29–30 noiembrie:** Oficialul român va efectua o vizită de lucru în Marele Ducat, iar evenimentul se va desfășura la Filarmonică. Sunt anunțați premierul Luc Frieden, ministrul de Finanțe Gilles Roth și ministrul canadian François-Philippe Champagne.\n\n• **La reuniune sunt așteptați reprezentanții altor șase fondatori:** Albania, Belgia, Grecia, Letonia, Turcia și Ucraina vor fi reprezentate la ceremonie.\n\n• **Banca ar urma să susțină proiecte strategice prin finanțare predictibilă:** Printre domeniile vizate se numără apărarea, securitatea și reziliența economică. Modelul propus ar putea mobiliza capital public, privat și instituțional, cu sprijin pentru sectoarele strategice și infrastructura critică.\n\n• **Bucureștiul va găzdui biroul regional pentru flancul sudic:** Prezența acestuia ar putea sprijini atragerea investițiilor, dezvoltarea industriei românești de apărare și conectarea firmelor locale la rețele internaționale de producție și aprovizionare. Participarea la bancă este prezentată și ca o cale de finanțare a angajamentelor strategice, cu păstrarea echilibrului bugetar.",
     "importance_score": 30.0,
+    "top_rank": 71,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_a50aff3235",
+    "slug": "studiu-trei-sferturi-dintre-liderii-sectorului-financiar-european-considera-crim-a50aff",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/07/dreamstime_xl_354316818-scaled-e1782989271104.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "STUDIU: Trei sferturi dintre liderii sectorului financiar european consideră criminalitatea financiară facilitată de AI o ameninţare semnificativă",
+        "link": "https://www.g4media.ro/studiu-trei-sferturi-dintre-liderii-sectorului-financiar-european-considera-criminalitatea-financiara-facilitata-de-ai-o-amenintare-semnificativa.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Amenințarea din spatele tehnologiei: Trei sferturi dintre bancherii europeni se tem de fraudele făcute cu ajutorul AI",
+        "link": "https://www.g4media.ro/amenintarea-din-spatele-tehnologiei-trei-sferturi-dintre-bancherii-europeni-se-tem-de-fraudele-facute-cu-ajutorul-ai.html"
+      }
+    ],
+    "published_at": 1796027184,
+    "title_hu": "STUDIU: Trei sferturi dintre liderii sectorului financiar european consideră criminalitatea financiară facilitată de AI o ameninţare semnificativă",
+    "lead_hu": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe pia...",
+    "content_hu": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe piaţă, în timp ce 76% consideră criminalitatea financiară facilitată de Inteligenţa Artificială (AI) drept o ameninţare semnificativă, arată studiul CEE financial services: outlook 2026, publicat recent, scrie […] © G4Media.ro.",
+    "title_ro": "STUDIU: Trei sferturi dintre liderii sectorului financiar european consideră criminalitatea financiară facilitată de AI o ameninţare semnificativă",
+    "lead_ro": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe pia...",
+    "content_ro": "Opt din zece lideri din sectorul financiar european (78%) anticipează o concurenţă semnificativă din partea companiilor fintech, a marilor companii de tehnologie şi a altor jucători nou-intraţi pe piaţă, în timp ce 76% consideră criminalitatea financiară facilitată de Inteligenţa Artificială (AI) drept o ameninţare semnificativă, arată studiul CEE financial services: outlook 2026, publicat recent, scrie […] © G4Media.ro.",
+    "importance_score": 28.0,
     "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
@@ -4112,40 +4115,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_85367f1d07",
-    "slug": "de-la-micii-de-10-mai-si-23-august-la-fasolea-cu-ciolan-cum-a-schimbat-marea-cio-85367f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.g4media.ro/wp-content/uploads/2026/11/fasole-cu-ciolam.jpeg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "De la micii de 10 Mai și 23 August, la fasolea cu ciolan / Cum a schimbat „Marea Ciolaniadă” din 2000 meniul românilor de 1 Decembrie",
-        "link": "https://www.g4media.ro/de-la-micii-de-10-mai-si-23-august-la-fasolea-cu-ciolan-cum-a-schimbat-marea-ciolaniada-din-2000-meniul-romanilor-de-1-decembrie.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "1.300 de militari și 90 de mijloace tehnice, la parada de 1 Decembrie de la Alba Iulia. „Avioanele îți fac pielea de găină”",
-        "link": "https://stirileprotv.ro/stiri/actualitate/1-300-de-militari-si-90-de-mijloace-tehnice-la-parada-de-1-decembrie-de-la-alba-iulia-avioanele-iti-fac-pielea-de-gaina.html"
-      }
-    ],
-    "published_at": 1796016305,
-    "title_hu": "De la micii de 10 Mai și 23 August, la fasolea cu ciolan / Cum a schimbat „Marea Ciolaniadă” din 2000 meniul românilor de 1 Decembrie",
-    "lead_hu": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relate...",
-    "content_hu": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relatează Mediafax. Pe vremea regilor, Ziua Națională se sărbătorea primăvara, iar în comunism, vara. Asocierea fasolei cu sărbătoarea de la 1 Decembrie s-a răspândit […] © G4Media.ro.",
-    "title_ro": "De la micii de 10 Mai și 23 August, la fasolea cu ciolan / Cum a schimbat „Marea Ciolaniadă” din 2000 meniul românilor de 1 Decembrie",
-    "lead_ro": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relate...",
-    "content_ro": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relatează Mediafax. Pe vremea regilor, Ziua Națională se sărbătorea primăvara, iar în comunism, vara. Asocierea fasolei cu sărbătoarea de la 1 Decembrie s-a răspândit […] © G4Media.ro.",
-    "importance_score": 28.0,
-    "top_rank": 87,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_8e5b1c89ba",
     "slug": "alexandru-stoica-a-kis-kzsegek-nkentes-sszevonasarol-egyeztetett-brasso-megyeben-8e5b1c",
     "tags": [
@@ -4179,7 +4148,7 @@
     "lead_ro": "Alexandru Stoica s-a întâlnit cu primari din județul Brașov pentru a analiza posibilitatea unirii voluntare a comunelor mici. El a cerut consultarea directă a locuitorilor înaintea oricărei schimbări.",
     "content_ro": "• **Alexandru Stoica a discutat cu primari din județul Brașov despre unirea voluntară a comunelor mici.** Întâlnirea a vizat modalități prin care o asemenea reorganizare ar putea fi realizată în folosul locuitorilor, potrivit informațiilor prezentate de Stoica.\n\n• **Susținerea administrațiilor foarte mici ar putea deveni mai dificilă în următorul deceniu**, a afirmat acesta. În opinia sa, autoritățile trebuie să ia din timp în calcul opțiuni viabile, înainte ca menținerea structurilor actuale să fie și mai greu de asigurat.\n\n• **Unirea nu ar urma să fie impusă comunelor.** Stoica a precizat că nu susține constrângerea administrațiilor locale și că discuția privește o reorganizare voluntară, nu o măsură aplicată fără acordul comunităților vizate.\n\n• **Primarii sunt îndemnați să afle direct opiniile cetățenilor.** Propunerea lui Stoica este ca aceștia să discute cu locuitorii din poartă în poartă, apoi să contureze împreună cu comunitatea direcția unei eventuale schimbări.\n\n• **Stoica a declarat că sprijină administrațiile locale care deschid un dialog cu populația.** El a motivat că deciziile cu efect asupra vieții de zi cu zi trebuie pregătite împreună cu cei vizați. Informația publicată nu menționează o comună care să fi fost deja unită și nici o hotărâre finală.",
     "importance_score": 25.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4217,7 +4186,7 @@
     "lead_ro": "Trei vehicule s-au ciocnit duminică seara în apropiere de Optași, în județul Olt, pe DEX 12. Cinci persoane au avut nevoie de îngrijiri medicale, iar circulația a fost întreruptă și deviată.",
     "content_ro": "• **Accidentul de duminică seara s-a soldat cu cinci răniți** pe drumul expres Craiova–Pitești, în apropierea localității Optași din județul Olt. Persoanele rănite au primit îngrijiri medicale la locul evenimentului.\n\n• **În coliziune au fost implicate trei vehicule,** la kilometrul 80: două autoturisme și o autoutilitară care transporta lemne. Informațiile disponibile nu precizează cauza producerii accidentului.\n\n• **Traficul pe drumul expres a fost oprit complet.** Circulația a fost redirecționată pe DN 65, prin localitatea Albota, pe durata intervenției și a operațiunilor desfășurate la locul coliziunii.\n\n• **La intervenție au participat pompieri militari din județul Olt,** iar polițiștii rutieri au estimat că traficul ar putea reveni la normal după ora 19:30. Aceasta era o prognoză preliminară; informarea nu a precizat ora la care s-a ridicat efectiv restricția.",
     "importance_score": 25.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4250,7 +4219,7 @@
     "lead_ro": "Két személyautó és egy teherautó ütközött össze vasárnap az 1-es országúton, a Szeben megyei Skorei (Scoreiu) Brassó felőli kijáratánál.",
     "content_ro": "Két személyautó és egy teherautó ütközött össze vasárnap az 1-es országúton, a Szeben megyei Skorei (Scoreiu) Brassó felőli kijáratánál.",
     "importance_score": 25.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4289,7 +4258,7 @@
     "lead_ro": "Trei vehicule s-au ciocnit pe DN1, la ieșirea din Scoreiu, pe direcția Brașov. Șase persoane au avut nevoie de îngrijiri medicale, iar circulația a fost oprită în zona intervenției.",
     "content_ro": "• **Trei vehicule au fost implicate în coliziunea de pe DN1**, la ieșirea din Scoreiu, în județul Sibiu, pe sensul către Brașov. Au intrat în impact două autoturisme și un camion, iar polițiștii au început cercetările pentru a stabili împrejurările exacte.\n\n• **Șase persoane au necesitat îngrijiri medicale**, fiind vorba despre conducătorii celor două mașini și pasageri. Potrivit informațiilor transmise de autorități, răniții erau conștienți la fața locului și au fost duși ulterior la Unitatea de Primiri Urgențe a spitalului din Sibiu.\n\n• **O femeie însărcinată a rămas prinsă în autoturism.** Salvatorii au intervenit pentru descarcerare, iar femeia a suferit traumatisme multiple. Relatările despre victime menționează și alte leziuni, inclusiv traumatisme la cap și la membre.\n\n• **Primele verificări indică o posibilă depășire drept cauză a accidentului.** Conform datelor preliminare ale poliției, o șoferiță de 29 de ani, venită dinspre Brașov, ar fi încercat să depășească un camion și a lovit mașina care circula din sens opus. Autoturismul celeilalte victime a fost apoi proiectat în camion; concluziile privind responsabilitatea urmează să fie stabilite de anchetă.\n\n• **Traficul a fost blocat complet în zona accidentului.** Restricția a vizat DN1, la kilometrul 269+500, pe direcția Sibiu–Brașov. La intervenție au participat echipaje medicale, pompieri și o autospecială de descarcerare, iar reluarea circulației era estimată după ora 18:00.",
     "importance_score": 25.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4327,6 +4296,40 @@
     "lead_ro": "Ordonanța de urgență nr. 47/2026 schimbă procedura de aprobare a cheltuielilor de personal la companiile de stat și regiile autonome. Senatoarea PNL Gabriela Horga a criticat măsura.",
     "content_ro": "• **Ordonanța transferă aprobarea majorărilor salariale și a angajărilor către autoritățile tutelare.** Nu mai este necesar un memorandum comun aprobat în ședința Guvernului. Pentru companiile aflate în subordinea administrației centrale, aprobarea poate fi dată prin ordinul ordonatorului principal de credite, de regulă ministrul de resort. În cazul firmelor controlate de administrația locală, decizia aparține consiliului local sau județean.\n\n• **Cheltuielile salariale pot crește în 2026 în limita unui indicator economic prognozat.** Prevederea se aplică operatorilor cu capital de stat integral sau majoritar. Majorarea trebuie sprijinită de o analiză justificativă, iar bugetul de venituri și cheltuieli al companiei trebuie rectificat până la sfârșitul anului.\n\n• **Actul permite ocuparea unor posturi vacante și înființarea altora în anumite condiții.** Companiile pot recruta pentru locurile neocupate la încheierea anului precedent. Ele pot crea și posturi noi dacă își extind activitatea. Măsurile vizează și regiile autonome, potrivit prevederilor ordonanței.\n\n• **Gabriela Horga a contestat efectele procedurii asupra transparenței și controlului politic.** Senatoarea PNL a susținut că schimbarea poate facilita creșterea salariilor și a numărului de angajați în întreprinderile de stat. Ea a acuzat Guvernul că ar favoriza interese de partid; afirmația reprezintă poziția sa politică, nu o constatare prevăzută în actul normativ.",
     "importance_score": 25.0,
+    "top_rank": 91,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_85367f1d07",
+    "slug": "de-la-micii-de-10-mai-si-23-august-la-fasolea-cu-ciolan-cum-a-schimbat-marea-cio-85367f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/11/fasole-cu-ciolam.jpeg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "De la micii de 10 Mai și 23 August, la fasolea cu ciolan / Cum a schimbat „Marea Ciolaniadă” din 2000 meniul românilor de 1 Decembrie",
+        "link": "https://www.g4media.ro/de-la-micii-de-10-mai-si-23-august-la-fasolea-cu-ciolan-cum-a-schimbat-marea-ciolaniada-din-2000-meniul-romanilor-de-1-decembrie.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "1.300 de militari și 90 de mijloace tehnice, la parada de 1 Decembrie de la Alba Iulia. „Avioanele îți fac pielea de găină”",
+        "link": "https://stirileprotv.ro/stiri/actualitate/1-300-de-militari-si-90-de-mijloace-tehnice-la-parada-de-1-decembrie-de-la-alba-iulia-avioanele-iti-fac-pielea-de-gaina.html"
+      }
+    ],
+    "published_at": 1796016305,
+    "title_hu": "De la micii de 10 Mai și 23 August, la fasolea cu ciolan / Cum a schimbat „Marea Ciolaniadă” din 2000 meniul românilor de 1 Decembrie",
+    "lead_hu": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relate...",
+    "content_hu": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relatează Mediafax. Pe vremea regilor, Ziua Națională se sărbătorea primăvara, iar în comunism, vara. Asocierea fasolei cu sărbătoarea de la 1 Decembrie s-a răspândit […] © G4Media.ro.",
+    "title_ro": "De la micii de 10 Mai și 23 August, la fasolea cu ciolan / Cum a schimbat „Marea Ciolaniadă” din 2000 meniul românilor de 1 Decembrie",
+    "lead_ro": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relate...",
+    "content_ro": "Fasole cu cârnați, ciolan afumat, murături și vin fiert. Pentru mulți români, acesta este meniul nelipsit de 1 Decembrie. Puțini știu că, de fapt, tradiția are o istorie surprinzător de scurtă, relatează Mediafax. Pe vremea regilor, Ziua Națională se sărbătorea primăvara, iar în comunism, vara. Asocierea fasolei cu sărbătoarea de la 1 Decembrie s-a răspândit […] © G4Media.ro.",
+    "importance_score": 23.0,
     "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
@@ -5244,6 +5247,35 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6afbb04781",
+    "slug": "cine-e-santiago-abascal-liderul-vox-care-s-a-apropiat-de-putere-in-spania-promis-6afbb0",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "Cine e Santiago Abascal, liderul Vox care s-a apropiat de putere în Spania. Promisiunile și retorica despre Reconquista care au dus la creșterea partidului",
+        "link": "https://hotnews.ro/cine-e-santiago-abascal-liderul-vox-care-s-a-apropiat-de-putere-in-spania-promisiunile-care-au-dus-la-cresterea-partidului-2417823"
+      }
+    ],
+    "published_at": 1796037753,
+    "title_hu": "Cine e Santiago Abascal, liderul Vox care s-a apropiat de putere în Spania. Promisiunile și retorica despre Reconquista care au dus la creșterea partidului",
+    "lead_hu": "Santiago Abascal, liderul partidului Vox, vrea să oprească migrația și să-i alunge pe toți străinii fără documente. Crede că musulmanii sunt o amenințare pentru Spania. Se luptă cu feminismul și drept...",
+    "content_hu": "Santiago Abascal, liderul partidului Vox, vrea să oprească migrația și să-i alunge pe toți străinii fără documente. Crede că musulmanii sunt o amenințare pentru Spania. Se luptă cu feminismul și drepturile LGBT. Critică UE, dar îl apreciază pe Trump. Promisiunile sale i-au adus 52 de mandate în parlament și poziția de „kingmaker”. Adică el va …",
+    "title_ro": "Cine e Santiago Abascal, liderul Vox care s-a apropiat de putere în Spania. Promisiunile și retorica despre Reconquista care au dus la creșterea partidului",
+    "lead_ro": "Santiago Abascal, liderul partidului Vox, vrea să oprească migrația și să-i alunge pe toți străinii fără documente. Crede că musulmanii sunt o amenințare pentru Spania. Se luptă cu feminismul și drept...",
+    "content_ro": "Santiago Abascal, liderul partidului Vox, vrea să oprească migrația și să-i alunge pe toți străinii fără documente. Crede că musulmanii sunt o amenințare pentru Spania. Se luptă cu feminismul și drepturile LGBT. Critică UE, dar îl apreciază pe Trump. Promisiunile sale i-au adus 52 de mandate în parlament și poziția de „kingmaker”. Adică el va …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_2605463199",
     "slug": "video-neymar-a-depasit-pragul-de-500-de-goluri-marcate-in-cariera-260546",
     "tags": [
@@ -5267,6 +5299,35 @@
     "title_ro": "VIDEO: Neymar a depășit pragul de 500 de goluri marcate în carieră",
     "lead_ro": "Neymar a bifat o evoluție spectaculoasă pentru Santos în victoria, scor 3-2, reușită pe terenul celor de la Vitoria. Conform presei din Brazilia, fostul jucător de la Barcelona sau PSG a atins și mai ...",
     "content_ro": "Neymar a bifat o evoluție spectaculoasă pentru Santos în victoria, scor 3-2, reușită pe terenul celor de la Vitoria. Conform presei din Brazilia, fostul jucător de la Barcelona sau PSG a atins și mai apoi depășit pragul de 500 de goluri în carieră. În vârstă de 34 de ani, Neymar a marcat dintr-o lovitură liberă […] © G4Media.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8c481977f6",
+    "slug": "plata-cash-de-pana-la-50000-de-lei-pe-zi-votata-de-parlament-proiectul-aur-trecu-8c4819",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://cdn.adh.reperio.news/image-7/7ca7bdca-a879-4238-b46e-909f21aae0e9/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Plata cash de până la 50.000 de lei pe zi, votată de Parlament. Proiectul AUR, trecut cu sprijinul PSD, ar putea favoriza evaziunea",
+        "link": "https://adevarul.ro/economie/plata-cash-de-pana-la-50000-de-lei-pe-zi-votata-2575266.html"
+      }
+    ],
+    "published_at": 1796037581,
+    "title_hu": "Plata cash de până la 50.000 de lei pe zi, votată de Parlament. Proiectul AUR, trecut cu sprijinul PSD, ar putea favoriza evaziunea",
+    "lead_hu": "Camera Deputaților a adoptat, cu 173 de voturi pentru, cinci împotrivă și 67 de abțineri, proiectul de lege inițiat de AUR care majorează de zece ori plafonul zilnic pentru anumite încasări și plăți î...",
+    "content_hu": "Camera Deputaților a adoptat, cu 173 de voturi pentru, cinci împotrivă și 67 de abțineri, proiectul de lege inițiat de AUR care majorează de zece ori plafonul zilnic pentru anumite încasări și plăți în numerar, de la 5.000 de lei la 50.000 de lei.",
+    "title_ro": "Plata cash de până la 50.000 de lei pe zi, votată de Parlament. Proiectul AUR, trecut cu sprijinul PSD, ar putea favoriza evaziunea",
+    "lead_ro": "Camera Deputaților a adoptat, cu 173 de voturi pentru, cinci împotrivă și 67 de abțineri, proiectul de lege inițiat de AUR care majorează de zece ori plafonul zilnic pentru anumite încasări și plăți î...",
+    "content_ro": "Camera Deputaților a adoptat, cu 173 de voturi pentru, cinci împotrivă și 67 de abțineri, proiectul de lege inițiat de AUR care majorează de zece ori plafonul zilnic pentru anumite încasări și plăți în numerar, de la 5.000 de lei la 50.000 de lei.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -18659,62 +18720,6 @@
     "title_ro": "Un ofițer GRU contra unei jucătoare de fotbal pe plajă: schimbul de prizonieri neobișnuit propus de Rusia Braziliei",
     "lead_ro": "Moscova urmărește eliberarea lui Sergey Cherkasov în schimbul sportivei Letícia „Lelê” Villar. Fotbalista este încarcerată în Rusia din iulie 2025, într-un dosar privind introducerea de hașiș în țară.",
     "content_ro": "Moscova urmărește eliberarea lui Sergey Cherkasov în schimbul sportivei Letícia „Lelê” Villar. Fotbalista este încarcerată în Rusia din iulie 2025, într-un dosar privind introducerea de hașiș în țară.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_82ca72422d",
-    "slug": "calin-georgescu-ales-presedinte-al-unui-partid-in--82ca72",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Călin Georgescu, ales președinte al unui partid în timp ce se afla în arest preventiv",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/calin-georgescu-ales-presedinte-al-unui-partid-in-2575336.html"
-      }
-    ],
-    "published_at": 1795951524,
-    "title_hu": "Călin Georgescu, ales președinte al unui partid în timp ce se afla în arest preventiv",
-    "lead_hu": "Călin Georgescu a fost ales președinte al Partidului Credință, Demnitate și Unitate (CDU), în cadrul unui congres desfășurat la începutul lunii noiembrie.",
-    "content_hu": "Călin Georgescu a fost ales președinte al Partidului Credință, Demnitate și Unitate (CDU), în cadrul unui congres desfășurat la începutul lunii noiembrie.",
-    "title_ro": "Călin Georgescu, ales președinte al unui partid în timp ce se afla în arest preventiv",
-    "lead_ro": "Călin Georgescu a fost ales președinte al Partidului Credință, Demnitate și Unitate (CDU), în cadrul unui congres desfășurat la începutul lunii noiembrie.",
-    "content_ro": "Călin Georgescu a fost ales președinte al Partidului Credință, Demnitate și Unitate (CDU), în cadrul unui congres desfășurat la începutul lunii noiembrie.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_553cfcc489",
-    "slug": "egy-kinai-no-arra-kert-online-jatekosokat-hogy-lje-553cfc",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Transtelex",
-        "title": "Egy kínai nő arra kért online játékosokat, hogy „öljék meg” férjét, hogy ne maradjon fenn túl sokáig",
-        "link": "https://transtelex.ro/techtud/2026/11/29/kinai-no-ferj-online-jatek-verdij"
-      }
-    ],
-    "published_at": 1795951391,
-    "title_hu": "Egy kínai nő arra kért online játékosokat, hogy „öljék meg” férjét, hogy ne maradjon fenn túl sokáig",
-    "lead_hu": "A férfi ellen össznépi vadászat indult a World of Warcraft játékban, és felesége terve be is vált, azóta már időben lefekszik aludni.",
-    "content_hu": "A férfi ellen össznépi vadászat indult a World of Warcraft játékban, és felesége terve be is vált, azóta már időben lefekszik aludni.",
-    "title_ro": "Egy kínai nő arra kért online játékosokat, hogy „öljék meg” férjét, hogy ne maradjon fenn túl sokáig",
-    "lead_ro": "A férfi ellen össznépi vadászat indult a World of Warcraft játékban, és felesége terve be is vált, azóta már időben lefekszik aludni.",
-    "content_ro": "A férfi ellen össznépi vadászat indult a World of Warcraft játékban, és felesége terve be is vált, azóta már időben lefekszik aludni.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
