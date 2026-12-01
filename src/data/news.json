@@ -725,7 +725,7 @@
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 10,
+    "sources_count": 11,
     "sources": [
       {
         "source": "HotNews.ro",
@@ -776,6 +776,11 @@
         "source": "ProTV Stiri",
         "title": "Cod galben de ger în România, cu temperaturi care scad la -18 grade. Capitala, cuprinsă de frig cumplit | HARTĂ",
         "link": "https://stirileprotv.ro/stiri/vremea/cod-galben-de-ger-in-romania-cu-temperaturi-care-scad-la-18-grade-capitala-cuprinsa-de-frig-cumplit-harta.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Alertă cod galben de ger până joi, în aproape toată țara. Unde vor fi până la -18 grade. Prognoză și pentru București",
+        "link": "https://hotnews.ro/alerta-cod-galben-de-ger-pana-joi-in-aproape-toata-tara-unde-vor-fi-pana-la-18-grade-prognoza-si-pentru-bucuresti-2418811"
       }
     ],
     "published_at": 1796107084,
@@ -785,7 +790,7 @@
     "title_ro": "Frig sever în România: temperaturi record la mai multe stații meteo",
     "lead_ro": "La sfârșitul lunii noiembrie, România a fost cuprinsă de un episod de frig mult mai intens decât cel obișnuit, iar la Poiana Stampei s-au măsurat minus 19 grade. Temperaturile scăzute persistă la începutul lui decembrie, însă spre finalul săptămânii este așteptată o încălzire treptată.",
     "content_ro": "• **România a avut parte de un episod de frig extrem la sfârșitul lunii noiembrie:** luni dimineață, la Poiana Stampei, în județul Suceava, s-au înregistrat minus 19 grade Celsius. La Toplița și Joseni au fost minus 16 grade, iar la Miercurea Ciuc și Întorsura Buzăului, minus 14.\n\n• **Frigul a creat situații grave în mai multe zone:** un bărbat de 60 de ani a fost găsit mort sub un pod din sectorul 3 al Capitalei; polițiștii consideră că hipotermia ar fi putut cauza decesul. La Pitești, angajați ai primăriei și voluntari au dus persoane care dormeau în stradă într-un adăpost, iar în județul Botoșani un bărbat a fost transportat la spital de echipajul SMURD pentru evaluare.\n\n• **Avertizarea cod galben este valabilă în cea mai mare parte a țării până pe 2 decembrie, la ora 10:00.** Sunt vizate vremea deosebit de rece și nopțile geroase, cu minime situate, în general, între minus 18 și minus 10 grade. În sud și est, temperaturile vor rămâne predominant negative și în timpul zilei.\n\n• **La 18 stații meteo, valorile maxime din 29 noiembrie au coborât la cele mai mici niveluri înregistrate pentru acea dată.** Meteorologul ANM a mai precizat că la trei stații a fost cea mai rece zi de noiembrie din datele disponibile; în zilele următoare sunt posibile doar fulguieli și precipitații slabe.\n\n• **Spre sfârșitul săptămânii temperaturile ar urma să crească treptat, fără să ajungă la valorile normale pentru sezon.** Pe 1 decembrie sunt posibile ninsori slabe pe litoral, iar vineri poate apărea precipitații reduse în estul țării. Probabilitatea de precipitații este mai mare după 10 decembrie.",
-    "importance_score": 115.0,
+    "importance_score": 125.0,
     "top_rank": 7,
     "is_top_hero": false,
     "is_top_list": true
@@ -2891,6 +2896,55 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_3defab7c25",
+    "slug": "moszkva-es-bukarest-vitaja-a-fekete-tengeri-biztonsagrol-3defab",
+    "tags": [
+      "marea-neagra",
+      "nato",
+      "romania",
+      "rusia",
+      "securitate-maritime"
+    ],
+    "fingerprint": "61786cc723636573f47ff7cde0f0c875",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Ambasada Rusiei îl contrazice pe ministrul de Externe Dan Neculăescu: „O escaladare suplimentară în domeniul securității maritime”",
+        "link": "https://www.digi24.ro/stiri/externe/ambasada-rusiei-il-contrazice-pe-ministrul-de-externe-dan-neculaescu-o-escaladare-suplimentara-in-domeniul-securitatii-maritime-4059603"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să agraveze tensiunile”",
+        "link": "https://hotnews.ro/ambasada-rusiei-reactie-vehementa-la-declaratiile-ministrului-roman-de-externe-privind-atacurile-din-marea-neagra-miopie-politica-si-ipocrizie-nu-face-decat-sa-agraveze-tensiunile-2418577"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Mesaj dur al Ambasadei Rusiei în România, înainte de Ziua Națională. Declarațiile lui Neculăescu au ajuns până la Moscova",
+        "link": "https://stirileprotv.ro/stiri/actualitate/mesaj-dur-al-ambasadei-rusiei-in-romania-inainte-de-ziua-nationala-declaratiile-lui-neculaescu-au-ajuns-pana-la-moscova.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Rusia, atac dur la România înainte de 1 Decembrie. Moscova îl acuză pe ministrul Dan Neculăescu de „ipocrizie”",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/rusia-atac-dur-la-romania-inainte-de-1-decembrie-2575693.html"
+      }
+    ],
+    "published_at": 1796103207,
+    "title_hu": "Moszkva és Bukarest vitája a fekete-tengeri biztonságról",
+    "lead_hu": "Az orosz nagykövetség Dan Neculăescu román külügyminiszter Die Weltnek adott interjújára reagált. A közlemény a román álláspontot bírálta, miközben a képviselet egyetértést jelzett a hajózást fenyegető veszélyek miatti aggodalommal.",
+    "content_hu": "• **A román külügyminiszter interjújára hétfőn válaszolt az orosz nagykövetség.** Neculăescu szerint Moszkva más országok fekete-tengeri hozzáférését korlátozná, és a térség fölötti kizárólagos ellenőrzésre törekszik.\n\n• **Bukarest NATO-szintű közös fellépést sürget a hajózás védelmére.** A miniszter az Oroszországnak tulajdonított hibrid fenyegetéseket említette, és felvetette a Neptun Deep gázmező biztonságának megerősítését is.\n\n• **Moszkva visszautasította, hogy köze lenne a fekete-tengeri incidensekhez.** A nagykövetség az ukrán erőket nevezte meg a kereskedelmi hajók elleni támadások elkövetőjeként, a felelősséget pedig Kijevre és nyugati támogatóira hárította.\n\n• **Az orosz képviselet politikai vaksággal és kétszínűséggel vádolta a román felet.** Állítása szerint a bizonyítékok nélküli felelősségre vonás fokozhatja a feszültséget, és azt a benyomást keltheti a tényleges elkövetőkben, hogy következmények nélkül maradhatnak.\n\n• **A nagykövetség a román partok közelében is veszélyesnek tartja a hajózás helyzetét.** Közleményében osztotta Neculăescu aggodalmát a tengeri közlekedést fenyegető kockázatok miatt, noha az incidensek okáról és a szükséges válaszról a felek ellentétesen nyilatkoztak.",
+    "title_ro": "Disputa dintre Moscova și București privind securitatea la Marea Neagră",
+    "lead_ro": "Ambasada Rusiei a reacționat la interviul acordat de ministrul român de Externe, Dan Neculăescu, publicației Die Welt. Reprezentanța a criticat poziția Bucureștiului, dar a spus că împărtășește preocuparea privind pericolele pentru navigație.",
+    "content_ro": "• **Ambasada Rusiei a răspuns luni interviului ministrului român de Externe.** Neculăescu a susținut că Moscova ar încerca să limiteze accesul altor state la Marea Neagră și să obțină controlul exclusiv asupra regiunii.\n\n• **Bucureștiul cere măsuri comune ale NATO pentru protejarea navigației.** Ministrul a invocat amenințări hibride atribuite Rusiei și a menționat între măsurile necesare protejarea zăcămintelor de gaze din perimetrul Neptun Deep.\n\n• **Misiunea rusă a negat implicarea Moscovei în incidentele maritime.** Potrivit reprezentanței, atacurile asupra navelor comerciale ar fi comise de forțele ucrainene, iar responsabilitatea ar reveni Kievului și statelor occidentale care îl susțin.\n\n• **Ambasada a acuzat partea română de lipsă de discernământ și duplicitate.** În evaluarea sa, acuzațiile fără probe ar putea amplifica tensiunile și le-ar putea transmite celor pe care îi consideră responsabili că nu riscă să suporte consecințe.\n\n• **Reprezentanța rusă a menționat riscuri pentru navigație inclusiv în apropierea litoralului românesc.** Ea a spus că împărtășește îngrijorarea exprimată de Neculăescu în legătură cu aceste pericole, deși cele două părți indică surse diferite ale incidentelor și soluții opuse.",
+    "importance_score": 48.0,
+    "top_rank": 46,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_826d3c4b3a",
     "slug": "aur-felvonul-es-katonai-parade-alba-iuliaban-december-1-jen-826d3c",
     "tags": [
@@ -2929,7 +2983,7 @@
     "lead_ro": "George Simion și susținători ai AUR au participat, pe 1 decembrie, la un marș în Alba Iulia, de la gara CFR către Cetatea Alba Carolina. În programul orașului era prevăzută și o paradă militară după-amiaza.",
     "content_ro": "• **George Simion a ajuns la Alba Iulia în dimineața zilei de 1 decembrie.** Liderul AUR a sosit în jurul orei 08:10 cu un tren închiriat, plecat din București. Garnitura a trecut prin Ploiești și Brașov, iar în tren s-au aflat și susținători ai partidului.\n\n• **AUR estima că la manifestație vor veni zece mii de persoane.** În primele ore ale dimineții, câteva sute de oameni se strânseseră în apropierea gării. La ora 09:00, participanții au pornit spre Cetatea Alba Carolina.\n\n• **Mai mulți reprezentanți ai partidului au fost alături de Simion.** În marș s-au aflat Dan Dungaciu, prim-vicepreședinte al AUR, și Gheorghe Piperea, europarlamentar al formațiunii. Evenimentul a fost anunțat sub denumirea „Marșul Unirii”.\n\n• **Primăria Alba Iulia a aprobat manifestația pe 25 noiembrie.** Solicitarea fusese depusă de Platforma Unionistă Acțiunea 2012. Potrivit informațiilor publicate, transportul membrilor și simpatizanților AUR s-a făcut în principal cu trenul special închiriat.\n\n• **Programul zilei includea separat o paradă militară.** Defilarea era planificată pentru ora 14:30, pe Bulevardul 1 Decembrie 1918. Aceasta era distinctă de marșul AUR desfășurat dimineața între gară și cetate.",
     "importance_score": 45.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2972,7 +3026,7 @@
     "lead_ro": "Parchetul militar israelian a solicitat condamnarea la moarte a lui Qadri Samara, acuzat de uciderea lui Netanel Shoukroun. Este prima cerere de acest fel după intrarea în vigoare a noii legi, iar Itamar Ben Gvir a invocat la audiere rolul de descurajare al pedepsei.",
     "content_ro": "• **Parchetul a depus luni solicitarea la tribunalul militar din Ofer**, în dosarul lui Qadri Samara. Este primul caz în care se cere pedeapsa capitală de la aplicarea noii legislații.\n\n• **Samara este acuzat de moartea lui Netanel Shoukroun.** Colonistul cu cetățenie franco-israeliană a fost împușcat pe 20 septembrie, lângă Neve Tzuf, în centrul Cisiordaniei, în ajunul sărbătorii Yom Kippur. Armata a informat familia victimei despre dosar duminică.\n\n• **Suspectul a fost capturat după o urmărire.** Potrivit relatării armatei israeliene, la interogatoriu el și-ar fi recunoscut fapta și ar fi spus că intenționa să moară ca martir. Aceste elemente sunt prezentate în cadrul acuzației, iar instanța nu s-a pronunțat încă.\n\n• **Itamar Ben Gvir a susținut că pedeapsa ar avea un efect de descurajare.** Ministrul securității naționale a fost prezent la audierea de luni și a vorbit despre dorința de a asista la executarea condamnatului. El a promovat anterior adoptarea legii.\n\n• **Parlamentul israelian a aprobat legea la sfârșitul lunii martie.** Aceasta prevede pedeapsa cu moartea sau închisoarea pe viață pentru uciderea intenționată a unui cetățean ori rezident israelian, dacă fapta urmărește dispariția statului Israel. În cazul unei crime încadrate juridic drept terorism, textul prevede aplicarea automată a pedepsei capitale.",
     "importance_score": 45.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3015,7 +3069,7 @@
     "lead_ro": "La 30 noiembrie 2026, instanța de apel din Paris a confirmat condamnarea la cinci ani de închisoare a lui Nicolas Sarkozy în dosarul finanțării din Libia a campaniei electorale. Fostul președinte nu va fi încarcerat imediat și poate contesta hotărârea la Curtea de Casație.",
     "content_ro": "• **Instanța de apel a păstrat pedeapsa de cinci ani de închisoare** pronunțată împotriva lui Nicolas Sarkozy în dosarul legat de campania prezidențială din 2007. Hotărârea a fost dată la Paris, la 30 noiembrie 2026.\n\n• **Sarkozy și alți doi inculpați au fost găsiți vinovați de asociere în vederea comiterii unei infracțiuni.** Procesul a vizat presupusa încercare de a obține sprijin financiar din partea regimului libian condus atunci de Muammar Gaddafi pentru campania fostului președinte.\n\n• **Acuzația de corupție nu a dus la o condamnare**, instanța invocând imunitatea legată de exercitarea funcției prezidențiale. Judecătorii au mai stabilit că Sarkozy nu știa despre cadourile primite ilegal de membrii echipei sale de campanie. El a negat constant că ar fi comis faptele imputate.\n\n• **Curtea nu a dispus încarcerarea imediată a fostului șef de stat.** În urma condamnării din 2025, Sarkozy petrecuse deja 20 de zile în penitenciarul La Santé din Paris, după care fusese eliberat pe durata judecării apelului. Există posibilitatea ca executarea pedepsei să aibă loc ulterior.\n\n• **Sarkozy poate sesiza Curtea de Casație**, care verifică aplicarea legii, fără să reanalizeze probele. În etapa anterioară, procurorii solicitaseră șapte ani de detenție, o amendă de 300.000 de euro și interzicerea ocupării unor funcții publice timp de cinci ani.",
     "importance_score": 45.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3053,94 +3107,7 @@
     "lead_ro": "Fostul internațional Basarab Panduru a analizat victoria Craiovei cu Dinamo, scor 3-1, în etapa 17 din Superliga, și s-a declarat iritat de jocul de pase al elevilor lui Nuno Campos. Concret, pasele f…",
     "content_ro": "Fostul internațional Basarab Panduru a analizat victoria Craiovei cu Dinamo, scor 3-1, în etapa 17 din Superliga, și s-a declarat iritat de jocul de pase al elevilor lui Nuno Campos. Concret, pasele fundașilor cu portarul l-au deranjat pe Panduru la Dinamo. Golul de 2-0 a venit în urma unei greșeli comise de Alaa Bellaarouch, care a încercat să pornească construcția cu o pasă în lateral. ...",
     "importance_score": 45.0,
-    "top_rank": 49,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3defab7c25",
-    "slug": "moszkva-es-bukarest-vitaja-a-fekete-tengeri-biztonsagrol-3defab",
-    "tags": [
-      "marea-neagra",
-      "nato",
-      "romania",
-      "rusia",
-      "securitate-maritime"
-    ],
-    "fingerprint": "61786cc723636573f47ff7cde0f0c875",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Ambasada Rusiei îl contrazice pe ministrul de Externe Dan Neculăescu: „O escaladare suplimentară în domeniul securității maritime”",
-        "link": "https://www.digi24.ro/stiri/externe/ambasada-rusiei-il-contrazice-pe-ministrul-de-externe-dan-neculaescu-o-escaladare-suplimentara-in-domeniul-securitatii-maritime-4059603"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Ambasada Rusiei, reacție vehementă la declarațiile ministrului român de externe privind atacurile din Marea Neagră: „Miopie politică și ipocrizie. Nu face decât să agraveze tensiunile”",
-        "link": "https://hotnews.ro/ambasada-rusiei-reactie-vehementa-la-declaratiile-ministrului-roman-de-externe-privind-atacurile-din-marea-neagra-miopie-politica-si-ipocrizie-nu-face-decat-sa-agraveze-tensiunile-2418577"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Mesaj dur al Ambasadei Rusiei în România, înainte de Ziua Națională. Declarațiile lui Neculăescu au ajuns până la Moscova",
-        "link": "https://stirileprotv.ro/stiri/actualitate/mesaj-dur-al-ambasadei-rusiei-in-romania-inainte-de-ziua-nationala-declaratiile-lui-neculaescu-au-ajuns-pana-la-moscova.html"
-      }
-    ],
-    "published_at": 1796103207,
-    "title_hu": "Moszkva és Bukarest vitája a fekete-tengeri biztonságról",
-    "lead_hu": "Az orosz nagykövetség Dan Neculăescu román külügyminiszter Die Weltnek adott interjújára reagált. A közlemény a román álláspontot bírálta, miközben a képviselet egyetértést jelzett a hajózást fenyegető veszélyek miatti aggodalommal.",
-    "content_hu": "• **A román külügyminiszter interjújára hétfőn válaszolt az orosz nagykövetség.** Neculăescu szerint Moszkva más országok fekete-tengeri hozzáférését korlátozná, és a térség fölötti kizárólagos ellenőrzésre törekszik.\n\n• **Bukarest NATO-szintű közös fellépést sürget a hajózás védelmére.** A miniszter az Oroszországnak tulajdonított hibrid fenyegetéseket említette, és felvetette a Neptun Deep gázmező biztonságának megerősítését is.\n\n• **Moszkva visszautasította, hogy köze lenne a fekete-tengeri incidensekhez.** A nagykövetség az ukrán erőket nevezte meg a kereskedelmi hajók elleni támadások elkövetőjeként, a felelősséget pedig Kijevre és nyugati támogatóira hárította.\n\n• **Az orosz képviselet politikai vaksággal és kétszínűséggel vádolta a román felet.** Állítása szerint a bizonyítékok nélküli felelősségre vonás fokozhatja a feszültséget, és azt a benyomást keltheti a tényleges elkövetőkben, hogy következmények nélkül maradhatnak.\n\n• **A nagykövetség a román partok közelében is veszélyesnek tartja a hajózás helyzetét.** Közleményében osztotta Neculăescu aggodalmát a tengeri közlekedést fenyegető kockázatok miatt, noha az incidensek okáról és a szükséges válaszról a felek ellentétesen nyilatkoztak.",
-    "title_ro": "Disputa dintre Moscova și București privind securitatea la Marea Neagră",
-    "lead_ro": "Ambasada Rusiei a reacționat la interviul acordat de ministrul român de Externe, Dan Neculăescu, publicației Die Welt. Reprezentanța a criticat poziția Bucureștiului, dar a spus că împărtășește preocuparea privind pericolele pentru navigație.",
-    "content_ro": "• **Ambasada Rusiei a răspuns luni interviului ministrului român de Externe.** Neculăescu a susținut că Moscova ar încerca să limiteze accesul altor state la Marea Neagră și să obțină controlul exclusiv asupra regiunii.\n\n• **Bucureștiul cere măsuri comune ale NATO pentru protejarea navigației.** Ministrul a invocat amenințări hibride atribuite Rusiei și a menționat între măsurile necesare protejarea zăcămintelor de gaze din perimetrul Neptun Deep.\n\n• **Misiunea rusă a negat implicarea Moscovei în incidentele maritime.** Potrivit reprezentanței, atacurile asupra navelor comerciale ar fi comise de forțele ucrainene, iar responsabilitatea ar reveni Kievului și statelor occidentale care îl susțin.\n\n• **Ambasada a acuzat partea română de lipsă de discernământ și duplicitate.** În evaluarea sa, acuzațiile fără probe ar putea amplifica tensiunile și le-ar putea transmite celor pe care îi consideră responsabili că nu riscă să suporte consecințe.\n\n• **Reprezentanța rusă a menționat riscuri pentru navigație inclusiv în apropierea litoralului românesc.** Ea a spus că împărtășește îngrijorarea exprimată de Neculăescu în legătură cu aceste pericole, deși cele două părți indică surse diferite ale incidentelor și soluții opuse.",
-    "importance_score": 45.0,
     "top_rank": 50,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_defe09ea50",
-    "slug": "hat-ember-halt-meg-egy-amerikai-csapasban-a-karib-tengeren-defe09",
-    "tags": [
-      "marea-caraibilor",
-      "statele-unite",
-      "trafic-de-droguri",
-      "atac-militar"
-    ],
-    "fingerprint": "04ba334ecc9f32ef76876616e52d2e62",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Șase persoane, ucise de un atac al armatei SUA în Marea Caraibilor. Suspiciuni de trafic de trafic de droguri",
-        "link": "https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-trafic-de-droguri-23852398"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Șase persoane, ucise de un atac al armatei SUA în Marea Caraibilor. Suspiciuni de trafic de droguri",
-        "link": "https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-droguri-23852398"
-      },
-      {
-        "source": "G4Media",
-        "title": "Șase persoane au fost ucise în Marea Caraibilor, sub suspiciunea de trafic de droguri",
-        "link": "https://www.g4media.ro/sase-persoane-au-fost-ucise-in-marea-caraibilor-sub-suspiciunea-de-trafic-de-droguri.html"
-      }
-    ],
-    "published_at": 1796103007,
-    "title_hu": "Hat ember halt meg egy amerikai csapásban a Karib-tengeren",
-    "lead_hu": "Az amerikai hadsereg hétfőn megsemmisített egy hajót a Karib-tengeren, mert feltételezése szerint kábítószer-csempészetre használták. A beszámoló szerint a támadásban hatan vesztették életüket; az amerikai parancsnokság nem tett közzé bizonyítékot a hajó érintettségéről.",
-    "content_hu": "• **Hétfőn hat ember halt meg a Karib-tengeren végrehajtott amerikai katonai csapásban.** Az Egyesült Államok hadereje egy olyan vízi járművet támadott meg és semmisített meg, amelyről azt feltételezték, hogy kábítószer-csempészetben vesz részt.\n\n• **Az amerikai Déli Parancsnokság szerint a hajó egy ismert csempészútvonalon közlekedett.** A parancsnokság közlése alapján a katonai akció célpontjai feltételezett drogkereskedők voltak. Az állítás alátámasztására azonban nem ismertettek nyilvános bizonyítékokat.\n\n• **A mostani eset egy, a térségben és a Csendes-óceán keleti részén zajló amerikai műveletsorozat része.** A beszámoló szerint az ilyen, hajók ellen végrehajtott akciókban az összes halálos áldozat száma ezzel 246-ra emelkedett azóta, hogy a Trump-kormányzat célba vette az általa kábítószer-terroristáknak nevezett csoportokat.\n\n• **Donald Trump az akciókat a drogkereskedelem és az amerikai túladagolások visszaszorításával indokolta.** Az elnök úgy fogalmazott, hogy az Egyesült Államok fegyveres konfliktusban áll; a hadműveletek eredményességéről a forrás nem közölt további adatot.",
-    "title_ro": "Șase morți după o lovitură americană în Marea Caraibilor",
-    "lead_ro": "Armata SUA a distrus luni o ambarcațiune în Marea Caraibilor, suspectată că ar fi fost folosită pentru transportul drogurilor. Potrivit relatării, șase persoane au murit, iar Comandamentul Sudic nu a prezentat public dovezi privind implicarea navei în contrabandă.",
-    "content_ro": "• **Șase persoane au murit luni în urma unei intervenții militare americane în Marea Caraibilor.** Forțele SUA au atacat și au distrus o ambarcațiune despre care suspectau că era implicată în transportul ilegal de droguri.\n\n• **Comandamentul Sudic al SUA a afirmat că vasul se afla pe o rută cunoscută pentru contrabandă.** Potrivit instituției, ținta operațiunii era formată din persoane suspectate de trafic de droguri. Comandamentul nu a făcut publice dovezi care să confirme acuzația privind ambarcațiunea.\n\n• **Incidentul se înscrie într-o serie de acțiuni americane desfășurate în regiune și în estul Oceanului Pacific.** Relatarea indică faptul că bilanțul total al persoanelor ucise în atacuri asupra unor ambarcațiuni a ajuns la 246, de când administrația Trump a început să vizeze grupările pe care le numește teroriste implicate în traficul de droguri.\n\n• **Donald Trump a justificat operațiunile prin combaterea traficului de droguri și a supradozelor din SUA.** Președintele a descris situația drept un conflict armat. Sursa nu oferă date suplimentare care să evalueze efectele acestor atacuri asupra comerțului cu droguri sau asupra numărului de supradoze.",
-    "importance_score": 45.0,
-    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3189,7 +3156,7 @@
     "lead_ro": "Parlamentul suedez a aprobat luni un nou mandat de premier pentru Ulf Kristersson, încheind blocajul politic de peste două luni. Guvernul minoritar va depinde de voturile Democraților Suedezi pentru adoptarea legilor și a bugetului.",
     "content_ro": "• **Parlamentul i-a acordat luni încrederea lui Kristersson.** Dintre cei 349 de parlamentari, 158 au votat împotriva noului cabinet. Conform regulilor suedeze, candidatul este validat dacă nu se pronunță împotriva sa cel puțin 175 de aleși; Kristersson va putea astfel să înceapă al doilea mandat de premier.\n\n• **Guvernul minoritar va reuni patru partide.** Cabinetul va fi format din Moderați, Creștin-Democrați, Liberali și Partidul de Centru. După alegerile din septembrie, tabăra de centru-dreapta a obținut 173 de locuri, față de cele 176 câștigate de blocul de centru-stânga.\n\n• **Sprijinul Democraților Suedezi va conta în activitatea legislativă.** Guvernul va avea nevoie de voturile formațiunii pentru legi și buget, însă Partidul de Centru respinge formalizarea cooperării cu aceasta. Liderul Jimmie Åkesson urmărește să aibă o influență mai mare asupra politicilor guvernamentale și a amenințat că ar putea retrage sprijinul.\n\n• **Magdalena Andersson nu a reușit să formeze un guvern după două încercări.** Partidul de Centru a refuzat să susțină un cabinet în care să intre și Partidul de Stânga, iar acesta din urmă a condiționat acordarea încrederii de participarea la guvernare.\n\n• **Negocierile recente se înscriu într-un istoric de formare îndelungată a guvernelor.** După alegerile din 2022 au trecut 37 de zile până la instalarea unui executiv, iar după scrutinul din 2018 procesul a durat 134 de zile.",
     "importance_score": 45.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3237,7 +3204,7 @@
     "lead_ro": "Premierul Luca Niculescu afirmă că pensiile vor crește în 2027, însă valoarea majorării nu a fost încă stabilită. Discuțiile despre salariul minim vor continua în decembrie, în condițiile unor constrângeri bugetare stricte pentru anul următor.",
     "content_ro": "• **Majorarea pensiilor este prevăzută pentru 2027, dar cuantumul rămâne necunoscut.** Premierul Luca Niculescu a declarat luni, la Târgoviște, că Guvernul intenționează să crească pensiile, fără să fi decis deocamdată suma sau procentul aplicat. Îmbunătățirea nivelului de trai al populației se numără printre obiectivele anunțate de executiv.\n\n• **Negocierile privind salariul minim se reiau în decembrie.** Guvernul, sindicatele și patronatele vor continua discuțiile în cadrul Consiliului Tripartit. Consultările au început deja, însă hotărârea privind noul nivel al salariului minim va depinde de rezultatul acestora.\n\n• **Creșterile salariale sunt condiționate de respectarea legii.** Niculescu a spus că indexările pot fi aplicate în companiile care îndeplinesc criteriile prevăzute, iar majorările din întreprinderile de stat sunt posibile în limitele legale. Premierul a atras atenția și asupra restricțiilor bugetare importante.\n\n• **Reducerea deficitului rămâne o prioritate și în 2027.** Guvernul urmărește coborârea deficitului bugetar, raportat la PIB, de la puțin peste 6% în acest an la puțin peste 5%. Potrivit premierului, atingerea acestui obiectiv va necesita prudență în administrarea bugetului.\n\n• **Încheierea finanțării prin PNRR impune o utilizare mai rapidă a fondurilor de coeziune.** Executivul analizează cum poate accelera accesarea acestor bani după încetarea finanțării din fondul de redresare. Niculescu se așteaptă la creștere economică și la o colectare mai eficientă a veniturilor fiscale, deși a descris 2027 drept un an dificil.",
     "importance_score": 45.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3286,7 +3253,7 @@
     "lead_ro": "Meta a acceptat să faciliteze raportarea materialelor ilegale și contestarea deciziilor de moderare pe Facebook și Instagram. Comisia Europeană a început în octombrie o procedură privind suspiciuni de încălcare a Regulamentului privind serviciile digitale.",
     "content_ro": "• **Comisia Europeană a criticat în octombrie modul în care Meta gestiona sesizările și contestațiile.** Potrivit instituției, utilizatorilor le era dificil să raporteze conținut ilegal sau să conteste măsuri de moderare pe Facebook și Instagram. Cazul este analizat în raport cu Regulamentul privind serviciile digitale, cunoscut drept DSA.\n\n• **Sesizarea conținutului ilegal va putea fi făcută în cel mult două clicuri.** Anterior, procedura presupunea între 11 și 20 de pași, conform informațiilor publicate. Meta va elimina solicitări considerate inutile, va completa automat unele date și va pune la dispoziție categorii distincte pentru tipuri de conținut ilegal.\n\n• **Utilizatorii nu vor mai trebui să furnizeze o justificare juridică pentru raportare.** Printre categoriile prevăzute se numără fraudele, înșelătoriile și vânzarea de bunuri ilegale. Compania va elimina și unele mesaje din procesul de sesizare pe care Comisia le consideră susceptibile să descurajeze utilizatorii.\n\n• **Pentru contestarea deciziilor va fi introdus un câmp de text.** Utilizatorii vor putea explica de ce nu sunt de acord, de exemplu, cu ștergerea unei postări sau cu reducerea vizibilității acesteia. Schimbările fac parte din angajamentele asumate de Meta pentru ambele platforme.\n\n• **Angajamentele au caracter obligatoriu, iar Meta trebuie să le aplice în patru luni.** Comisia a precizat că, fără un acord sau fără dovada respectării normelor, compania risca o amendă de până la 6% din cifra de afaceri globală. Instituția continuă separat verificările privind respectarea DSA.",
     "importance_score": 45.0,
-    "top_rank": 54,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3335,7 +3302,7 @@
     "lead_ro": "Cabinetul israelian a autorizat o desfășurare inițială și limitată a Forței Internaționale de Stabilizare în Gaza, cu misiunea declarată de a dezarma Hamas. Donald Trump a spus că Israelul nu ar trebui să atace din nou Iranul înainte ca țara să aibă un guvern stabil, cu un mandat clar.",
     "content_ro": "• **Cabinetul a aprobat prima prezență experimentală a ISF în Gaza.** Potrivit Ministerului israelian de Externe, misiunea Forței Internaționale de Stabilizare se limitează la dezarmarea Hamas.\n\n• **Mandatul acceptat de Israel este mai restrâns decât cel prevăzut de rezoluția ONU din noiembrie 2025.** Documentul Consiliului de Securitate includea și sprijinirea demilitarizării, securizarea zonelor de frontieră, protejarea civililor și a operațiunilor umanitare, precum și instruirea unei noi forțe de poliție palestiniene.\n\n• **Israelul condiționează reconstrucția de dezarmarea Hamas și demilitarizarea Fâșiei.** Planul mai amplu prevede o administrație palestiniană temporară, plasarea armelor sub control palestinian și supraveghere internațională. Ulterior, conducerea interimară ar urma să preia responsabilități de securitate și administrare.\n\n• **Incidentele mortale au continuat după armistițiul intrat în vigoare în octombrie 2025.** Aplicarea planului de soluționare a stagnat, iar Israelul a reluat loviturile aeriene, afirmând că a vizat lideri ai Hamas.\n\n• **Trump nu susține noi atacuri israeliene asupra Iranului înaintea formării unui guvern stabil.** Președintele american a pus la îndoială caracterul iminent al presupusei amenințări legate de arme chimice și a declarat că nu a aprobat alte lovituri. Benjamin Netanyahu conduce un cabinet interimar, în timp ce Gadi Eisenkot se apropie de încheierea negocierilor pentru o coaliție și speră să instaleze un nou guvern până la sfârșitul săptămânii. Eisenkot se teme că Netanyahu ar putea încerca să blocheze acest proces printr-un atac.",
     "importance_score": 45.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3383,7 +3350,7 @@
     "lead_ro": "Ministerul român de Externe avertizează că în zilele de 1 și 2 decembrie ar putea crește timpii de așteptare la frontiera rutieră dintre Turcia și Bulgaria. Sunt vizate în special vehiculele care ies din Turcia, iar deplasarea poate fi îngreunată de condițiile de iarnă.",
     "content_ro": "• **În zilele de 1 și 2 decembrie sunt posibile întârzieri importante** la punctele rutiere de trecere dintre Turcia și Bulgaria. Avertizarea Ministerului Afacerilor Externe se referă la perioada de încheiere a mini-vacanței asociate Zilei Naționale.\n\n• **Hamzabeyli–Lesovo este punctul unde aglomerația ar putea fi mai accentuată.** Potrivit ministerului, riscul de așteptare prelungită privește mai ales traficul care părăsește Turcia, astfel că șoferii sunt îndemnați să ia în calcul întârzieri la traversare.\n\n• **În apropierea punctelor de frontieră circulația se desfășoară în condiții de iarnă.** MAE recomandă planificarea atentă a traseului și luarea în considerare a tuturor punctelor rutiere de trecere disponibile între cele două țări.\n\n• **Autovehiculele trebuie pregătite pentru vreme rece și eventuale perioade de așteptare.** Șoferii sunt sfătuiți să folosească anvelope de iarnă și să aibă în mașină suficient combustibil, apă potabilă și alimente care se păstrează bine. La frontieră trebuie urmate indicațiile autorităților turce.\n\n• **Pentru situații urgente, cetățenii români pot apela numărul Consulatului General al României la Istanbul: +905335420695.** Ministerul recomandă consultarea site-urilor oficiale ale MAE și ale consulatului, precum și a aplicației Călătorește informat.",
     "importance_score": 43.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3432,7 +3399,7 @@
     "lead_ro": "Aproximativ 1.300 de militari și 90 de vehicule și echipamente participă la parada de Ziua Națională de la Alba Iulia. Programul include survoluri cu avioane F–16 și elicoptere, iar la defilare vor apărea pentru prima dată și pui de la centrul chinologic din Sibiu.",
     "content_ro": "• **Aproximativ 1.300 de militari și 90 de mijloace tehnice participă la defilare** pe 1 Decembrie, la Alba Iulia. Lor li se alătură reprezentanți ai altor instituții din sistemul național de apărare și militari din țări aliate.\n\n• **Avioane F–16 și elicoptere vor survola orașul.** Parada este programată să înceapă la ora 14:30, iar seara este prevăzut un foc de artificii. Organizatorii au încadrat participarea aliaților în cooperarea pentru apărarea comună.\n\n• **Puii Centrului Chinologic „Dr. Aurel Greblea” din Sibiu vor defila pentru prima dată.** Divizia 4 Infanterie „Gemina” a publicat imagini de la pregătiri pe 28 noiembrie; într-unul dintre momente, militarii au purtat cățeii în brațe. Centrul pregătește câini de serviciu pentru structuri ale Ministerului Afacerilor Interne și ale sistemului național de apărare.\n\n• **Steagurile României au fost instalate în zonele centrale ale orașului înaintea paradei.** Drapele au fost amplasate pe arterele principale și în Cetatea Alba Carolina, iar repetițiile au fost urmărite și de vizitatori veniți din alte regiuni ale țării.\n\n• **Evenimentul marchează 108 ani de la momentul istoric din 1918.** În programul defilării sunt incluse tehnică militară și aeronave, iar printre participanți se numără și femei în uniformă.",
     "importance_score": 43.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3470,7 +3437,7 @@
     "lead_ro": "Președintele PNL a vorbit despre solidaritate în mesajul transmis cu ocazia Zilei Naționale a României, sărbătorită la 1 decembrie. El a legat construirea unității de deciziile luate în fiecare zi.",
     "content_ro": "• **Ilie Bolojan, președintele PNL, a transmis un mesaj de Ziua Națională, axat pe ideea de unitate.** În perspectiva sa, solidaritatea nu reprezintă doar o moștenire istorică, ci depinde și de opțiunile făcute în prezent.\n\n• **La 1 decembrie, România comemorează hotărârea din 1918 de la Alba Iulia.** Potrivit relatării, reprezentanții românilor reuniți acolo au decis unirea Transilvaniei cu România, evenimentul devenind un reper al istoriei naționale.\n\n• **Data de 1 decembrie este sărbătorită oficial drept Ziua Națională începând din 1990.** Relatarea amintește astfel atât momentul istoric din 1918, cât și recunoașterea ulterioară a datei ca sărbătoare națională.\n\n• **În 2026 se vor împlini 108 ani de la evenimentul de la Alba Iulia.** Această aniversare este calculată în raport cu anul 1918, iar comemorarea din 1 decembrie readuce în atenție semnificația unirii.\n\n• **Președintele Nicușor Dan a transmis, la rândul său, un mesaj despre încrederea în România și proiectul comun.** El a îndemnat ca diferențele dintre oameni să nu ajungă mai importante decât elementele care îi apropie. Mesajele celor doi oficiali au fost transmise în contextul Zilei Naționale.",
     "importance_score": 40.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3508,7 +3475,7 @@
     "lead_ro": "La 1 decembrie 2026, mai multe muzee din București vor putea fi vizitate de Ziua Națională a României. Muzeul Național de Istorie a României anunță acces gratuit, o expoziție temporară și o prezentare dedicată Primului Război Mondial, iar Muzeul Antipa va funcționa între orele 10:00 și 18:00.",
     "content_ro": "• **Mai multe muzee din București sunt incluse în programul de 1 Decembrie:** Muzeul Național de Istorie a României, Muzeul Național de Artă al României, Muzeul Național de Istorie Naturală „Grigore Antipa” și Art Safari New Museum vor putea fi vizitate. Informațiile disponibile precizează că intrarea la muzeul de istorie va fi gratuită în ziua sărbătorii.\n\n• **Expoziția organizată la muzeul de istorie pune în prim-plan anul 1918.** În cadrul inițiativei „Patrimoniul care unește”, la București vor fi prezentate obiecte din colecția Muzeului Național al Unirii din Alba Iulia. Proiectul reunește activitățile celor două instituții muzeale.\n\n• **Colecțiile muzeelor din București și Alba Iulia vor fi prezentate reciproc.** Obiecte ale Muzeului Național de Istorie a României sunt incluse în expoziția „Simboluri ale puterii. Tronuri domnești și regale”, organizată la Alba Iulia între 27 noiembrie 2026 și 21 martie 2027. La București, expoziția dedicată anului 1918 va cuprinde bunuri din colecția muzeului albaiulian.\n\n• **La muzeul de istorie va avea loc și o evocare a militarilor din Primul Război Mondial.** Membrii asociațiilor Deutsches Freikorps și IR33 – Cetatea Aradului vor prezenta aspecte legate de armatele aflate atunci pe teritoriul României. Vizitatorii vor putea afla informații despre uniforme, echipament, arme și viața din tranșee.\n\n• **Muzeul Antipa va fi deschis între orele 10:00 și 18:00 în ziua de 1 Decembrie.** Ultima intrare este prevăzută la ora 17:00. Pe lângă expoziția permanentă, instituția anunță două expoziții temporare, fără ca informațiile prezentate să precizeze temele acestora.",
     "importance_score": 40.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3546,7 +3513,7 @@
     "lead_ro": "Administrația Trump a numit-o pe Sarah Brenner la conducerea interimară a Administrației pentru Alimente și Medicamente din SUA (FDA). Mandatul are atribuții limitate și urmează retragerii nominalizării anterioare pentru această funcție.",
     "content_ro": "• **Sarah Brenner va conduce FDA cu titlu interimar.** Administrația Trump a anunțat numirea luni, iar mandatul său are puteri restrânse. Acesta va continua până când agenția va avea un director cu autoritate deplină.\n\n• **Donald Trump a renunțat cu două săptămâni înainte la nominalizarea precedentă.** Heidi Overton fusese propusă pentru aceeași funcție, însă candidatura sa a fost retrasă pe fondul diminuării sprijinului unor senatori republicani. Brenner ocupă acum postul în regim temporar.\n\n• **Brenner a deținut anterior o funcție de rang înalt în cadrul agenției.** Până de curând, ea a fost comisar adjunct al FDA, al doilea rol ca importanță din instituție. În mai, s-a mutat la Departamentul pentru Sănătate și Servicii Umane, unde a devenit consiliera principală a lui Robert F. Kennedy Jr.\n\n• **Kennedy a făcut publică numirea pe platforma X.** Ministrul Sănătății a evidențiat experiența lui Brenner în activitatea FDA și în domeniul reglementării, precum și interesul pentru protejarea sănătății publice. Ea a lucrat ca consilieră la Casa Albă în ambele mandate prezidențiale ale lui Donald Trump.",
     "importance_score": 40.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3595,7 +3562,7 @@
     "lead_ro": "Donald Trump a discutat telefonic cu președintele polonez Karol Nawrocki pe 29 noiembrie, într-o convorbire de aproximativ 20 de minute, și a reconfirmat angajamentul SUA legat de Articolul 5 al NATO. Cei doi au abordat prezența militară americană, centrul de service pentru rachete PAC-3 planificat în Polonia și viitorul summit G20.",
     "content_ro": "• **Convorbirea din 29 noiembrie:** Discuția telefonică dintre Donald Trump și Karol Nawrocki a durat aproximativ 20 de minute, iar administrația prezidențială poloneză a prezentat detalii a doua zi. Pe agendă s-au aflat relațiile bilaterale, situația din Europa Centrală și de Est și dialogul privind reuniunea G20 programată la Miami.\n\n• **Garanția NATO:** Trump a reconfirmat angajamentul american asociat Articolului 5, iar, potrivit consilierului lui Nawrocki, le-a transmis polonezilor că țara lor este în siguranță. La momentul declarației, drone și rachete rusești continuau să pătrundă în spațiul aerian polonez, în contextul atacurilor asupra vestului Ucrainei.\n\n• **Centrul PAC-3:** Consilierul prezidențial polonez a declarat că SUA vor deschide în Polonia primul centru european de service pentru rachetele PAC-3 utilizate de sistemele Patriot. Nawrocki a mulțumit pentru hotărâre; pentru obținerea investiției, Varșovia a concurat și cu parteneri germani.\n\n• **Prezența militară:** Cei doi lideri au discutat despre trupele americane din Polonia și cooperarea industriilor de apărare. Consilierul de politică externă al lui Nawrocki a amintit că, la 3 septembrie 2025, Trump indicase că este dispus să sporească prezența americană, inclusiv printr-o desfășurare de durată.\n\n• **Declarații anterioare:** Potrivit relatării Mediafax, Trump a caracterizat anterior drept o greșeală ajungerea unor drone rusești și a câtorva rachete în Polonia. Angajamentul său față de NATO fusese pus sub semnul întrebării în declarații publice, iar poziția sa față de Moscova fusese considerată conciliantă de unii critici.",
     "importance_score": 40.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3643,7 +3610,7 @@
     "lead_ro": "Judecătoarea federală Melissa Damian a pus sub semnul întrebării, la audierea de luni, argumentele lui Andrew și Tristan Tate pentru încetarea arestului. Frații contestă extrădarea în Regatul Unit, iar magistrata nu a anunțat încă o hotărâre.",
     "content_ro": "• **La audierea de luni, Damian și-a exprimat rezervele față de eliberare.** Judecătoarea a apreciat că probele existente pot susține evaluarea anterioară potrivit căreia frații ar putea să fugă sau să prezinte un pericol. În opinia sa, gravitatea acuzațiilor și presupusele acte violente ar putea justifica menținerea arestului chiar și într-o procedură penală obișnuită.\n\n• **Frații au deschis în octombrie un proces privind detenția.** Ei susțin că măsura le încalcă drepturile constituționale și, în paralel, se opun extrădării în Regatul Unit. Declarațiile făcute de Damian în timpul audierii nu constituie o decizie finală, iar data pronunțării acesteia nu este cunoscută.\n\n• **Solicitarea britanică de extrădare are la bază mai multe acuzații.** Printre acestea se numără violul, agresiunea și implicarea în trafic de persoane în scopul exploatării sexuale. Andrew și Tristan Tate neagă toate acuzațiile formulate împotriva lor.\n\n• **Cei doi au fost reținuți la Miami pe 18 iulie.** În septembrie, judecătoarea Lauren Louis le-a respins cererea de eliberare pe cauțiune, luând în considerare averea fraților și deplasările lor frecvente în străinătate.\n\n• **Andrew și Tristan Tate au cetățenie americană și britanică.** Ei și-au format o audiență online numeroasă, promovând, între altele, opinii despre masculinitate și bogăție.",
     "importance_score": 40.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3691,7 +3658,7 @@
     "lead_ro": "Moscova încearcă să îmbunătățească aprovizionarea cu combustibili prin majorarea importurilor și a producției interne. În noiembrie, transporturile maritime au scăzut cu aproximativ 10% față de luna precedentă, iar mai multe regiuni au impus restricții la vânzarea cu amănuntul.",
     "content_ro": "• **Rusia vrea să suplimenteze oferta prin importuri și producție internă.** Vicepremierul Aleksandr Novak a anunțat că țara urmărește să cumpere mai mult combustibil atât din statele vecine, cât și de pe piețe mai îndepărtate. Autoritățile mizează și pe creșterea producției interne, livrări suplimentare și amânarea unor lucrări de mentenanță la rafinării.\n\n• **Deficitul este considerat încă limitat, deși piața rămâne dificilă.** Vladimir Putin a declarat că prețurile benzinei s-au stabilizat după maximul din octombrie. În timpul verii, unele regiuni au restricționat cantitățile de benzină și motorină vândute, ceea ce a dus la cozi la stații; problemele actuale sunt descrise drept mai puțin severe.\n\n• **Importurile maritime au coborât în noiembrie la 370.000 de tone.** Potrivit datelor din industrie și calculelor Reuters, volumul a fost cu circa 10% sub cel din octombrie, inclusiv pe fondul reducerii sezoniere a cererii. Benzina din India, Maroc și Turcia a reprezentat cea mai mare parte a combustibilului adus pe mare.\n\n• **Au fost semnalate dificultăți de aprovizionare în mai multe zone.** Probleme au apărut și la stațiile din Moscova și împrejurimi. Guvernatorul regiunii Lipețk, Igor Artamonov, a menționat dificultățile a doi furnizori locali, iar presa din regiunea Voronej a relatat despre cozi. Atacurile ucrainene cu drone asupra instalațiilor de producție au afectat sectorul rafinării.\n\n• **Kievul a legat oprirea atacurilor asupra instalațiilor energetice rusești de o măsură reciprocă a Moscovei.** Ucraina a declarat că ar înceta aceste lovituri dacă Rusia și-ar opri, la rândul ei, atacurile. Anterior, Rusia se număra printre cei mai mari exportatori mondiali de motorină transportată pe mare.",
     "importance_score": 40.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3739,7 +3706,7 @@
     "lead_ro": "CNAIR a anunțat că segmentul central al pasajului de pe A1, în zona Boița, va fi montat pe 9 decembrie. Circulația pe tronsonul afectat rămâne închisă pe durata lucrărilor, a căror încheiere este prevăzută pentru 19 decembrie.",
     "content_ro": "• **Segmentul central al pasajului va fi instalat pe 9 decembrie**, potrivit informațiilor transmise de CNAIR. Lucrarea se desfășoară lângă Boița, pe autostrada A1 Sibiu–Pitești, și este executată de asocierea turcă Mapa–Cengiz.\n\n• **După montarea elementului central, echipele vor continua lucrările la structură.** Planul menționat de companie include îndepărtarea cofrajelor și a utilajelor, înaintea redeschiderii circulației pe porțiunea dintre Sibiu și Boița.\n\n• **Traficul este suspendat pe A1 între nodurile Boița și Cisnădie–Șelimbăr.** Măsura este legată de construirea pasajului și, conform anunțului, se menține până la 19 decembrie. Aceeași dată este indicată drept termen pentru încheierea lucrărilor.\n\n• **Șoferii sunt dirijați pe rute ocolitoare în ambele sensuri.** Traseul indicat trece pe DN7, prin Boița, Tălmaciu și Veștem, apoi continuă pe DN1 spre Cisnădie.\n\n• **Pasajul face parte dintr-un nod rutier mai amplu.** Acesta traversează breteaua care asigură accesul către DN7 și contribuie la amenajarea conexiunii dintre autostrăzile A1 și A13 în zona Boița.",
     "importance_score": 40.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3787,7 +3754,7 @@
     "lead_ro": "Iurie Leancă a fost condamnat la șase ani de închisoare cu executare în dosarul concesionării aeroportului din Chișinău, însă hotărârea nu este definitivă. Instanța a obligat inculpații să plătească despăgubiri de 392 de milioane de lei și a menținut măsuri asigurătorii asupra unor bunuri.",
     "content_ro": "• **Sentința pronunțată la 30 noiembrie** îi stabilește lui Leancă o pedeapsă de șase ani și interdicția de a ocupa funcții publice timp de cinci ani. Judecătorii au dispus și arestarea preventivă, dar fostul premier părăsise Republica Moldova înainte de aflarea verdictului; locul în care se află nu este cunoscut. Hotărârea poate fi contestată.\n\n• **Cei opt condamnați au primit pedepse diferite.** Valeriu Lazăr, fost ministru al Economiei, a primit cinci ani cu suspendare și un termen de supraveghere de trei ani. Tudor Copaci și Angela Susanu au fost condamnați la câte patru ani, iar Maria Șendilă la trei ani cu suspendare. Petru Jardan și Alexandru Ciutac au primit câte cinci ani, iar Ala Țubari trei ani cu suspendare. Copaci și Susanu au fost încătușați în sala de judecată.\n\n• **Instanța a admis pretenția civilă:** inculpații trebuie să achite 392 de milioane de lei, iar bunuri evaluate la aproximativ 189 de milioane de lei rămân sub sechestru.\n\n• **Dosarul privește concesiunea acordată în 2013 pentru 49 de ani.** Potrivit procurorilor, selecția companiei Avia Invest nu a presupus o competiție reală, iar cota din profit destinată statului a fost redusă de la 8% la 1%. Firma promisese investiții de 250 de milioane de euro; aeroportul a revenit statului în martie 2023.\n\n• **Acuzarea susține că operațiunea a servit interesele grupărilor Șor și Plahotniuc.** Procurorii i-au reproșat lui Leancă folosirea funcției pentru susținerea deciziilor guvernamentale necesare concesiunii și au indicat zboruri private achitate de Ilan Șor.",
     "importance_score": 40.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3835,21 +3802,20 @@
     "lead_ro": "AFM lansează la 15 decembrie 2026 o sesiune de finanțare pentru proiecte de alimentare cu apă, canalizare și epurare a apelor uzate. Sumele maxime accesibile localităților sunt stabilite în funcție de numărul de locuitori: 12, 20 sau 30 de milioane de lei.",
     "content_ro": "• **Programul dispune de 2,27 miliarde de lei pentru infrastructura de apă**: AFM susține construirea unor rețele noi, precum și extinderea și modernizarea celor existente. Investițiile pot include și instalații pentru tratarea apelor uzate.\n\n• **Înscrierile încep la 15 decembrie 2026, la ora 10:00, ora României**, iar termenul-limită este 30 decembrie, la 23:59. Unitățile administrativ-teritoriale pot transmite cererile de finanțare prin intermediul AFM.\n\n• **Plafonul acordat fiecărei localități depinde de populație**: până la 5.000 de locuitori se pot solicita cel mult 12 milioane de lei; pentru intervalul 5.000–10.000, limita este de 20 de milioane, iar localitățile cu peste 10.000 de locuitori pot cere maximum 30 de milioane de lei.\n\n• **Inițiativa urmărește și reducerea decalajelor dintre regiuni** prin îmbunătățirea serviciilor de apă și canalizare și a condițiilor de trai. Ministra Mediului, Natalia Intotero, a asociat aceste investiții cu protejarea sănătății populației, a mediului și cu dezvoltarea comunităților locale.\n\n• **Proiectele declarate eligibile, dar rămase fără finanțare imediată, pot fi înscrise pe o listă de rezervă**. Aceasta poate rămâne activă cel mult 36 de luni; proiectele sunt ordonate după punctaj, iar finanțarea lor depinde de apariția unor fonduri disponibile.",
     "importance_score": 40.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_1ffe7e23ae",
-    "slug": "a-lengyel-elnk-megvetozta-az-abortuszszabalyok-enyhiteset-celzo-trvenyeket-1ffe7e",
+    "group_id": "group_defe09ea50",
+    "slug": "hat-ember-halt-meg-egy-amerikai-csapasban-a-karib-tengeren-defe09",
     "tags": [
-      "polonia",
-      "avort",
-      "karol-nawrocki",
-      "drepturile-femeilor",
-      "sejm"
+      "marea-caraibilor",
+      "statele-unite",
+      "trafic-de-droguri",
+      "atac-militar"
     ],
-    "fingerprint": "3aa8a99c686df5d640c701e93fe3ec37",
+    "fingerprint": "04ba334ecc9f32ef76876616e52d2e62",
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
@@ -3857,29 +3823,29 @@
     "sources": [
       {
         "source": "Mediafax",
-        "title": "Karol Nawrocki a respins prin veto două proiecte de lege privind relaxarea legislației avortului. Măsurile aspre rămân în vigoare",
-        "link": "https://www.mediafax.ro/externe/karol-nawrocki-a-respins-prin-veto-doua-proiecte-de-lege-privind-relaxarea-legislatiei-avortului-masurile-aspre-raman-in-vigoare-23852347"
+        "title": "Șase persoane, ucise de un atac al armatei SUA în Marea Caraibilor. Suspiciuni de trafic de trafic de droguri",
+        "link": "https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-trafic-de-droguri-23852398"
       },
       {
         "source": "Mediafax",
-        "title": "Karol Nawrocki a respins prin veto două proiecte de lege privind relaxarea legislației avortului",
-        "link": "https://www.mediafax.ro/externe/karol-nawrocki-a-respins-prin-veto-doua-proiecte-de-lege-privind-relaxarea-legislatiei-avortului-23852347"
+        "title": "Șase persoane, ucise de un atac al armatei SUA în Marea Caraibilor. Suspiciuni de trafic de droguri",
+        "link": "https://www.mediafax.ro/externe/sase-persoane-ucise-de-un-atac-al-armatei-sua-in-marea-caraibilor-suspiciuni-de-trafic-de-droguri-23852398"
       },
       {
         "source": "G4Media",
-        "title": "Karol Nawrocki a respins prin veto două proiecte de lege privind relaxarea legislației avortului",
-        "link": "https://www.g4media.ro/karol-nawrocki-a-respins-prin-veto-doua-proiecte-de-lege-privind-relaxarea-legislatiei-avortului.html"
+        "title": "Șase persoane au fost ucise în Marea Caraibilor, sub suspiciunea de trafic de droguri",
+        "link": "https://www.g4media.ro/sase-persoane-au-fost-ucise-in-marea-caraibilor-sub-suspiciunea-de-trafic-de-droguri.html"
       }
     ],
-    "published_at": 1796072516,
-    "title_hu": "A lengyel elnök megvétózta az abortuszszabályok enyhítését célzó törvényeket",
-    "lead_hu": "Karol Nawrocki lengyel államfő hétfőn két, az abortuszszabályozás módosítását célzó törvényjavaslatot utasított el. Döntése nyomán továbbra is érvényben marad az ország csaknem teljes abortusztilalma, a kormány vezetői pedig bírálták a vétót.",
-    "content_hu": "• **Karol Nawrocki hétfőn megvétózott két, az abortusz szabályainak enyhítését célzó törvényjavaslatot.** Az államfő azzal indokolta döntését, hogy szerinte az élet védelmét az alkotmány biztosítja. A tervezetek a magzati rendellenességek esetére vonatkozó abortuszlehetőséget és az abortuszhoz nyújtott segítség büntethetőségének megszüntetését érintették.\n\n• **A vétó miatt fennmarad az előző lengyel kormány idején bevezetett, csaknem teljes tilalom.** A szabályozás 2021-ben lépett életbe, miután az alkotmánybíróság alkotmányellenesnek minősítette a magzati rendellenességre hivatkozó terhességmegszakítást. A döntés annak ellenére született, hogy abortuszjogi aktivisták két nappal korábban a két javaslat aláírására kérték az elnököt.\n\n• **Donald Tusk miniszterelnök és Włodzimierz Czarzasty, a Szejm elnöke is bírálta a döntést.** Tusk közölte, hogy más megoldást keresnek, Czarzasty pedig jelezte: folytatják a nők jogaiért és az abortuszhoz való hozzáférésért végzett munkát.\n\n• **A parlamenti felülbíráláshoz a Szejmben háromötödös többségre van szükség.** Ezt Tusk kormánykoalíciója csak ellenzéki képviselők támogatásával tudná elérni, így a vétó felülírása politikai egyeztetéstől függ.",
-    "title_ro": "Președintele Poloniei a blocat proiectele de relaxare a legii avortului",
-    "lead_ro": "Președintele polonez Karol Nawrocki a respins luni prin veto două proiecte care ar fi modificat legislația avortului. Ca urmare, rămâne în vigoare interdicția aproape totală, iar premierul Donald Tusk și președintele Sejmului au criticat decizia.",
-    "content_ro": "• **Karol Nawrocki a respins luni două proiecte de lege care urmăreau modificarea regulilor privind avortul.** Președintele și-a motivat decizia prin protecția constituțională a vieții. Proiectele vizau posibilitatea întreruperii sarcinii în cazul unor anomalii fetale și eliminarea sancțiunilor pentru sprijinirea unei persoane care dorește să avorteze.\n\n• **Veto-ul menține în vigoare interdicția aproape totală introdusă sub guvernarea precedentă.** Restricțiile au fost adoptate în 2021, după ce Tribunalul Constituțional a considerat neconstituționale avorturile motivate de anomalii fetale. Decizia prezidențială a venit la două zile după ce activiștii pentru dreptul la avort i-au cerut lui Nawrocki să promulge ambele proiecte.\n\n• **Premierul Donald Tusk și președintele Sejmului, Włodzimierz Czarzasty, au criticat respingerea legilor.** Tusk a afirmat că guvernul va căuta o altă cale, iar Czarzasty a transmis că demersurile pentru drepturile femeilor și accesul la avort vor continua.\n\n• **Parlamentul poate încerca să treacă peste veto numai cu o majoritate de trei cincimi în Sejm.** Coaliția lui Tusk nu dispune singură de suficiente voturi pentru acest prag și ar avea nevoie de susținerea unor parlamentari din opoziție. Prin urmare, anularea veto-ului depinde de obținerea unui sprijin parlamentar suplimentar.",
+    "published_at": 1796103007,
+    "title_hu": "Hat ember halt meg egy amerikai csapásban a Karib-tengeren",
+    "lead_hu": "Az amerikai hadsereg hétfőn megsemmisített egy hajót a Karib-tengeren, mert feltételezése szerint kábítószer-csempészetre használták. A beszámoló szerint a támadásban hatan vesztették életüket; az amerikai parancsnokság nem tett közzé bizonyítékot a hajó érintettségéről.",
+    "content_hu": "• **Hétfőn hat ember halt meg a Karib-tengeren végrehajtott amerikai katonai csapásban.** Az Egyesült Államok hadereje egy olyan vízi járművet támadott meg és semmisített meg, amelyről azt feltételezték, hogy kábítószer-csempészetben vesz részt.\n\n• **Az amerikai Déli Parancsnokság szerint a hajó egy ismert csempészútvonalon közlekedett.** A parancsnokság közlése alapján a katonai akció célpontjai feltételezett drogkereskedők voltak. Az állítás alátámasztására azonban nem ismertettek nyilvános bizonyítékokat.\n\n• **A mostani eset egy, a térségben és a Csendes-óceán keleti részén zajló amerikai műveletsorozat része.** A beszámoló szerint az ilyen, hajók ellen végrehajtott akciókban az összes halálos áldozat száma ezzel 246-ra emelkedett azóta, hogy a Trump-kormányzat célba vette az általa kábítószer-terroristáknak nevezett csoportokat.\n\n• **Donald Trump az akciókat a drogkereskedelem és az amerikai túladagolások visszaszorításával indokolta.** Az elnök úgy fogalmazott, hogy az Egyesült Államok fegyveres konfliktusban áll; a hadműveletek eredményességéről a forrás nem közölt további adatot.",
+    "title_ro": "Șase morți după o lovitură americană în Marea Caraibilor",
+    "lead_ro": "Armata SUA a distrus luni o ambarcațiune în Marea Caraibilor, suspectată că ar fi fost folosită pentru transportul drogurilor. Potrivit relatării, șase persoane au murit, iar Comandamentul Sudic nu a prezentat public dovezi privind implicarea navei în contrabandă.",
+    "content_ro": "• **Șase persoane au murit luni în urma unei intervenții militare americane în Marea Caraibilor.** Forțele SUA au atacat și au distrus o ambarcațiune despre care suspectau că era implicată în transportul ilegal de droguri.\n\n• **Comandamentul Sudic al SUA a afirmat că vasul se afla pe o rută cunoscută pentru contrabandă.** Potrivit instituției, ținta operațiunii era formată din persoane suspectate de trafic de droguri. Comandamentul nu a făcut publice dovezi care să confirme acuzația privind ambarcațiunea.\n\n• **Incidentul se înscrie într-o serie de acțiuni americane desfășurate în regiune și în estul Oceanului Pacific.** Relatarea indică faptul că bilanțul total al persoanelor ucise în atacuri asupra unor ambarcațiuni a ajuns la 246, de când administrația Trump a început să vizeze grupările pe care le numește teroriste implicate în traficul de droguri.\n\n• **Donald Trump a justificat operațiunile prin combaterea traficului de droguri și a supradozelor din SUA.** Președintele a descris situația drept un conflict armat. Sursa nu oferă date suplimentare care să evalueze efectele acestor atacuri asupra comerțului cu droguri sau asupra numărului de supradoze.",
     "importance_score": 38.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3913,7 +3879,7 @@
     "lead_ro": "Sătmărenii au parte de două zile cu vreme deosebit de rece, după ce Administrația Națională de Meteorologie a emis o atenționare Cod galben de ger, valabilă și pentru județul Satu Mare. Avertizarea es...",
     "content_ro": "Sătmărenii au parte de două zile cu vreme deosebit de rece, după ce Administrația Națională de Meteorologie a emis o atenționare Cod galben de ger, valabilă și pentru județul Satu Mare. Avertizarea este în vigoare de marți, 1 decembrie, ora 10:00, până joi, 3 …",
     "importance_score": 35.0,
-    "top_rank": 68,
+    "top_rank": 67,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3951,7 +3917,7 @@
     "lead_ro": "Articolul publicat de Ioan Stanomir în HotNews.ro, cu ocazia Zilei Naționale, analizează moștenirea Proclamației de la Alba Iulia din 1 decembrie 1918. Autorul leagă documentul de libertate, demnitate și respectarea legii și critică felul ceremonial în care este marcată sărbătoarea.",
     "content_ro": "• **Ioan Stanomir a dedicat un articol Proclamației de la Alba Iulia, în contextul Zilei Naționale.** Textul apărut în HotNews.ro examinează semnificația documentului din 1 decembrie 1918 și felul în care acesta este privit în prezent.\n\n• **În interpretarea autorului, proclamația formulează principii politice legate de libertate și demnitatea cetățenilor.** Stanomir o prezintă drept expresia unei direcții de dezvoltare care nu s-ar fi realizat pe deplin și care presupune o națiune înțeleasă ca o comunitate de cetățeni.\n\n• **Respectarea legii și protejarea demnității oamenilor apar în articol printre ideile importante ale documentului.** Autorul îl plasează în tradiția politică transilvăneană și amintește ca repere anterioare Supplex Libellus Valachorum și Memorandumul.\n\n• **Stanomir contestă reducerea zilei de 1 decembrie la manifestări oficiale și parade militare.** În opinia sa, accentul pus pe ceremoniile publice poate lăsa în plan secund mesajul politic atribuit proclamației.\n\n• **Articolul subliniază și rolul elitelor din Transilvania și Banat în construirea unor alianțe politice.** Autorul vede în document o dovadă a capacității de cooperare între curente diferite și o pledoarie pentru o politică orientată spre oameni.",
     "importance_score": 35.0,
-    "top_rank": 69,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3989,7 +3955,7 @@
     "lead_ro": "Prețurile petrolului Brent și WTI au crescut fiecare cu 1,7% în dimineața zilei de 1 decembrie. În același context de tensiuni, două petroliere ar fi lovit mine în Strâmtoarea Ormuz, iar Arabia Saudită a anunțat interceptarea unor rachete și drone.",
     "content_ro": "• **Cotațiile petrolului au urcat în dimineața zilei de 1 decembrie:** la ora 07:25, ora României, Brent se tranzacționa la 91,96 dolari pe baril, cu 1,52 dolari mai mult, respectiv un avans de 1,7%. WTI a ajuns la 83,80 dolari, tot după o creștere de 1,7%. Ambele contracte încheiaseră noiembrie în scădere, pe fondul așteptărilor privind o ofertă globală mai mare.\n\n• **Două nave petroliere ar fi lovit mine în Strâmtoarea Ormuz duminică:** informația a fost transmisă de Marina Gardienilor Revoluției din Iran. Unul dintre vase, care transporta peste două milioane de barili de țiței, ar fi fost avariat la nord de portul Khasab din Oman. Celălalt ar fi întâlnit o mină în timp ce ieșea din partea estică a strâmtorii.\n\n• **Arabia Saudită a anunțat interceptarea unor rachete și drone:** coaliția condusă de regat a comunicat marți că a doborât două rachete de croazieră lansate spre zona Riadului. Alte șase drone au fost distruse deasupra Provinciei Estice, principala regiune petrolieră a țării.\n\n• **Un incendiu limitat a izbucnit la o instalație de gaze din Khamis Mushait:** potrivit autorităților saudite, incidentul nu a afectat activitatea obiectivului. Evenimentul evidențiază faptul că riscurile regionale privesc atât transportul maritim, cât și infrastructura energetică.\n\n• **Tensiunile pot influența și disponibilitatea navelor pentru transportul petrolului:** analiștii citați au semnalat reducerea numărului de petroliere disponibile, în timp ce navigația prin Golf este afectată de riscuri. În săptămânile anterioare, rebelii houthi din Yemen își asumaseră atacuri asupra portului Jeddah și a unor obiective energetice saudite.",
     "importance_score": 35.0,
-    "top_rank": 70,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4022,7 +3988,7 @@
     "lead_ro": "Politicienii au transmis diferite mesaje cu ocazia Zilei Naționale a României. De la președinte la premier și miniștri, dar și alți demnitari au publicat mesaje la 108 de la Marea Unire, când Basarabi…",
     "content_ro": "Politicienii au transmis diferite mesaje cu ocazia Zilei Naționale a României. De la președinte la premier și miniștri, dar și alți demnitari au publicat mesaje la 108 de la Marea Unire, când Basarabia și Transilvania au votat alipirea la Regatul României, condus de Regele Ferdinand și Regina Maria. știre în curs de actualizare Fostul premier […] © G4Media.ro.",
     "importance_score": 35.0,
-    "top_rank": 71,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4060,7 +4026,7 @@
     "lead_ro": "Inter o întâlnește marți pe Genoa în optimile Cupei Italiei, după victoria cu 4-0 obținută în fața aceleiași echipe în Serie A. Cristian Chivu a atras atenția că partida eliminatorie cere concentrare și o abordare diferită.",
     "content_ro": "• **Inter primește marți vizita formației Genoa în optimile Cupei Italiei.** Calificarea se decide într-o singură partidă, iar echipa nu va avea un meci retur pentru a recupera eventualele greșeli. Într-un interviu pentru Sportmediaset, antrenorul Cristian Chivu a vorbit despre necesitatea unei pregătiri adecvate pentru acest format.\n\n• **Cele două echipe s-au întâlnit și sâmbătă, când Inter s-a impus cu 4-0 pe San Siro.** Prima confruntare a contat pentru campionatul Italiei, în timp ce duelul de marți aparține unei competiții diferite. Chivu se așteaptă ca Genoa să încerce să joace mai bine și nu consideră că rezultatul precedent garantează o nouă victorie.\n\n• **Inter încearcă să păstreze trofeul cucerit în sezonul trecut.** În campania precedentă, formația pregătită de Chivu a câștigat atât campionatul, cât și Cupa Italiei. Antrenorul a subliniat că echipa are obiective importante și că fiecare fotbalist trebuie să contribuie la rezultatele clubului.\n\n• **Aleksandar Stankovic este așteptat să fie titular împotriva genovezilor.** Mijlocașul sârb a adunat opt apariții la Inter, dintre care una din primul minut. Chivu a inclus în aceeași discuție despre responsabilitatea jucătorilor și numele lui Lautaro Martínez și Marcus Thuram, afirmând că fotbaliștii trebuie să-și demonstreze valoarea și să ajute echipa în cursa pentru trofee.",
     "importance_score": 35.0,
-    "top_rank": 72,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4098,7 +4064,7 @@
     "lead_ro": "Cercetători asociați cu programele SETI și Breakthrough Listen au înregistrat 25 de semnale radio neobișnuite cu ajutorul Allen Telescope Array, din California. Originea acestora nu a fost stabilită, iar echipa pregătește observații suplimentare.",
     "content_ro": "• **În timpul campaniei au fost identificate 25 de semnale radio neobișnuite.** Cercetătorii implicați în SETI și Breakthrough Listen au folosit sistemul de antene Allen Telescope Array din California de Nord. Detecțiile au fost selectate pentru investigații ulterioare, însă nu există deocamdată o explicație confirmată privind proveniența lor.\n\n• **Observațiile au vizat direcția opusă poziției Soarelui pe cer.** Regiunea prezintă interes deoarece, dintr-un anumit punct de observație îndepărtat, o eventuală civilizație ar putea urmări trecerea Pământului prin fața Soarelui. În acea direcție, echipa a căutat posibile transmisii radio.\n\n• **Detecțiile au avut forma unor emisii concentrate într-o bandă îngustă, cu frecvențe schimbătoare în timp.** Aceste caracteristici au atras atenția echipei, fiind diferite de trăsăturile întâlnite de regulă la emisiile cosmice naturale. Ele nu demonstrează însă, de unele singure, că semnalele au fost produse artificial.\n\n• **Intensitatea măsurată a fost mai mare când antena era îndreptată spre zona analizată.** În timpul observațiilor orientate în altă direcție, semnalele apăreau mai slabe. Diferența a fost notată de cercetători, dar nu a lămurit sursa emisiilor.\n\n• **Paisprezece detecții au fost asociate aceleiași regiuni cerești într-o singură sesiune.** Frecvențele lor prezentau valori apropiate. Pentru zece poziții de pe cer legate de semnale au fost planificate observații suplimentare; datele prezentate nu stabilesc încă originea acestora.",
     "importance_score": 35.0,
-    "top_rank": 73,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4142,7 +4108,7 @@
     "lead_ro": "Un accident s-a produs luni seară pe DN 6, în apropiere de Gara Orșova, județul Mehedinți. În coliziune au fost implicate trei vehicule, două persoane au fost rănite, iar circulația pe sectorul respectiv a fost oprită.",
     "content_ro": "• **Accidentul a avut loc luni seară, 30 noiembrie**, pe DN 6, la kilometrul 361+900, în zona Gării Orșova din județul Mehedinți. Incidentul s-a produs pe un sector al drumului național aflat în apropierea stației feroviare.\n\n• **În eveniment au fost implicate trei vehicule:** un autotren, un autoturism și o autoplatformă. Informațiile disponibile nu precizează ordinea în care s-au produs impacturile și nici împrejurările exacte ale coliziunii.\n\n• **Două persoane au fost rănite** în urma accidentului. Datele comunicate nu oferă detalii suplimentare despre starea acestora sau despre îngrijirile medicale primite.\n\n• **Circulația a fost oprită complet pe sectorul afectat**, pentru intervenția echipajelor de salvare și desfășurarea cercetărilor la fața locului. Șoferilor li s-a recomandat să conducă prudent și să respecte indicațiile polițiștilor rutieri prezenți în zonă.",
     "importance_score": 35.0,
-    "top_rank": 74,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4186,7 +4152,7 @@
     "lead_ro": "Cel puțin 26 de persoane au murit, iar alte 12 au fost rănite după ce un camion încărcat cu agregate de piatră s-a răsturnat peste un autobuz în statul Madhya Pradesh. Salvatorii au folosit utilaje grele, iar autoritățile au deschis o anchetă pentru a stabili circumstanțele accidentului.",
     "content_ro": "• **Accidentul s-a produs luni în districtul Satna:** camionul și autobuzul s-au ciocnit pe Autostrada Națională 39, pe drumul dintre Satna și Nagod. Relatările locale indică faptul că impactul a avut loc dimineața, între aproximativ 10:30 și 11:00.\n\n• **Camionul, care transporta agregate de piatră, s-a răsturnat peste autobuz după coliziune.** Mai mulți pasageri au rămas prinși sub vehicule, iar echipele de intervenție au fost nevoite să îndepărteze camionul și încărcătura pentru a ajunge la cei blocați.\n\n• **Bilanțul comunicat este de cel puțin 26 de morți și 12 răniți.** Persoanele rănite au fost duse la spitale din apropiere. Salvatorii au intervenit cu utilaje grele, inclusiv excavatoare, iar pentru transportul răniților au fost mobilizate aproximativ 12 ambulanțe.\n\n• **Autoritățile au început investigarea accidentului și identificarea persoanelor decedate.** Mohan Yadav, ministrul-șef al statului Madhya Pradesh, a transmis condoleanțe și a anunțat sprijin financiar: familiile celor decedați urmează să primească 400.000 de rupii, răniții grav 100.000, iar cei cu răni ușoare 50.000.\n\n• **Cauza exactă urmează să fie stabilită în urma anchetei.** Până acum, autoritățile au confirmat coliziunea, răsturnarea camionului și numărul victimelor. Persoanele rănite primesc îngrijiri medicale în unitățile spitalicești din zonă.",
     "importance_score": 35.0,
-    "top_rank": 75,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4229,7 +4195,7 @@
     "lead_ro": "Plata abonamentelor pentru păstrarea locurilor de parcare de domiciliu în 2027 începe la 1 decembrie. Primăria va verifica digital valabilitatea certificatelor de handicap, în contextul creșterii numărului de locuri atribuite gratuit.",
     "content_ro": "• **Plata abonamentelor pentru anul 2027 începe la 1 decembrie.** Primăria Oradea va verifica în premieră, în aceeași perioadă, dacă beneficiarii celor aproximativ 2.200 de locuri de domiciliu acordate gratuit persoanelor cu dizabilități mai îndeplinesc condițiile.\n\n• **Platforma consultă evidența certificatelor de handicap.** Sistemul municipal a fost conectat la baza de date a Direcției Generale de Asistență Socială și Protecția Copilului Bihor, iar legătura a devenit funcțională luna trecută. În lipsa unui document valabil, beneficiarul este informat prin platformă și nu mai poate folosi locul fără plată.\n\n• **Pierderea gratuității nu anulează automat locul de parcare.** Persoanele care nu mai au încadrare valabilă pot solicita să păstreze locul ca parcare de domiciliu, cu condiția achitării abonamentului. Locurile pentru care nu se plătește abonamentul vor fi scoase la licitație.\n\n• **Verificările digitale includ și date despre autovehicule.** Aplicația consultă bazele Registrului Auto Român și ale Biroului Asigurătorilor de Autovehicule din România pentru a controla valabilitatea inspecției tehnice periodice și a asigurării obligatorii RCA.\n\n• **În primele opt luni ale anului au fost atribuite 1.456 de locuri gratuite.** Numărul solicitărilor a crescut în contextul introducerii, în aprilie, a licitațiilor pentru atribuirea parcărilor de domiciliu. Pentru persoanele care întâmpină dificultăți la plata abonamentului, Serviciul Parcări va prelungi programul cu publicul și în zilele dintre sărbători.",
     "importance_score": 35.0,
-    "top_rank": 76,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4273,7 +4239,7 @@
     "lead_ro": "Viena verifică dacă activitatea desfășurată de Karin Kneissl în Rusia a afectat interesele Austriei și dacă fosta ministră deține o altă cetățenie. Informațiile suplimentare arată că FPÖ, formațiune de extremă dreapta din guvernul de atunci, a propus-o pentru funcția de ministru de externe, deși era independentă.",
     "content_ro": "• **Viena examinează situația cetățeniei:** Capitala Austriei verifică dacă activitatea lui Kneissl în Rusia a prejudiciat în mod semnificativ interesele sau imaginea țării și dacă ea a dobândit o altă cetățenie. Cazul este gestionat de autoritățile vieneze, întrucât fosta ministră locuise în oraș.\n\n• **Un parlamentar NEOS a cerut retragerea cetățeniei:** La începutul anului, un reprezentant al partidului aflat la guvernare a solicitat autorităților să ia această măsură. Acesta și-a motivat demersul prin declarațiile făcute de Kneissl în Rusia.\n\n• **FPÖ a propus-o pentru conducerea diplomației:** Kneissl a fost ministră de externe între 2017 și 2019. În guvernul din acea perioadă se afla și Partidul Libertății din Austria, de extremă dreapta, care a nominalizat-o, deși ea nu era membră de partid.\n\n• **Kneissl consideră că este vizată politic:** Ea respinge acuzația că șederea și activitatea sa în Rusia ar fi afectat Austria. Fosta ministră a susținut că nu a comis omoruri, nu are legături cu grupări teroriste și nu lucrează pentru armata rusă, interpretând procedura drept o formă de persecuție politică.\n\n• **Declarațiile despre Rusia au atras atenția:** Kneissl a criticat lipsa dialogului direct dintre statele europene și Moscova în legătură cu războiul din Ucraina și, în octombrie, a spus că nu exclude izbucnirea unui conflict inițiat de Europa. În iunie, a acuzat Occidentul că urmărește slăbirea Rusiei și a criticat politica energetică europeană. La nunta sa din 2018 a dansat cu Vladimir Putin.\n\n• **Pierderea cetățeniei ar putea să o lase fără naționalitate:** Kneissl a declarat că, în acest scenariu, ar solicita un document de călătorie al ONU, cunoscut drept pașaport alb. Nu a fost anunțată încă o hotărâre a autorităților austriece.",
     "importance_score": 35.0,
-    "top_rank": 77,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4316,7 +4282,7 @@
     "lead_ro": "Alexandru Nemțanu, consilier local PNL în Pașcani, a publicat pe grupul consiliului local un mesaj despre prepararea cărnii de câine. Organizația locală a partidului a respins luni afirmațiile și a cerut ca problema câinilor fără stăpân să fie abordată prin soluții responsabile și legale.",
     "content_ro": "• **Alexandru Nemțanu a scris că ar încerca să gătească la grătar carne provenită de la câini fără stăpân.** Consilierul local PNL din Pașcani a publicat mesajul în grupul consiliului local, prezentând experiența ca pe una culinară.\n\n• **Nemțanu a legat mesajul de o propunere făcută anterior de un alt consilier.** El a spus că dorea să îl susțină pe Abdallah Bashir, ales local din partea AUR. Bashir sugerase trimiterea câinilor fără stăpân în țări în care aceștia sunt consumați, iar ulterior a fost exclus din partid.\n\n• **Organizația PNL Pașcani a respins public afirmațiile lui Nemțanu, într-un comunicat transmis luni.** Formațiunea a precizat că declarațiile îi aparțin consilierului și că nu reflectă poziția partidului. Potrivit comunicatului, asemenea idei nu au fost discutate nici în grupul consilierilor liberali, nici în organizația locală.\n\n• **PNL a cerut ca situația câinilor fără stăpân să fie abordată cu seriozitate și respect față de viața animalelor.** Partidul a subliniat că preocupările privind siguranța publică nu justifică promovarea unor idei care ignoră acest principiu. Dezbaterea, potrivit organizației, ar trebui să ducă la soluții legale, eficiente și civilizate.",
     "importance_score": 35.0,
-    "top_rank": 78,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4360,7 +4326,7 @@
     "lead_ro": "Conflictul s-ar putea încheia rapid dacă rebelii houthi ar accepta planul de pace susținut de ONU, a declarat purtătorul de cuvânt al coaliției conduse de Arabia Saudită. Riadul afirmă însă că va continua presiunea militară și că apărarea orașului Aden rămâne o prioritate.",
     "content_ro": "• **Acceptarea planului de pace susținut de ONU ar putea duce la încheierea rapidă a războiului din Yemen**, potrivit generalului-maior Turki al-Maliki, purtătorul de cuvânt al coaliției conduse de Arabia Saudită. Într-un interviu pentru Reuters, acesta a spus că presiunea militară va continua dacă rebelii houthi nu acceptă negocierile.\n\n• **Arabia Saudită consideră apărarea orașului Aden o prioritate majoră.** Al-Maliki a avertizat că forțele coaliției vor lua măsurile necesare pentru protejarea portului, capitala provizorie a guvernului yemenit. Potrivit acestuia, rebelii s-au apropiat suficient de mult încât orașul să fie expus unui posibil atac.\n\n• **Escaladarea luptelor are consecințe umanitare grave.** Conflictul a provocat moartea a mii de persoane și strămutarea a sute de mii de oameni în Yemen. Arabia Saudită se confruntă, la rândul ei, cu atacuri repetate asupra unor obiective importante, inclusiv asupra unor clădiri de birouri din Riad.\n\n• **Atacurile asupra țintelor civile și economice, precum și perturbarea navigației în Marea Roșie, afectează planurile economice saudite.** Aceste riscuri pot descuraja investițiile străine și pot îngreuna organizarea Expoziției Mondiale din 2030 în Arabia Saudită.\n\n• **Guvernul yemenit și-a reorientat prioritățile militare după eșecul avansului spre Sanaa.** Forțele susținute de Riad se concentrează acum asupra apărării Adenului și asupra încheierii asediului houthi asupra orașului Taiz. Relatările anterioare ale Reuters indică, de asemenea, că Arabia Saudită se pregătește pentru posibilitatea ca războiul să continue o bună parte din anul următor.",
     "importance_score": 35.0,
-    "top_rank": 79,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4404,7 +4370,7 @@
     "lead_ro": "Israelul a aprobat o prezență inițială, limitată, a unei forțe internaționale de stabilizare în Fâșia Gaza, având ca obiectiv dezarmarea Hamas. Potrivit informațiilor Reuters, sosirea trupelor este prevăzută pentru ianuarie 2027, iar primele misiuni ar putea viza securizarea unor locuri și rute de circulație.",
     "content_ro": "• **Israelul a acceptat desfășurarea inițială, limitată, a Forței Internaționale de Stabilizare** în Fâșia Gaza, a anunțat Ministerul israelian de Externe. Potrivit instituției, misiunea principală ar fi dezarmarea Hamas; reconstrucția ar urma să înceapă după îndepărtarea armelor și demilitarizarea teritoriului.\n\n• **Informațiile citate de Reuters indică luna ianuarie 2027 pentru sosirea trupelor.** Despre calendar au vorbit un oficial israelian și surse familiarizate cu planurile. La început, militarii ar putea securiza anumite zone din Gaza, precum și unele drumuri și coridoare de transport.\n\n• **Pentru sprijinirea operațiunilor inițiale este planificată o bază temporară la Rafah.** Oficialii israelieni citați de agenția de presă au menționat că Marocul, Uganda, Burundi, Kosovo și Albania ar putea contribui cu militari la forța internațională.\n\n• **Planul prevede colectarea armelor Hamas și depozitarea lor sub supraveghere.** Conform informațiilor comunicate anterior de guvernul israelian, gestionarea armelor ar urma să se desfășoare sub control palestinian și cu observatori internaționali. Inițiativa include și o administrație palestiniană de tranziție, precum și retragerea treptată a trupelor israeliene.\n\n• **Desfășurarea este legată de armistițiul intrat oficial în vigoare în octombrie 2025,** deși atacurile israeliene au continuat și după acel moment. Potrivit cifrelor publicate de Reuters, peste 1.700 de palestinieni au murit în urma loviturilor israeliene de la începutul încetării focului. Planul condiționează reconstrucția de avansarea dezarmării.",
     "importance_score": 33.0,
-    "top_rank": 80,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4448,7 +4414,7 @@
     "lead_ro": "Raportul global al ONU pentru 2026 consemnează o creștere a numărului și a ponderii fetelor identificate ca victime ale traficului pentru exploatare sexuală. Recrutarea se desfășoară tot mai mult prin canale digitale, iar rețelele infracționale folosesc și tehnologii recente pentru a atrage și manipula victime.",
     "content_ro": "• **Între 2022 și 2024, numărul fetelor identificate ca victime ale traficului în scopul exploatării sexuale a crescut cu peste 12%.** Raportul global pentru 2026 al Biroului ONU pentru Droguri și Criminalitate arată că, în 2024, cifra era cu 78% mai ridicată decât în 2019.\n\n• **Ponderea minorelor în totalul victimelor identificate ale exploatării sexuale a urcat de la 23% la 33%.** Procentele se referă la anii 2022, respectiv 2024. Documentul ONU evidențiază această evoluție printre tendințele importante observate în perioada analizată.\n\n• **Platformele digitale au devenit un instrument tot mai folosit pentru racolare.** Traficanții ajung la potențialele victime prin rețele sociale, aplicații de mesagerie și alte servicii online. Vulnerabilitatea socioeconomică a familiilor poate contribui, de asemenea, la expunerea fetelor la risc.\n\n• **Rețelele infracționale folosesc și inteligența artificială, precum și tehnologia deepfake** pentru a atrage și influența persoanele vizate. Fabrizio Sarrica, cercetător la UNODC, a indicat creșterea numărului de fete traficate drept una dintre constatările majore ale raportului.\n\n• **Mai multe state au adoptat măsuri pentru a limita accesul tinerilor la rețelele sociale.** Ilias Chatzis, responsabil al secției UNODC pentru criminalitate organizată, a arătat că efectele acestor măsuri urmează să fie evaluate. Subiectul preocupă atât autoritățile și platformele, cât și organizația ONU.",
     "importance_score": 30.0,
-    "top_rank": 81,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4491,7 +4457,7 @@
     "lead_ro": "Peste 700 de polițiști și jandarmi vor fi mobilizați la Alba Iulia de Ziua Națională, în zona paradei militare și pe traseele folosite de participanți. Autoritățile pregătesc măsuri pentru siguranța publică și protejarea celor prezenți.",
     "content_ro": "• **Peste 700 de polițiști și jandarmi vor participa la asigurarea evenimentului.** Potrivit Jandarmeriei Alba, efectivele vor fi desfășurate atât în zona paradei militare, cât și pe rutele de sosire și plecare ale publicului.\n\n• **Cetatea Alba Carolina va fi unul dintre punctele centrale ale măsurilor de ordine.** Jandarmeria va colabora cu celelalte instituții responsabile pentru desfășurarea manifestărilor de Ziua Națională și pentru protecția participanților.\n\n• **Publicului i se recomandă să evite tensiunile și să coopereze cu forțele de ordine.** Autoritățile îndeamnă la un comportament pașnic și sugerează ca participanții să nu aducă genți sau bagaje voluminoase, din motive de siguranță.\n\n• **Lipsa de respect față de drapelul și imnul național poate fi sancționată.** Informarea face trimitere la legislația românească privind simbolurile naționale și menționează amenzi cuprinse între 10.000 și 20.000 de lei pentru încălcarea interdicției indicate.\n\n• **O contramanifestație organizată simultan, în același loc cu o adunare publică declarată, poate constitui contravenție.** Jandarmeria precizează că regula se aplică indiferent de forma de exprimare. Fragmentul comunicatului disponibil nu indică valoarea amenzii pentru această abatere.",
     "importance_score": 30.0,
-    "top_rank": 82,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4534,7 +4500,7 @@
     "lead_ro": "Doi adolescenți din Ploiești au parcurs traseul Jepii Mici și au ajuns până la Sfinx, deși în zonă era zăpadă și temperaturi scăzute. Salvamont Prahova i-a întâlnit și a decis să îi coboare cu telecabina.",
     "content_ro": "• **Cei doi adolescenți au urcat pe Jepii Mici și au continuat până la Sfinx.** În zona montană se înregistrau condiții de iarnă, cu zăpadă și temperaturi scăzute. Tinerii purtau pantofi sport și aveau asupra lor o săpăligă de grădină.\n\n• **Planul lor era să coboare pe jos până în Bușteni.** Intenționau să facă și această parte a drumului în condițiile dificile de pe munte. Salvatorii montani i-au întâlnit înainte ca situația să necesite, eventual, o intervenție de urgență.\n\n• **Salvamont Prahova a ales să îi ducă la vale cu telecabina.** Potrivit informațiilor publicate de salvatori și preluate de cele două surse, intervenția a evitat apariția unei posibile situații de urgență. Relatările nu menționează că adolescenții ar fi fost răniți sau că ar fi avut nevoie de îngrijiri medicale.\n\n• **Salvamontiștii au recomandat informarea înaintea plecării și folosirea echipamentului potrivit sezonului.** Ei au atras atenția că traseele care par accesibile vara pot deveni periculoase când sunt acoperite de zăpadă sau gheață. Frigul și echipamentul neadecvat sporesc riscurile, astfel că alegerea traseului trebuie făcută în funcție de condițiile de pe munte.\n\n• **O unealtă improvizată nu ține locul echipamentului montan adecvat.** Săpăliga pe care o aveau tinerii nu este un instrument destinat deplasării în condiții alpine. Salvamont Prahova le-a cerut celor care merg pe munte să nu pornească la drum fără echiparea necesară.",
     "importance_score": 30.0,
-    "top_rank": 83,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4577,7 +4543,7 @@
     "lead_ro": "Generalul-locotenent în rezervă Virgil Bălăceanu consideră că lipsa de personal din armată poate fi abordată fără revenirea la serviciul militar obligatoriu. În emisiunea Prima Pagină, el a indicat dezvoltarea pregătirii voluntare și implicarea rezerviștilor.",
     "content_ro": "• **Bălăceanu nu susține reintroducerea serviciului militar obligatoriu.** În opinia generalului în rezervă, problemele de personal ale armatei pot fi gestionate prin extinderea pregătirii voluntare și prin atragerea rezerviștilor.\n\n• **Militarii în termen și cei profesioniști diferă prin nivelul pregătirii și asumarea responsabilităților.** Bălăceanu a făcut această comparație pornind de la experiența sa de comandă în ambele categorii și a menționat diferențe importante în instruirea lor.\n\n• **Vârsta militarilor în termen impune atenție suplimentară în situații de luptă.** Generalul a spus că tinerii au nevoie de o grijă deosebită din partea comandanților atunci când ajung să participe la operațiuni.\n\n• **Militarii profesioniști au o raportare diferită la riscurile și obligațiile meseriei.** Potrivit lui Bălăceanu, aceștia sunt mai implicați și înțeleg pericolele serviciului, precum și responsabilitatea pe care o au față de colegi.\n\n• **Argumentele sale se bazează pe experiența de comandant.** Generalul-locotenent în rezervă a discutat subiectul în emisiunea Prima Pagină, by Cotidianul, prezentată de Alex Tudor; în cariera sa a condus atât militari în termen, cât și militari profesioniști.",
     "importance_score": 30.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4620,7 +4586,7 @@
     "lead_ro": "Andy Burnham a avertizat că, în ritmul actual, capacitățile inteligenței artificiale ar putea depăși posibilitățile oamenilor de a o supraveghea și controla. El susține un cadru comun al G20 în timpul președinției britanice, dar consideră că măsurile de siguranță nu pot fi amânate până la summitul din 2027.",
     "content_ro": "• **Evoluția AI ar putea depăși controlul uman.** Andy Burnham a spus că firmele din domeniu folosesc deja inteligența artificială pentru a crea generații noi de modele. Acest lucru ar putea accelera dezvoltarea unor sisteme capabile să-și îmbunătățească performanțele fără intervenție umană. Deși există incertitudini privind amploarea riscurilor, dificultatea supravegherii poate avea consecințe importante.\n\n• **Burnham propune reguli comune pentru statele G20.** El ar dori ca țările membre să convină asupra unui cadru comun pentru dezvoltarea și folosirea AI. Inițiativa ar urma să fie urmărită în perioada președinției britanice a grupului.\n\n• **Măsurile de siguranță nu ar trebui amânate.** Regatul Unit urmează să găzduiască summitul liderilor G20 în noiembrie 2027, însă Burnham a afirmat că acțiunea privind siguranța AI trebuie să înceapă înainte de acel moment. El a cerut accelerarea răspunsului internațional.\n\n• **Abordarea britanică ar avea la bază patru principii.** Printre cele prezentate se află păstrarea controlului uman asupra sistemelor și posibilitatea de a interveni dacă acestea funcționează necorespunzător. Burnham a indicat și necesitatea transparenței în privința riscurilor tehnologiei.\n\n• **Verificarea independentă a riscurilor este, de asemenea, necesară.** Potrivit lui Burnham, evaluări externe ar trebui să analizeze felul în care dezvoltatorii gestionează pericolele. El a menționat și un al patrulea principiu privind identificarea unor modalități de valorificare a beneficiilor AI, însă relatarea disponibilă nu oferă detalii suplimentare.",
     "importance_score": 30.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4663,7 +4629,7 @@
     "lead_ro": "Un seism cu magnitudinea 6,8 s-a produs luni în sudul Mexicului, în apropiere de statul Chiapas. Autoritățile au început verificările, iar primele informații nu semnalau pagube nici în Ciudad de Mexico, nici în Chiapas.",
     "content_ro": "• **Seismul a avut magnitudinea 6,8.** Potrivit Serviciului Seismologic Național al Mexicului, epicentrul s-a aflat în statul Chiapas, la aproximativ 30 de kilometri sud-vest de Tonalá. Cutremurul s-a produs luni.\n\n• **În Ciudad de Mexico au fost activate sirenele de avertizare.** În mai multe zone ale capitalei s-au simțit mișcări ușoare, iar unii locuitori au ieșit în grabă în stradă. Relatările disponibile au descris o reacție de teamă în rândul populației.\n\n• **Autoritățile au demarat verificări pentru identificarea eventualelor pagube.** Președinta Claudia Sheinbaum a anunțat aplicarea procedurilor de inspecție, iar în Chiapas urma o evaluare mai amplă. Conducerea statului a precizat că reprezentanții Protecției Civile urmăresc situația în întregul teritoriu.\n\n• **Primele informări nu indicau pagube.** Sheinbaum a transmis că, până în primele ore ale dimineții, nu fuseseră raportate distrugeri nici în Ciudad de Mexico, nici în Chiapas. Evaluările erau în desfășurare, iar autoritățile urmau să ofere informații pe măsură ce verificările avansau.\n\n• **Monitorizarea efectelor seismului a rămas prioritatea imediată.** Atât administrația centrală, cât și cea din Chiapas au precizat că datele despre eventualele daune depind de rezultatele inspecțiilor. Primele comunicări disponibile nu menționau persoane rănite.",
     "importance_score": 30.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4707,7 +4673,7 @@
     "lead_ro": "Premierul italian Giorgia Meloni a avertizat asupra riscului ca războiul să se extindă, după ce Ucraina a anunțat o acțiune împotriva unei nave militare ruse în apele libiene. Volodimir Zelenski a afirmat că forțele ucrainene au scufundat o corvetă rusă și au lovit o altă navă.",
     "content_ro": "• **Meloni se teme de extinderea geografică a conflictului.** Luni, la Roma, în cadrul unei conferințe de presă susținute împreună cu cancelarul german Friedrich Merz, șefa guvernului italian a cerut prudență și coordonare între Kiev și partenerii europeni.\n\n• **Potrivit comunicării ucrainene, o corvetă rusă s-a scufundat pe 22 noiembrie în apele Libiei.** A doua zi, Zelenski a declarat că nava Merkury a fost atacată cu șapte drone maritime de fabricație ucraineană. Corveta intrase în serviciu în 2023.\n\n• **Zelenski a menționat și distrugerea unui elicopter rusesc Ka-27.** Conform afirmației președintelui ucrainean, aparatul a fost pierdut în aceeași operațiune ca nava. Sursa nu oferă alte informații despre împrejurările atacului.\n\n• **O a doua navă ar fi fost, de asemenea, lovită.** Este vorba despre cargoul rusesc MV Angara, despre care Zelenski a spus că era folosit pentru transportul de arme. Comunicarea ucraineană nu a prezentat detalii suplimentare care să confirme această utilizare.\n\n• **Președintele ucrainean a anunțat că operațiunile vor continua.** Meloni a atras atenția, în schimb, asupra posibilității ca războiul să ajungă și în alte zone. Declarațiile au urmat anunțurilor ucrainene despre acțiunea desfășurată în apropierea coastelor libiene.",
     "importance_score": 30.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4751,7 +4717,7 @@
     "lead_ro": "Régi rendelőintézetekhez hasonló központokat ígér és kisvárosi kórházakat alakítana át a miniszter.",
     "content_ro": "Régi rendelőintézetekhez hasonló központokat ígér és kisvárosi kórházakat alakítana át a miniszter.",
     "importance_score": 30.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4795,7 +4761,7 @@
     "lead_ro": "O femeie din Rusia, în vârstă de 42 de ani, a murit în urma unui atac de hipopotam în parcul iSimangaliso din Africa de Sud. Informațiile nou apărute amintesc și alte două incidente mortale din ultimii ani, în KwaZulu-Natal și în Parcul Național Kruger.",
     "content_ro": "• **O turistă rusoaică de 42 de ani a murit în urma atacului** produs în parcul iSimangaliso, în apropiere de Santa Lucia, localitate de coastă din provincia KwaZulu-Natal. Incidentul s-a petrecut lângă unitățile de cazare ale unei tabere turistice.\n\n• **Femeia și soțul ei se întorceau spre locul unde erau cazați**, în jurul miezului nopții de sâmbătă, când a avut loc atacul. Victima era medic, iar autoritățile au prezentat primele date duminică.\n\n• **O anchetă judiciară urmează să clarifice împrejurările morții.** Administrația parcului a făcut publice informațiile disponibile inițial, iar cercetările trebuie să stabilească desfășurarea exactă a incidentului.\n\n• **iSimangaliso face parte din patrimoniul mondial UNESCO** și cuprinde lacuri, zone umede și păduri de coastă. Regiunea are o biodiversitate bogată și găzduiește una dintre cele mai mari populații de hipopotami din Africa de Sud.\n\n• **Alte două atacuri mortale au fost consemnate în ultimii ani.** În noiembrie 2023, un ranger a fost ucis în timp ce patrula pe jos în rezervația Mkhuze din KwaZulu-Natal. În ianuarie 2025, un bărbat suspectat de braconaj a murit după un atac în sectorul Pretoriuskop din Parcul Național Kruger.\n\n• **Hipopotamii pot fi periculoși chiar dacă se hrănesc în principal cu plante.** Ei își apără teritoriul și se pot deplasa repede; datele menționate de autorități arată că, anual, provoacă în Africa mai multe decese umane decât majoritatea celorlalte animale mari.",
     "importance_score": 30.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4838,7 +4804,7 @@
     "lead_ro": "Anglia va oferi în cadrul unui program național un test genetic din sânge pacienților cu cancer al cărui punct de pornire nu a putut fi stabilit. Analiza fragmentelor de ADN tumoral circulant ar putea indica țesutul de origine și sprijini alegerea tratamentului.",
     "content_ro": "• **Anglia va pune testul la dispoziția a aproximativ 4.000 de pacienți pe an:** analiza genetică prin biopsie lichidă va deveni o procedură de rutină într-un program național, descris de oficiali drept primul de acest tip din lume. Beneficiarii sunt persoane diagnosticate cu cancer de origine necunoscută.\n\n• **Metoda examinează fragmente de ADN tumoral din sânge.** Eliberate de celulele canceroase în circulație, acestea poartă caracteristici genetice care îi pot ajuta pe specialiști să deducă țesutul sau tipul celular din care a pornit tumora.\n\n• **În cazul CUP, boala se poate răspândi înainte ca locul inițial să fie găsit.** Investigațiile imagistice, biopsiile și alte teste nu reușesc întotdeauna să stabilească unde a început cancerul.\n\n• **Identificarea originii poate contribui la alegerea mai rapidă a conduitei medicale.** Medicii pot evalua ce tratament este potrivit și dacă pacientul ar putea participa la un studiu clinic.\n\n• **CUP reprezintă aproximativ 2–5% din cazurile de cancer la nivel mondial** și este considerat a patra cauză principală de deces asociat cancerului. În fiecare an sunt diagnosticate circa 8.000 de persoane în Regatul Unit și peste 67.000 în SUA; programul din Anglia vizează aproximativ 4.000 de pacienți anual.",
     "importance_score": 30.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4881,7 +4847,7 @@
     "lead_ro": "Procesul fostului președinte filipinez Rodrigo Duterte a început luni la Curtea Penală Internațională de la Haga. În vârstă de 81 de ani, acesta a pledat nevinovat la acuzațiile de crime împotriva umanității, legate de decese produse între 2013 și 2018 în cadrul campaniei antidrog.",
     "content_ro": "• **Duterte respinge acuzațiile.** Fostul președinte a pledat nevinovat la trei capete de acuzare pentru crime împotriva umanității, care vizează presupuse omoruri și tentative de omor. Dacă va fi găsit vinovat, riscă închisoarea pe viață.\n\n• **Procurorii leagă decesele de acțiuni organizate.** Potrivit acuzațiilor, Duterte a finanțat, înarmat și coordonat grupuri implicate în mii de omoruri extrajudiciare. Autoritățile filipineze au recunoscut 6.252 de decese.\n\n• **Acuzarea a prezentat în detaliu trei omoruri din 2013.** Procurorul Julian Nicholls a afirmat că victimele au fost împușcate ziua, într-o piață, la ordine directe ale lui Duterte, care era atunci primarul orașului Davao. Potrivit acuzării, executanții primeau sub 500 de dolari pentru fiecare țintă.\n\n• **Rechizitoriul include și o afirmație despre celebrarea înființării grupurilor.** Procurorii susțin că Duterte a sărbătorit cu șampanie crearea acestora și că ar fi recunoscut acest lucru în timpul unei audieri. Avocații săi contestă existența unei politici la nivel național și responsabilitatea clientului lor pentru faptele atribuite poliției și unor grupări înarmate.\n\n• **Duterte este al doilea fost șef de stat judecat la Haga într-un asemenea dosar.** Înaintea lui, fostul președinte al Coastei de Fildeș, Laurent Gbagbo, a ajuns în fața Curții Penale Internaționale și a fost achitat în 2019. Înaintea audierii, susținătorii și opozanții lui Duterte s-au adunat în fața instanței.",
     "importance_score": 30.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4924,7 +4890,7 @@
     "lead_ro": "Laura Brand afirmă că soțul ei, Russell Brand, se roagă și citește Biblia la penitenciarul HMP Littlehey. Actorul a fost condamnat pe 5 noiembrie la zece ani și jumătate de închisoare pentru viol și trei agresiuni sexuale.",
     "content_ro": "• **Russell Brand își execută pedeapsa la penitenciarul HMP Littlehey**, după ce Southwark Crown Court l-a condamnat, pe 5 noiembrie, la zece ani și jumătate de închisoare. Sentința privește o acuzație de viol și trei de agresiune sexuală.\n\n• **Potrivit soției sale, Laura Brand, actorul se roagă și citește Biblia.** Ea a relatat că acesta le citește și păsărilor care se apropie de fereastra celulei, între care pescăruși și pițigoi albaștri. Informația provine din relatarea soției, nu dintr-un comunicat al penitenciarului.\n\n• **Un videoclip anterior, în care a fost transmisă poziția lui Russell Brand, a dus la o verificare oficială.** În înregistrare, actorul și-a susținut nevinovăția. Ulterior, autoritățile au început să analizeze dacă publicarea mesajului a încălcat regulile închisorii. Laura Brand a declarat acum că a aflat care sunt cerințele și că le va respecta.\n\n• **Laura Brand a descris situația familiei drept dificilă.** Declarațiile au venit după ce videoclipul anterior a fost criticat. Ea nu a precizat ce alte demersuri ar putea face familia și nu a anunțat măsuri suplimentare în afara respectării regulamentului penitenciarului.",
     "importance_score": 30.0,
-    "top_rank": 92,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4967,7 +4933,7 @@
     "lead_ro": "Alexandru Rogobete spune că aprovizionarea este întreruptă pentru mai multe medicamente, nu doar pentru cele oncologice. Ministerul vrea să urmărească stocurile la nivelul fiecărei farmacii, iar Antibiotice Iași și Terapia Cluj au mărit producția unor medicamente generice.",
     "content_ro": "• **Problemele de aprovizionare privesc mai multe categorii de medicamente:** La conferința de presă de luni, Alexandru Rogobete a precizat că lipsurile nu se limitează la produsele folosite în tratarea cancerului. Potrivit ministrului, unii producători europeni au semnalat dificultăți în obținerea materiilor prime, cu efecte asupra producției.\n\n• **Ministerul urmărește medicamentele care ajung în România:** Rogobete a spus că instituția monitorizează intrările de medicamente în țară. Pentru a compensa parțial produsele mai greu de găsit, au fost menționate două firme locale: Antibiotice Iași, companie a Ministerului Sănătății, și Terapia Cluj.\n\n• **A crescut capacitatea pentru unele medicamente generice:** Cele două companii au extins producția pentru anumite substanțe active, astfel încât să ofere alternative la medicamente inovative afectate de dificultățile de fabricație din Europa. Ministrul estimează că produsele vizate vor apărea pe piața românească și în farmacii în următoarele săptămâni, fără să indice denumirile acestora.\n\n• **Farmaciile ar urma să transmită date despre stocuri:** Vineri, ministerul a supus dezbaterii un proiect de ordonanță de urgență care prevede raportarea electronică a cantităților de medicamente deținute de fiecare unitate. Astfel, autoritățile ar putea urmări atât situația generală, cât și eventualele lipsuri din farmacii individuale.\n\n• **Raportarea pe unități ar completa informațiile naționale:** Rogobete a explicat că totalurile centralizate nu arată dacă un anumit produs lipsește de pe rafturile unei anumite farmacii. Accesul la date distincte pentru fiecare punct de lucru ar putea ajuta ministerul să identifice mai repede problemele locale de aprovizionare.",
     "importance_score": 30.0,
-    "top_rank": 93,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5005,7 +4971,7 @@
     "lead_ro": "Statele Unite au atras luni atenția companiilor americane că activitatea în China poate implica riscuri juridice și comerciale mai mari. Avertismentul a fost publicat cu două săptămâni înaintea întâlnirii programate la Miami între Donald Trump și Xi Jinping.",
     "content_ro": "• **Guvernul american a publicat luni o avertizare pentru firmele care operează în China.** Documentul menționează riscuri precum deschiderea unor dosare penale, confiscarea bunurilor și interdicții de intrare în țară sau de plecare din China.\n\n• **Consecințele posibile îi pot viza și pe cei asociați companiilor.** Avertismentul enumeră acționarii, conducătorii firmelor și membrii familiilor acestora printre persoanele care ar putea fi afectate de măsuri.\n\n• **Washingtonul a făcut referire la șase decrete chineze adoptate începând din aprilie.** Acestea stabilesc reguli pentru activitatea companiilor care desfășoară operațiuni în China, iar aplicarea lor poate privi și activități derulate în afara țării.\n\n• **Autoritățile americane consideră că schimbările au înrăutățit condițiile pentru investiții.** Documentul semnalează riscuri pentru proprietatea străină asupra bunurilor fizice și intelectuale, precum și pentru directorii și angajații firmelor.\n\n• **Avertizarea nu anunță sancțiuni împotriva Chinei.** Un oficial de rang înalt al Departamentului de Stat a spus că demersul urmărește să informeze companiile despre modificările recente. Publicarea a avut loc cu două săptămâni înaintea întâlnirii anunțate la Miami între Donald Trump și Xi Jinping; contextul include și controversa legată de Nvidia.",
     "importance_score": 28.0,
-    "top_rank": 94,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5042,6 +5008,39 @@
     "title_ro": "Perioada sărbătorilor lasă puține zile de lucru efectiv",
     "lead_ro": "Intervalul de la sfârșitul lunii noiembrie 2026 până la mijlocul lunii ianuarie 2027 include mai multe zile libere și zile în care activitatea poate fi redusă. Estimarea efectului economic depinde de metoda de calcul folosită.",
     "content_ro": "• **Din cele 44 de zile cuprinse între 28 noiembrie și 10 ianuarie, 30 sunt zile lucrătoare în calendar.** Șase dintre acestea sunt sărbători legale: Sfântul Andrei, Ziua Națională, Crăciunul, Anul Nou, Boboteaza și Sfântul Ion. Pe hârtie, rămân astfel 24 de zile de lucru.\n\n• **Numărul zilelor cu activitate completă poate fi considerabil mai mic.** Ajunul Crăciunului, zilele dintre Crăciun și Revelion, 4 și 5 ianuarie, precum și vinerea de după Sfântul Ion sunt perioade în care mulți angajați își pot lua concediu, iar ritmul muncii poate scădea. După eliminarea lor, estimarea ajunge la aproximativ 16 zile de lucru efectiv.\n\n• **Calendarul oferă câteva intervale de repaus fără ca Guvernul să instituie zile-punte.** Sfântul Andrei cade luni, iar Ziua Națională marți; Crăciunul și Anul Nou sunt vinerea. La începutul lui ianuarie, Boboteaza este miercuri, Sfântul Ion joi, iar 8 ianuarie rămâne o zi lucrătoare izolată.\n\n• **Pentru angajații din sectorul public, acordarea unei zile-punte necesită o decizie guvernamentală.** Timpul nelucrat trebuie recuperat ulterior. În 2026 nu a fost stabilită o astfel de zi, iar premierul Ilie Bolojan a renunțat și la varianta unei zile libere pe 5 ianuarie.\n\n• **Termenul legal pentru hotărârea privind punțile din 2027 este 15 ianuarie.** La jumătatea lunii octombrie nu fusese anunțată nicio decizie, deși singura posibilă zi-punte de la începutul lui ianuarie ar fi trecut deja. Costul economic nu poate fi exprimat printr-o cifră universală: rezultatele depind de metoda de calcul, iar unele estimări pot exagera pierderile.",
+    "importance_score": 28.0,
+    "top_rank": 94,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d713768b63",
+    "slug": "coreea-de-nord-si-a-lansat-propriul-chatbot-numit--d71376",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Coreea de Nord și-a lansat propriul chatbot, numit „Fântâna înțelepciunii”. Întrebările la care refuză să răspundă",
+        "link": "https://www.digi24.ro/stiri/externe/coreea-de-nord/coreea-de-nord-si-a-lansat-propriul-chatbot-numit-fantana-intelepciunii-intrebarile-la-care-refuza-sa-raspunda-4059409"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "„Fântâna înţelepciunii”, chatbotul strict al Coreei de Nord. Ce păţesc utilizatorii care pun întrebări interzise",
+        "link": "https://stirileprotv.ro/stiri/international/fantana-in-elepciunii-chatbotul-strict-al-coreei-de-nord-ce-pa-esc-utilizatorii-care-pun-intrebari-interzise.html"
+      }
+    ],
+    "published_at": 1796101224,
+    "title_hu": "Coreea de Nord și-a lansat propriul chatbot, numit „Fântâna înțelepciunii”. Întrebările la care refuză să răspundă",
+    "lead_hu": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor di…",
+    "content_hu": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor difuzate de televiziunea de stat, chatbotul, asemănător cu ChatGPT, a fost creat pentru a răspunde la întrebări din domeniul științei și tehnologiei și refuză să răspundă la cele legate de politică.",
+    "title_ro": "Coreea de Nord și-a lansat propriul chatbot, numit „Fântâna înțelepciunii”. Întrebările la care refuză să răspundă",
+    "lead_ro": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor di…",
+    "content_ro": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor difuzate de televiziunea de stat, chatbotul, asemănător cu ChatGPT, a fost creat pentru a răspunde la întrebări din domeniul științei și tehnologiei și refuză să răspundă la cele legate de politică.",
     "importance_score": 28.0,
     "top_rank": 95,
     "is_top_hero": false,
@@ -6997,6 +6996,64 @@
     "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_03b342520f",
+    "slug": "se-schimba-regulile-pentru-alegerea-judecatorilor-la-cedo-03b342",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-d/ddc5b260-3d17-47a3-9dbd-c3af66de91aa/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.002%252C0.998%252C0.998%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Se schimbă regulile pentru alegerea judecătorilor la CEDO",
+        "link": "https://adevarul.ro/adevarul-juridic/se-schimba-regulile-pentru-alegerea-judecatorilor-2575644.html"
+      }
+    ],
+    "published_at": 1796113825,
+    "title_hu": "Se schimbă regulile pentru alegerea judecătorilor la CEDO",
+    "lead_hu": "Statele nu mai pot retrage sau modifica din proprie inițiativă lista candidaților la Curtea Europeană a Drepturilor Omului (CEDO) după expirarea termenului de depunere....",
+    "content_hu": "Statele nu mai pot retrage sau modifica din proprie inițiativă lista candidaților la Curtea Europeană a Drepturilor Omului (CEDO) după expirarea termenului de depunere.",
+    "title_ro": "Se schimbă regulile pentru alegerea judecătorilor la CEDO",
+    "lead_ro": "Statele nu mai pot retrage sau modifica din proprie inițiativă lista candidaților la Curtea Europeană a Drepturilor Omului (CEDO) după expirarea termenului de depunere....",
+    "content_ro": "Statele nu mai pot retrage sau modifica din proprie inițiativă lista candidaților la Curtea Europeană a Drepturilor Omului (CEDO) după expirarea termenului de depunere.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6621694bd1",
+    "slug": "china-anunta-ca-a-prelungit-cu-doi-ani-o-masura-unilaterala-fata-de-49-de-tari-e-662169",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "China anunță că a prelungit cu doi ani o măsură unilaterală față de 49 de țări. E vizată și România",
+        "link": "https://hotnews.ro/china-anunta-ca-a-prelungit-cu-doi-ani-o-masura-unilaterala-fata-de-49-de-tari-e-vizata-si-romania-2418799"
+      }
+    ],
+    "published_at": 1796113677,
+    "title_hu": "China anunță că a prelungit cu doi ani o măsură unilaterală față de 49 de țări. E vizată și România",
+    "lead_hu": "China a anunțat marți că va prelungi cu doi ani, până la sfârșitul lunii decembrie 2028, scutirea de viză pentru șederile de scurtă durată de care beneficiază călătorii din 49 de țări, potrivit autori...",
+    "content_hu": "China a anunțat marți că va prelungi cu doi ani, până la sfârșitul lunii decembrie 2028, scutirea de viză pentru șederile de scurtă durată de care beneficiază călătorii din 49 de țări, potrivit autorităților de la Beijing, citate de France Presse. „Pentru a promova și mai mult un grad ridicat de deschidere și pentru a …",
+    "title_ro": "China anunță că a prelungit cu doi ani o măsură unilaterală față de 49 de țări. E vizată și România",
+    "lead_ro": "China a anunțat marți că va prelungi cu doi ani, până la sfârșitul lunii decembrie 2028, scutirea de viză pentru șederile de scurtă durată de care beneficiază călătorii din 49 de țări, potrivit autori...",
+    "content_ro": "China a anunțat marți că va prelungi cu doi ani, până la sfârșitul lunii decembrie 2028, scutirea de viză pentru șederile de scurtă durată de care beneficiază călătorii din 49 de țări, potrivit autorităților de la Beijing, citate de France Presse. „Pentru a promova și mai mult un grad ridicat de deschidere și pentru a …",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_9989a98b31",
@@ -9755,34 +9812,6 @@
     "title_ro": "Drepturile femeilor, sub asediu la nivel mondial. În spatele fenomenului se află rețele ideologice conservatoare cu finanțări de milioane de dolari",
     "lead_ro": "Peste douăzeci de personalități, printre care foști președinți, juriști și lideri ai unor campanii civice, spun că rețele ideologice bine finanțate încearcă să anuleze progresele privind drepturile fe…",
     "content_ro": "Peste douăzeci de personalități, printre care foști președinți, juriști și lideri ai unor campanii civice, spun că rețele ideologice bine finanțate încearcă să anuleze progresele privind drepturile femeilor și ale minorităților.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d713768b63",
-    "slug": "coreea-de-nord-si-a-lansat-propriul-chatbot-numit--d71376",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Coreea de Nord și-a lansat propriul chatbot, numit „Fântâna înțelepciunii”. Întrebările la care refuză să răspundă",
-        "link": "https://www.digi24.ro/stiri/externe/coreea-de-nord/coreea-de-nord-si-a-lansat-propriul-chatbot-numit-fantana-intelepciunii-intrebarile-la-care-refuza-sa-raspunda-4059409"
-      }
-    ],
-    "published_at": 1796101224,
-    "title_hu": "Coreea de Nord și-a lansat propriul chatbot, numit „Fântâna înțelepciunii”. Întrebările la care refuză să răspundă",
-    "lead_hu": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor di…",
-    "content_hu": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor difuzate de televiziunea de stat, chatbotul, asemănător cu ChatGPT, a fost creat pentru a răspunde la întrebări din domeniul științei și tehnologiei și refuză să răspundă la cele legate de politică.",
-    "title_ro": "Coreea de Nord și-a lansat propriul chatbot, numit „Fântâna înțelepciunii”. Întrebările la care refuză să răspundă",
-    "lead_ro": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor di…",
-    "content_ro": "Coreea de Nord pare să fi dezvoltat primul chatbot bazat pe inteligență artificială, potrivit unei analize realizate de 38 North, o organizație care monitorizează Coreea de Nord. Pe baza imaginilor difuzate de televiziunea de stat, chatbotul, asemănător cu ChatGPT, a fost creat pentru a răspunde la întrebări din domeniul științei și tehnologiei și refuză să răspundă la cele legate de politică.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -21018,200 +21047,48 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_1efb312a05",
-    "slug": "az-fk-csikszereda-edzoje-a-klubot-fojtogato-penzug-1efb31",
+    "group_id": "group_1ffe7e23ae",
+    "slug": "a-lengyel-elnk-megvetozta-az-abortuszszabalyok-enyhiteset-celzo-trvenyeket-1ffe7e",
     "tags": [
-      "erdely"
+      "polonia",
+      "avort",
+      "karol-nawrocki",
+      "drepturile-femeilor",
+      "sejm"
     ],
-    "category": "Erdély",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Transtelex",
-        "title": "Az FK Csíkszereda edzője a klubot fojtogató pénzügyi válságról beszélt a csapat legújabb veresége után",
-        "link": "https://transtelex.ro/kozelet/2026/11/30/fk-csikszereda-edzo-penzugyi-valsag"
-      }
-    ],
-    "published_at": 1796027520,
-    "title_hu": "Az FK Csíkszereda edzője a klubot fojtogató pénzügyi válságról beszélt a csapat legújabb veresége után",
-    "lead_hu": "Háromhavi bérhátralékról és még az előző szezonból megmaradt, kifizetetlen prémiumokról beszélt Valentin Suciu, az FK Csíkszereda vezetőedzője az FCSB ellen elveszített bajnoki után, a kialakult helyz…",
-    "content_hu": "Háromhavi bérhátralékról és még az előző szezonból megmaradt, kifizetetlen prémiumokról beszélt Valentin Suciu, az FK Csíkszereda vezetőedzője az FCSB ellen elveszített bajnoki után, a kialakult helyzetért pedig egyenesen a magyarországi kormányváltást és az ottani főszponzorok körüli változásokat tette felelőssé.",
-    "title_ro": "Az FK Csíkszereda edzője a klubot fojtogató pénzügyi válságról beszélt a csapat legújabb veresége után",
-    "lead_ro": "Háromhavi bérhátralékról és még az előző szezonból megmaradt, kifizetetlen prémiumokról beszélt Valentin Suciu, az FK Csíkszereda vezetőedzője az FCSB ellen elveszített bajnoki után, a kialakult helyz…",
-    "content_ro": "Háromhavi bérhátralékról és még az előző szezonból megmaradt, kifizetetlen prémiumokról beszélt Valentin Suciu, az FK Csíkszereda vezetőedzője az FCSB ellen elveszített bajnoki után, a kialakult helyzetért pedig egyenesen a magyarországi kormányváltást és az ottani főszponzorok körüli változásokat tette felelőssé.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d4b5ebe171",
-    "slug": "un-tezaur-viking-urias-descoperit-sub-o-gradina-di-d4b5eb",
-    "tags": [
-      "altalanos"
-    ],
+    "fingerprint": "3aa8a99c686df5d640c701e93fe3ec37",
     "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
     "sources": [
       {
         "source": "Mediafax",
-        "title": "Un tezaur viking uriaș, descoperit sub o grădină din Danemarca. Arheologii au recuperat 18,5 kilograme de argint",
-        "link": "https://www.mediafax.ro/externe/un-tezaur-viking-urias-descoperit-sub-o-gradina-din-danemarca-arheologii-au-recuperat-185-kilograme-de-argint-23851962"
-      }
-    ],
-    "published_at": 1796027507,
-    "title_hu": "Un tezaur viking uriaș, descoperit sub o grădină din Danemarca. Arheologii au recuperat 18,5 kilograme de argint",
-    "lead_hu": "Un bărbat din Danemarca a făcut o descoperire arheologică excepțională în timp ce își amenaja grădina pentru construirea unei terase. Sub pământ se afla un vas de lut cu obiecte de argint din epoca vi…",
-    "content_hu": "Un bărbat din Danemarca a făcut o descoperire arheologică excepțională în timp ce își amenaja grădina pentru construirea unei terase. Sub pământ se afla un vas de lut cu obiecte de argint din epoca vikingilor, vechi de peste 1.000 de ani.",
-    "title_ro": "Un tezaur viking uriaș, descoperit sub o grădină din Danemarca. Arheologii au recuperat 18,5 kilograme de argint",
-    "lead_ro": "Un bărbat din Danemarca a făcut o descoperire arheologică excepțională în timp ce își amenaja grădina pentru construirea unei terase. Sub pământ se afla un vas de lut cu obiecte de argint din epoca vi…",
-    "content_ro": "Un bărbat din Danemarca a făcut o descoperire arheologică excepțională în timp ce își amenaja grădina pentru construirea unei terase. Sub pământ se afla un vas de lut cu obiecte de argint din epoca vikingilor, vechi de peste 1.000 de ani.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3aa115715b",
-    "slug": "o-noua-umilinta-pentru-mama-fetitei-cu-dizabilitat-3aa115",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
+        "title": "Karol Nawrocki a respins prin veto două proiecte de lege privind relaxarea legislației avortului. Măsurile aspre rămân în vigoare",
+        "link": "https://www.mediafax.ro/externe/karol-nawrocki-a-respins-prin-veto-doua-proiecte-de-lege-privind-relaxarea-legislatiei-avortului-masurile-aspre-raman-in-vigoare-23852347"
+      },
       {
-        "source": "Adevărul",
-        "title": "O nouă umilință pentru mama fetiței cu dizabilități refuzate de un șofer Uber. Cum a răspuns compania la reclamație: „M-a luat un râs nervos...”",
-        "link": "https://adevarul.ro/stiri-interne/societate/o-noua-umilinta-pentru-mama-fetitei-cu-2575481.html"
-      }
-    ],
-    "published_at": 1796027470,
-    "title_hu": "O nouă umilință pentru mama fetiței cu dizabilități refuzate de un șofer Uber. Cum a răspuns compania la reclamație: „M-a luat un râs nervos...”",
-    "lead_hu": "Mădălina Radu Turza, fost consilier de stat și activistă pentru drepturile persoanelor cu dizabilități, critică reacția Uber România după ce a reclamat un incident cu un șofer al platformei.",
-    "content_hu": "Mădălina Radu Turza, fost consilier de stat și activistă pentru drepturile persoanelor cu dizabilități, critică reacția Uber România după ce a reclamat un incident cu un șofer al platformei.",
-    "title_ro": "O nouă umilință pentru mama fetiței cu dizabilități refuzate de un șofer Uber. Cum a răspuns compania la reclamație: „M-a luat un râs nervos...”",
-    "lead_ro": "Mădălina Radu Turza, fost consilier de stat și activistă pentru drepturile persoanelor cu dizabilități, critică reacția Uber România după ce a reclamat un incident cu un șofer al platformei.",
-    "content_ro": "Mădălina Radu Turza, fost consilier de stat și activistă pentru drepturile persoanelor cu dizabilități, critică reacția Uber România după ce a reclamat un incident cu un șofer al platformei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e6a77aea9b",
-    "slug": "frontieristii-satmareni-i-au-tras-pe-dreapta-ambii-e6a77a",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
+        "source": "Mediafax",
+        "title": "Karol Nawrocki a respins prin veto două proiecte de lege privind relaxarea legislației avortului",
+        "link": "https://www.mediafax.ro/externe/karol-nawrocki-a-respins-prin-veto-doua-proiecte-de-lege-privind-relaxarea-legislatiei-avortului-23852347"
+      },
       {
-        "source": "PresaSM (Szatmár)",
-        "title": "Frontieriștii sătmăreni i-au tras pe dreapta. Ambii șoferi s-au ales cu dosare penale",
-        "link": "https://www.presasm.ro/frontieristii-satmareni-i-au-tras-pe-dreapta-ambii-soferi-s-au-ales-cu-dosare-penale/54531"
+        "source": "G4Media",
+        "title": "Karol Nawrocki a respins prin veto două proiecte de lege privind relaxarea legislației avortului",
+        "link": "https://www.g4media.ro/karol-nawrocki-a-respins-prin-veto-doua-proiecte-de-lege-privind-relaxarea-legislatiei-avortului.html"
       }
     ],
-    "published_at": 1796027460,
-    "title_hu": "Frontieriștii sătmăreni i-au tras pe dreapta. Ambii șoferi s-au ales cu dosare penale",
-    "lead_hu": "Polițiștii de frontieră din cadrul Sectorului Poliției de Frontieră Carei au depistat, în aceeași dimineață, doi bărbați din județul Maramureș care conduceau autovehicule cu numere de înmatriculare sp…",
-    "content_hu": "Polițiștii de frontieră din cadrul Sectorului Poliției de Frontieră Carei au depistat, în aceeași dimineață, doi bărbați din județul Maramureș care conduceau autovehicule cu numere de înmatriculare specifice Germaniei, dar care nu aveau drept de circulație pe …",
-    "title_ro": "Frontieriștii sătmăreni i-au tras pe dreapta. Ambii șoferi s-au ales cu dosare penale",
-    "lead_ro": "Polițiștii de frontieră din cadrul Sectorului Poliției de Frontieră Carei au depistat, în aceeași dimineață, doi bărbați din județul Maramureș care conduceau autovehicule cu numere de înmatriculare sp…",
-    "content_ro": "Polițiștii de frontieră din cadrul Sectorului Poliției de Frontieră Carei au depistat, în aceeași dimineață, doi bărbați din județul Maramureș care conduceau autovehicule cu numere de înmatriculare specifice Germaniei, dar care nu aveau drept de circulație pe …",
-    "importance_score": 0.0,
-    "top_rank": null,
+    "published_at": 1796072516,
+    "title_hu": "A lengyel elnök megvétózta az abortuszszabályok enyhítését célzó törvényeket",
+    "lead_hu": "Karol Nawrocki lengyel államfő hétfőn két, az abortuszszabályozás módosítását célzó törvényjavaslatot utasított el. Döntése nyomán továbbra is érvényben marad az ország csaknem teljes abortusztilalma, a kormány vezetői pedig bírálták a vétót.",
+    "content_hu": "• **Karol Nawrocki hétfőn megvétózott két, az abortusz szabályainak enyhítését célzó törvényjavaslatot.** Az államfő azzal indokolta döntését, hogy szerinte az élet védelmét az alkotmány biztosítja. A tervezetek a magzati rendellenességek esetére vonatkozó abortuszlehetőséget és az abortuszhoz nyújtott segítség büntethetőségének megszüntetését érintették.\n\n• **A vétó miatt fennmarad az előző lengyel kormány idején bevezetett, csaknem teljes tilalom.** A szabályozás 2021-ben lépett életbe, miután az alkotmánybíróság alkotmányellenesnek minősítette a magzati rendellenességre hivatkozó terhességmegszakítást. A döntés annak ellenére született, hogy abortuszjogi aktivisták két nappal korábban a két javaslat aláírására kérték az elnököt.\n\n• **Donald Tusk miniszterelnök és Włodzimierz Czarzasty, a Szejm elnöke is bírálta a döntést.** Tusk közölte, hogy más megoldást keresnek, Czarzasty pedig jelezte: folytatják a nők jogaiért és az abortuszhoz való hozzáférésért végzett munkát.\n\n• **A parlamenti felülbíráláshoz a Szejmben háromötödös többségre van szükség.** Ezt Tusk kormánykoalíciója csak ellenzéki képviselők támogatásával tudná elérni, így a vétó felülírása politikai egyeztetéstől függ.",
+    "title_ro": "Președintele Poloniei a blocat proiectele de relaxare a legii avortului",
+    "lead_ro": "Președintele polonez Karol Nawrocki a respins luni prin veto două proiecte care ar fi modificat legislația avortului. Ca urmare, rămâne în vigoare interdicția aproape totală, iar premierul Donald Tusk și președintele Sejmului au criticat decizia.",
+    "content_ro": "• **Karol Nawrocki a respins luni două proiecte de lege care urmăreau modificarea regulilor privind avortul.** Președintele și-a motivat decizia prin protecția constituțională a vieții. Proiectele vizau posibilitatea întreruperii sarcinii în cazul unor anomalii fetale și eliminarea sancțiunilor pentru sprijinirea unei persoane care dorește să avorteze.\n\n• **Veto-ul menține în vigoare interdicția aproape totală introdusă sub guvernarea precedentă.** Restricțiile au fost adoptate în 2021, după ce Tribunalul Constituțional a considerat neconstituționale avorturile motivate de anomalii fetale. Decizia prezidențială a venit la două zile după ce activiștii pentru dreptul la avort i-au cerut lui Nawrocki să promulge ambele proiecte.\n\n• **Premierul Donald Tusk și președintele Sejmului, Włodzimierz Czarzasty, au criticat respingerea legilor.** Tusk a afirmat că guvernul va căuta o altă cale, iar Czarzasty a transmis că demersurile pentru drepturile femeilor și accesul la avort vor continua.\n\n• **Parlamentul poate încerca să treacă peste veto numai cu o majoritate de trei cincimi în Sejm.** Coaliția lui Tusk nu dispune singură de suficiente voturi pentru acest prag și ar avea nevoie de susținerea unor parlamentari din opoziție. Prin urmare, anularea veto-ului depinde de obținerea unui sprijin parlamentar suplimentar.",
+    "importance_score": 38.0,
+    "top_rank": 148,
     "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_84939ab696",
-    "slug": "alexandr-stoianoglo-fost-contracandidat-al-maiei-s-84939a",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Alexandr Stoianoglo, fost contracandidat al Maiei Sandu, este noul başcan al Găgăuziei. Cum s-au împărțit locurile în Legislativ",
-        "link": "https://www.digi24.ro/stiri/externe/moldova/alexandr-stoianoglo-fost-contracandidat-al-maiei-sandu-este-noul-bascan-al-gagauziei-cum-s-au-impartit-locurile-in-legislativ-4058343"
-      }
-    ],
-    "published_at": 1796027397,
-    "title_hu": "Alexandr Stoianoglo, fost contracandidat al Maiei Sandu, este noul başcan al Găgăuziei. Cum s-au împărțit locurile în Legislativ",
-    "lead_hu": "Alexandr Stoianoglo, fost procuror general şi în prezent deputat în Parlamentul de la Chişinău, a câştigat turul al doilea al alegerilor pentru funcţia de başcan al Găgăuziei, potrivit rezultatelor pr…",
-    "content_hu": "Alexandr Stoianoglo, fost procuror general şi în prezent deputat în Parlamentul de la Chişinău, a câştigat turul al doilea al alegerilor pentru funcţia de başcan al Găgăuziei, potrivit rezultatelor preliminare ale Comisiei Electorale Centrale. Legislativul de la Comrat este dominat de candidaţi independenţi, doar nouă deputaţi provin de la partide",
-    "title_ro": "Alexandr Stoianoglo, fost contracandidat al Maiei Sandu, este noul başcan al Găgăuziei. Cum s-au împărțit locurile în Legislativ",
-    "lead_ro": "Alexandr Stoianoglo, fost procuror general şi în prezent deputat în Parlamentul de la Chişinău, a câştigat turul al doilea al alegerilor pentru funcţia de başcan al Găgăuziei, potrivit rezultatelor pr…",
-    "content_ro": "Alexandr Stoianoglo, fost procuror general şi în prezent deputat în Parlamentul de la Chişinău, a câştigat turul al doilea al alegerilor pentru funcţia de başcan al Găgăuziei, potrivit rezultatelor preliminare ale Comisiei Electorale Centrale. Legislativul de la Comrat este dominat de candidaţi independenţi, doar nouă deputaţi provin de la partide",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0f90f21f72",
-    "slug": "presedinta-bulgariei-iliana-iotova-va-efectua-o-vi-0f90f2",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Preşedinta Bulgariei, Iliana Iotova, va efectua o vizită oficială în România. Ce va discuta cu Nicușor Dan",
-        "link": "https://stirileprotv.ro/stiri/politic/presedinta-bulgariei-iliana-iotova-va-efectua-o-vizita-oficiala-in-romania-ce-va-discuta-cu-nicusor-dan.html"
-      }
-    ],
-    "published_at": 1796027243,
-    "title_hu": "Preşedinta Bulgariei, Iliana Iotova, va efectua o vizită oficială în România. Ce va discuta cu Nicușor Dan",
-    "lead_hu": "Preşedinta Republicii Bulgaria, Iliana Iotova, va efectua o vizită oficială în România miercuri, 2 decembrie 2026, a anunţat Administraţia Prezidenţială.",
-    "content_hu": "Preşedinta Republicii Bulgaria, Iliana Iotova, va efectua o vizită oficială în România miercuri, 2 decembrie 2026, a anunţat Administraţia Prezidenţială.",
-    "title_ro": "Preşedinta Bulgariei, Iliana Iotova, va efectua o vizită oficială în România. Ce va discuta cu Nicușor Dan",
-    "lead_ro": "Preşedinta Republicii Bulgaria, Iliana Iotova, va efectua o vizită oficială în România miercuri, 2 decembrie 2026, a anunţat Administraţia Prezidenţială.",
-    "content_ro": "Preşedinta Republicii Bulgaria, Iliana Iotova, va efectua o vizită oficială în România miercuri, 2 decembrie 2026, a anunţat Administraţia Prezidenţială.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_31238280ee",
-    "slug": "pustiul-roman-a-debutat-in-serie-b-ce-scriu-italie-312382",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Puștiul român a debutat în Serie B: ce scriu italienii",
-        "link": "https://www.gsp.ro/international/campionate/stefan-amarandei-debut-serie-b-sampdoria-cremonese-1004522.html"
-      }
-    ],
-    "published_at": 1796027206,
-    "title_hu": "Puștiul român a debutat în Serie B: ce scriu italienii",
-    "lead_hu": "Ștefan Amarandei, mijlocașul român de 18 ani al celor de la Sampdoria, a debutat în Serie B într-un meci din etapa #14 împotriva celor de al Cremonese. Formația juniorului român a pierdut, scor 2-1. Ș…",
-    "content_hu": "Ștefan Amarandei, mijlocașul român de 18 ani al celor de la Sampdoria, a debutat în Serie B într-un meci din etapa #14 împotriva celor de al Cremonese. Formația juniorului român a pierdut, scor 2-1. Ștefan Amarandei a intrat pe teren în minutul 70 în locul Antoine Makoumbou, la scorul de 1-0 pentru oaspeți. ...",
-    "title_ro": "Puștiul român a debutat în Serie B: ce scriu italienii",
-    "lead_ro": "Ștefan Amarandei, mijlocașul român de 18 ani al celor de la Sampdoria, a debutat în Serie B într-un meci din etapa #14 împotriva celor de al Cremonese. Formația juniorului român a pierdut, scor 2-1. Ș…",
-    "content_ro": "Ștefan Amarandei, mijlocașul român de 18 ani al celor de la Sampdoria, a debutat în Serie B într-un meci din etapa #14 împotriva celor de al Cremonese. Formația juniorului român a pierdut, scor 2-1. Ștefan Amarandei a intrat pe teren în minutul 70 în locul Antoine Makoumbou, la scorul de 1-0 pentru oaspeți. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
+    "is_top_list": true
   },
   {
     "group_id": "group_699cc0be85",
@@ -21248,7 +21125,7 @@
     "lead_ro": "Premierul Luca Niculescu şi ministrul Sănătăţii, Alexandru Rogobete, au fost întrebaţi, luni, într-o conferinţă de presă, la Târgovişte, cum economisesc pentru o pensie liniştită. Niculescu a afirmat ...",
     "content_ro": "Premierul Luca Niculescu şi ministrul Sănătăţii, Alexandru Rogobete, au fost întrebaţi, luni, într-o conferinţă de presă, la Târgovişte, cum economisesc pentru o pensie liniştită. Niculescu a afirmat că are depozite bancare, un fond de investiţii, dar a adăugat că nu sunt „sume colosale”, iar Rogobete a precizat că este adeptul Pilonului 3, unde are şi o mică investiţie.",
     "importance_score": 30.0,
-    "top_rank": 148,
+    "top_rank": 149,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -21281,7 +21158,7 @@
     "lead_ro": "Comunitățile locale în care sunt localizate resurse naturale valorificate comercial și pentru care statul încasează redevențe petroliere ar urma să primească o parte din aceste venituri, conform unui …",
     "content_ro": "Comunitățile locale în care sunt localizate resurse naturale valorificate comercial și pentru care statul încasează redevențe petroliere ar urma să primească o parte din aceste venituri, conform unui proiect din programul ministrului Energiei, Dumitru Chisăliță, detaliat în exclusivitate pentru Mediafax.",
     "importance_score": 20.0,
-    "top_rank": 149,
+    "top_rank": 150,
     "is_top_hero": false,
     "is_top_list": true
   },
