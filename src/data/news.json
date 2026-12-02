@@ -716,7 +716,7 @@
     "title_ro": "Explozia din Șimand: procurorii îl indică drept posibil autor pe bărbatul de 51 de ani",
     "lead_ro": "Procurorii consideră că deflagrația din 1 decembrie, produsă la Șimand, ar fi fost provocată de bărbatul de 51 de ani care a murit, însă modalitatea nu a fost încă stabilită. La fața locului au fost găsite articole pirotehnice, arme, muniții și obiecte care ar putea avea legătură cu materiale explozive.",
     "content_ro": "• **Procurorii îl indică pe bărbatul decedat drept posibil autor al deflagrației.** Explozia s-a produs pe 1 decembrie, în jurul orei 14:15; bărbatul de 51 de ani a murit, iar alte cinci persoane au fost rănite. Ancheta arată că acesta ar fi declanșat explozia printr-o metodă încă necunoscută, iar cauza exactă este în curs de stabilire.\n\n• **Deflagrația a avariat și proprietăți din apropiere.** O anexă a fost distrusă, iar la casele din vecinătate s-au spart geamuri și s-au deteriorat țigle. Relatările despre locul exact diferă: anchetatorii verifică dacă explozia s-a produs în anexă sau în curte. La fața locului a rămas un crater de aproape un metru.\n\n• **Într-o încăpere subterană a fost găsită o cantitate mare de articole pirotehnice.** Polițiștii au ridicat și o armă, muniții, precum și obiecte care ar putea fi materiale explozive sau precursori restricționați. Primele informații au menționat un pistol cu gaz și trei grenade despre care s-a spus inițial că nu ar conține explozibil; specialiștii urmează să stabilească natura tuturor obiectelor.\n\n• **Doi dintre răniți au fost transportați la spital.** Bărbatul de 78 de ani a fost internat în stare gravă, iar femeia de 47 de ani era stabilă. Adolescentul de 17 ani a primit îngrijiri la fața locului; printre persoanele rănite s-au numărat tatăl și soția bărbatului decedat.\n\n• **Adolescentul are un dosar anterior privind operațiuni ilegale cu articole pirotehnice, dar acuzațiile despre rolul său în explozie nu sunt confirmate.** Cercetarea penală a început în 2025, iar măsura controlului judiciar nu a fost prelungită. Relatările din presă despre fabricarea unor bombe artizanale și vânzarea lor online nu sunt fapte stabilite. Parchetul cercetează cazul pentru ucidere din culpă și distrugere din culpă.",
-    "importance_score": 238.0,
+    "importance_score": 233.0,
     "top_rank": 3,
     "is_top_hero": false,
     "is_top_list": true
@@ -1542,75 +1542,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_6cbad718cc",
-    "slug": "185-fokos-hideg-romaniaban-kesobb-enyhebb-karacsonyi-idot-jeleznek-bukarestre-6cbad7",
-    "tags": [
-      "ger",
-      "prognoza-meteo",
-      "romania",
-      "transport-feroviar",
-      "hipotermie"
-    ],
-    "fingerprint": "87298feaae23138e0fd02bfdcfe2e548",
-    "category": "Bulvár",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Ninge sau nu de Crăciun în București? Prognoza actualizată a meteorologilor Accuweather",
-        "link": "https://www.cancan.ro/ninge-sau-nu-de-craciun-in-bucuresti-prognoza-actualizata-a-meteorologilor-accuweather-21557977"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Comuna din România unde s-au înregistrat -18 grade. Este cod galben de ger în mai multe regiuni",
-        "link": "https://adevarul.ro/stiri-interne/meteo/comuna-din-romania-unde-s-au-inregistrat-18-2575889.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Cât mai ține gerul în România. Elena Mateescu, ANM: „Rămânem sub incidența codului galben”",
-        "link": "https://www.digi24.ro/meteo/cat-mai-tine-gerul-in-romania-elena-mateescu-ramanem-sub-incidenta-codului-galben-4061595"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Mai frig în România decât în apropierea Polului Nord. Harta care arată un fenomen meteorologic neobișnuit",
-        "link": "https://www.mediafax.ro/meteo/mai-frig-in-romania-decat-in-apropierea-polului-nord-harta-care-arata-un-fenomen-meteorologic-neobisnuit-23853089"
-      },
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "Cât mai durează gerul și când încep să crească temperaturile. De Crăciun am putea avea parte de ploi și ninsori",
-        "link": "https://www.presasm.ro/cat-mai-dureaza-gerul-si-cand-incep-sa-creasca-temperaturile-de-craciun-am-putea-avea-parte-de-ploi/54556"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Efectele gerului în România. Temperaturi de până la -17 grade, întârzieri ale trenurilor de 1.000 de minute, șine crăpate",
-        "link": "https://stirileprotv.ro/stiri/vremea/efectele-gerului-in-romania-temperaturi-de-pana-la-17-grade-intarzieri-ale-trenurilor-de-1-000-de-minute-sine-crapate.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Cea mai bizară iarnă din ultimii ani. România îngheață, în timp ce la Cercul Polar e prea cald",
-        "link": "https://stirileprotv.ro/stiri/vremea/cea-mai-bizara-iarna-din-ultimii-ani-romania-ingheata-in-timp-ce-la-cercul-polar-e-prea-cald.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "România, sub asediul gerului. ANM anunță temperaturi de până la minus 15 grade până la jumătatea lunii decembrie. Ce zone vor fi acoperite de ninsoare",
-        "link": "https://adevarul.ro/stiri-interne/meteo/romania-sub-asediul-gerului-anm-anunta-2576169.html"
-      }
-    ],
-    "published_at": 1796243742,
-    "title_hu": "–18,5 fokos hideg Romániában, később enyhébb karácsonyi időt jeleznek Bukarestre",
-    "lead_hu": "December elején több romániai térségben –15 fok alá süllyedt a hőmérséklet, Poiana Stampeiben –18,5 fokot mértek. A hideg a vasúti közlekedést és az egészségügyi ellátást is érintette, miközben az előrejelzések december közepéig az átlagosnál hűvösebb időt, karácsonyra viszont Bukarestben enyhébb napokat valószínűsítenek.",
-    "content_hu": "• **Súlyos fagyot mértek több térségben:** december 1. és 3. között Erdélyre, Moldvára, Máramarosra, Olténiára, Havasalföldre és a kontinentális Dobrudzsára szólt a sárga riasztás. Poiana Stampeiben –18,5, Rădăuțiban –17, Toplițán –16 fokot jegyeztek fel; Bukarest-Băneasán –13 fokot mértek.\n\n• **A hideg a következő időszakban is meghatározó lehet:** az ANM vezetője szerint december 14-éig a heti átlagok 5–6 fokkal maradhatnak el az ilyenkor megszokottól. A hét végére újabb lehűlést vártak, Moldva északi részén és Erdélyben nappal is fagypont alatti értékekkel; havazás főként az ország keleti felén fordulhat elő.\n\n• **A fagy a vasúti infrastruktúrát is károsította:** több helyen eltörtek a sínek, ezért különböző vasúti régiókban fennakadások és jelentős késések alakultak ki. A beszámoló címe egyes járatoknál akár ezerperces késésről szólt.\n\n• **Hipotermiás beteget is kórházba vittek:** a Iași megyei Focuri településen egy férfit súlyos kihűléssel kezeltek; testhőmérséklete 29 fokra csökkent. A beszámoló szerint napokkal korábban találták meg a szabadban, hóval betakarva.\n\n• **A sarki térségben enyhébb értékeket jeleztek, karácsonyra pedig Bukarestben is mérsékeltebb idő várható:** a december 2-ról 3-ra virradó éjszakára az Északi-sarkvidék egyes pontjaira –1 és –4 fokot, Délkelet-Európában több helyre –10 fok alatti hőmérsékletet vetítettek előre. Az AccuWeather bukaresti prognózisa december 24–26-ra nagyjából 6 fokos nappali csúcsokat, borult eget és éjszakánként 0 fok körüli értékeket jelzett.",
-    "title_ro": "Ger de –18,5 grade în România; la București, Crăciunul ar putea fi mai blând",
-    "lead_ro": "La începutul lunii decembrie, temperaturile au coborât sub –15 grade în mai multe regiuni, iar la Poiana Stampei s-au înregistrat –18,5 grade. Gerul a afectat circulația feroviară și a dus la cazuri de hipotermie, în timp ce prognozele indică vreme mai rece decât media până la mijlocul lunii și valori mai blânde în București de Crăciun.",
-    "content_ro": "• **Gerul a coborât sub –15 grade în mai multe zone:** între 1 și 3 decembrie, avertizarea galbenă a vizat Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală. La Poiana Stampei s-au măsurat –18,5 grade, la Rădăuți –17, iar la Toplița –16; stația București-Băneasa a raportat –13 grade.\n\n• **Temperaturile ar putea rămâne sub mediile obișnuite și în perioada următoare:** șefa ANM a estimat că mediile săptămânale ar putea fi cu 5–6 grade mai mici decât cele normale până în jurul datei de 14 decembrie. La final de săptămână era anticipată o nouă răcire, cu maxime negative în nordul Moldovei și în Transilvania; ninsorile ar fi mai probabile în estul țării.\n\n• **Înghețul a provocat probleme pe calea ferată:** șinele s-au rupt în mai multe locuri, iar circulația a fost perturbată în mai multe regiuni feroviare. Titlul relatării ProTV menționa întârzieri care puteau ajunge la 1.000 de minute pentru unele trenuri.\n\n• **Un bărbat din județul Iași a fost tratat pentru hipotermie severă:** pacientul din Focuri avea o temperatură corporală de 29 de grade. Potrivit relatării, fusese găsit afară, acoperit de zăpadă, cu câteva zile înainte de a fi dus la spital.\n\n• **În zona arctică au fost estimate valori mai ridicate decât în sud-estul Europei, iar la București se anunță un Crăciun mai temperat:** pentru noaptea de 2 spre 3 decembrie, harta indica –1 până la –4 grade în anumite zone arctice și sub –10 grade în părți din sud-estul Europei. Prognoza AccuWeather pentru Capitală estima maxime de circa 6 grade în intervalul 24–26 decembrie, cer predominant noros și minime nocturne apropiate de zero.",
-    "importance_score": 95.0,
-    "top_rank": 12,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_753238ecf4",
     "slug": "tmegek-kvettek-a-nemzeti-unnepi-paradekat-bukarestben-es-gyulafehervaron-753238",
     "tags": [
@@ -1680,6 +1611,75 @@
     "lead_ro": "De Ziua Națională a României, paradele militare din București și Alba Iulia au atras zeci de mii de spectatori. În Capitală au defilat aproximativ 2.300 de militari și 130 de vehicule, iar la Alba Iulia au participat peste 1.300 de militari români și aliați.",
     "content_ro": "• **Ambele orașe au adunat numeroși spectatori.** La Arcul de Triumf din București, zeci de mii de oameni au urmărit parada, deși temperaturile coborâseră sub zero. La Alba Iulia au venit, de asemenea, zeci de mii de participanți, cu ocazia împlinirii a 108 ani de la Marea Unire.\n\n• **Defilarea din Capitală a reunit efective și tehnică militară numeroase.** Au participat aproximativ 2.300 de militari, 130 de vehicule de luptă și peste 45 de aeronave și elicoptere. Militari din zece țări aliate au fost prezenți, iar tehnica expusă a inclus tancuri Leclerc, vehicule Piranha și Cobra II, sisteme HIMARS și Patriot, precum și obuziere CAESAR.\n\n• **Parada de la Alba Iulia a început la ora 14:30.** Peste 1.300 de militari români și aliați au luat parte la defilare, încheiată la 15:18. A participat și centrul chinologic „Dr. Aurel Greblea” din Sibiu, unitate care furnizează câini instruiți instituțiilor cu atribuții de apărare.\n\n• **La eveniment au fost prezenți și lideri politici.** George Simion a condus un marș AUR, iar reprezentanții partidului s-au reunit apoi la un congres. Fostul premier Ilie Bolojan a urmărit parada alături de premierul Luca Niculescu și de alți membri ai Guvernului; Niculescu a venit la Alba Iulia după participarea la evenimentul din București. Onorul militar a fost primit de președintele Senatului, Mircea Abrudean.\n\n• **Ceremonia din București a fost urmată de o întâlnire cu publicul.** Președintele Nicușor Dan a stat aproape două ore de vorbă cu participanții, inclusiv cu familii și copii. Ulterior, la Palatul Cotroceni a avut loc o recepție dedicată sărbătorii.",
     "importance_score": 90.0,
+    "top_rank": 12,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_6cbad718cc",
+    "slug": "185-fokos-hideg-romaniaban-kesobb-enyhebb-karacsonyi-idot-jeleznek-bukarestre-6cbad7",
+    "tags": [
+      "ger",
+      "prognoza-meteo",
+      "romania",
+      "transport-feroviar",
+      "hipotermie"
+    ],
+    "fingerprint": "87298feaae23138e0fd02bfdcfe2e548",
+    "category": "Bulvár",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Ninge sau nu de Crăciun în București? Prognoza actualizată a meteorologilor Accuweather",
+        "link": "https://www.cancan.ro/ninge-sau-nu-de-craciun-in-bucuresti-prognoza-actualizata-a-meteorologilor-accuweather-21557977"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Comuna din România unde s-au înregistrat -18 grade. Este cod galben de ger în mai multe regiuni",
+        "link": "https://adevarul.ro/stiri-interne/meteo/comuna-din-romania-unde-s-au-inregistrat-18-2575889.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Cât mai ține gerul în România. Elena Mateescu, ANM: „Rămânem sub incidența codului galben”",
+        "link": "https://www.digi24.ro/meteo/cat-mai-tine-gerul-in-romania-elena-mateescu-ramanem-sub-incidenta-codului-galben-4061595"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Mai frig în România decât în apropierea Polului Nord. Harta care arată un fenomen meteorologic neobișnuit",
+        "link": "https://www.mediafax.ro/meteo/mai-frig-in-romania-decat-in-apropierea-polului-nord-harta-care-arata-un-fenomen-meteorologic-neobisnuit-23853089"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "Cât mai durează gerul și când încep să crească temperaturile. De Crăciun am putea avea parte de ploi și ninsori",
+        "link": "https://www.presasm.ro/cat-mai-dureaza-gerul-si-cand-incep-sa-creasca-temperaturile-de-craciun-am-putea-avea-parte-de-ploi/54556"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Efectele gerului în România. Temperaturi de până la -17 grade, întârzieri ale trenurilor de 1.000 de minute, șine crăpate",
+        "link": "https://stirileprotv.ro/stiri/vremea/efectele-gerului-in-romania-temperaturi-de-pana-la-17-grade-intarzieri-ale-trenurilor-de-1-000-de-minute-sine-crapate.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Cea mai bizară iarnă din ultimii ani. România îngheață, în timp ce la Cercul Polar e prea cald",
+        "link": "https://stirileprotv.ro/stiri/vremea/cea-mai-bizara-iarna-din-ultimii-ani-romania-ingheata-in-timp-ce-la-cercul-polar-e-prea-cald.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "România, sub asediul gerului. ANM anunță temperaturi de până la minus 15 grade până la jumătatea lunii decembrie. Ce zone vor fi acoperite de ninsoare",
+        "link": "https://adevarul.ro/stiri-interne/meteo/romania-sub-asediul-gerului-anm-anunta-2576169.html"
+      }
+    ],
+    "published_at": 1796243742,
+    "title_hu": "–18,5 fokos hideg Romániában, később enyhébb karácsonyi időt jeleznek Bukarestre",
+    "lead_hu": "December elején több romániai térségben –15 fok alá süllyedt a hőmérséklet, Poiana Stampeiben –18,5 fokot mértek. A hideg a vasúti közlekedést és az egészségügyi ellátást is érintette, miközben az előrejelzések december közepéig az átlagosnál hűvösebb időt, karácsonyra viszont Bukarestben enyhébb napokat valószínűsítenek.",
+    "content_hu": "• **Súlyos fagyot mértek több térségben:** december 1. és 3. között Erdélyre, Moldvára, Máramarosra, Olténiára, Havasalföldre és a kontinentális Dobrudzsára szólt a sárga riasztás. Poiana Stampeiben –18,5, Rădăuțiban –17, Toplițán –16 fokot jegyeztek fel; Bukarest-Băneasán –13 fokot mértek.\n\n• **A hideg a következő időszakban is meghatározó lehet:** az ANM vezetője szerint december 14-éig a heti átlagok 5–6 fokkal maradhatnak el az ilyenkor megszokottól. A hét végére újabb lehűlést vártak, Moldva északi részén és Erdélyben nappal is fagypont alatti értékekkel; havazás főként az ország keleti felén fordulhat elő.\n\n• **A fagy a vasúti infrastruktúrát is károsította:** több helyen eltörtek a sínek, ezért különböző vasúti régiókban fennakadások és jelentős késések alakultak ki. A beszámoló címe egyes járatoknál akár ezerperces késésről szólt.\n\n• **Hipotermiás beteget is kórházba vittek:** a Iași megyei Focuri településen egy férfit súlyos kihűléssel kezeltek; testhőmérséklete 29 fokra csökkent. A beszámoló szerint napokkal korábban találták meg a szabadban, hóval betakarva.\n\n• **A sarki térségben enyhébb értékeket jeleztek, karácsonyra pedig Bukarestben is mérsékeltebb idő várható:** a december 2-ról 3-ra virradó éjszakára az Északi-sarkvidék egyes pontjaira –1 és –4 fokot, Délkelet-Európában több helyre –10 fok alatti hőmérsékletet vetítettek előre. Az AccuWeather bukaresti prognózisa december 24–26-ra nagyjából 6 fokos nappali csúcsokat, borult eget és éjszakánként 0 fok körüli értékeket jelzett.",
+    "title_ro": "Ger de –18,5 grade în România; la București, Crăciunul ar putea fi mai blând",
+    "lead_ro": "La începutul lunii decembrie, temperaturile au coborât sub –15 grade în mai multe regiuni, iar la Poiana Stampei s-au înregistrat –18,5 grade. Gerul a afectat circulația feroviară și a dus la cazuri de hipotermie, în timp ce prognozele indică vreme mai rece decât media până la mijlocul lunii și valori mai blânde în București de Crăciun.",
+    "content_ro": "• **Gerul a coborât sub –15 grade în mai multe zone:** între 1 și 3 decembrie, avertizarea galbenă a vizat Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală. La Poiana Stampei s-au măsurat –18,5 grade, la Rădăuți –17, iar la Toplița –16; stația București-Băneasa a raportat –13 grade.\n\n• **Temperaturile ar putea rămâne sub mediile obișnuite și în perioada următoare:** șefa ANM a estimat că mediile săptămânale ar putea fi cu 5–6 grade mai mici decât cele normale până în jurul datei de 14 decembrie. La final de săptămână era anticipată o nouă răcire, cu maxime negative în nordul Moldovei și în Transilvania; ninsorile ar fi mai probabile în estul țării.\n\n• **Înghețul a provocat probleme pe calea ferată:** șinele s-au rupt în mai multe locuri, iar circulația a fost perturbată în mai multe regiuni feroviare. Titlul relatării ProTV menționa întârzieri care puteau ajunge la 1.000 de minute pentru unele trenuri.\n\n• **Un bărbat din județul Iași a fost tratat pentru hipotermie severă:** pacientul din Focuri avea o temperatură corporală de 29 de grade. Potrivit relatării, fusese găsit afară, acoperit de zăpadă, cu câteva zile înainte de a fi dus la spital.\n\n• **În zona arctică au fost estimate valori mai ridicate decât în sud-estul Europei, iar la București se anunță un Crăciun mai temperat:** pentru noaptea de 2 spre 3 decembrie, harta indica –1 până la –4 grade în anumite zone arctice și sub –10 grade în părți din sud-estul Europei. Prognoza AccuWeather pentru Capitală estima maxime de circa 6 grade în intervalul 24–26 decembrie, cer predominant noros și minime nocturne apropiate de zero.",
+    "importance_score": 88.0,
     "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
@@ -2358,59 +2358,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_7a3eebc7ad",
-    "slug": "ion-tiriac-es-tudorel-butoi-tartalekos-dandartabornoki-rangot-kapott-7a3eeb",
-    "tags": [
-      "ion-tiriac",
-      "tudorel-butoi",
-      "avansare-militara",
-      "decrete-prezidentiale"
-    ],
-    "fingerprint": "dc42200f42af8054629e578978de3dcf",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Ion Țiriac, avansat la gradul de general de brigadă. Decretul semnat de Nicușor Dan",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/ion-tiriac-avansat-la-gradul-de-general-de-2576087.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Miliardarul Ion Ţiriac, avansat de Nicușor Dan la gradul de general de brigadă cu o stea, în retragere",
-        "link": "https://www.digi24.ro/stiri/actualitate/miliardarul-ion-tiriac-avansat-de-nicusor-dan-la-gradul-de-general-de-brigada-cu-o-stea-in-retragere-4062673"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Psihologul criminalist Tudorel Butoi şi Ion Ţiriac, înaintaţi în gradul de general de brigadă cu o stea",
-        "link": "https://stirileprotv.ro/stiri/actualitate/psihologul-criminalist-tudorel-butoi-si-ion-iriac-inainta-i-in-gradul-de-general-de-brigada-cu-o-stea.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Ion Ţiriac și psihologul criminalist Tudorel Butoi, avansați de Nicușor Dan în gradul de general de brigadă cu o stea, în retragere",
-        "link": "https://hotnews.ro/ion-tiriac-si-psihologul-criminalist-tudorel-butoi-avansati-de-nicusor-dan-in-gradul-de-general-de-brigada-cu-o-stea-in-retragere-2420803"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Ion Țiriac a devenit general cu o stea! Nicușor Dan a semnat decretul",
-        "link": "https://www.gsp.ro/sporturi/altele/ion-tiriac-a-devenit-general-cu-o-stea-nicusor-dan-a-semnat-decretul-1005458.html"
-      }
-    ],
-    "published_at": 1796243473,
-    "title_hu": "Ion Țiriac és Tudorel Butoi tartalékos dandártábornoki rangot kapott",
-    "lead_hu": "Nicușor Dan államfő december 2-án írta alá azokat a rendeleteket, amelyekkel Ion Țiriacot és Tudorel Butoit egycsillagos dandártábornokká léptették elő a tartalékos állományban. A két érintett sportolói, illetve kriminalisztikai pályájáról ismert.",
-    "content_hu": "• **Nicușor Dan december 2-án írta alá a kinevezésekről szóló rendeleteket.** Az államfő Ion Țiriacot és Tudorel Butoit a tartalékos állományban egycsillagos dandártábornoki rangra emelte. A döntés mindkét személyre vonatkozik.\n\n• **Ion Țiriac sportolóként jégkorongban és teniszben is képviselte Romániát.** Az 1939-ben Brassóban született Țiriac a román jégkorong-válogatott tagjaként részt vett az 1964-es téli olimpián. A Dinamo București játékosa volt, és ott őrnagyi rangot viselt.\n\n• **Teniszben 1970-ben párosban nyert a Roland Garroson.** Ilie Năstăséval együtt szerezte meg a tornagyőzelmet, emellett három Davis-kupa-döntőben szerepelt. Később, 1984 és 1993 között Boris Becker német teniszező menedzsereként dolgozott, majd üzletemberként vált ismertté.\n\n• **Tudorel Butoi kriminalisztikai pszichológusként és egyetemi oktatóként dolgozik.** A bukaresti Spiru Haret Egyetem professzora, klinikai pszichológusi és igazságügyi pszichológusi képesítéssel rendelkezik. Pszichológiából szerzett doktori fokozatot, végzettségei között a jog is szerepel.\n\n• **Butoi több mint 35 éves szakmai tapasztalatot halmozott fel a kriminalisztika és a büntetőeljárások területén.** A szimulált viselkedés poligráfos felismerésének szakértőjeként is számon tartják. Az államfői rendelet az ő tartalékos katonai előléptetéséről is rendelkezett.",
-    "title_ro": "Ion Țiriac și Tudorel Butoi, avansați în rezervă la gradul de general de brigadă",
-    "lead_ro": "Președintele Nicușor Dan a semnat pe 2 decembrie decretele prin care Ion Țiriac și Tudorel Butoi au fost avansați în rezervă la gradul de general de brigadă cu o stea. Cei doi sunt cunoscuți pentru activitatea lor în sport, respectiv în psihologia judiciară și criminalistică.",
-    "content_ro": "• **Nicușor Dan a semnat decretele de avansare la 2 decembrie.** Ion Țiriac și Tudorel Butoi au primit, în rezervă, gradul de general de brigadă cu o stea. Actele prezidențiale îi vizează pe ambii.\n\n• **Ion Țiriac a avut o carieră sportivă atât în hochei, cât și în tenis.** Născut în 1939, la Brașov, el a făcut parte din reprezentativa României la hochei, prezentă la Jocurile Olimpice de Iarnă din 1964. A jucat la Dinamo București, unde a deținut gradul de locotenent-major.\n\n• **În 1970, Țiriac a câștigat proba de dublu de la Roland Garros alături de Ilie Năstase.** A ajuns și în trei finale ale Cupei Davis. În perioada 1984–1993 l-a manageriat pe tenismenul german Boris Becker, iar ulterior s-a afirmat în mediul de afaceri din România.\n\n• **Tudorel Butoi este profesor universitar și specialist în psihologie criminalistică.** Predă la Universitatea „Spiru Haret” din București și are calificări în psihologie clinică și judiciară. Este doctor în psihologie, iar pregătirea sa include și domeniul dreptului.\n\n• **Experiența profesională a lui Butoi depășește 35 de ani în criminalistică și anchete penale.** El este specializat și în identificarea comportamentelor simulate cu ajutorul poligrafului. Decretul semnat de președinte a stabilit și avansarea sa în gradul militar de rezervă.",
-    "importance_score": 65.0,
-    "top_rank": 25,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_87e9162cc2",
     "slug": "az-aqua-splash-lett-a-pantone-2027-es-evszine-87e916",
     "tags": [
@@ -2465,7 +2412,7 @@
     "lead_ro": "Pantone a desemnat Aqua Splash, nuanța cu codul PANTONE 14-4812, drept culoarea anului 2027. Tonul dintre albastru și verde, inspirat de apă, este însoțit de șase palete cromatice și de asocieri cu schimbarea, libertatea și starea de bine.",
     "content_ro": "• **Pantone a ales Aqua Splash drept culoarea anului 2027.** Anunțul a fost făcut la 1 decembrie 2026. Nuanța luminoasă de albastru-verzui, identificată prin codul PANTONE 14-4812, are ca sursă de inspirație oceanul și apa; compania o leagă și de relația dintre natură, tehnologie și bunăstarea oamenilor.\n\n• **Culoarea se află la granița dintre albastru și verde.** Laurie Pressman, vicepreședinta Pantone, a indicat drept inspirație senzația revigorantă produsă de contactul cu apa. Leatrice Eiseman, directoarea executivă a Pantone Color Institute, a descris nuanța ca având un efect de reîmprospătare și revitalizare.\n\n• **Alegerea sugerează deschidere față de schimbare și libertate de exprimare.** Pressman a asociat trecerea fluidă a culorii de la albastru la verde cu depășirea clasificărilor rigide. Potrivit Pantone, nuanța exprimă și nevoia de libertate, echilibru și refacere a energiei.\n\n• **Odată cu anunțul au fost prezentate șase palete inspirate de Aqua Splash.** Printre denumirile făcute publice se numără „Surf and Turf” și „A Place in Space”. Pentru a alege nuanța reprezentativă a anului, specialiștii Pantone urmăresc tendințe din modă, design interior, cultura pop și alte domenii.\n\n• **Tonuri precum turcoazul și acvamarinul au apărut și în prezentările de modă recente.** Aqua Splash urmează nuanței de alb Cloud Dancer, aleasă pentru 2026, în timp ce în 2025 a fost desemnată Mocha Mousse. Pantone selectează culoarea anului în fiecare an din 1999.",
     "importance_score": 65.0,
-    "top_rank": 26,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2523,7 +2470,7 @@
     "lead_ro": "Luca Niculescu consideră că o nouă schimbare a guvernului ar putea declanșa o perioadă de criză, în timp ce PSD vrea să continue reforma administrativă. Discuțiile despre reorganizarea teritorială vizează și viitorul administrativ al Ținutului Secuiesc, precum și interesele comunităților locale.",
     "content_ro": "• **Niculescu nu consideră oportună înlocuirea guvernului.** Într-un interviu pentru Antena 3 CNN, premierul a descris inițierea moțiunilor simple și de cenzură drept un drept democratic al Parlamentului, dar a avertizat că o nouă schimbare a cabinetului ar putea aduce României o altă perioadă de criză.\n\n• **Decizia finală asupra documentelor guvernamentale îi revine premierului.** Răspunzând speculațiilor privind atribuțiile extinse ale vicepremierului Marian Neacșu, Niculescu a spus că el conduce guvernul. Mai mulți responsabili analizează documentele și pot susține adoptarea, propune modificări sau amânarea, însă hotărârea de la finalul ședinței îi aparține premierului.\n\n• **PSD intenționează să continue reforma în pofida criticilor.** Președintele partidului, Sorin Grindeanu, a declarat că obiecțiile primarilor nu vor opri reorganizarea administrației locale, pe care vrea să o promoveze prin angajarea răspunderii în Parlament. Sub coordonarea lui Neacșu ar urma să continue și reforma administrației centrale și a companiilor de stat.\n\n• **A fost propusă constituirea unei singure regiuni administrative pentru Ținutul Secuiesc.** Consiliul Autoguvernărilor Locale din Ținutul Secuiesc al UDMR și Consiliul Național Secuiesc vor trimite primarilor din 149 de localități o petiție în acest sens. Forumul Civic al Românilor din cele trei județe s-a opus înființării unei regiuni organizate pe criterii etnice.\n\n• **Dragoș Benea a cerut luarea în calcul a intereselor comunității românești.** Eurodeputatul PSD a afirmat că reunirea județelor nu înseamnă renunțarea Bucureștiului la suveranitate; consultările sunt încă într-o fază inițială, iar denumirile viitoarelor unități nu au fost stabilite. Ca exemplu al reducerii structurilor, a menționat trecerea de la trei președinți de consilii județene la unul, de la șase vicepreședinți la doi și de la peste o sută de consilieri la 40.",
     "importance_score": 65.0,
-    "top_rank": 27,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2577,7 +2524,7 @@
     "lead_ro": "Miniștrii de Interne ai landurilor germane urmează să discute la Hamburg o solicitare adresată guvernului federal, privind revizuirea regulilor de liberă circulație. Inițiativa ar putea facilita returnarea cetățenilor UE fără adăpost care nu lucrează și nu își caută un loc de muncă; printre statele vizate se numără România.",
     "content_ro": "• **Miniștrii de Interne ai landurilor germane vor să fie analizată modificarea legislației.** La reuniunea care începe la Hamburg, aceștia urmează să discute o solicitare către guvernul federal privind regulile germane referitoare la libera circulație a cetățenilor UE. Scopul propunerii este simplificarea returnării unor persoane în țările de origine.\n\n• **Inițiativa s-ar aplica persoanelor fără adăpost care nu lucrează și nu caută un loc de muncă.** Andy Grote, responsabilul pentru afaceri interne din Hamburg, a sugerat că, în anumite situații, persoanele vizate ar putea fi nevoite să demonstreze că îndeplinesc condițiile de ședere, de exemplu prin prezentarea unui contract de muncă.\n\n• **În prezent, cetățenii UE pot rămâne în Germania 90 de zile fără să îndeplinească alte condiții.** Pentru șederi mai lungi se aplică cerințe suplimentare. Potrivit susținătorilor inițiativei, acum autoritățile trebuie să dovedească faptul că o persoană nu mai are drept de ședere; schimbarea propusă ar putea transfera această obligație către persoana vizată în anumite cazuri.\n\n• **România este menționată printre statele cu care Berlinul ar putea negocia acorduri.** Planul discutat include posibile înțelegeri bilaterale cu România, Polonia și Bulgaria, pentru preluarea cetățenilor returnați. Miniștrii au luat în calcul și posibilitatea unor interdicții de intrare și de ședere, menite să împiedice revenirea imediată în Germania.\n\n• **Discuția de la Hamburg nu echivalează cu adoptarea unei noi legi.** Miniștrii landurilor intenționează să ceară guvernului federal să analizeze opțiunile juridice. Procedura propusă și condițiile sale nu sunt, deocamdată, stabilite definitiv.",
     "importance_score": 63.0,
-    "top_rank": 28,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2635,7 +2582,7 @@
     "lead_ro": "Un bărbat a murit în dimineața zilei de 2 decembrie, în pasajul de corespondență al stației de metrou Piața Unirii din București. Poliția a închis temporar pasajul, însă trenurile au circulat potrivit programului obișnuit.",
     "content_ro": "• **Bărbatul a murit miercuri dimineață, pe 2 decembrie.** Potrivit informațiilor disponibile, acesta traversa pasajul care face legătura între stațiile Piața Unirii 1 și 2, iar starea sa s-a înrăutățit după ce a urcat pe scara rulantă. Autoritățile au fost chemate la ieșirea din pasaj, unde a fost semnalat cazul medical.\n\n• **Cauza decesului nu a fost stabilită oficial.** Primele ipoteze au indicat posibilitatea unui infarct, dar informația nu a fost confirmată. Medicii ajunși la fața locului nu au reușit să-l salveze, iar trupul a fost transportat la Institutul Național de Medicină Legală pentru examinare.\n\n• **Poliția a restricționat accesul în pasaj pentru aproximativ 30 de minute.** În acest interval, călătorii nu au putut trece direct între cele două stații. Măsura a vizat pasajul de legătură, fără să oprească circulația trenurilor.\n\n• **Metrorex a precizat că garniturile au circulat conform programului normal.** Mariana Miclăuș, directorul general al companiei, a confirmat că incidentul medical s-a produs în zona stației Piața Unirii 1 și că au fost solicitate autoritățile competente.\n\n• **Incidentul s-a petrecut în intervalul de vârf al dimineții.** Datele disponibile indică un flux de aproximativ 500 de călători pe minut prin stație, astfel că închiderea temporară a pasajului a putut afecta persoanele care schimbau liniile.",
     "importance_score": 60.0,
-    "top_rank": 29,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2694,7 +2641,7 @@
     "lead_ro": "Donald Trump a afirmat că Ankara a acceptat să renunțe la sistemele rusești S-400, iar Statele Unite vor putea furniza avioane F-35 Turciei. Tranzacția nu este însă definitivă: opoziția din Congres și lipsa unei soluții clare privind transferul sistemelor pot complica procesul.",
     "content_ro": "• **Ankara spune că este pregătită să renunțe la sisteme:** Ministrul turc al Apărării, Yasar Guler, a transmis la 1 decembrie, după discuțiile de la Washington cu omologul său Pete Hegseth, că Turcia poate renunța la S-400. Potrivit lui, hotărârea politică fusese luată anterior, iar autoritățile așteaptă pașii de punere în practică.\n\n• **Trump a anunțat posibilitatea livrării de F-35:** La Casa Albă, în timpul întâlnirii cu președintele Azerbaidjanului, Ilham Aliyev, liderul american a susținut că Turcia a acceptat să renunțe la sistemele rusești și că SUA îi vor furniza avioane. Trump a prezentat deținerea S-400 drept incompatibilă cu livrarea aparatelor F-35.\n\n• **Destinația sistemelor nu este stabilită:** Potrivit unor informații de presă, Ankara discută din iulie cu Emiratele Arabe Unite despre transferul S-400. Abu Dhabi urmărește, la rândul său, să cumpere avioane F-35, ceea ce poate complica planul. Arabia Saudită a fost menționată anterior ca posibilă destinație, însă Riadul nu a acceptat propunerea.\n\n• **Congresul american ar putea bloca vânzarea:** Legislativul SUA poate opri tranzacțiile importante cu armament, iar mai mulți membri ai Congresului și-au exprimat rezervele față de revenirea Turciei în program. Prin urmare, declarația lui Trump nu confirmă încheierea definitivă a unei înțelegeri.\n\n• **Disputa a dus la excluderea Turciei în 2019:** Ankara s-a alăturat programului F-35 în 2002 și și-a asumat achiziția a până la 100 de aparate F-35A. După cumpărarea sistemelor S-400 din Rusia, SUA au suspendat participarea Turciei în 2019 și au impus sancțiuni în 2020. Un avion destinat Turciei a fost prezentat în Texas în 2018, dar nu a fost livrat.",
     "importance_score": 60.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2753,6 +2700,59 @@
     "lead_ro": "Echipa pregătită de Cristi Chivu a trecut de Genoa în optimile Cupei Italiei, grație golului marcat de Benjamin Pavard. Inter și-a păstrat avantajul după ce Provedel a apărat un penalty în prelungiri, iar presa italiană a evaluat diferit prestația antrenorului român.",
     "content_ro": "• **Inter a obținut calificarea în sferturi:** formația milaneză antrenată de Cristi Chivu a câștigat cu 1–0 partida din optimile Cupei Italiei contra echipei Genoa. Unicul gol al întâlnirii a fost înscris în minutul 33.\n\n• **Pavard a marcat după o fază fixă:** fundașul francez a trimis mingea în poartă în urma unui corner executat de Mkhitaryan. Relatarea meciului menționează că Inter a avut inițiativa și a creat mai multe ocazii în prima repriză.\n\n• **Genoa a fost aproape să egaleze în prelungiri:** în minutul 90+4, Junior Messias a executat o lovitură de la 11 metri, însă Provedel a respins mingea. Inter a evitat astfel prelungirile și a păstrat avantajul minim până la final.\n\n• **Comentariile despre activitatea lui Chivu au fost împărțite:** Goal.it a remarcat jocul bun al echipei în prima repriză, iar Calcio Mercato a apreciat pressingul avansat și organizarea defensivă. TMW i-a acordat antrenorului nota 5,5 și a criticat felul în care a gestionat schimbările, precum și riscurile apărute spre final.\n\n• **Adversara din sferturi urmează să fie stabilită:** Inter va întâlni câștigătoarea duelului dintre Bologna și Palermo. Partida dintre cele două echipe este programată pentru 15 decembrie.",
     "importance_score": 60.0,
+    "top_rank": 30,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7a3eebc7ad",
+    "slug": "ion-tiriac-es-tudorel-butoi-tartalekos-dandartabornoki-rangot-kapott-7a3eeb",
+    "tags": [
+      "ion-tiriac",
+      "tudorel-butoi",
+      "avansare-militara",
+      "decrete-prezidentiale"
+    ],
+    "fingerprint": "dc42200f42af8054629e578978de3dcf",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Ion Țiriac, avansat la gradul de general de brigadă. Decretul semnat de Nicușor Dan",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/ion-tiriac-avansat-la-gradul-de-general-de-2576087.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Miliardarul Ion Ţiriac, avansat de Nicușor Dan la gradul de general de brigadă cu o stea, în retragere",
+        "link": "https://www.digi24.ro/stiri/actualitate/miliardarul-ion-tiriac-avansat-de-nicusor-dan-la-gradul-de-general-de-brigada-cu-o-stea-in-retragere-4062673"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Psihologul criminalist Tudorel Butoi şi Ion Ţiriac, înaintaţi în gradul de general de brigadă cu o stea",
+        "link": "https://stirileprotv.ro/stiri/actualitate/psihologul-criminalist-tudorel-butoi-si-ion-iriac-inainta-i-in-gradul-de-general-de-brigada-cu-o-stea.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Ion Ţiriac și psihologul criminalist Tudorel Butoi, avansați de Nicușor Dan în gradul de general de brigadă cu o stea, în retragere",
+        "link": "https://hotnews.ro/ion-tiriac-si-psihologul-criminalist-tudorel-butoi-avansati-de-nicusor-dan-in-gradul-de-general-de-brigada-cu-o-stea-in-retragere-2420803"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Ion Țiriac a devenit general cu o stea! Nicușor Dan a semnat decretul",
+        "link": "https://www.gsp.ro/sporturi/altele/ion-tiriac-a-devenit-general-cu-o-stea-nicusor-dan-a-semnat-decretul-1005458.html"
+      }
+    ],
+    "published_at": 1796243473,
+    "title_hu": "Ion Țiriac és Tudorel Butoi tartalékos dandártábornoki rangot kapott",
+    "lead_hu": "Nicușor Dan államfő december 2-án írta alá azokat a rendeleteket, amelyekkel Ion Țiriacot és Tudorel Butoit egycsillagos dandártábornokká léptették elő a tartalékos állományban. A két érintett sportolói, illetve kriminalisztikai pályájáról ismert.",
+    "content_hu": "• **Nicușor Dan december 2-án írta alá a kinevezésekről szóló rendeleteket.** Az államfő Ion Țiriacot és Tudorel Butoit a tartalékos állományban egycsillagos dandártábornoki rangra emelte. A döntés mindkét személyre vonatkozik.\n\n• **Ion Țiriac sportolóként jégkorongban és teniszben is képviselte Romániát.** Az 1939-ben Brassóban született Țiriac a román jégkorong-válogatott tagjaként részt vett az 1964-es téli olimpián. A Dinamo București játékosa volt, és ott őrnagyi rangot viselt.\n\n• **Teniszben 1970-ben párosban nyert a Roland Garroson.** Ilie Năstăséval együtt szerezte meg a tornagyőzelmet, emellett három Davis-kupa-döntőben szerepelt. Később, 1984 és 1993 között Boris Becker német teniszező menedzsereként dolgozott, majd üzletemberként vált ismertté.\n\n• **Tudorel Butoi kriminalisztikai pszichológusként és egyetemi oktatóként dolgozik.** A bukaresti Spiru Haret Egyetem professzora, klinikai pszichológusi és igazságügyi pszichológusi képesítéssel rendelkezik. Pszichológiából szerzett doktori fokozatot, végzettségei között a jog is szerepel.\n\n• **Butoi több mint 35 éves szakmai tapasztalatot halmozott fel a kriminalisztika és a büntetőeljárások területén.** A szimulált viselkedés poligráfos felismerésének szakértőjeként is számon tartják. Az államfői rendelet az ő tartalékos katonai előléptetéséről is rendelkezett.",
+    "title_ro": "Ion Țiriac și Tudorel Butoi, avansați în rezervă la gradul de general de brigadă",
+    "lead_ro": "Președintele Nicușor Dan a semnat pe 2 decembrie decretele prin care Ion Țiriac și Tudorel Butoi au fost avansați în rezervă la gradul de general de brigadă cu o stea. Cei doi sunt cunoscuți pentru activitatea lor în sport, respectiv în psihologia judiciară și criminalistică.",
+    "content_ro": "• **Nicușor Dan a semnat decretele de avansare la 2 decembrie.** Ion Țiriac și Tudorel Butoi au primit, în rezervă, gradul de general de brigadă cu o stea. Actele prezidențiale îi vizează pe ambii.\n\n• **Ion Țiriac a avut o carieră sportivă atât în hochei, cât și în tenis.** Născut în 1939, la Brașov, el a făcut parte din reprezentativa României la hochei, prezentă la Jocurile Olimpice de Iarnă din 1964. A jucat la Dinamo București, unde a deținut gradul de locotenent-major.\n\n• **În 1970, Țiriac a câștigat proba de dublu de la Roland Garros alături de Ilie Năstase.** A ajuns și în trei finale ale Cupei Davis. În perioada 1984–1993 l-a manageriat pe tenismenul german Boris Becker, iar ulterior s-a afirmat în mediul de afaceri din România.\n\n• **Tudorel Butoi este profesor universitar și specialist în psihologie criminalistică.** Predă la Universitatea „Spiru Haret” din București și are calificări în psihologie clinică și judiciară. Este doctor în psihologie, iar pregătirea sa include și domeniul dreptului.\n\n• **Experiența profesională a lui Butoi depășește 35 de ani în criminalistică și anchete penale.** El este specializat și în identificarea comportamentelor simulate cu ajutorul poligrafului. Decretul semnat de președinte a stabilit și avansarea sa în gradul militar de rezervă.",
+    "importance_score": 58.0,
     "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
@@ -3650,49 +3650,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_6cb94b213c",
-    "slug": "negy-gollal-nyert-a-real-madrid-a-sociedad-vendegekent-6cb94b",
-    "tags": [
-      "real-madrid",
-      "real-sociedad",
-      "la-liga",
-      "labdarugas"
-    ],
-    "fingerprint": "51b13d1f0d5e9f224ff2c6779671a448",
-    "category": "Sport",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Real Madrid și-a spulberat adversara în La Liga",
-        "link": "https://www.gsp.ro/international/campionate/live-real-sociedad-real-madrid-duel-in-la-liga-1005236.html"
-      },
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Real Sociedad - Real Madrid: o seară incomodă în Țara Bascilor pentru liderii de la Madrid",
-        "link": "https://www.gsp.ro/comercial/advertorial/real-sociedad-real-madrid-o-seara-incomoda-in-tara-bascilor-pentru-liderii-de-la-madrid-1005300.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Real Madrid, victorie la scor cu Real Sociedad la San Sebastian și se apropie de liderul Barcelona",
-        "link": "https://www.g4media.ro/real-madrid-victorie-la-scor-cu-real-sociedad-la-san-sebastian-si-se-apropie-de-liderul-barcelona.html"
-      }
-    ],
-    "published_at": 1796243470,
-    "title_hu": "Négy góllal nyert a Real Madrid a Sociedad vendégeként",
-    "lead_hu": "A Real Madrid 4–0-ra győzte le a Real Sociedadot a La Liga 23. fordulójának előrehozott mérkőzésén. A San Sebastián-i találkozó második félidejében négy madridi gól született.",
-    "content_hu": "• **A Real Madrid 4–0-s győzelmet aratott San Sebastiánban**, a Real Sociedad otthonában rendezett bajnokin. A mérkőzést a La Liga 23. fordulójából hozták előre, mivel a spanyol Szuperkupát 2027. február 2–6. között rendezik, az eredeti forduló időszakában.\n\n• **A szünet után Eduardo Camavinga szerezte meg a vezetést az 51. percben.** Yan Diomande lapos beadása után a francia középpályás közelről talált a kapuba. A madridiak a 65. percben növelték előnyüket: Antonio Rüdiger Arda Güler beadását fejelte a hálóba.\n\n• **Arda Güler szabadrúgásból állította be a 3–0-t a 71. percben.** A török játékos bal lábbal, a sorfal mellett juttatta kapuba a labdát. Hat perccel később Vinícius Júnior egy kontratámadás végén, a kapu rövid sarkába lőve alakította ki a végeredményt.\n\n• **A madridiak négy gólja mind a második félidőben született.** A találkozót az Anoetában, San Sebastiánban játszották, a játékvezető José María Sánchez Martínez volt. A Real Sociedad a négygólos különbség ellenére nem tudott betalálni.\n\n• **A mérkőzés előtti tabellaadatok szerint a Real Madrid a harmadik, a Sociedad pedig a hatodik helyen állt.** Az előzetes beszámoló a madridiaknak 14 mérkőzés után 33, a baszk csapatnak 22 pontot jelzett. Ezek a találkozó előtti állapotot tükrözik, nem a 4–0-s eredmény utáni tabellát.",
-    "title_ro": "Real Madrid a învins-o cu 4-0 pe Real Sociedad",
-    "lead_ro": "Real Madrid s-a impus cu 4-0 în deplasare, în fața lui Real Sociedad, într-un meci devansat din etapa a 23-a din La Liga. Toate cele patru goluri au fost marcate după pauză.",
-    "content_ro": "• **Real Madrid a câștigat cu 4-0 pe terenul lui Real Sociedad**, la San Sebastián. Partida a fost disputată în avans din etapa a 23-a, deoarece Supercupa Spaniei este programată între 2 și 6 februarie 2027, în perioada în care ar fi urmat să aibă loc runda respectivă.\n\n• **Eduardo Camavinga a deschis scorul în minutul 51.** Mijlocașul francez a finalizat din apropiere, după o pasă trimisă pe jos de Yan Diomande. În minutul 65, Antonio Rüdiger a dus scorul la 2-0, înscriind cu capul în urma centrării lui Arda Güler.\n\n• **Arda Güler a înscris al treilea gol al madrilenilor dintr-o lovitură liberă, în minutul 71.** Jucătorul turc a trimis mingea cu stângul pe lângă zid. Șase minute mai târziu, Vinícius Júnior a încheiat o acțiune de contraatac cu un șut la colțul scurt, stabilind scorul final.\n\n• **Toate reușitele partidei au venit în repriza secundă.** Întâlnirea s-a disputat pe stadionul Anoeta din San Sebastián, iar arbitrul a fost José María Sánchez Martínez. Real Sociedad nu a reușit să înscrie în fața formației madrilene.\n\n• **Înaintea partidei, Real Madrid ocupa locul al treilea, iar Real Sociedad era pe poziția a șasea.** Datele prezentate în avancronica meciului indicau 33 de puncte pentru madrileni și 22 pentru formația bască, după câte 14 partide. Aceste cifre se referă la situația de dinaintea jocului, nu la clasamentul actualizat după rezultat.",
-    "importance_score": 45.0,
-    "top_rank": 50,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_c855a61a6a",
     "slug": "teljes-munkaterulet-nyilt-meg-a-szebenpitesti-autopalya-hegyvideki-szakaszain-c855a6",
     "tags": [
@@ -3737,7 +3694,7 @@
     "lead_ro": "Acordul de mediu revizuit permite desfășurarea lucrărilor pe toți cei 68,73 de kilometri ai secțiunilor montane. Ministrul Transporturilor, Ștefan Ovidiu Popa, estimează că acestea ar putea fi încheiate până în 2029.",
     "content_ro": "• **Autorizațiile de construire pot acoperi acum întregul traseu:** documentul revizuit emis de Ministerul Mediului deschide calea lucrărilor între Boița și Tigveni. Anterior, intervențiile erau limitate la cel mult 45% din suprafața celor două secțiuni, fapt care a dus la întârzieri față de calendarul inițial. Emiterea acordului a fost anunțată și de ministra Mediului, Natalia Intotero.\n\n• **Cele două loturi montane au constructori și lungimi distincte:** asocierea Mapa–Cengiz execută secțiunea 2, de 31,33 kilometri, între Cornetu și Boița. Pe cei 37,4 kilometri ai secțiunii 3, dintre Tigveni și Cornetu, lucrează Webuild–Tancrad. Unele lucrări au început în 2024 și 2025.\n\n• **Proiectul include numeroase tuneluri și viaducte:** pe traseu sunt prevăzute opt tuneluri, cu o lungime cumulată de 6.832 de metri, și 94 de viaducte, însumând 24,6 kilometri. Tunelul Poiana va măsura 1.778 de metri. Viaductul V50, de pe secțiunea 3, va fi cel mai lung, cu 1.230 de metri, iar V5, de pe secțiunea 2, va atinge înălțimea maximă de 50 de metri.\n\n• **Valoarea cumulată a contractelor este de 9,573 miliarde de lei fără TVA:** finanțarea este asigurată prin Programul Transport 2021–2027. Potrivit ministrului, constructorii ar putea finaliza ambele secțiuni în 2029.\n\n• **Legătura montană va completa axa rutieră est–vest a României:** traseul de aproximativ 850 de kilometri, format din autostrăzile A4, A2, A0 și A1, unește Portul Constanța cu punctul de frontieră Nădlac și face parte din Coridorul paneuropean IV.",
     "importance_score": 43.0,
-    "top_rank": 51,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3785,7 +3742,7 @@
     "lead_ro": "Câștigătorul categoriei I de la extragerea din 26 noiembrie și-a încasat premiul de 3.029.871,28 de lei. Bărbatul din județul Călărași joacă la loto de peste 25 de ani și a ales să nu-și dezvăluie identitatea.",
     "content_ro": "• **Premiul încasat a fost de 3.029.871,28 de lei.** Potrivit Loteriei Române, câștigătorul categoriei I de la extragerea Loto 6/49 din 26 noiembrie și-a ridicat banii. Suma depășește echivalentul a 567.000 de euro.\n\n• **Câștigătorul are 74 de ani și locuiește în județul Călărași.** Acesta nu a dorit să-și facă public numele. A declarat că participă la jocul Loto 6/49 de mai bine de 25 de ani, iar până acum obținuse doar premii de valoare redusă.\n\n• **Biletul premiat a fost cumpărat la agenția 40-009 din Lehliu-Gară.** Agenția se află în județul Călărași, iar biletul a inclus două variante simple la Loto 6/49.\n\n• **Pentru bilet, jucătorul a plătit 16,50 lei.** Potrivit relatării sale, numerele sunt alese de fiecare dată la întâmplare. Extragerea din noiembrie i-a adus astfel primul său câștig important după mai mult de două decenii de participare.",
     "importance_score": 43.0,
-    "top_rank": 52,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3823,45 +3780,50 @@
     "lead_ro": "Primăria Capitalei a obținut 85 de milioane de lei nerambursabili pentru prima etapă a modernizării sistemului de gestionare a traficului. Proiectul vizează 92 de intersecții, iar administrația pregătește și etapa următoare.",
     "content_ro": "• **Prima etapă beneficiază de o finanțare nerambursabilă de 85 de milioane de lei.** Primarul general Ciprian Ciucu a semnat contractul pentru modernizarea sistemului de management al traficului din București. Suma obținută acoperă lucrările prevăzute în această fază a proiectului.\n\n• **Planul include refacerea instalațiilor de semaforizare din 92 de intersecții.** În aceste locuri ar urma să fie montate camere, senzori amplasați în carosabil și pe stâlpi, echipamente de dirijare a circulației și butoane destinate pietonilor.\n\n• **Noul sistem va putea adapta semafoarele la intensitatea circulației.** Tehnologia bazată pe inteligență artificială este gândită să coordoneze semnalele și să ajusteze perioadele de așteptare în funcție de numărul vehiculelor. Datele colectate ar putea permite și luarea automată a unor decizii de gestionare a traficului.\n\n• **Infrastructura existentă este învechită, potrivit administrației locale.** Un proiect anterior, finanțat prin PNRR, nu a fost dus la bun sfârșit. Ulterior, municipalitatea a continuat pregătirea investiției, a finalizat studiile de fezabilitate și a obținut finanțare europeană din fonduri de coeziune.\n\n• **Primăria lucrează deja la etapa a doua a programului.** Ciprian Ciucu și-a exprimat speranța că agenția regională de dezvoltare va acorda prioritate continuării proiectului și va aloca mai mulți bani decât pentru prima fază. Deocamdată, nu a fost anunțată o decizie privind finanțarea următoarelor lucrări.",
     "importance_score": 40.0,
-    "top_rank": 53,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_0cd2a62cf2",
-    "slug": "tuz-rongalta-meg-egy-kolozsvari-csaladi-haz-tetoszerkezetet-0cd2a6",
+    "group_id": "group_6cb94b213c",
+    "slug": "negy-gollal-nyert-a-real-madrid-a-sociedad-vendegekent-6cb94b",
     "tags": [
-      "kolozsvar",
-      "tuz",
-      "tuzoltok",
-      "cigaretta"
+      "real-madrid",
+      "real-sociedad",
+      "la-liga",
+      "labdarugas"
     ],
-    "fingerprint": "1eb4b44bc7404e4ed918788aeceb1118",
-    "category": "Általános",
+    "fingerprint": "51b13d1f0d5e9f224ff2c6779671a448",
+    "category": "Sport",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 2,
+    "sources_count": 3,
     "sources": [
       {
-        "source": "Maszol",
-        "title": "Egy cigarettacsikk miatt gyulladt ki egy kolozsvári ház (VIDEÓ)",
-        "link": "https://maszol.ro/belfold/Egy-cigarettacsikk-miatt-gyulladt-ki-egy-kolozsvari-haz-VIDEO"
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Real Madrid și-a spulberat adversara în La Liga",
+        "link": "https://www.gsp.ro/international/campionate/live-real-sociedad-real-madrid-duel-in-la-liga-1005236.html"
       },
       {
-        "source": "PresaSM (Szatmár)",
-        "title": "VIDEO. Incendiu violent în municipiul Satu Mare! O mașină a ars ca o torță în fața unei case",
-        "link": "https://www.presasm.ro/video-incendiu-violent-in-municipiul-satu-mare-o-masina-a-ars-ca-o-torta-in-fata-unei-case/54568"
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Real Sociedad - Real Madrid: o seară incomodă în Țara Bascilor pentru liderii de la Madrid",
+        "link": "https://www.gsp.ro/comercial/advertorial/real-sociedad-real-madrid-o-seara-incomoda-in-tara-bascilor-pentru-liderii-de-la-madrid-1005300.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Real Madrid, victorie la scor cu Real Sociedad la San Sebastian și se apropie de liderul Barcelona",
+        "link": "https://www.g4media.ro/real-madrid-victorie-la-scor-cu-real-sociedad-la-san-sebastian-si-se-apropie-de-liderul-barcelona.html"
       }
     ],
-    "published_at": 1796243400,
-    "title_hu": "Tűz rongálta meg egy kolozsvári családi ház tetőszerkezetét",
-    "lead_hu": "Tűz ütött ki egy családi házban Kolozsváron, az Alexandru Odobescu utcában, a szerda hajnal előtti éjszakán. Az előzetes vizsgálat szerint egy el nem oltott cigaretta okozhatta a tüzet; a lángok a tető egészére átterjedtek.",
-    "content_hu": "• **A tűz egy kolozsvári lakóházban keletkezett.** A lángok a szerda előtti éjszaka csaptak fel az Alexandru Odobescu utcában álló családi házban, majd elérték az épület teljes tetőszerkezetét.\n\n• **A tűzoltók mintegy 30 ezer liter vizet használtak az oltáshoz.** A beavatkozás nagyságát a tetőre is átterjedő tűz indokolta; a tűzoltóság ennyi víz felhasználásáról számolt be.\n\n• **A fagyos körülmények nehezítették a munkát.** A tűzcsapok befagytak, az úttesten pedig jég alakult ki, ami bonyolította a helyszíni beavatkozást.\n\n• **Az első vizsgálati megállapítások egy el nem oltott cigarettára utalnak.** Ez lehetett a tűz forrása, de a közölt információk szerint az okra vonatkozó megállapítás előzetes.\n\n• **A tűz a tetőszerkezet egészére kiterjedt.** A rendelkezésre álló beszámoló nem közöl adatot sérültekről, illetve a házban keletkezett további károkról.",
-    "title_ro": "Incendiu la acoperișul unei case din Cluj-Napoca",
-    "lead_ro": "Un incendiu a izbucnit într-o locuință de pe strada Alexandru Odobescu din Cluj-Napoca, în noaptea dinaintea zilei de miercuri. Potrivit evaluării preliminare, focul ar fi putut porni de la o țigară nestinsă și s-a extins la întregul acoperiș.",
-    "content_ro": "• **Incendiul a cuprins o casă din Cluj-Napoca.** Flăcările au izbucnit în noaptea de dinaintea zilei de miercuri, la o locuință de pe strada Alexandru Odobescu, și au ajuns la întreaga structură a acoperișului.\n\n• **Pompierii au folosit aproximativ 30.000 de litri de apă.** Cantitatea a fost necesară pentru intervenția asupra focului care se răspândise pe acoperiș, potrivit informațiilor comunicate de pompieri.\n\n• **Temperaturile scăzute au îngreunat intervenția.** Hidranții erau înghețați, iar pe carosabil se formase gheață, condiții care au complicat acțiunea echipajelor.\n\n• **Primele verificări indică drept posibilă cauză o țigară nestinsă.** Aceasta ar fi putut declanșa incendiul, însă informația privind originea focului este preliminară.\n\n• **Flăcările s-au extins pe întreaga suprafață a acoperișului.** Relatarea disponibilă nu precizează dacă au existat persoane rănite și nici nu oferă detalii suplimentare despre pagubele produse locuinței.",
-    "importance_score": 40.0,
-    "top_rank": 54,
+    "published_at": 1796243470,
+    "title_hu": "Négy góllal nyert a Real Madrid a Sociedad vendégeként",
+    "lead_hu": "A Real Madrid 4–0-ra győzte le a Real Sociedadot a La Liga 23. fordulójának előrehozott mérkőzésén. A San Sebastián-i találkozó második félidejében négy madridi gól született.",
+    "content_hu": "• **A Real Madrid 4–0-s győzelmet aratott San Sebastiánban**, a Real Sociedad otthonában rendezett bajnokin. A mérkőzést a La Liga 23. fordulójából hozták előre, mivel a spanyol Szuperkupát 2027. február 2–6. között rendezik, az eredeti forduló időszakában.\n\n• **A szünet után Eduardo Camavinga szerezte meg a vezetést az 51. percben.** Yan Diomande lapos beadása után a francia középpályás közelről talált a kapuba. A madridiak a 65. percben növelték előnyüket: Antonio Rüdiger Arda Güler beadását fejelte a hálóba.\n\n• **Arda Güler szabadrúgásból állította be a 3–0-t a 71. percben.** A török játékos bal lábbal, a sorfal mellett juttatta kapuba a labdát. Hat perccel később Vinícius Júnior egy kontratámadás végén, a kapu rövid sarkába lőve alakította ki a végeredményt.\n\n• **A madridiak négy gólja mind a második félidőben született.** A találkozót az Anoetában, San Sebastiánban játszották, a játékvezető José María Sánchez Martínez volt. A Real Sociedad a négygólos különbség ellenére nem tudott betalálni.\n\n• **A mérkőzés előtti tabellaadatok szerint a Real Madrid a harmadik, a Sociedad pedig a hatodik helyen állt.** Az előzetes beszámoló a madridiaknak 14 mérkőzés után 33, a baszk csapatnak 22 pontot jelzett. Ezek a találkozó előtti állapotot tükrözik, nem a 4–0-s eredmény utáni tabellát.",
+    "title_ro": "Real Madrid a învins-o cu 4-0 pe Real Sociedad",
+    "lead_ro": "Real Madrid s-a impus cu 4-0 în deplasare, în fața lui Real Sociedad, într-un meci devansat din etapa a 23-a din La Liga. Toate cele patru goluri au fost marcate după pauză.",
+    "content_ro": "• **Real Madrid a câștigat cu 4-0 pe terenul lui Real Sociedad**, la San Sebastián. Partida a fost disputată în avans din etapa a 23-a, deoarece Supercupa Spaniei este programată între 2 și 6 februarie 2027, în perioada în care ar fi urmat să aibă loc runda respectivă.\n\n• **Eduardo Camavinga a deschis scorul în minutul 51.** Mijlocașul francez a finalizat din apropiere, după o pasă trimisă pe jos de Yan Diomande. În minutul 65, Antonio Rüdiger a dus scorul la 2-0, înscriind cu capul în urma centrării lui Arda Güler.\n\n• **Arda Güler a înscris al treilea gol al madrilenilor dintr-o lovitură liberă, în minutul 71.** Jucătorul turc a trimis mingea cu stângul pe lângă zid. Șase minute mai târziu, Vinícius Júnior a încheiat o acțiune de contraatac cu un șut la colțul scurt, stabilind scorul final.\n\n• **Toate reușitele partidei au venit în repriza secundă.** Întâlnirea s-a disputat pe stadionul Anoeta din San Sebastián, iar arbitrul a fost José María Sánchez Martínez. Real Sociedad nu a reușit să înscrie în fața formației madrilene.\n\n• **Înaintea partidei, Real Madrid ocupa locul al treilea, iar Real Sociedad era pe poziția a șasea.** Datele prezentate în avancronica meciului indicau 33 de puncte pentru madrileni și 22 pentru formația bască, după câte 14 partide. Aceste cifre se referă la situația de dinaintea jocului, nu la clasamentul actualizat după rezultat.",
+    "importance_score": 38.0,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3904,7 +3866,7 @@
     "lead_ro": "Rapid București și UTA Arad au încheiat la egalitate, 1-1, partida disputată pe stadionul Giulești, iar ambele echipe au obținut calificarea în sferturile Cupei României. Rezultatul a fost suficient și datorită remizei dintre Poli Timișoara și Corvinul Hunedoara.",
     "content_ro": "• **Rapid și UTA au remizat, 1-1, pe stadionul Giulești, pe 2 decembrie**, în ultima etapă a grupelor Cupei României. Ambele formații au avansat în sferturi, după ce și cealaltă partidă relevantă s-a încheiat la egalitate.\n\n• **Gazdele au deschis scorul în minutul 33.** Alex Dobre a înscris după o pasă trimisă de Pașcanu, iar Stojilkovic a contribuit la fază lăsând mingea să ajungă la coechipierul său.\n\n• **UTA a egalat în minutul 75, prin Hakim Abdallah.** Arădenii au restabilit scorul, iar Rapid nu a reușit să păstreze avantajul obținut înainte de pauză.\n\n• **Rapid a avut mai multe ocazii importante în cursul meciului.** Vulturar și Stojilkovic au fost aproape de gol, Petrila a trimis mingea în bară, iar un gol al lui Stojilkovic nu a fost validat. Pentru UTA au amenințat poarta Jayson Papeau și Tzionis.\n\n• **Remiza dintre Poli Timișoara și Corvinul Hunedoara a permis calificarea ambelor echipe.** Corvinul a înscris primul în partida respectivă, însă rezultatul final a lăsat Rapidul și UTA să continue împreună în competiție.",
     "importance_score": 38.0,
-    "top_rank": 55,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3947,7 +3909,7 @@
     "lead_ro": "Premierul Peter Magyar a anunțat un program național de investiții care ar urma să înceapă în 2027 și să fie susținut de un fond de mii de miliarde de forinți. Potrivit propunerii, și cetățenii ar putea contribui, prin intermediul băncilor, beneficiind de garanții de stat și de randamente mai mari.",
     "content_ro": "• **Programul ar putea începe în 2027:** premierul Peter Magyar a prezentat planul de creare a unui fond de câteva mii de miliarde de forinți. Acesta ar urma să susțină investiții importante și să contribuie la stimularea economiei.\n\n• **Planul cuprinde mai multe domenii de investiții:** finanțarea ar putea acoperi infrastructura rutieră și feroviară, sectorul energetic, tranziția verde și administrarea resurselor de apă. Educația și construirea de locuințe accesibile sunt, de asemenea, incluse în program.\n\n• **Fondul ar primi bani din surse diferite:** printre acestea s-ar număra finanțările europene, împrumuturile, resursele companiilor și bunurile recuperate, inclusiv proprietăți și participații. O altă contribuție posibilă ar proveni din economiile populației.\n\n• **Cetățenii ar putea investi prin băncile comerciale:** Magyar a afirmat că depozitele la vedere ale gospodăriilor depășesc 10.000 de miliarde de forinți, iar dobânzile actuale sunt între 0% și 0,5% pe an. Noua variantă ar oferi garanție de stat, scutire de impozit și posibilitatea retragerii banilor oricând, fără pierderea dobânzii acumulate.\n\n• **Randamentul de 4% este prezentat ca exemplu:** într-un interviu pentru Forbes, Magyar a indicat această rată ca posibilă remunerație și a susținut că mecanismul nu ar aduce cheltuieli suplimentare bugetului de stat. Condițiile nu sunt încă stabilite; urmează consultări cu organizații profesionale, bănci și publicul.",
     "importance_score": 38.0,
-    "top_rank": 56,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3991,7 +3953,7 @@
     "lead_ro": "Ministrul german de externe, Johann Wadephul, a declarat că o dronă a explodat în imediata apropiere a ambasadei Germaniei din Kiev, provocând pagube în zonă și avarii la clădire. Oficialul a afirmat că incidentul nu va schimba sprijinul Berlinului pentru Ucraina.",
     "content_ro": "• **O dronă a explodat lângă ambasada Germaniei din Kiev.** Potrivit ministrului de externe Johann Wadephul, deflagrația a provocat pagube în împrejurimi, iar geamurile reprezentanței diplomatice s-au spart. Fațada clădirii a fost, de asemenea, avariată.\n\n• **Niciun angajat al ambasadei nu a fost rănit.** Personalul s-a retras în adăposturi după ce a respectat instrucțiunile de securitate. Wadephul a spus că această măsură a făcut ca incidentul să nu se soldeze cu victime în rândul angajaților.\n\n• **Berlinul nu renunță la sprijinul acordat Ucrainei.** Wadephul se afla la Bruxelles pentru reuniunea miniștrilor de externe din NATO. El a declarat că incidentul din capitala ucraineană nu va determina Germania să își reducă susținerea pentru Kiev.\n\n• **Ministrul a atribuit continuarea atacurilor președintelui rus.** În opinia sa, lovitura asupra capitalei, unde se află și ambasade străine, nu este compatibilă cu mesajele Moscovei privind disponibilitatea de a negocia. Wadephul a susținut că sprijinul pentru Ucraina trebuie să continue chiar și în condiții de risc.\n\n• **Explozia a avut loc pe fondul unor atacuri cu victime în mai multe orașe.** În ziua precedentă, un atac cu rachete balistice în timpul zilei a ucis cinci persoane la Kiev și a rănit aproximativ 60. A doua zi, loviturile din Ucraina au provocat cel puțin 17 decese: opt la Kiev și șase la Harkov.",
     "importance_score": 38.0,
-    "top_rank": 57,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4034,7 +3996,7 @@
     "lead_ro": "Premierul Luca Niculescu a relatat, la un eveniment organizat în București, că a avut nevoie de transfuzii de sânge. Gala dedicată donatorilor a marcat 30 de ani de la înființarea Centrului de Transfuzie Sanguină al Capitalei.",
     "content_ro": "• **Niculescu a vorbit din perspectiva unui fost pacient care a avut nevoie de sânge:** la gala desfășurată la Opera Națională București, premierul a spus că, într-o perioadă anterioară a vieții, a trecut prin transfuzii. El a descris importanța identificării sângelui compatibil cu grupa pacientului.\n\n• **Evenimentul a marcat trei decenii de activitate ale centrului de transfuzie din Capitală:** organizatorii au găzduit gala miercuri seara, la Opera Națională București. Niculescu a apreciat activitatea instituției și contribuția personalului la îngrijirea pacienților de-a lungul celor 30 de ani.\n\n• **Premierul le-a mulțumit celor care donează sânge:** el a subliniat că beneficiarii ajutorului nu îi cunosc, de regulă, pe donatori. Relatând propria experiență, Niculescu a arătat că sângele oferit de o persoană poate ajunge la un pacient aflat într-o situație dificilă.\n\n• **Sângele uman nu are, în prezent, un înlocuitor complet:** în pofida progreselor medicale, donările rămân necesare pentru îngrijirea bolnavilor. Niculescu a atras atenția că fiecare donare poate contribui la salvarea unor vieți și la susținerea tratamentelor medicale.\n\n• **Printre persoanele care pot avea nevoie de sânge se numără pacienți cu nevoi diferite:** premierul a menționat copiii care urmează tratamente oncologice, persoanele care trec prin intervenții chirurgicale și femeile care nasc. Exemplele au evidențiat utilitatea donărilor atât în situații critice, cât și în cadrul îngrijirilor medicale obișnuite.",
     "importance_score": 38.0,
-    "top_rank": 58,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4077,7 +4039,7 @@
     "lead_ro": "Sonda Hera a Agenției Spațiale Europene a adunat date detaliate despre Dimorphos, asteroidul lovit intenționat de NASA în 2022. Observațiile indică un crater, schimbări ale mișcării corpului ceresc și fragmente de rocă rezultate în urma coliziunii.",
     "content_ro": "• **Hera a identificat pe Dimorphos un crater comparabil ca dimensiune cu un stadion.** Imaginile prezentate de Agenția Spațială Europeană pe 25 noiembrie documentează efectele impactului produs în 2022.\n\n• **NASA a desfășurat testul DART în septembrie 2022.** Sonda a lovit asteroidul cu o viteză de aproximativ 22.000 de kilometri pe oră. Misiunea urmărea modificarea mișcării acestuia, nu distrugerea lui.\n\n• **După impact, perioada orbitală a lui Dimorphos s-a redus cu 33 de minute.** Asteroidul se rotește în jurul corpului mai mare, Didymos. Materialul ejectat în urma coliziunii a produs un efect de recul, iar rezultatul măsurat a depășit așteptările inițiale ale cercetătorilor.\n\n• **Observațiile au evidențiat și schimbări ale rotației, precum și sute de fragmente de rocă.** Acestea se găsesc în jurul celor două corpuri cerești. Dimorphos are un diametru de aproximativ 151 de metri.\n\n• **Misiunea Hera permite evaluarea metodei de apărare planetară testate de NASA.** Sonda europeană a fost lansată în octombrie 2024 și a ajuns în apropierea sistemului Didymos–Dimorphos. Niciunul dintre cei doi asteroizi nu reprezintă un pericol pentru Pământ.",
     "importance_score": 38.0,
-    "top_rank": 59,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4120,7 +4082,7 @@
     "lead_ro": "Drone rusești au lovit Kievul, iar bilanțul raportat a ajuns la opt morți și 34 de răniți. Atacul și resturile aparatelor au afectat clădiri de locuit, infrastructură și zona centrală a capitalei.",
     "content_ro": "• **Bilanțul prezentat de autorități indică opt persoane ucise și 34 rănite.** Informațiile au fost comunicate de președintele ucrainean Volodimir Zelenski și de primarul Kievului, Vitali Kliciko. Dintre răniți, 17 au fost transportați la spital.\n\n• **Loviturile și resturile dronelor au ajuns în mai multe sectoare ale capitalei.** În Sviatoșîn, un bloc cu nouă etaje a fost afectat de un incendiu. În sectorul Dnipro au fost avariate o clădire cu cinci etaje și o instalație de infrastructură, iar în Desnianski au căzut resturi în apropierea unor locuințe private.\n\n• **Centrul orașului a fost afectat în apropierea operei și a ambasadei Germaniei.** Resturi ale unei drone Shahed au ajuns pe carosabil în sectorul Șevcenko, unde au luat foc automobile parcate. Zelenski a declarat că și clădirea misiunii diplomatice germane a suferit avarii.\n\n• **În Obolon au ars vehicule, iar salvatorii au găsit o persoană decedată.** Potrivit relatărilor, atacurile au vizat și clădiri rezidențiale, precum și obiective energetice. Echipele de intervenție au acționat în mai multe puncte ale orașului pentru salvare și înlăturarea efectelor loviturilor.\n\n• **Zelenski a cerut sprijin suplimentar pentru apărarea antiaeriană a Ucrainei.** El a indicat necesitatea unor sisteme de apărare, a muniției pentru avioanele F–16 și a accelerării producției de rachete interceptoare. În aceeași zi, potrivit relatărilor, au fost atacate o autogară din Harkiv și o clădire de locuințe din Zaporijjea.",
     "importance_score": 38.0,
-    "top_rank": 60,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4163,7 +4125,7 @@
     "lead_ro": "Băiatul în vârstă de nouă ani nu a ajuns acasă după ce a plecat de la școală, pe 2 decembrie. Poliția a demarat căutările și a anunțat ulterior că l-a găsit, precizând că nu a fost victima unei infracțiuni.",
     "content_ro": "• **Constantin David-Mattias, în vârstă de nouă ani, a plecat de la școală după încheierea cursurilor, pe 2 decembrie**, însă nu a ajuns la locuința sa din Brașov. Polițiștii au început verificările pentru a-i stabili locul în care se afla.\n\n• **Autoritățile au solicitat sprijinul publicului în timpul căutărilor.** Persoanele care îl văzuseră pe copil sau aveau informații relevante erau îndrumate să contacteze poliția ori să apeleze numărul unic de urgență 112.\n\n• **Polițiștii l-au identificat pe băiat în urma operațiunilor de căutare.** Inspectoratul de Poliție Județean Brașov a confirmat că minorul semnalat ca dispărut a fost găsit, fără să precizeze în comunicare locul sau împrejurările în care a fost depistat.\n\n• **Potrivit poliției, copilul nu a fost victima unei infracțiuni și nu a fost implicat într-o faptă penală.** Instituția a anunțat că verifică în continuare circumstanțele cazului. Informațiile făcute publice nu explică traseul băiatului după plecarea de la școală și nici motivul pentru care acesta nu a ajuns acasă.",
     "importance_score": 38.0,
-    "top_rank": 61,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4207,7 +4169,7 @@
     "lead_ro": "Neymar a vorbit într-o emisiune braziliană despre deteriorarea relației sale cu Kylian Mbappé la PSG. El a amintit sosirea lui Lionel Messi, tensiunile care au crescut între cei doi și sfatul primit de la Leonardo de a se apropia de jucătorul francez.",
     "content_ro": "• **Neymar a descris destrămarea prieteniei drept una dintre amintirile dureroase ale carierei sale.** Căpitanul lui Santos, în vârstă de 34 de ani, a rememorat la emisiunea braziliană Os Donos da Bola perioada în care era apropiat de Kylian Mbappé și cei doi se înțelegeau bine.\n\n• **Schimbarea relației a fost observată după transferul lui Messi la PSG.** Potrivit lui Neymar, în anturajul lor se vorbea despre posibilitatea ca sosirea starului argentinian să-l fi afectat pe Mbappé. Brazilianul a remarcat schimbări de atitudine și neînțelegeri care au alimentat treptat tensiunile.\n\n• **Cei doi s-au îndepărtat în cele din urmă unul de celălalt.** Neymar și-a amintit că buna înțelegere de la început a fost înlocuită de conflicte tot mai dese. Pentru el, situația a fost o dezamăgire personală, având în vedere apropierea lor inițială.\n\n• **Leonardo îl îndemnase pe Neymar să păstreze o relație apropiată cu Mbappé.** Fostul oficial al PSG i-a dat acest sfat, potrivit brazilianului, în perioada în care legătura dintre jucători se deteriora. Relatarea sugerează că tensiunile erau observate și în interiorul clubului.\n\n• **Relația cu Mbappé a avut o legătură parțială cu plecarea lui Neymar, dar nu a fost singurul motiv.** Brazilianul a spus că Mbappé a rămas la PSG, în timp ce el a plecat, însă a precizat separat că decizia de a părăsi clubul nu s-a bazat doar pe conflictul dintre ei.",
     "importance_score": 38.0,
-    "top_rank": 62,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4250,7 +4212,7 @@
     "lead_ro": "Premierul Luca Niculescu a declarat că proiectul bugetului pentru 2027 va fi pregătit până la sfârșitul anului, deși reducerea deficitului va îngreuna elaborarea acestuia. Procentul de indexare a pensiilor nu a fost stabilit, iar discuțiile privind valoarea majorării continuă.",
     "content_ro": "• **Proiectul bugetului pentru 2027 este programat să fie finalizat până la sfârșitul anului.** Premierul Luca Niculescu a prezentat acest calendar după vizita la Târgul Gaudeamus și a spus că executivul urmărește respectarea termenului.\n\n• **Reducerea deficitului va face dificilă pregătirea bugetului.** Potrivit premierului, consolidarea fiscală trebuie să continue, iar deficitul bugetar ar urma să scadă cu aproximativ un punct procentual. La presiunea bugetară se adaugă absența fondurilor din PNRR, cu un impact estimat la circa 1,5 puncte procentuale.\n\n• **Procentul de indexare a pensiilor nu a fost încă decis.** Niculescu nu a confirmat nici varianta de 5%, nici pe cea de 7,3%, menționate în întrebările jurnaliștilor. El a precizat că autoritățile încă lucrează la valoare și urmăresc o majorare consistentă.\n\n• **Discuțiile despre pensii au început cu reprezentanți ai guvernului și ai coaliției.** La consultări participă ministrul Finanțelor, Alexandru Nazare, ministrul Muncii, Florin Manole, și partenerii de coaliție. Premierul a afirmat că există timp pentru pregătirea deciziei.\n\n• **Stabilirea sumei depinde și de datele legate de PNRR.** Niculescu a spus că guvernul așteaptă aceste informații înainte de a anunța un procent. Valoarea finală trebuie stabilită ținând cont de constrângerile bugetare și de angajamentul privind reducerea deficitului.",
     "importance_score": 38.0,
-    "top_rank": 63,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4288,7 +4250,7 @@
     "lead_ro": "Ministrul Muncii din România a indicat domeniile electrificării, energiei și protecției mediului printre cele cu perspective importante. Florin Manole a spus că dezvoltarea inteligenței artificiale face dificilă anticiparea pieței muncii, iar serviciile sociale și sănătatea mintală rămân, de asemenea, domenii relevante.",
     "content_ro": "• **Meseriile legate de electrificare ar putea avea perspective favorabile.** Invitat miercuri seara la Digi24, ministrul Muncii, Florin Manole, a menționat transportul electric, infrastructura aferentă, precum și ocupațiile de electrician și inginer. În opinia sa, aceste domenii pot conta atât în România, cât și pe plan internațional.\n\n• **Energia și protecția mediului sunt alte sectoare considerate importante.** Ministrul le-a inclus între domeniile cu relevanță pentru anii următori și a precizat că oportunitățile viitoare nu se limitează la profesiile tehnice.\n\n• **Evoluția inteligenței artificiale complică estimările despre piața muncii.** Manole a explicat că schimbările tehnologice fac dificilă identificarea exactă a ocupațiilor care vor câștiga sau pierde cerere în următorii ani. Potrivit relatării sale despre o conferință recentă de la Torino privind AI și ocuparea, participanții nu au formulat prognoze ferme pentru un orizont de zece ani.\n\n• **Folosirea instrumentelor digitale poate deveni o competență necesară pe scară largă.** Ministrul consideră că și angajații instituțiilor publice pot utiliza inteligența artificială pentru analize și evaluări. Acest lucru presupune folosirea atentă a instrumentelor și verificarea rezultatelor obținute.\n\n• **Profesiile cu interacțiune directă cu oamenii vor rămâne relevante.** Manole a indicat serviciile sociale și domeniul sănătății mintale printre direcțiile importante pentru viitor. În aceste activități, sprijinul acordat persoanelor continuă să aibă un rol central, chiar și în contextul schimbărilor tehnologice.",
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4322,7 +4284,7 @@
     "lead_ro": "Rusia va fi reprezentată la summitul G20 de la Miami din această lună, a declarat miercuri preşedintele american Donald Trump, dar a lăsat deschis subiectul unei eventuale participări a lui Vladimir P...",
     "content_ro": "Rusia va fi reprezentată la summitul G20 de la Miami din această lună, a declarat miercuri preşedintele american Donald Trump, dar a lăsat deschis subiectul unei eventuale participări a lui Vladimir Putin, relatează dpa, potrivit Agerpres.",
     "importance_score": 35.0,
-    "top_rank": 65,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4360,7 +4322,7 @@
     "lead_ro": "Antreprenorul Lénárd András a prezentat, în cadrul unei întâlniri cu publicul, proiectul unui parc tematic propus la marginea municipiului Miercurea-Ciuc. Prima etapă ar putea începe în primăvara următoare, iar deschiderea este planificată pentru 2028.",
     "content_ro": "• **Parcul este propus în apropiere de Miercurea-Ciuc:** Lénárd András a prezentat planurile Dracula Park Transylvania în fața a aproximativ 50 de persoane, la o întâlnire la care participarea a necesitat înscriere prealabilă. Cei mai mulți dintre cei prezenți erau antreprenori locali.\n\n• **Conceptul ar pune în valoare diversitatea culturală a Transilvaniei:** organizatorii intenționează să redea regiunea în sens larg printr-un spațiu tematic. Identitatea vizuală și decorurile ar completa oferta de atracții recreative.\n\n• **Proiectul este conceput ca un parc de distracții:** planurile includ jocuri, turnuri, montagne russe și alte activități pentru vizitatori. Așadar, amplasamentul ar urma să ofere divertisment, nu doar un spațiu de expunere.\n\n• **Prima fază ar putea ocupa două hectare:** începerea lucrărilor este prevăzută pentru primăvara următoare, iar inaugurarea întregului complex este estimată pentru 2028. Calendarul indică etapele avute în vedere în prezent de inițiatorul proiectului.\n\n• **Estimarea prezentată este de până la 500.000 de vizitatori pe an:** acesta este obiectivul de audiență comunicat pentru viitoarea atracție. La întâlnire, Lénárd a descris investiția drept un parc de agrement cu tematică transilvăneană.",
     "importance_score": 35.0,
-    "top_rank": 66,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4399,7 +4361,7 @@
     "lead_ro": "Alexandru Muraru, vicepreședinte PNL, a acuzat PSD că pregătește schimbări pentru companiile de stat, în timp ce nu a susținut legea salarizării unitare. Potrivit liberalului, noile reguli ar putea permite majorări de salarii și angajări inclusiv în societăți care înregistrează pierderi.",
     "content_ro": "• **Vicepreședintele PNL a criticat PSD pentru modificările pregătite în cazul companiilor de stat.** Alexandru Muraru susține că regulile pentru aceste societăți și pentru regiile autonome ar fi schimbate fără suficientă transparență. Sursa nu oferă detalii despre forma concretă a modificărilor sau calendarul adoptării lor.\n\n• **Muraru afirmă că schimbările ar putea facilita creșteri salariale și angajări suplimentare.** În opinia sa, posibilitatea s-ar aplica inclusiv unor companii care au pierderi. Aceste afirmații îi aparțin liderului liberal, iar materialul nu prezintă prevederile exacte ale regulilor vizate.\n\n• **Liberalul a comparat inițiativa cu lipsa sprijinului pentru legea salarizării unitare.** Muraru a declarat că proiectul ar fi adus majorări pentru aproximativ două treimi dintre angajații din sectorul public și ar fi urmărit reducerea diferențelor salariale existente. El susține că PSD nu a sprijinit adoptarea legii.\n\n• **Muraru a asociat blocarea reformei cu pierderea a 770 de milioane de euro din PNRR.** Politicianul a prezentat această sumă drept cost al impasului privind legea salarizării. Sursa nu detaliază mecanismul prin care s-ar fi ajuns la pierderea fondurilor și nu oferă explicații suplimentare.\n\n• **Vicepreședintele PNL a invocat și majorările obținute în instanță de anumite categorii profesionale.** El a menționat magistrații drept exemplu și a susținut că astfel de creșteri au avut loc fără o reformă generală a sistemului. Materialul nu include reacția PSD la acuzațiile formulate de Muraru.",
     "importance_score": 35.0,
-    "top_rank": 67,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4442,6 +4404,44 @@
     "lead_ro": "Cel puțin patru persoane au murit, iar alte unsprezece au fost rănite într-un incendiu izbucnit într-un imobil din Sant Boi de Llobregat. Localitatea catalană se află la aproximativ 12 kilometri vest de Barcelona.",
     "content_ro": "• **Incendiul dintr-un bloc cu patru etaje s-a soldat cu cel puțin patru decese și unsprezece răniți.** Clădirea se află în Sant Boi de Llobregat, o localitate din Catalonia situată la circa 12 kilometri vest de Barcelona.\n\n• **Pompierii au fost alertați în jurul orei locale 4:00 dimineața.** Serviciile regionale din Catalonia au comunicat miercuri dimineață informațiile despre victime și persoanele rănite, după intervenția la imobil.\n\n• **Flăcările au rămas limitate la o parte a clădirii, iar incendiul a fost stins.** Potrivit informării pompierilor, focul nu a cuprins și celelalte părți ale blocului, iar intervenția a pus capăt incendiului.\n\n• **Unul dintre răniți se afla în stare gravă și a fost dus la spitalul Vall d’Hebron din Barcelona.** Alte patru persoane, cu răni mai puțin grave, au primit îngrijiri în spitale diferite.\n\n• **Șase persoane cu leziuni ușoare nu au avut nevoie de internare.** Bilanțul prezentat cuprinde astfel un rănit în stare gravă, patru persoane transportate la spital pentru leziuni mai ușoare și șase cazuri tratate fără spitalizare.",
     "importance_score": 35.0,
+    "top_rank": 67,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_0cd2a62cf2",
+    "slug": "tuz-rongalta-meg-egy-kolozsvari-csaladi-haz-tetoszerkezetet-0cd2a6",
+    "tags": [
+      "kolozsvar",
+      "tuz",
+      "tuzoltok",
+      "cigaretta"
+    ],
+    "fingerprint": "1eb4b44bc7404e4ed918788aeceb1118",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Egy cigarettacsikk miatt gyulladt ki egy kolozsvári ház (VIDEÓ)",
+        "link": "https://maszol.ro/belfold/Egy-cigarettacsikk-miatt-gyulladt-ki-egy-kolozsvari-haz-VIDEO"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "VIDEO. Incendiu violent în municipiul Satu Mare! O mașină a ars ca o torță în fața unei case",
+        "link": "https://www.presasm.ro/video-incendiu-violent-in-municipiul-satu-mare-o-masina-a-ars-ca-o-torta-in-fata-unei-case/54568"
+      }
+    ],
+    "published_at": 1796243400,
+    "title_hu": "Tűz rongálta meg egy kolozsvári családi ház tetőszerkezetét",
+    "lead_hu": "Tűz ütött ki egy családi házban Kolozsváron, az Alexandru Odobescu utcában, a szerda hajnal előtti éjszakán. Az előzetes vizsgálat szerint egy el nem oltott cigaretta okozhatta a tüzet; a lángok a tető egészére átterjedtek.",
+    "content_hu": "• **A tűz egy kolozsvári lakóházban keletkezett.** A lángok a szerda előtti éjszaka csaptak fel az Alexandru Odobescu utcában álló családi házban, majd elérték az épület teljes tetőszerkezetét.\n\n• **A tűzoltók mintegy 30 ezer liter vizet használtak az oltáshoz.** A beavatkozás nagyságát a tetőre is átterjedő tűz indokolta; a tűzoltóság ennyi víz felhasználásáról számolt be.\n\n• **A fagyos körülmények nehezítették a munkát.** A tűzcsapok befagytak, az úttesten pedig jég alakult ki, ami bonyolította a helyszíni beavatkozást.\n\n• **Az első vizsgálati megállapítások egy el nem oltott cigarettára utalnak.** Ez lehetett a tűz forrása, de a közölt információk szerint az okra vonatkozó megállapítás előzetes.\n\n• **A tűz a tetőszerkezet egészére kiterjedt.** A rendelkezésre álló beszámoló nem közöl adatot sérültekről, illetve a házban keletkezett további károkról.",
+    "title_ro": "Incendiu la acoperișul unei case din Cluj-Napoca",
+    "lead_ro": "Un incendiu a izbucnit într-o locuință de pe strada Alexandru Odobescu din Cluj-Napoca, în noaptea dinaintea zilei de miercuri. Potrivit evaluării preliminare, focul ar fi putut porni de la o țigară nestinsă și s-a extins la întregul acoperiș.",
+    "content_ro": "• **Incendiul a cuprins o casă din Cluj-Napoca.** Flăcările au izbucnit în noaptea de dinaintea zilei de miercuri, la o locuință de pe strada Alexandru Odobescu, și au ajuns la întreaga structură a acoperișului.\n\n• **Pompierii au folosit aproximativ 30.000 de litri de apă.** Cantitatea a fost necesară pentru intervenția asupra focului care se răspândise pe acoperiș, potrivit informațiilor comunicate de pompieri.\n\n• **Temperaturile scăzute au îngreunat intervenția.** Hidranții erau înghețați, iar pe carosabil se formase gheață, condiții care au complicat acțiunea echipajelor.\n\n• **Primele verificări indică drept posibilă cauză o țigară nestinsă.** Aceasta ar fi putut declanșa incendiul, însă informația privind originea focului este preliminară.\n\n• **Flăcările s-au extins pe întreaga suprafață a acoperișului.** Relatarea disponibilă nu precizează dacă au existat persoane rănite și nici nu oferă detalii suplimentare despre pagubele produse locuinței.",
+    "importance_score": 33.0,
     "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
@@ -5073,7 +5073,7 @@
     "title_ro": "Studentă la 19 ani, Andreea Denisa Boțoacă a murit la o zi după aniversare",
     "lead_ro": "Andreea Denisa Boțoacă a murit la 19 ani, la o zi după ce și-a sărbătorit ziua de naștere, în satul Valea Sălciilor din județul Buzău. Necropsia a indicat drept cauză ruptura unui anevrism al arterei splenice.",
     "content_ro": "• **Andreea Denisa Boțoacă a murit la vârsta de 19 ani**, la o zi după ce își aniversase ziua de naștere, pe 27 noiembrie. Tânăra se afla acasă, în Valea Sălciilor, județul Buzău.\n\n• **Era studentă în primul an la Universitatea de Medicină și Farmacie „Carol Davila” din București**, la specializarea Tehnică Dentară. În același an absolvise Colegiul Național Pedagogic din Buzău, cu media 9,62.\n\n• **Mama ei a găsit-o inconștientă în baie**, după ce a auzit un zgomot la etajul locuinței. Au fost chemate echipaje medicale din Buzău, însă intervenția nu a putut să-i salveze viața, iar medicii au constatat decesul.\n\n• **Potrivit necropsiei, decesul a fost provocat de ruperea unui anevrism al arterei splenice.** Artera respectivă asigură circulația sângelui către splină. Vestea a îndurerat comunitatea din Valea Sălciilor, localitate aflată în comuna Tisău.\n\n• **Înmormântarea era programată miercuri, în satul natal al tinerei.** Un fost profesor a transmis un mesaj de rămas-bun, amintind că Boțoacă îi fusese elevă. Părinții ei, Lucian și Gelica Boțoacă, și-au pierdut unicul copil.",
-    "importance_score": 33.0,
+    "importance_score": 30.0,
     "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
@@ -6004,83 +6004,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_73fda0e171",
-    "slug": "egyezteteseket-kezdett-a-pnl-es-az-usr-temes-megyeben-73fda0",
-    "tags": [
-      "pnl",
-      "usr",
-      "timisoara",
-      "judetul-timis",
-      "colaborare-politica"
-    ],
-    "fingerprint": "a50a5c05d8a7719201a92d23a65f0bf5",
-    "category": "Politika",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Liderul PNL Timiş anunță că a demarat discuţiile cu USR privind conturarea unui proiect reformator de dreapta",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/liderul-pnl-timis-anunta-ca-a-demarat-discutiile-cu-usr-privind-conturarea-unui-proiect-reformator-de-dreapta-4062735"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "PNL propune USR înființarea unui proiect reformator de dreapta „unde putem duce aceste bătălii politice împreună”",
-        "link": "https://stirileprotv.ro/stiri/politic/pnl-propune-usr-infiintarea-unui-proiect-reformator-de-dreapta-unde-putem-duce-aceste-batalii-politice-impreuna.html"
-      }
-    ],
-    "published_at": 1796232950,
-    "title_hu": "Egyeztetéseket kezdett a PNL és az USR Temes megyében",
-    "lead_hu": "A PNL és az USR Temes megyei szervezetei megkezdték a közös politikai és közigazgatási együttműködés lehetőségeinek feltérképezését. A felek a temesvári és megyei intézmények működéséről is tárgyaltak; az egyeztetések folytatódnak.",
-    "content_hu": "• **A két párt megkezdte az együttműködés előkészítését:** Marilen Pirtea, a PNL Temes megyei elnöke szerint szerdán tartották az első hivatalos találkozót a szervezetek vezető csapatai. A megbeszélés célja egy reformorientált jobboldali projekt körvonalazása volt.\n\n• **A tárgyalások a helyi közigazgatásra is kiterjedtek:** a résztvevők Temesvár önkormányzati működéséről és a Temes megyei intézmények feladatairól egyeztettek. Pirtea közlése szerint a párbeszédet folytatják, és annak egyik célja egy városi, illetve megyei együttműködési megállapodás kidolgozása.\n\n• **A nyilvános tájékoztatást közösen tervezik:** Pirtea azt jelezte, hogy a folyamat alakulásáról és az elfogadott döntésekről a két szervezet egyeztetett üzenetekben kíván beszámolni.\n\n• **Az USR országos szinten is közös projektek kereséséről döntött:** Sorin Șipoș, a párt Temes megyei vezetője szerint azt vizsgálják, mely politikai ügyekben tudnak a PNL-lel együtt fellépni, illetve hol nyílhat lehetőség közös helyi és megyei választási győzelemre 2028-ban.\n\n• **Az USR Temesvár vállalásainak és értékeinek megőrzését hangsúlyozta:** Șipoș a 2024-es helyhatósági választásokon bemutatott, Alianța Temesvár Unită nevű szövetség programját, a város modernizációját, a demokratikus és európai értékeket, valamint a lakosság életszínvonalának javítását emelte ki. Az USR emellett politikai és közigazgatási együttműködési protokollt javasolt a PNL-nek.",
-    "title_ro": "PNL și USR au început discuții pentru cooperare în județul Timiș",
-    "lead_ro": "Organizațiile PNL și USR din Timiș au început să analizeze posibilitățile unei colaborări politice și administrative. Discuțiile au vizat și funcționarea instituțiilor din Timișoara și din județ, iar dialogul urmează să continue.",
-    "content_ro": "• **Cele două partide au început pregătirile pentru o colaborare:** Marilen Pirtea, președintele PNL Timiș, a declarat că miercuri a avut loc prima întâlnire oficială între echipele de conducere ale organizațiilor. Scopul discuției a fost conturarea unui proiect de dreapta cu orientare reformatoare.\n\n• **Agenda a inclus administrația locală:** participanții au discutat despre funcționarea administrației din Timișoara și despre instituțiile județului Timiș. Potrivit lui Pirtea, consultările vor continua, iar unul dintre obiective este elaborarea unui acord de colaborare pentru municipiu și județ.\n\n• **Informarea publică ar urma să fie coordonată:** Pirtea a precizat că cele două organizații intenționează să comunice în comun evoluția demersului și deciziile convenite, pe baza unor mesaje agreate de ambele părți.\n\n• **USR a decis să caute proiecte comune și la nivel național:** Sorin Șipoș, liderul organizației județene, a afirmat că partidul analizează în ce teme politice poate acționa împreună cu PNL și unde ar putea exista șanse pentru victorii comune în administrațiile locale și județene în 2028.\n\n• **USR Timișoara a invocat angajamentele și valorile asumate:** Șipoș a menționat programul Alianței Timișoara Unită prezentat la alegerile locale din 2024, modernizarea orașului, valorile democratice și europene, precum și creșterea nivelului de trai. USR a propus PNL încheierea unui protocol de colaborare politică și administrativă.",
-    "importance_score": 28.0,
-    "top_rank": 108,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_68371a863b",
-    "slug": "a-spanyol-csendorseg-sanchez-kesobbi-vizsgalatat-javasolja-68371a",
-    "tags": [
-      "spania",
-      "pedro-sanchez",
-      "psoe",
-      "garda-civila"
-    ],
-    "fingerprint": "2e6ffb6abc7a1c6fa3803d914d5b9716",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Fostul premier spaniol Pedro Sanchez, în colimatorul Gărzii Civile din Spania pentru un presupus amestec în dosarele judiciare care îi vizează pe apropiaţii săi",
-        "link": "https://www.g4media.ro/fostul-premier-spaniol-pedro-sanchez-in-colimatorul-garzii-civile-din-spania-pentru-un-presupus-amestec-in-dosarele-judiciare-care-ii-vizeaza-pe-apropiatii-sai.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Garda Civilă cere anchetarea premierului Sanchez. Presupusele sale intervenții în Justiție",
-        "link": "https://adevarul.ro/stiri-externe/europa/garda-civila-cere-anchetarea-premierului-sanchez-2576121.html"
-      }
-    ],
-    "published_at": 1796232906,
-    "title_hu": "A spanyol csendőrség Sánchez későbbi vizsgálatát javasolja",
-    "lead_hu": "A spanyol csendőrség jelentése szerint indokolt lehet Pedro Sánchez kapcsolatainak és szerepének kivizsgálása egy, a PSOE-hez kötött feltételezett csoport ügyében. A hatóság a jelenlegi miniszterelnöki mandátum lejárta után indítana személyesen rá irányuló vizsgálatot, mivel tisztsége mentességet biztosít számára.",
-    "content_hu": "• **A csendőrség Sánchez szerepének vizsgálatát javasolja** egy olyan ügyben, amelyben a hatóságok szerint a Spanyol Szocialista Munkáspárton belül működhetett egy csoport, amely beavatkozhatott a kormányfő közeli munkatársait érintő bírósági eljárásokba. A nyomozók jelentése alapján az ügyészségi vizsgálat kiterjesztése a miniszterelnökre is indokolt lehet.\n\n• **A jelentés a jelenlegi mandátum lejárta utáni eljárást vet fel.** Sánchez hivatalban lévő kormányfőként mentességet élvez; a csendőrség ezért a személyére irányuló vizsgálat megkezdését későbbre javasolja. A dokumentum a hatóságok által összegyűjtött, jelenlegi szakaszban rendelkezésre álló jelzésekre hivatkozik, nem jogerős megállapításokra.\n\n• **A nyomozók szerint Sánchez érintettsége további ellenőrzést igényel.** A jelentés azt mérlegeli, hogy a miniszterelnök tudhatott a csoport tevékenységéről, annak kedvezményezettje lehetett, illetve részt vehetett az ezekhez kapcsolódó döntésekben. Ezek egyelőre a nyomozó hatóság feltételezései.\n\n• **Az ügy középpontjában Leire Diez korábbi szocialista aktivista áll.** A róla elnevezettként említett ügyben májusban házkutatást tartottak a PSOE madridi székházában. Sánchez 2017 óta vezeti a pártot.\n\n• **A jelentés a parlamenti választási vereség után három nappal került nyilvánosságra.** Sánchez nyolc évig állt a kormány élén. A csendőrség a pártban feltételezett csoport és a kormányfő közötti kapcsolatokat is tisztázandónak tartja.",
-    "title_ro": "Garda Civilă propune verificarea lui Sánchez după încheierea mandatului",
-    "lead_ro": "Un raport al Gărzii Civile spaniole indică necesitatea examinării legăturilor și a rolului lui Pedro Sánchez într-un caz privind un grup despre care anchetatorii cred că ar fi activat în cadrul PSOE. Autorii documentului propun ca o eventuală investigație care îl vizează personal să înceapă după încheierea mandatului său, deoarece funcția actuală îi oferă imunitate.",
-    "content_ro": "• **Garda Civilă recomandă verificarea rolului lui Sánchez** într-un dosar referitor la un grup despre care anchetatorii suspectează că ar fi funcționat în Partidul Socialist Muncitoresc Spaniol și s-ar fi implicat în proceduri judiciare care îi privesc pe apropiații premierului. Raportul indică faptul că examinarea cazului ar putea fi extinsă asupra șefului guvernului.\n\n• **Documentul propune ca o investigație personală să fie luată în calcul după mandat.** Sánchez beneficiază de imunitate în calitate de prim-ministru aflat în funcție, iar autorii raportului consideră necesară clarificarea situației sale după încetarea acestei protecții. Evaluarea se bazează pe indicii adunate până în etapa actuală a anchetei, nu pe o hotărâre judecătorească definitivă.\n\n• **Anchetatorii afirmă că posibila implicare a premierului trebuie verificată.** Raportul analizează ipoteza că Sánchez ar fi cunoscut activitățile grupului, ar fi putut beneficia de ele și ar fi luat parte la decizii asociate. Acestea sunt suspiciuni formulate în cadrul anchetei, nu fapte stabilite de instanță.\n\n• **Leire Diez, fostă militantă socialistă, se află în centrul dosarului.** În luna mai, autoritățile au efectuat o percheziție la sediul PSOE din Madrid. Sánchez conduce formațiunea din 2017.\n\n• **Raportul a fost publicat la trei zile după înfrângerea electorală a socialiștilor.** Sánchez s-a aflat la conducerea guvernului timp de opt ani. Garda Civilă consideră că trebuie lămurite și legăturile pe care acesta le-ar fi putut avea cu grupul cercetat.",
-    "importance_score": 28.0,
-    "top_rank": 109,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_5d9a6a6c3f",
     "slug": "nicusor-dan-nem-lehet-elore-jelezni-atterjed-e-a-haboru-5d9a6a",
     "tags": [
@@ -6115,7 +6038,7 @@
     "lead_ro": "Președintele român Nicușor Dan a comentat avertismentul lui Marco Rubio privind posibilitatea ca războiul ruso-ucrainean să implice și alte state. Dan a invocat rolul de descurajare al NATO și dezvoltarea industriei europene de apărare.",
     "content_ro": "• **Nicușor Dan consideră că evoluția conflictului nu poate fi prevăzută cu certitudine în acest moment.** Președintele României a făcut declarația miercuri, răspunzând avertismentului lui Marco Rubio, secretarul de stat american, despre posibila extindere a războiului dincolo de Rusia și Ucraina.\n\n• **Rubio a abordat riscul escaladării în contextul reuniunii NATO de la Bruxelles.** El a apreciat că un conflict prelungit și blocat poate căpăta amploare, ajungând să afecteze alte țări sau regiuni.\n\n• **Oficialul american a invocat două incidente pentru a ilustra riscurile.** Printre exemple s-au numărat atacul forțelor ucrainene asupra unei corvete ruse în apropierea coastelor Libiei și o tentativă de sabotaj la compania estoniană din domeniul apărării Threod Systems. Autoritățile estoniene au atribuit acest din urmă caz serviciilor secrete ruse.\n\n• **Dan a prezentat descurajarea drept direcția de bază a NATO.** El a amintit că, înainte de atacul Rusiei asupra Ucrainei din 2022, puțini specialiști anticipau o asemenea evoluție, argumentând astfel că nici acum nu se pot face predicții sigure.\n\n• **Președintele a legat descurajarea de cheltuielile militare și cooperarea europeană.** Potrivit lui, resursele alocate înarmării și eforturile comune pentru dezvoltarea industriei de apărare din Europa fac parte din această abordare a NATO.",
     "importance_score": 28.0,
-    "top_rank": 110,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6153,7 +6076,7 @@
     "lead_ro": "Oprirea termocentralei de la Halânga a întrerupt furnizarea agentului termic pentru aproximativ 40% dintre locuințele din Drobeta-Turnu Severin. Primăria, care se confruntă cu dificultăți financiare, a cerut sprijinul Guvernului, iar întreruperea afectează și școli și secții ale spitalului județean.",
     "content_ro": "• **Aproape 14.000 de locuințe au rămas fără încălzire** în Drobeta-Turnu Severin după ce termocentrala de la Halânga și-a întrerupt activitatea marți, în jurul prânzului. Potrivit primarului, sistarea serviciului afectează aproximativ 40% dintre apartamentele orașului; temperatura exterioară ajunsese la circa minus 10 grade Celsius.\n\n• **Oprirea este legată de lipsa fondurilor pentru achiziția păcurii.** Centrala s-a oprit la zece zile după ce fusese repornită. Pe fondul datoriilor acumulate de municipalitate, furnizorii solicită plata înainte de livrarea combustibilului, iar cheltuielile de funcționare apasă asupra bugetului local.\n\n• **Administrația locală a cerut ajutor financiar de la Guvern pentru reluarea încălzirii.** Primăria alocase anterior patru milioane de lei pentru combustibil, sumă care a acoperit doar o perioadă scurtă. Anul trecut, municipalitatea a cheltuit 90 de milioane de lei pentru sistem și a încasat 50 de milioane; nu există informații privind acordarea împrumutului de 25 de milioane solicitat anterior de la Trezorerie.\n\n• **Întreruperea afectează nouă unități de învățământ și spitalul județean.** Unele școli au redus durata orelor și a pauzelor, iar pentru unitățile fără altă sursă de încălzire este luată în calcul predarea online. Problemele privesc două secții ale spitalului; pacientele din maternitate au fost mutate temporar în spații încălzite.\n\n• **Sistemul centralizat implică o povară financiară importantă pentru municipiu.** Rețeaua a aparținut fostei RAAN, aflată în faliment, și este închiriată în prezent de primărie de la lichidator. Ca soluție pe termen mai lung, autoritățile locale au în vedere extinderea rețelei de gaze și renunțarea la actualul sistem de termoficare.",
     "importance_score": 28.0,
-    "top_rank": 111,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6192,7 +6115,7 @@
     "lead_ro": "Producția mai slabă a turbinelor eoliene și temperaturile foarte scăzute au împins în sus prețurile energiei electrice în Europa. În Marea Britanie, tariful pentru ziua următoare a atins cel mai înalt nivel din 2022, iar în Germania s-a dublat.",
     "content_ro": "• **Reducerea energiei eoliene și vremea rece au contribuit simultan la scumpirea electricității.** O parte din producția regenerabilă mai mică trebuie compensată de centrale pe gaz, în timp ce temperaturile joase sporesc cererea de curent în Europa. Evoluția poate adăuga presiuni asupra cheltuielilor companiilor și gospodăriilor.\n\n• **În Marea Britanie, energia cu livrare în ziua următoare a ajuns la 327 de lire pe megawat-oră.** Este cel mai ridicat nivel înregistrat după criza energetică din 2022, potrivit platformei Epex Spot SE. În Germania, prețul a urcat la 558 de euro pe megawat-oră, dublu față de nivelul anterior.\n\n• **Producția eoliană britanică ar putea coborî joi după-amiază la 4,5 gigawați.** Estimarea operatorului național al sistemului energetic indică o valoare sub jumătate din media acestui an. În Germania, pentru zilele următoare este anticipată o diminuare de la peste 20 de gigawați la aproximativ 2 gigawați.\n\n• **Vremea rece poate menține consumul la un nivel ridicat și în zilele următoare.** Calculele Bloomberg estimează că vârful cererii de joi va depăși 70 de gigawați în Germania și 42 de gigawați în Marea Britanie. Cererea mai mare, combinată cu oferta eoliană redusă, sporește rolul surselor convenționale de producție.\n\n• **Gazul mai scump mărește costul înlocuirii energiei eoliene care nu mai este produsă.** Prețurile gazelor sunt influențate și de conflictul din Orientul Mijlociu. Situația evidențiază cât de repede pot afecta furnizarea fluctuațiile producției regenerabile dependente de vreme și cum acestea pot alimenta noi presiuni asupra costurilor în Europa.",
     "importance_score": 28.0,
-    "top_rank": 112,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6230,7 +6153,7 @@
     "lead_ro": "Guvernul condus de Sébastien Lecornu analizează mai multe căi pentru adoptarea bugetului francez pe 2027, inclusiv folosirea articolului 49.3 din Constituție. Nu a fost luată o hotărâre finală, iar discuțiile cu partidele continuă; opoziția poate răspunde printr-o moțiune de cenzură.",
     "content_ro": "• **Aplicarea articolului 49.3 este una dintre variantele analizate** pentru adoptarea bugetului pe 2027. Premierul Sébastien Lecornu a discutat miercuri despre posibilitatea folosirii procedurii, care ar permite trecerea proiectului fără un vot parlamentar. Purtătorul de cuvânt Mathieu Lefevre a precizat că guvernul nu a luat încă o decizie definitivă.\n\n• **Executivul încearcă, deocamdată, să ajungă la un compromis.** Potrivit lui Lefevre, consultările politice sunt în desfășurare, iar alte soluții rămân posibile. Lecornu urmează să continue întâlnirile cu partidele pe parcursul săptămânii.\n\n• **Guvernul minoritar își propune să adopte bugetul înainte de Crăciun.** Procesul este complicat de opoziția fermă a partidelor față de planurile cabinetului de reducere a deficitului. Disputa are loc înaintea alegerilor prezidențiale programate în aprilie și mai.\n\n• **Componența parlamentului limitează opțiunile guvernului.** După alegerile legislative anticipate din 2024, nicio forță politică nu a obținut majoritatea. Guvernele minoritare care au urmat au folosit deja articolul 49.3 pentru adoptarea unor proiecte bugetare.\n\n• **Procedura poate atrage o moțiune de cenzură din partea opoziției.** O astfel de inițiativă ar putea pune în pericol guvernul și l-ar putea determina să facă concesii. Nu există încă o decizie finală privind modalitatea de adoptare a bugetului pe 2027 sau termenii unui posibil acord.",
     "importance_score": 28.0,
-    "top_rank": 113,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6268,7 +6191,7 @@
     "lead_ro": "De la 1 ianuarie 2027, pasagerii navelor de croazieră care fac escală în portul Zeebrugge vor plăti o taxă de patru euro, aprobată de consiliul orașului Bruges. Suma va crește în următorii doi ani, iar persoanele care încep sau încheie călătoria în Zeebrugge vor fi exceptate.",
     "content_ro": "• **Noua taxă va intra în vigoare la 1 ianuarie 2027:** Consiliul local din Bruges a aprobat perceperea a patru euro pentru fiecare pasager al unei nave de croazieră care oprește în portul Zeebrugge. Măsura urmărește ca vizitatorii de scurtă durată să contribuie la cheltuielile locale asociate creșterii turismului.\n\n• **Tariful va fi majorat treptat:** pasagerii vor datora cinci euro în 2028 și șase euro în 2029. Companiile de croazieră vor colecta sumele și le vor vira administrației locale. Sunt exceptați cei ale căror călătorii încep sau se termină la Zeebrugge.\n\n• **Estimările traficului portuar stau la baza veniturilor prognozate:** pentru 2027 sunt anticipate 194 de escale și aproximativ 544.500 de pasageri. Prin comparație, pentru 2026 sunt prevăzute 186 de escale și 522.000 de pasageri. Noua taxă ar putea aduce orașului aproape 2,2 milioane de euro în 2027.\n\n• **Administrația vrea să implice și turiștii care nu se cazează:** mulți vizitatori petrec doar câteva ore în Bruges și nu plătesc taxa turistică aferentă nopților de cazare. Autoritățile analizează și o taxă pentru autocarele turistice, care ar putea fi introdusă începând din 2028.\n\n• **Volumul vizitatorilor este ridicat:** Bruges a primit aproximativ opt milioane de turiști în 2024, iar 86% dintre aceștia nu au înnoptat în oraș. Centrul istoric se află pe lista patrimoniului mondial UNESCO din 2000; creșterea numărului de vizitatori determină autoritățile să caute o distribuire mai largă a costurilor.",
     "importance_score": 28.0,
-    "top_rank": 114,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6306,7 +6229,7 @@
     "lead_ro": "Hubert Thuma, președintele liberal al Consiliului Județean Ilfov, l-a acuzat pe liderul PNL, Ilie Bolojan, că urmărește să-și consolideze propria poziție în partid. Thuma i-a cerut să respecte statutul formațiunii și să stabilească alegeri pentru conducerile locale și județene.",
     "content_ro": "• **Hubert Thuma l-a criticat public pe Ilie Bolojan**, președintele PNL, susținând că acesta ar pune pe primul plan menținerea funcției și proiectul politic asociat cu USR, nu interesele partidului. Thuma a afirmat că liderul liberal recurge la ultimatumuri, excluderi și înlocuirea unor persoane alese în funcții interne.\n\n• **Thuma a comparat modul de conducere al lui Bolojan cu practicile atribuite lui Liviu Dragnea.** În opinia sa, președinți de organizații aleși sunt înlocuiți cu interimari numiți, dependenți de conducerea centrală. El a susținut că această strategie ar putea fi folosită pentru a obține o majoritate favorabilă la congresul partidului.\n\n• **Situația organizației PNL Călărași a fost prezentată drept exemplu.** Potrivit lui Thuma, conducerea județeană a fost dizolvată, iar Ciprian Pandea a fost înlocuit din funcția de președinte cu un interimar. Thuma a menționat că, la ultimele alegeri parlamentare, organizația a obținut un rezultat cu patru puncte procentuale peste media națională a PNL.\n\n• **Liberalul a contestat felul în care sunt evaluate conducerile filialelor.** El a afirmat că unii lideri cu rezultate electorale slabe rămân în posturi, în timp ce alții sunt înlocuiți, și a susținut că loialitatea față de conducere ar conta mai mult decât performanța electorală.\n\n• **Thuma a cerut anunțarea calendarului alegerilor interne.** El a spus că ultimele alegeri pentru conducerile locale și județene au avut loc în 2021, iar statutul partidului prevede mandate de patru ani. Potrivit acestuia, la sfârșitul lui 2026 nu fusese încă stabilit un calendar, motiv pentru care i-a solicitat lui Bolojan să respecte regulile și să organizeze scrutinurile.",
     "importance_score": 28.0,
-    "top_rank": 115,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6344,7 +6267,7 @@
     "lead_ro": "Procurorii au încheiat ancheta și au sesizat instanța într-un dosar în care o femeie este acuzată că ar fi pretins 7.500 de euro pentru accelerarea unei cereri de redobândire a cetățeniei române. Ea a fost prinsă în momentul primirii banilor, iar cauza va fi judecată în primă instanță la Tribunalul București.",
     "content_ro": "• **Trimiterea în judecată a fost dispusă după finalizarea cercetărilor într-un dosar de trafic de influență.** Femeia se află în arest preventiv, iar informațiile procurorilor arată că este recidivistă după executarea unei pedepse anterioare.\n\n• **Potrivit acuzației, la 23 aprilie 2026, aceasta ar fi solicitat 7.500 de euro de la o persoană.** Ea ar fi susținut că poate influența membrii comisiei pentru cetățenie din cadrul Autorității Naționale pentru Cetățenie.\n\n• **În schimbul banilor, femeia ar fi promis să grăbească soluționarea unei cereri de redobândire a cetățeniei.** Solicitarea fusese înregistrată la 25 februarie 2026, iar termenul avansat de aceasta pentru încheierea procedurii era sfârșitul aceluiași an.\n\n• **La 28 iulie, inculpata ar fi primit întreaga sumă și a fost prinsă în flagrant.** După acest moment, ancheta a continuat, iar procurorul de caz a dispus sesizarea instanței pentru presupusa faptă de trafic de influență.\n\n• **Dosarul a fost înaintat Tribunalului București, competent să judece cauza în primă instanță.** Femeia este acuzată, însă stabilirea răspunderii penale îi revine instanței; trimiterea în judecată nu reprezintă o condamnare.",
     "importance_score": 25.0,
-    "top_rank": 116,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6382,7 +6305,7 @@
     "lead_ro": "Într-un interviu pentru Politico, difuzat marți, Emmanuel Macron a lăsat deschisă posibilitatea de a candida din nou la președinția Franței în 2032. El a spus că va lua o decizie mai târziu și a enumerat câteva proiecte care ar putea rămâne nerezolvate la finalul mandatului.",
     "content_ro": "• **Macron nu a exclus o candidatură în 2032:** în interviul acordat publicației Politico, președintele a spus că va cântări ulterior dacă va încerca să obțină din nou funcția. Deocamdată, nu știe dacă se va considera candidatul potrivit la acel moment și nici ce opțiune vor prefera alegătorii francezi.\n\n• **Regula constituțională îl obligă să plece în luna mai:** legislația permite două mandate prezidențiale consecutive, iar Macron le-a ocupat deja pe amândouă. O revenire în cursa electorală din 2032 este posibilă după încheierea acestei perioade de două mandate consecutive.\n\n• **Președintele a prezentat serviciul public drept o prioritate personală:** declarația sa a oferit un indiciu mai clar decât intervențiile anterioare despre o eventuală revenire politică. Aliații săi aduseseră deja în discuție o posibilă campanie în 2032, însă Macron evitase în mare parte tema.\n\n• **Mai multe proiecte riscă să nu fie finalizate până la sfârșitul mandatului:** Macron a menționat reguli de siguranță privind inteligența artificială folosită de minori, o uniune europeană a piețelor de capital și modificări ale sistemului de pensii. Unele dintre aceste obiective ar putea necesita mai mult timp decât îi rămâne în funcție.\n\n• **Macron intenționează să prezinte un plan pentru opt reactoare nucleare:** potrivit interviului, anunțul urmează să vină în curând. Construcția unor asemenea instalații durează ani, astfel că proiectul ar continua dincolo de actualul mandat prezidențial.",
     "importance_score": 25.0,
-    "top_rank": 117,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6421,7 +6344,7 @@
     "lead_ro": "Curtea Supremă a Statelor Unite examinează două restricții referitoare la puștile AR-15, una din Connecticut și cealaltă din Illinois. O hotărâre ar putea influența reglementările din aproximativ 12 state și din mai multe mari orașe americane.",
     "content_ro": "• **Curtea Supremă examinează la 2 decembrie 2026 contestațiile împotriva celor două restricții.** Un dosar privește legislația statului Connecticut, iar celălalt interdicția din comitatul Cook, în zona orașului Chicago. Instanțele inferioare au menținut anterior în vigoare ambele măsuri.\n\n• **Efectele unei eventuale hotărâri ar putea depăși granițele celor două jurisdicții.** Anularea restricțiilor ar putea afecta reglementări din aproximativ 12 state, precum și regulile privind armele din orașe precum New York și Los Angeles.\n\n• **AR-15 este o armă semiautomată care trage câte un singur foc la fiecare apăsare a trăgaciului.** Susținătorii limitărilor afirmă că acest tip de pușcă are la bază tehnologii dezvoltate pentru uz militar și poate fi folosit în atacuri cu numeroase victime. Organizațiile care susțin dreptul de a deține arme contestă interdicțiile.\n\n• **Extinderea restricțiilor din Connecticut a urmat masacrului de la școala Sandy Hook, din 2012.** În acel atac au murit 20 de copii și șase angajați ai instituției. Ulterior, statul a lărgit categoriile de arme semiautomate supuse limitărilor; legalitatea acestei măsuri și a interdicției din comitatul Cook se află acum în centrul examinării judiciare.",
     "importance_score": 25.0,
-    "top_rank": 118,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6460,6 +6383,83 @@
     "lead_ro": "Secretarul de stat american Marco Rubio participă miercuri, la Bruxelles, la reuniunea miniștrilor de externe ai NATO. Aliații ar putea cere clarificări privind abordarea Washingtonului față de războiul din Ucraina și o posibilă reducere a efectivelor americane din Europa.",
     "content_ro": "• **Rubio se întâlnește miercuri, la Bruxelles, cu miniștrii de externe ai NATO.** Discuțiile au loc pe fondul întrebărilor aliaților despre modul în care Statele Unite gestionează războiul din Ucraina și despre posibilitatea diminuării prezenței militare americane pe continent.\n\n• **Washingtonul le cere europenilor să suporte o parte mai mare din cheltuielile propriei apărări.** Potrivit Departamentului de Stat, Rubio intenționează să reia această poziție în cadrul reuniunii, temă pe care administrația americană a mai promovat-o.\n\n• **În rândul europenilor există nemulțumiri privind direcția politicii americane și influența lui Rubio.** Diplomați și experți anticipează o primire mai rezervată decât în alte ocazii, când șeful diplomației a abordat unele divergențe într-un ton moderat.\n\n• **În dosarul ucrainean, rolul lui Rubio a fost eclipsat de alți apropiați ai lui Donald Trump.** Relatarea îi menționează pe emisarul special Steve Witkoff și pe Jared Kushner, care a fost audiat marți de Congres în ședință cu ușile închise.\n\n• **Susținătorii Ucrainei critică ceea ce consideră o atitudine prea conciliantă față de Moscova.** Îngrijorările apar înaintea unei noi ierni dificile pentru Ucraina și includ faptul că administrația nu a adoptat sancțiuni suplimentare împotriva Rusiei.",
     "importance_score": 25.0,
+    "top_rank": 117,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_73fda0e171",
+    "slug": "egyezteteseket-kezdett-a-pnl-es-az-usr-temes-megyeben-73fda0",
+    "tags": [
+      "pnl",
+      "usr",
+      "timisoara",
+      "judetul-timis",
+      "colaborare-politica"
+    ],
+    "fingerprint": "a50a5c05d8a7719201a92d23a65f0bf5",
+    "category": "Politika",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Liderul PNL Timiş anunță că a demarat discuţiile cu USR privind conturarea unui proiect reformator de dreapta",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/liderul-pnl-timis-anunta-ca-a-demarat-discutiile-cu-usr-privind-conturarea-unui-proiect-reformator-de-dreapta-4062735"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "PNL propune USR înființarea unui proiect reformator de dreapta „unde putem duce aceste bătălii politice împreună”",
+        "link": "https://stirileprotv.ro/stiri/politic/pnl-propune-usr-infiintarea-unui-proiect-reformator-de-dreapta-unde-putem-duce-aceste-batalii-politice-impreuna.html"
+      }
+    ],
+    "published_at": 1796232950,
+    "title_hu": "Egyeztetéseket kezdett a PNL és az USR Temes megyében",
+    "lead_hu": "A PNL és az USR Temes megyei szervezetei megkezdték a közös politikai és közigazgatási együttműködés lehetőségeinek feltérképezését. A felek a temesvári és megyei intézmények működéséről is tárgyaltak; az egyeztetések folytatódnak.",
+    "content_hu": "• **A két párt megkezdte az együttműködés előkészítését:** Marilen Pirtea, a PNL Temes megyei elnöke szerint szerdán tartották az első hivatalos találkozót a szervezetek vezető csapatai. A megbeszélés célja egy reformorientált jobboldali projekt körvonalazása volt.\n\n• **A tárgyalások a helyi közigazgatásra is kiterjedtek:** a résztvevők Temesvár önkormányzati működéséről és a Temes megyei intézmények feladatairól egyeztettek. Pirtea közlése szerint a párbeszédet folytatják, és annak egyik célja egy városi, illetve megyei együttműködési megállapodás kidolgozása.\n\n• **A nyilvános tájékoztatást közösen tervezik:** Pirtea azt jelezte, hogy a folyamat alakulásáról és az elfogadott döntésekről a két szervezet egyeztetett üzenetekben kíván beszámolni.\n\n• **Az USR országos szinten is közös projektek kereséséről döntött:** Sorin Șipoș, a párt Temes megyei vezetője szerint azt vizsgálják, mely politikai ügyekben tudnak a PNL-lel együtt fellépni, illetve hol nyílhat lehetőség közös helyi és megyei választási győzelemre 2028-ban.\n\n• **Az USR Temesvár vállalásainak és értékeinek megőrzését hangsúlyozta:** Șipoș a 2024-es helyhatósági választásokon bemutatott, Alianța Temesvár Unită nevű szövetség programját, a város modernizációját, a demokratikus és európai értékeket, valamint a lakosság életszínvonalának javítását emelte ki. Az USR emellett politikai és közigazgatási együttműködési protokollt javasolt a PNL-nek.",
+    "title_ro": "PNL și USR au început discuții pentru cooperare în județul Timiș",
+    "lead_ro": "Organizațiile PNL și USR din Timiș au început să analizeze posibilitățile unei colaborări politice și administrative. Discuțiile au vizat și funcționarea instituțiilor din Timișoara și din județ, iar dialogul urmează să continue.",
+    "content_ro": "• **Cele două partide au început pregătirile pentru o colaborare:** Marilen Pirtea, președintele PNL Timiș, a declarat că miercuri a avut loc prima întâlnire oficială între echipele de conducere ale organizațiilor. Scopul discuției a fost conturarea unui proiect de dreapta cu orientare reformatoare.\n\n• **Agenda a inclus administrația locală:** participanții au discutat despre funcționarea administrației din Timișoara și despre instituțiile județului Timiș. Potrivit lui Pirtea, consultările vor continua, iar unul dintre obiective este elaborarea unui acord de colaborare pentru municipiu și județ.\n\n• **Informarea publică ar urma să fie coordonată:** Pirtea a precizat că cele două organizații intenționează să comunice în comun evoluția demersului și deciziile convenite, pe baza unor mesaje agreate de ambele părți.\n\n• **USR a decis să caute proiecte comune și la nivel național:** Sorin Șipoș, liderul organizației județene, a afirmat că partidul analizează în ce teme politice poate acționa împreună cu PNL și unde ar putea exista șanse pentru victorii comune în administrațiile locale și județene în 2028.\n\n• **USR Timișoara a invocat angajamentele și valorile asumate:** Șipoș a menționat programul Alianței Timișoara Unită prezentat la alegerile locale din 2024, modernizarea orașului, valorile democratice și europene, precum și creșterea nivelului de trai. USR a propus PNL încheierea unui protocol de colaborare politică și administrativă.",
+    "importance_score": 23.0,
+    "top_rank": 118,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_68371a863b",
+    "slug": "a-spanyol-csendorseg-sanchez-kesobbi-vizsgalatat-javasolja-68371a",
+    "tags": [
+      "spania",
+      "pedro-sanchez",
+      "psoe",
+      "garda-civila"
+    ],
+    "fingerprint": "2e6ffb6abc7a1c6fa3803d914d5b9716",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Fostul premier spaniol Pedro Sanchez, în colimatorul Gărzii Civile din Spania pentru un presupus amestec în dosarele judiciare care îi vizează pe apropiaţii săi",
+        "link": "https://www.g4media.ro/fostul-premier-spaniol-pedro-sanchez-in-colimatorul-garzii-civile-din-spania-pentru-un-presupus-amestec-in-dosarele-judiciare-care-ii-vizeaza-pe-apropiatii-sai.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Garda Civilă cere anchetarea premierului Sanchez. Presupusele sale intervenții în Justiție",
+        "link": "https://adevarul.ro/stiri-externe/europa/garda-civila-cere-anchetarea-premierului-sanchez-2576121.html"
+      }
+    ],
+    "published_at": 1796232906,
+    "title_hu": "A spanyol csendőrség Sánchez későbbi vizsgálatát javasolja",
+    "lead_hu": "A spanyol csendőrség jelentése szerint indokolt lehet Pedro Sánchez kapcsolatainak és szerepének kivizsgálása egy, a PSOE-hez kötött feltételezett csoport ügyében. A hatóság a jelenlegi miniszterelnöki mandátum lejárta után indítana személyesen rá irányuló vizsgálatot, mivel tisztsége mentességet biztosít számára.",
+    "content_hu": "• **A csendőrség Sánchez szerepének vizsgálatát javasolja** egy olyan ügyben, amelyben a hatóságok szerint a Spanyol Szocialista Munkáspárton belül működhetett egy csoport, amely beavatkozhatott a kormányfő közeli munkatársait érintő bírósági eljárásokba. A nyomozók jelentése alapján az ügyészségi vizsgálat kiterjesztése a miniszterelnökre is indokolt lehet.\n\n• **A jelentés a jelenlegi mandátum lejárta utáni eljárást vet fel.** Sánchez hivatalban lévő kormányfőként mentességet élvez; a csendőrség ezért a személyére irányuló vizsgálat megkezdését későbbre javasolja. A dokumentum a hatóságok által összegyűjtött, jelenlegi szakaszban rendelkezésre álló jelzésekre hivatkozik, nem jogerős megállapításokra.\n\n• **A nyomozók szerint Sánchez érintettsége további ellenőrzést igényel.** A jelentés azt mérlegeli, hogy a miniszterelnök tudhatott a csoport tevékenységéről, annak kedvezményezettje lehetett, illetve részt vehetett az ezekhez kapcsolódó döntésekben. Ezek egyelőre a nyomozó hatóság feltételezései.\n\n• **Az ügy középpontjában Leire Diez korábbi szocialista aktivista áll.** A róla elnevezettként említett ügyben májusban házkutatást tartottak a PSOE madridi székházában. Sánchez 2017 óta vezeti a pártot.\n\n• **A jelentés a parlamenti választási vereség után három nappal került nyilvánosságra.** Sánchez nyolc évig állt a kormány élén. A csendőrség a pártban feltételezett csoport és a kormányfő közötti kapcsolatokat is tisztázandónak tartja.",
+    "title_ro": "Garda Civilă propune verificarea lui Sánchez după încheierea mandatului",
+    "lead_ro": "Un raport al Gărzii Civile spaniole indică necesitatea examinării legăturilor și a rolului lui Pedro Sánchez într-un caz privind un grup despre care anchetatorii cred că ar fi activat în cadrul PSOE. Autorii documentului propun ca o eventuală investigație care îl vizează personal să înceapă după încheierea mandatului său, deoarece funcția actuală îi oferă imunitate.",
+    "content_ro": "• **Garda Civilă recomandă verificarea rolului lui Sánchez** într-un dosar referitor la un grup despre care anchetatorii suspectează că ar fi funcționat în Partidul Socialist Muncitoresc Spaniol și s-ar fi implicat în proceduri judiciare care îi privesc pe apropiații premierului. Raportul indică faptul că examinarea cazului ar putea fi extinsă asupra șefului guvernului.\n\n• **Documentul propune ca o investigație personală să fie luată în calcul după mandat.** Sánchez beneficiază de imunitate în calitate de prim-ministru aflat în funcție, iar autorii raportului consideră necesară clarificarea situației sale după încetarea acestei protecții. Evaluarea se bazează pe indicii adunate până în etapa actuală a anchetei, nu pe o hotărâre judecătorească definitivă.\n\n• **Anchetatorii afirmă că posibila implicare a premierului trebuie verificată.** Raportul analizează ipoteza că Sánchez ar fi cunoscut activitățile grupului, ar fi putut beneficia de ele și ar fi luat parte la decizii asociate. Acestea sunt suspiciuni formulate în cadrul anchetei, nu fapte stabilite de instanță.\n\n• **Leire Diez, fostă militantă socialistă, se află în centrul dosarului.** În luna mai, autoritățile au efectuat o percheziție la sediul PSOE din Madrid. Sánchez conduce formațiunea din 2017.\n\n• **Raportul a fost publicat la trei zile după înfrângerea electorală a socialiștilor.** Sánchez s-a aflat la conducerea guvernului timp de opt ani. Garda Civilă consideră că trebuie lămurite și legăturile pe care acesta le-ar fi putut avea cu grupul cercetat.",
+    "importance_score": 23.0,
     "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
@@ -8291,6 +8291,64 @@
     "top_rank": 168,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_acf34f0662",
+    "slug": "moarte-clinica-in-solarii-ce-se-intampla-cu-ultimele-tomate-romanesti-consumator-acf34f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-c/c75a2ee9-f67e-4047-9372-f9a42de4e007/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "„Moarte clinică” în solarii. Ce se întâmplă cu ultimele tomate românești. „Consumatorul nostru cumpără cu ochiul”",
+        "link": "https://adevarul.ro/stiri-locale/slatina/moarte-clinica-in-solarii-ce-se-intampla-cu-2576104.html"
+      }
+    ],
+    "published_at": 1796254225,
+    "title_hu": "„Moarte clinică” în solarii. Ce se întâmplă cu ultimele tomate românești. „Consumatorul nostru cumpără cu ochiul”",
+    "lead_hu": "Gerul din ultimele zile pune în dificultate legumicultorii care mai au culturi în solarii. Ardeii, tomatele și castraveții sunt printre cele mai vulnerabile, în timp ce verdețurile au nevoie de protec...",
+    "content_hu": "Gerul din ultimele zile pune în dificultate legumicultorii care mai au culturi în solarii. Ardeii, tomatele și castraveții sunt printre cele mai vulnerabile, în timp ce verdețurile au nevoie de protecție pentru ca fermierii să poată obține profit.",
+    "title_ro": "„Moarte clinică” în solarii. Ce se întâmplă cu ultimele tomate românești. „Consumatorul nostru cumpără cu ochiul”",
+    "lead_ro": "Gerul din ultimele zile pune în dificultate legumicultorii care mai au culturi în solarii. Ardeii, tomatele și castraveții sunt printre cele mai vulnerabile, în timp ce verdețurile au nevoie de protec...",
+    "content_ro": "Gerul din ultimele zile pune în dificultate legumicultorii care mai au culturi în solarii. Ardeii, tomatele și castraveții sunt printre cele mai vulnerabile, în timp ce verdețurile au nevoie de protecție pentru ca fermierii să poată obține profit.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8f81a8895f",
+    "slug": "alerta-de-gaz-intr-un-bloc-din-craiova-45-de-persoane-au-fost-evacuate-iar-pompi-8f81a8",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-03-at-00-26-53-768x1024.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Alertă de gaz într-un bloc din Craiova. 45 de persoane au fost evacuate, iar pompierii au descoperit șapte butelii într-un apartament",
+        "link": "https://www.mediafax.ro/social/alerta-de-gaz-intr-un-bloc-din-craiova-45-de-persoane-au-fost-evacuate-iar-pompierii-au-descoperit-sapte-butelii-intr-un-apartament-23853542"
+      }
+    ],
+    "published_at": 1796252874,
+    "title_hu": "Alertă de gaz într-un bloc din Craiova. 45 de persoane au fost evacuate, iar pompierii au descoperit șapte butelii într-un apartament",
+    "lead_hu": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz....",
+    "content_hu": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz.",
+    "title_ro": "Alertă de gaz într-un bloc din Craiova. 45 de persoane au fost evacuate, iar pompierii au descoperit șapte butelii într-un apartament",
+    "lead_ro": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz....",
+    "content_ro": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_4535870348",
@@ -25594,35 +25652,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_8f81a8895f",
-    "slug": "alerta-de-gaz-intr-un-bloc-din-craiova-45-de-persoane-au-fost-evacuate-iar-pompi-8f81a8",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-03-at-00-26-53-768x1024.jpeg",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Alertă de gaz într-un bloc din Craiova. 45 de persoane au fost evacuate, iar pompierii au descoperit șapte butelii într-un apartament",
-        "link": "https://www.mediafax.ro/social/alerta-de-gaz-intr-un-bloc-din-craiova-45-de-persoane-au-fost-evacuate-iar-pompierii-au-descoperit-sapte-butelii-intr-un-apartament-23853542"
-      }
-    ],
-    "published_at": 1796252874,
-    "title_hu": "Alertă de gaz într-un bloc din Craiova. 45 de persoane au fost evacuate, iar pompierii au descoperit șapte butelii într-un apartament",
-    "lead_hu": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz....",
-    "content_hu": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz.",
-    "title_ro": "Alertă de gaz într-un bloc din Craiova. 45 de persoane au fost evacuate, iar pompierii au descoperit șapte butelii într-un apartament",
-    "lead_ro": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz....",
-    "content_ro": "Alertă în această seară într-un bloc de locuințe de pe Calea București, din municipiul Craiova, după ce mai mulți locatari au semnalat printr-un apel la 112 un miros puternic de gaz.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_191bf266fc",
     "slug": "romanii-si-ar-putea-monta-panouri-fotovoltaice-in--191bf2",
     "tags": [
@@ -26037,34 +26066,6 @@
     "title_ro": "L-a păcălit pe Hitler cu un ghid turistic al Angliei. Povestea celui mai bun agent dublu din Al Doilea Război Mondial",
     "lead_ro": "Deși la început a fost considerat inutil, un spaniol a ajuns cel mai bun agent dublu din istoria celui de-Al Doilea Război Mondial și a contribuit decisiv la deznodământul acestuia. L-a păcălit pe Hit…",
     "content_ro": "Deși la început a fost considerat inutil, un spaniol a ajuns cel mai bun agent dublu din istoria celui de-Al Doilea Război Mondial și a contribuit decisiv la deznodământul acestuia. L-a păcălit pe Hitler și i-a lăsat pe nemți fără sume uriașe de bani, inventând o rețea de spioni care nu exista.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d447e09e3e",
-    "slug": "inteligenta-artificiala-chineza-simuleaza-un-plan--d447e0",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Inteligența artificială chineză simulează un plan în nouă etape pentru cucerirea Taiwanului. Experții avertizează asupra riscurilor militare",
-        "link": "https://adevarul.ro/stiri-externe/china/inteligenta-artificiala-chineza-simuleaza-un-plan-2575825.html"
-      }
-    ],
-    "published_at": 1796167825,
-    "title_hu": "Inteligența artificială chineză simulează un plan în nouă etape pentru cucerirea Taiwanului. Experții avertizează asupra riscurilor militare",
-    "lead_hu": "Un sistem de inteligență artificială dezvoltat de o companie chineză a generat o simulare militară în nouă etape care prezintă modul în care forțele Beijingului ar putea neutraliza apărarea Taiwanului…",
-    "content_hu": "Un sistem de inteligență artificială dezvoltat de o companie chineză a generat o simulare militară în nouă etape care prezintă modul în care forțele Beijingului ar putea neutraliza apărarea Taiwanului și prelua controlul asupra insulei în doar 48 de ore.",
-    "title_ro": "Inteligența artificială chineză simulează un plan în nouă etape pentru cucerirea Taiwanului. Experții avertizează asupra riscurilor militare",
-    "lead_ro": "Un sistem de inteligență artificială dezvoltat de o companie chineză a generat o simulare militară în nouă etape care prezintă modul în care forțele Beijingului ar putea neutraliza apărarea Taiwanului…",
-    "content_ro": "Un sistem de inteligență artificială dezvoltat de o companie chineză a generat o simulare militară în nouă etape care prezintă modul în care forțele Beijingului ar putea neutraliza apărarea Taiwanului și prelua controlul asupra insulei în doar 48 de ore.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
