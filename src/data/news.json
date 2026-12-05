@@ -1629,43 +1629,48 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_be9249b27c",
-    "slug": "kinai-ktodesu-hackerek-amerikai-rendszereket-erhettek-el-mi-segitsegevel-be9249",
+    "group_id": "group_fb6f62ba78",
+    "slug": "inflaciokveto-helyi-adok-a-polgarmesterek-es-az-ellenzek-is-biral-fb6f62",
     "tags": [
-      "kina",
-      "kibertamadas",
-      "amerikai-hirszerzes",
-      "mesterseges-intelligencia"
+      "sport"
     ],
-    "fingerprint": "226ae40632e75b5dc761076ba279a707",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
+    "category": "Sport",
+    "is_synthesized": false,
+    "sources_count": 5,
     "sources": [
       {
-        "source": "ProTV Stiri",
-        "title": "NYT: China ar fi spart sistemele mai multor agenţii americane cu ajutorul inteligenţei artificiale",
-        "link": "https://stirileprotv.ro/stiri/international/nyt-china-ar-fi-spart-sistemele-mai-multor-agen-ii-americane-cu-ajutorul-inteligen-ei-artificiale.html"
+        "source": "G4Media",
+        "title": "România cedează în fața Croației la Cupa Mondială de tenis de masă pe echipe mixt și va juca pentru locurile 11-12",
+        "link": "https://www.g4media.ro/romania-cedeaza-in-fata-croatiei-la-cupa-mondiala-de-tenis-de-masa-pe-echipe-mixt-si-va-juca-pentru-locurile-11-12.html"
       },
       {
-        "source": "Digi24",
-        "title": "Atacuri cibernetice fără precedent în SUA: instrumentul AI creat în China care a compromis sisteme guvernamentale cheie",
-        "link": "https://www.digi24.ro/stiri/externe/sua/atacuri-cibernetice-fara-precedent-in-sua-instrumentul-ai-creat-in-china-care-a-compromis-sisteme-guvernamentale-cheie-4066559"
+        "source": "Mediafax",
+        "title": "Jensen Huang, șeful Nvidia, a spus de 260 de ori „nu știu” și „nu-mi amintesc” în fața Congresului SUA",
+        "link": "https://www.mediafax.ro/externe/jensen-huang-seful-nvidia-a-spus-de-260-de-ori-nu-stiu-si-nu-mi-amintesc-in-fata-congresului-sua-23854616"
       },
       {
-        "source": "Digi24",
-        "title": "Cum ar fi folosit hackeri asociați cu China inteligența artificială pentru a pătrunde în rețelele CIA și FBI (presă)",
-        "link": "https://www.digi24.ro/stiri/externe/mapamond/cum-ar-fi-folosit-hackeri-asociati-cu-china-inteligenta-artificiala-pentru-a-patrunde-in-retelele-cia-si-fbi-presa-4067113"
+        "source": "HotNews.ro",
+        "title": "De câte ori a spus șeful Nvidia „nu-mi amintesc” sau „nu știu” la audierea din Congres. 113 referiri la Alice Huang",
+        "link": "https://hotnews.ro/de-cate-ori-a-spus-seful-nvidia-nu-mi-amintesc-sau-nu-stiu-la-audierea-din-congres-113-referiri-la-alice-huang-2422830"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Audierea lui Jensen Huang în Congresul SUA stârnește simpatie și indignare în China",
+        "link": "https://adevarul.ro/stiri-externe/sua/audierea-lui-jensen-huang-in-congresul-sua-2576728.html"
+      },
+      {
+        "source": "Transtelex",
+        "title": "Jensen Huang szájából több mint 250-szer hangzott el a „nem tudom” és „nem emlékszem” a kongresszusi meghallgatásain",
+        "link": "https://transtelex.ro/kulfold/2026/12/05/jensen-huang-tobb-mint-250-szer-valaszolta-a-kongresszusi-meghallgatas-nem-tudom-nem-emlekszem"
       }
     ],
-    "published_at": 1796492675,
-    "title_hu": "Kínai kötődésű hackerek amerikai rendszereket érhettek el MI segítségével",
-    "lead_hu": "A New York Times amerikai tisztviselőkre hivatkozó beszámolója szerint kínai kapcsolatokkal rendelkező hackerek több amerikai kormányzati és vállalati hálózatba juthattak be. A támadók egy mesterséges intelligenciát használó eszközt alkalmazhattak, de a behatolások mélysége és az esetleg megszerzett adatok nem ismertek.",
-    "content_hu": "• **Több amerikai hálózat is érintett lehetett.** A CIA, az FBI és az amerikai mezőgazdasági minisztérium rendszerei mellett a Charter Communications távközlési vállalat is a lehetséges célpontok között szerepel. Az értesüléseket amerikai tisztviselőkre hivatkozva közölte a New York Times.\n\n• **A célpontokra vonatkozó információk egy részét a SpyCloud adta át a lapnak.** Az amerikai kiberbiztonsági cég a mezőgazdasági minisztériumot és a Chartert is megnevezte a hackerek által kiszemelt szervezetek között.\n\n• **A CIA-nál egy nem minősített elemzőrendszerhez férhettek hozzá.** A nyílt forrásokból származó hírszerzési információk vizsgálatára szolgáló platformot más amerikai hírszerző szervek is használják. Az FBI esetében a National Crime Information Center bűnügyi információs rendszere kerülhetett veszélybe.\n\n• **Az esetleges adatszerzés mértéke tisztázatlan.** A rendelkezésre álló információkból nem derül ki, milyen mélységűek voltak a behatolások, és jutott-e érzékeny adat a támadókhoz. Az sem ismert, hogy Peking a szokásos felderítési kísérleteken túl tett-e lépéseket.\n\n• **Az Artex nevű MI-eszközt támadásokra alakíthatták át.** A programot egy kínai mérnök indította el az év nyarán, eredeti rendeltetése a szervezetek informatikai védelmének támogatása volt. A beszámolók szerint a hackerek kibertámadásokhoz igazították.\n\n• **A gyors, több rendszert érintő akciók nem bizonyítják önmagukban a kémkedés fokozódását.** Amerikai jelenlegi és volt tisztviselők szerint az MI inkább azt segíthette, hogy a támadók rövid idő alatt több behatolást hajtsanak végre.",
-    "title_ro": "Hackeri cu legături în China ar fi accesat sisteme americane cu ajutorul IA",
-    "lead_ro": "Potrivit unei relatări a New York Times, bazată pe oficiali americani, hackeri cu legături în China ar fi pătruns în mai multe rețele guvernamentale și comerciale din Statele Unite. Aceștia ar fi folosit un instrument bazat pe inteligență artificială, însă amploarea accesărilor și eventualele date obținute nu sunt cunoscute.",
-    "content_ro": "• **Mai multe rețele americane ar fi putut fi vizate.** Printre țintele posibile se numără sistemele CIA, FBI și Departamentului Agriculturii, precum și operatorul de telecomunicații Charter Communications. New York Times a relatat informațiile citând oficiali americani.\n\n• **O parte din datele despre ținte au fost transmise publicației de SpyCloud.** Compania americană de securitate cibernetică a indicat Departamentul Agriculturii și Charter Communications printre organizațiile vizate de hackeri.\n\n• **La CIA ar fi fost accesat un sistem analitic neclasificat.** Platforma prelucrează informații de intelligence provenite din surse deschise și este folosită și de alte agenții americane. În cazul FBI, ar fi fost compromis National Crime Information Center, sistemul care gestionează informații despre criminalitate.\n\n• **Nu se știe ce amploare au avut accesările și ce date ar fi fost obținute.** Informațiile disponibile nu clarifică nivelul penetrării sau dacă au ajuns date sensibile la atacatori. Rămâne neclar și dacă Beijingul a întreprins acțiuni dincolo de tentativele obișnuite de infiltrare.\n\n• **Instrumentul IA Artex ar fi fost adaptat pentru atacuri informatice.** Lansat în vara acestui an de un inginer chinez, programul fusese conceput inițial pentru a sprijini protejarea sistemelor organizațiilor. Potrivit relatărilor, hackerii l-au modificat pentru a-l folosi în operațiuni cibernetice.\n\n• **Succesiunea rapidă a accesărilor nu dovedește, de una singură, o intensificare a spionajului.** Oficialii americani, atât în funcție, cât și foști, consideră că inteligența artificială ar fi putut permite realizarea mai multor intruziuni într-un interval scurt.",
+    "published_at": 1796455832,
+    "title_hu": "România cedează în fața Croației la Cupa Mondială de tenis de masă pe echipe mixt și va juca pentru locurile 11-12",
+    "lead_hu": "România (favorita #9) a cedat, în această dimineață, în fața Croației (favorita #17) la Cupa Mondială de tenis de masă pe echipe mixt din Chengdu, China, scor 7-8, în primul meci din întrecerea celor …",
+    "content_hu": "România (favorita #9) a cedat, în această dimineață, în fața Croației (favorita #17) la Cupa Mondială de tenis de masă pe echipe mixt din Chengdu, China, scor 7-8, în primul meci din întrecerea celor patru naționale pentru locul al 9-lea. După meciul de dublu mixt, Iulian Chirița și Bernadette Szocs au câștigat duelurile de simplu […] © G4Media.ro.",
+    "title_ro": "România cedează în fața Croației la Cupa Mondială de tenis de masă pe echipe mixt și va juca pentru locurile 11-12",
+    "lead_ro": "România (favorita #9) a cedat, în această dimineață, în fața Croației (favorita #17) la Cupa Mondială de tenis de masă pe echipe mixt din Chengdu, China, scor 7-8, în primul meci din întrecerea celor …",
+    "content_ro": "România (favorita #9) a cedat, în această dimineață, în fața Croației (favorita #17) la Cupa Mondială de tenis de masă pe echipe mixt din Chengdu, China, scor 7-8, în primul meci din întrecerea celor patru naționale pentru locul al 9-lea. După meciul de dublu mixt, Iulian Chirița și Bernadette Szocs au câștigat duelurile de simplu […] © G4Media.ro.",
     "importance_score": 50.0,
     "top_rank": 23,
     "is_top_hero": false,
@@ -1722,6 +1727,49 @@
     "content_ro": "• **Pedeapsă cu executare** – Judecătorul federal Theodore D. Chuang a pronunțat sentința pe 4 decembrie, la Greenbelt, în Maryland. Bolton, în vârstă de 78 de ani, va executa șase luni de închisoare și va plăti 2,25 milioane de dolari; instanța nu a stabilit supraveghere după eliberare. Judecătorul a considerat că o sancțiune suspendată nu ar fi fost suficientă.\n\n• **Acord pentru o singură acuzație** – Dosarul deschis în octombrie 2025 cuprindea inițial 18 capete de acuzare, legate de transmiterea și păstrarea unor informații privind apărarea națională. În iunie, Bolton a admis că a reținut ilegal informații clasificate și a acceptat să renunțe la pensia federală. Procurorii solicitaseră cinci ani de detenție, iar apărarea pledase pentru o pedeapsă cu suspendare.\n\n• **Note folosite la redactarea unei cărți** – Potrivit judecătorului, Bolton și-a valorificat notițele personale pentru a scrie un volum care s-a vândut în număr mare. Cazul nu a vizat documente cu marcaje de clasificare, ci însemnările sale. Chuang a apreciat că fapta a avut o componentă financiară și a fost gravă, dar nu a considerat că fostul oficial intenționa să transmită informațiile publicului ori unui stat străin.\n\n• **Bolton și-a exprimat regretul** – Înainte de pronunțare, el a recunoscut că a făcut o greșeală serioasă și a afirmat că nu a urmărit să ofere datele unui adversar sau să le facă publice. Judecătorul a remarcat că experiența sa în domeniul securității ar fi trebuit să-l facă mai atent la regulile de gestionare a informațiilor clasificate.\n\n• **Reacția lui Donald Trump** – Fostul președinte a salutat verdictul într-o postare pe Truth Social și l-a atacat verbal pe fostul său colaborator. Bolton a ocupat funcția de consilier pentru securitate națională în perioada 2018–2019, iar ulterior a devenit critic al lui Trump și a publicat o carte despre activitatea administrației.",
     "importance_score": 50.0,
     "top_rank": 24,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_bcfcb19aa9",
+    "slug": "frosinone-inter-in-etapa-14-din-serie-a-deschidere-bcfcb1",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "is_synthesized": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Frosinone - Inter, în etapa #14 din Serie A » Deschidere de scor în minutul 2",
+        "link": "https://www.gsp.ro/international/campionate/live-frosinone-inter-serie-a-1006278.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Meci dramatic pentru echipa lui Chivu. Inter a revenit de la 1-4 în minutele de final",
+        "link": "https://www.mediafax.ro/sport/meci-dramatic-pentru-echipa-lui-chivu-inter-a-revenit-de-la-1-4-in-minutele-de-final-23854809"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Discurs dur despre Inter și Cristi Chivu: „Jenant, iritant, plin de sine!”",
+        "link": "https://www.gsp.ro/international/campionate/emanuele-giaccherini-frosinone-inter-serie-a-1006513.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Pazza Inter: echipa lui Chivu a revenit de la 4-1 și a egalat la 4-4 pe Frosinone / Spence a fost la un pas de a aduce victoria în minutul 95 / „Sunt unii care stau mai rău decât noi”",
+        "link": "https://www.g4media.ro/pazza-inter-echipa-lui-chivu-a-revenit-de-la-4-1-si-a-egalat-la-4-4-pe-frosinone-spence-a-fost-la-un-pas-de-a-aduce-victoria-in-minutul-95-sunt-unii-care-stau-mai-rau-decat-noi.html"
+      }
+    ],
+    "published_at": 1796490200,
+    "title_hu": "Frosinone - Inter, în etapa #14 din Serie A » Deschidere de scor în minutul 2",
+    "lead_hu": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de …",
+    "content_hu": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de la Frosinone au un parcurs remarcabil după revenirea în primul eșalon, ocupând locul 6 în clasament cu 23 de puncte obținute în 13 meciuri (7 victorii, 2 remize și 4 înfrângeri). LIVE. ...",
+    "title_ro": "Frosinone - Inter, în etapa #14 din Serie A » Deschidere de scor în minutul 2",
+    "lead_ro": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de …",
+    "content_ro": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de la Frosinone au un parcurs remarcabil după revenirea în primul eșalon, ocupând locul 6 în clasament cu 23 de puncte obținute în 13 meciuri (7 victorii, 2 remize și 4 înfrângeri). LIVE. ...",
+    "importance_score": 48.0,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2225,6 +2273,49 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_be9249b27c",
+    "slug": "kinai-ktodesu-hackerek-amerikai-rendszereket-erhettek-el-mi-segitsegevel-be9249",
+    "tags": [
+      "kina",
+      "kibertamadas",
+      "amerikai-hirszerzes",
+      "mesterseges-intelligencia"
+    ],
+    "fingerprint": "226ae40632e75b5dc761076ba279a707",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "NYT: China ar fi spart sistemele mai multor agenţii americane cu ajutorul inteligenţei artificiale",
+        "link": "https://stirileprotv.ro/stiri/international/nyt-china-ar-fi-spart-sistemele-mai-multor-agen-ii-americane-cu-ajutorul-inteligen-ei-artificiale.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Atacuri cibernetice fără precedent în SUA: instrumentul AI creat în China care a compromis sisteme guvernamentale cheie",
+        "link": "https://www.digi24.ro/stiri/externe/sua/atacuri-cibernetice-fara-precedent-in-sua-instrumentul-ai-creat-in-china-care-a-compromis-sisteme-guvernamentale-cheie-4066559"
+      },
+      {
+        "source": "Digi24",
+        "title": "Cum ar fi folosit hackeri asociați cu China inteligența artificială pentru a pătrunde în rețelele CIA și FBI (presă)",
+        "link": "https://www.digi24.ro/stiri/externe/mapamond/cum-ar-fi-folosit-hackeri-asociati-cu-china-inteligenta-artificiala-pentru-a-patrunde-in-retelele-cia-si-fbi-presa-4067113"
+      }
+    ],
+    "published_at": 1796492675,
+    "title_hu": "Kínai kötődésű hackerek amerikai rendszereket érhettek el MI segítségével",
+    "lead_hu": "A New York Times amerikai tisztviselőkre hivatkozó beszámolója szerint kínai kapcsolatokkal rendelkező hackerek több amerikai kormányzati és vállalati hálózatba juthattak be. A támadók egy mesterséges intelligenciát használó eszközt alkalmazhattak, de a behatolások mélysége és az esetleg megszerzett adatok nem ismertek.",
+    "content_hu": "• **Több amerikai hálózat is érintett lehetett.** A CIA, az FBI és az amerikai mezőgazdasági minisztérium rendszerei mellett a Charter Communications távközlési vállalat is a lehetséges célpontok között szerepel. Az értesüléseket amerikai tisztviselőkre hivatkozva közölte a New York Times.\n\n• **A célpontokra vonatkozó információk egy részét a SpyCloud adta át a lapnak.** Az amerikai kiberbiztonsági cég a mezőgazdasági minisztériumot és a Chartert is megnevezte a hackerek által kiszemelt szervezetek között.\n\n• **A CIA-nál egy nem minősített elemzőrendszerhez férhettek hozzá.** A nyílt forrásokból származó hírszerzési információk vizsgálatára szolgáló platformot más amerikai hírszerző szervek is használják. Az FBI esetében a National Crime Information Center bűnügyi információs rendszere kerülhetett veszélybe.\n\n• **Az esetleges adatszerzés mértéke tisztázatlan.** A rendelkezésre álló információkból nem derül ki, milyen mélységűek voltak a behatolások, és jutott-e érzékeny adat a támadókhoz. Az sem ismert, hogy Peking a szokásos felderítési kísérleteken túl tett-e lépéseket.\n\n• **Az Artex nevű MI-eszközt támadásokra alakíthatták át.** A programot egy kínai mérnök indította el az év nyarán, eredeti rendeltetése a szervezetek informatikai védelmének támogatása volt. A beszámolók szerint a hackerek kibertámadásokhoz igazították.\n\n• **A gyors, több rendszert érintő akciók nem bizonyítják önmagukban a kémkedés fokozódását.** Amerikai jelenlegi és volt tisztviselők szerint az MI inkább azt segíthette, hogy a támadók rövid idő alatt több behatolást hajtsanak végre.",
+    "title_ro": "Hackeri cu legături în China ar fi accesat sisteme americane cu ajutorul IA",
+    "lead_ro": "Potrivit unei relatări a New York Times, bazată pe oficiali americani, hackeri cu legături în China ar fi pătruns în mai multe rețele guvernamentale și comerciale din Statele Unite. Aceștia ar fi folosit un instrument bazat pe inteligență artificială, însă amploarea accesărilor și eventualele date obținute nu sunt cunoscute.",
+    "content_ro": "• **Mai multe rețele americane ar fi putut fi vizate.** Printre țintele posibile se numără sistemele CIA, FBI și Departamentului Agriculturii, precum și operatorul de telecomunicații Charter Communications. New York Times a relatat informațiile citând oficiali americani.\n\n• **O parte din datele despre ținte au fost transmise publicației de SpyCloud.** Compania americană de securitate cibernetică a indicat Departamentul Agriculturii și Charter Communications printre organizațiile vizate de hackeri.\n\n• **La CIA ar fi fost accesat un sistem analitic neclasificat.** Platforma prelucrează informații de intelligence provenite din surse deschise și este folosită și de alte agenții americane. În cazul FBI, ar fi fost compromis National Crime Information Center, sistemul care gestionează informații despre criminalitate.\n\n• **Nu se știe ce amploare au avut accesările și ce date ar fi fost obținute.** Informațiile disponibile nu clarifică nivelul penetrării sau dacă au ajuns date sensibile la atacatori. Rămâne neclar și dacă Beijingul a întreprins acțiuni dincolo de tentativele obișnuite de infiltrare.\n\n• **Instrumentul IA Artex ar fi fost adaptat pentru atacuri informatice.** Lansat în vara acestui an de un inginer chinez, programul fusese conceput inițial pentru a sprijini protejarea sistemelor organizațiilor. Potrivit relatărilor, hackerii l-au modificat pentru a-l folosi în operațiuni cibernetice.\n\n• **Succesiunea rapidă a accesărilor nu dovedește, de una singură, o intensificare a spionajului.** Oficialii americani, atât în funcție, cât și foști, consideră că inteligența artificială ar fi putut permite realizarea mai multor intruziuni într-un interval scurt.",
+    "importance_score": 43.0,
+    "top_rank": 37,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_a7e7456ff4",
     "slug": "kaja-kallas-szerint-haborus-buncselekmenynek-minosulhetnek-az-ukrajnai-tamadasok-a7e745",
     "tags": [
@@ -2264,7 +2355,7 @@
     "lead_ro": "Kaja Kallas, șefa diplomației Uniunii Europene, a comentat loviturile rusești care afectează civili și infrastructura civilă din Ucraina. Ea a spus că acestea ar putea fi încadrate drept crime de război și ar putea agrava riscul unei crize umanitare.",
     "content_ro": "• **Kaja Kallas a avertizat asupra posibilei încadrări juridice a atacurilor rusești:** șefa diplomației UE a declarat că loviturile repetate asupra civililor și obiectivelor civile ar putea constitui crime de război. Uniunea Europeană a condamnat aceste acțiuni.\n\n• **În ultimele zile, au fost vizate obiective civile din mai multe regiuni ucrainene:** potrivit relatării lui Kallas, drone și rachete rusești au lovit zone rezidențiale, centre comerciale, infrastructură publică și alte locuri civile.\n\n• **Printre zonele menționate se numără orașe mari și porturi fluviale:** oficiala europeană a afirmat că atacurile s-au produs în diferite părți ale Ucrainei. Unele lovituri ar fi avut loc ziua, în zone locuite, și ar fi provocat victime în rândul civililor.\n\n• **Kallas a descris atacurile drept intenționate și nediscriminatorii:** în evaluarea sa, acestea nu separă țintele militare de cele civile. Loviturile asupra zonelor dens populate pun, de asemenea, în pericol populația civilă.\n\n• **Atacurile asupra serviciilor esențiale pot spori riscul unei crize umanitare:** Kallas a susținut că Rusia încearcă să intimideze populația ucraineană prin lovirea infrastructurii și perturbarea serviciilor de bază. Ea a apreciat că asemenea acțiuni ar putea constitui crime de război.",
     "importance_score": 43.0,
-    "top_rank": 36,
+    "top_rank": 38,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2313,7 +2404,7 @@
     "lead_ro": "Sâmbătă, poleiul a dus la suspendarea traficului în ambele direcții pe porțiunea A3 dintre Iernut și Chețani, în județul Mureș. Intervenția a durat aproximativ o oră, iar circulația a fost reluată după prânz.",
     "content_ro": "• **Traficul a fost întrerupt temporar sâmbătă dimineață** pe A3, între nodurile Iernut și Chețani, de la kilometrul 19 la kilometrul 36. Măsura a vizat ambele sensuri și a permis îndepărtarea gheții formate pe carosabil.\n\n• **Restricția a rămas în vigoare aproximativ o oră.** Centrul Infotrafic a anunțat oprirea circulației în jurul orei 11, iar administratorul drumului a comunicat că șoferii au putut reveni pe tronson după ora 12.\n\n• **Poleiul și chiciura au făcut alunecoase mai multe porțiuni** și au fost asociate cu incidente în trafic. Pe perioada lucrărilor, circulația a fost redirecționată pe DN15, șoseaua care trece în paralel cu autostrada.\n\n• **La intervenție au fost mobilizate zece utilaje de deszăpezire.** Acestea au fost echipate cu lame și dispozitive pentru împrăștierea materialelor antiderapante, iar administratorul drumului a asigurat semnalizarea în zonă.\n\n• **Condițiile meteo au impus prudență și după redeschidere.** Informarea națională, valabilă până luni la ora 10, anunța precipitații mixte, risc de polei, vânt puternic și temperaturi deosebit de scăzute. CNAIR a semnalat și ninsori în centrul țării; unitatea din Brașov a trimis 70 de utilaje, după ce dimineața fuseseră răspândite peste 230 de tone de material antiderapant.",
     "importance_score": 43.0,
-    "top_rank": 37,
+    "top_rank": 39,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2362,7 +2453,7 @@
     "lead_ro": "Fostul premier moldovean Iurie Leancă se află în București și susține că autoritățile române au fost informate despre prezența sa. În Republica Moldova a fost condamnat la șase ani de închisoare în dosarul concesionării Aeroportului Chișinău, iar el afirmă că sentința nu este definitivă.",
     "content_ro": "• **Iurie Leancă se află în București**, potrivit declarației făcute pentru PRO TV Chișinău. El afirmă că autoritățile române cunosc locul în care se găsește și că a plecat în capitala României într-o deplasare de serviciu. Nu a precizat când intenționează să revină în Republica Moldova.\n\n• **Fostul premier a primit o pedeapsă de șase ani de închisoare** în dosarul concesionării Aeroportului Chișinău. Cazul vizează atribuirea concesiunii în beneficiul lui Ilan Șor și Vladimir Plahotniuc. Leancă susține că hotărârea are o motivație politică.\n\n• **Leancă contestă măsura arestării preventive.** El afirmă că, înainte de pronunțarea sentinței, nu se afla sub nicio restricție de deplasare și nu era supus unei alte măsuri preventive. În opinia sa, faptul că nu a fost prezent la ședința în care s-a anunțat decizia nu a încălcat legea.\n\n• **Fostul premier spune că se va prezenta autorităților române** dacă Republica Moldova va transmite o solicitare oficială. Potrivit relatării sale, avocatul a notificat Ministerul Justiției și Poliția Română că Leancă se află în România.\n\n• **Caracterul definitiv al condamnării este contestat de Leancă.** El afirmă că sentința nu este definitivă, dar că instanța a dispus arestarea sa preventivă. În același timp, fostul premier a declarat că are încredere în sistemul judiciar român.",
     "importance_score": 43.0,
-    "top_rank": 38,
+    "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2411,7 +2502,41 @@
     "lead_ro": "Bărbați înarmați au atacat tabăra proiectului de exploatare a cuprului și aurului Reko Diq, din provincia pakistaneză Balochistan. În timpul operațiunii de salvare au murit sau au fost răniți mai mulți oameni, iar autoritățile au anunțat că aproximativ două duzini de persoane se mai află în captivitate.",
     "content_ro": "• **Atacul a vizat tabăra proiectului Reko Diq**, din districtul Chagai, provincia pakistaneză Balochistan. Zăcământul, dezvoltat de compania Barrick Mining, este destinat exploatării cuprului și aurului. Sarfraz Bugti, șeful guvernului provincial, a declarat că printre persoanele capturate se află și cetățeni străini.\n\n• **Autoritățile au estimat că aproximativ două duzini de persoane sunt încă ostatice**, inclusiv cetățeni străini; unele relatări din presă au avansat o cifră de cel puțin 30. Australia a confirmat că minimum doi dintre cei ținuți captivi sunt cetățeni australieni.\n\n• **Forțele pakistaneze au evacuat 950 de persoane** și au preluat controlul asupra celei mai mari părți a taberei. Acțiunea de salvare a continuat într-o zonă în care se aflau persoanele rămase în captivitate.\n\n• **Patru civili și un membru al forțelor de securitate au murit** în cursul operațiunii. Potrivit lui Bugti, trei militanți au fost uciși, iar zece civili și patru membri ai forțelor de securitate au fost răniți în atac și în schimbul de focuri care a urmat.\n\n• **Frontul de Eliberare din Balochistan (BLF) și-a revendicat atacul.** Guvernul provincial indicase anterior Armata de Eliberare din Balochistan drept responsabilă. Autoritățile au transmis că operațiunea pentru eliberarea ostaticilor rămași era în desfășurare.",
     "importance_score": 43.0,
-    "top_rank": 39,
+    "top_rank": 41,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_4d122ebef4",
+    "slug": "ucraina-cere-garantii-financiare-din-partea-europei-are-nevoie-de-89-de-miliarde-4d122e",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/11/02/092009/ucraina-afp-000-36vr2p4.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C682%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Ucraina cere garanții financiare din partea Europei. Are nevoie de 89 de miliarde de dolari până în 2027",
+        "link": "https://stirileprotv.ro/stiri/international/ucraina-cere-garantii-financiare-din-partea-europei-are-nevoie-de-89-de-miliarde-de-dolari-pana-in-2027.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Ucraina are nevoie de 82,4 miliarde de euro în 2027 de la partenerii europeni, spune guvernatorul Băncii Naţionale",
+        "link": "https://www.digi24.ro/stiri/externe/ucraina-are-nevoie-de-824-miliarde-de-euro-in-2027-de-la-partenerii-europeni-spune-guvernatorul-bancii-nationale-4067247"
+      }
+    ],
+    "published_at": 1796500261,
+    "title_hu": "Ucraina cere garanții financiare din partea Europei. Are nevoie de 89 de miliarde de dolari până în 2027",
+    "lead_hu": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil....",
+    "content_hu": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil.",
+    "title_ro": "Ucraina cere garanții financiare din partea Europei. Are nevoie de 89 de miliarde de dolari până în 2027",
+    "lead_ro": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil....",
+    "content_ro": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil.",
+    "importance_score": 40.0,
+    "top_rank": 42,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2449,7 +2574,41 @@
     "lead_ro": "Purtătorul de cuvânt al Kremlinului, Dmitri Peskov, a declarat sâmbătă că invitația adresată reprezentanților europeni pentru discuții la Moscova rămâne valabilă, însă nicio parte europeană nu și-a anunțat participarea. Kremlinul cere clarificarea pozițiilor europene înaintea unei eventuale schimbări a formatului negocierilor privind războiul din Ucraina.",
     "content_ro": "• **Invitația Moscovei către reprezentanții europeni este încă deschisă**, însă, potrivit declarației făcute sâmbătă de Peskov, Rusia nu a primit confirmarea participării niciunei părți europene. Purtătorul de cuvânt a spus că dialogul este necesar, dar a pus sub semnul întrebării cu cine ar putea avea loc discuții eficiente.\n\n• **Kremlinul solicită lămurirea pozițiilor europene** privind negocierile legate de războiul din Ucraina. Potrivit mesajului transmis de partea rusă, modificarea participanților sau a cadrului negocierilor ar trebui analizată după clarificarea acestor poziții.\n\n• **O declarație comună de vineri a UE, E5, NATO și Ucrainei** a cerut începerea cât mai rapidă a unor discuții la care să participe emisari ucraineni, ruși, europeni și americani. Grupul E5 reunește Franța, Germania, Regatul Unit, Italia și Polonia.\n\n• **Disputa dintre Moscova, Londra și Paris a urmat publicării unor informații despre o convorbire presupusă.** Aceasta ar fi avut loc între președintele francez Emmanuel Macron și premierul britanic Andy Burnham, însă autenticitatea relatării a fost contestată.\n\n• **Peskov a pus la îndoială utilitatea unui format multilateral**, făcând referire la informațiile apărute despre convorbirea respectivă. El a spus că nu este clar cu ce reprezentanți europeni ar putea Rusia purta discuții productive și a menționat ipoteza unui trimis al lui Burnham.",
     "importance_score": 40.0,
-    "top_rank": 40,
+    "top_rank": 43,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_e36c131aef",
+    "slug": "atac-terorist-la-un-sit-minier-al-companiei-canadiene-barrick-din-pakistan-e36c13",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2022/10/burhan-ahmad-f3YSRl-O_rw-unsplash-e1665834744170.jpg",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Atac terorist la un sit minier al companiei canadiene Barrick din Pakistan",
+        "link": "https://www.g4media.ro/atac-terorist-la-un-sit-minier-al-companiei-canadiene-barrick-din-pakistan.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Opt persoane, printre care trei cetățeni străini, au fost ucise într-un atac asupra unei mine din Pakistan. Zeci de angajați, luați ostatici",
+        "link": "https://www.mediafax.ro/externe/opt-persoane-printre-care-trei-cetateni-straini-au-fost-ucise-intr-un-atac-asupra-unei-mine-din-pakistan-zeci-de-angajati-luati-ostatici-23854812"
+      }
+    ],
+    "published_at": 1796494996,
+    "title_hu": "Atac terorist la un sit minier al companiei canadiene Barrick din Pakistan",
+    "lead_hu": "Guvernul din Pakistan a anunțat, sâmbătă, că opt persoane, printre care trei cetățeni străini, au fost ucise, iar șapte teroriști au fost anihilați în urma unui atac terorist asupra taberei proiectulu...",
+    "content_hu": "Guvernul din Pakistan a anunțat, sâmbătă, că opt persoane, printre care trei cetățeni străini, au fost ucise, iar șapte teroriști au fost anihilați în urma unui atac terorist asupra taberei proiectului minier Reko Diq, în provincia Balucistan. Guvernul pakistanez a acuzat că în spatele atacului se află forțe din India, potrivit relatărilor presei. Cel puțin […] © G4Media.ro.",
+    "title_ro": "Atac terorist la un sit minier al companiei canadiene Barrick din Pakistan",
+    "lead_ro": "Guvernul din Pakistan a anunțat, sâmbătă, că opt persoane, printre care trei cetățeni străini, au fost ucise, iar șapte teroriști au fost anihilați în urma unui atac terorist asupra taberei proiectulu...",
+    "content_ro": "Guvernul din Pakistan a anunțat, sâmbătă, că opt persoane, printre care trei cetățeni străini, au fost ucise, iar șapte teroriști au fost anihilați în urma unui atac terorist asupra taberei proiectului minier Reko Diq, în provincia Balucistan. Guvernul pakistanez a acuzat că în spatele atacului se află forțe din India, potrivit relatărilor presei. Cel puțin […] © G4Media.ro.",
+    "importance_score": 40.0,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2532,7 +2691,7 @@
     "lead_ro": "Cel puțin două persoane au murit, iar alte 17 au fost rănite în timpul unui atac nocturn cu rachete și drone asupra Kievului. Au fost avariate clădiri de locuințe, iar aviația poloneză a ridicat de două ori avioane de vânătoare pentru protejarea spațiului aerian.",
     "content_ro": "• **Centrul Kievului a fost atacat cu rachete balistice, urmate de drone.** Primele explozii puternice au fost auzite în jurul orei locale 21:22. Locuitorii au primit o alertă digitală cu aproximativ un minut înainte de primele detonări, însă, potrivit relatărilor de la fața locului, sirenele au început să sune abia după acestea.\n\n• **Bilanțul comunicat indică cel puțin doi morți și 17 răniți.** O persoană a fost ucisă în districtul Dniprovskyi, iar alta a murit pe o stradă. Printre răniți se numără doi băieți de 16 ani, care au primit îngrijiri medicale.\n\n• **Șase clădiri rezidențiale din districtul Dniprovskyi au fost avariate.** În urma impacturilor au izbucnit mai multe incendii, stinse ulterior de echipele de intervenție. La momentul comunicării bilanțului, salvatorii continuau verificările în zonele afectate și căutau posibile victime printre ruine.\n\n• **Un nou val de drone a vizat capitala la mai puțin de o jumătate de oră după primele lovituri.** Alte explozii au fost raportate în jurul orelor locale 3:45 și 5:00, semnalând continuarea atacurilor pe parcursul nopții.\n\n• **Aviația poloneză a trimis de două ori avioane de vânătoare în misiune.** Decizia a fost luată pe fondul amenințării cu rachete din Ucraina și a avut ca scop protejarea spațiului aerian al Poloniei.",
     "importance_score": 40.0,
-    "top_rank": 42,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2581,7 +2740,7 @@
     "lead_ro": "Fjord, regizat de Cristian Mungiu, a obținut două nominalizări la Critics Choice Awards 2027, inclusiv una pentru tânăra Vanessa Ceban. Filmul a câștigat Palme d’Or la Cannes și prezintă povestea unei familii româno-norvegiene stabilite în Norvegia.",
     "content_ro": "• **Fjord concurează la două categorii:** pentru cel mai bun film într-o limbă străină și pentru cel mai tânăr actor sau cea mai tânără actriță, unde a fost nominalizată Vanessa Ceban. Lista a fost anunțată pe 4 decembrie, iar gala Critics Choice, ajunsă la ediția a 32-a, este programată pentru 3 ianuarie. Globurile de Aur urmează pe 10 ianuarie, iar premiile Oscar se acordă în martie.\n\n• **Nominalizarea lui Ceban a fost neașteptată:** actrița de 15 ani debutează în film cu rolul Eliei, fiica cea mare a familiei Gheorghiu. Ea a fost aleasă în urma unui anunț de casting organizat în Norvegia. Fjord este și propunerea României pentru Oscar.\n\n• **Povestea urmărește familia Gheorghiu după mutarea în Norvegia:** Sebastian Stan și Renate Reinsve interpretează cuplul româno-norvegian, de confesiune evanghelică, care se stabilește acolo cu cei cinci copii. Suspiciunile privind violența asupra minorilor duc la intervenția autorităților. Acestea critică și educația strictă a părinților, credința lor și interdicția de a folosi YouTube sau telefoane inteligente.\n\n• **Mungiu a câștigat Palme d’Or la a 79-a ediție a Festivalului de la Cannes:** este al doilea său trofeu, după cel obținut în 2007. Regizorul a devenit astfel al zecelea cineast cu două victorii în istoria festivalului.\n\n• **The Odyssey a stabilit un nou record la Critics Choice, cu 19 nominalizări:** producția lui Christopher Nolan a depășit cu una performanța anterioară a filmului Barbie. Nolan este nominalizat și la regie, iar Matt Damon la categoria actor principal. Printre titlurile aflate în cursa pentru premiul principal se numără Dune: Part Three și Project Hail Mary.",
     "importance_score": 40.0,
-    "top_rank": 43,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2629,89 +2788,94 @@
     "lead_ro": "Donald Trump l-a desemnat pe Mike Waltz, actualul ambasador al Statelor Unite la ONU, pentru funcția de secretar de presă al Casei Albe. Waltz urmează să preia postul la 1 ianuarie 2027.",
     "content_ro": "• **Donald Trump l-a ales pe Mike Waltz pentru funcția de secretar de presă al Casei Albe.** Președintele american a făcut anunțul pe platforma Truth Social. Waltz ocupă în prezent postul de ambasador al Statelor Unite la Națiunile Unite, iar noua responsabilitate începe la 1 ianuarie 2027.\n\n• **Numirea îi schimbă rolul în administrația americană.** Secretarul de presă prezintă pozițiile Casei Albe și menține legătura instituției cu jurnaliștii. Potrivit anunțului lui Trump, Waltz va trece la această funcție la începutul anului viitor, după ce în prezent reprezintă Statele Unite la ONU.\n\n• **Waltz a ocupat anterior funcția de consilier pentru securitate națională.** El a primit această responsabilitate la începutul celui de-al doilea mandat prezidențial al lui Trump. Ulterior, atribuțiile au fost preluate de secretarul de stat Marco Rubio, după ce Waltz a inclus din greșeală un jurnalist într-o conversație de grup dintr-o aplicație de mesagerie.\n\n• **Trump sugerase deja că ambasadorul ar putea primi o altă însărcinare.** La Forumul pentru Apărare Națională Reagan, președintele a vorbit despre posibilitatea unei schimbări și a menționat un post important. Anunțul făcut ulterior a precizat că noua funcție a lui Waltz va fi cea de secretar de presă al Casei Albe.",
     "importance_score": 40.0,
-    "top_rank": 44,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_fb6f62ba78",
-    "slug": "jensen-huang-seful-nvidia-a-spus-de-260-de-ori-nu-stiu-si-nu-mi-amintesc-in-fata-fb6f62",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8175074-mediafax_foto-abacapress_hepta-1024x683.jpg",
-    "is_synthesized": false,
-    "sources_count": 4,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Jensen Huang, șeful Nvidia, a spus de 260 de ori „nu știu” și „nu-mi amintesc” în fața Congresului SUA",
-        "link": "https://www.mediafax.ro/externe/jensen-huang-seful-nvidia-a-spus-de-260-de-ori-nu-stiu-si-nu-mi-amintesc-in-fata-congresului-sua-23854616"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "De câte ori a spus șeful Nvidia „nu-mi amintesc” sau „nu știu” la audierea din Congres. 113 referiri la Alice Huang",
-        "link": "https://hotnews.ro/de-cate-ori-a-spus-seful-nvidia-nu-mi-amintesc-sau-nu-stiu-la-audierea-din-congres-113-referiri-la-alice-huang-2422830"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Audierea lui Jensen Huang în Congresul SUA stârnește simpatie și indignare în China",
-        "link": "https://adevarul.ro/stiri-externe/sua/audierea-lui-jensen-huang-in-congresul-sua-2576728.html"
-      },
-      {
-        "source": "Transtelex",
-        "title": "Jensen Huang szájából több mint 250-szer hangzott el a „nem tudom” és „nem emlékszem” a kongresszusi meghallgatásain",
-        "link": "https://transtelex.ro/kulfold/2026/12/05/jensen-huang-tobb-mint-250-szer-valaszolta-a-kongresszusi-meghallgatas-nem-tudom-nem-emlekszem"
-      }
-    ],
-    "published_at": 1796448441,
-    "title_hu": "Jensen Huang, șeful Nvidia, a spus de 260 de ori „nu știu” și „nu-mi amintesc” în fața Congresului SUA",
-    "lead_hu": "Jensen Huang, directorul executiv al Nvidia, a răspuns de peste 250 de ori „nu-mi amintesc” și „nu știu” în timpul unei audieri cu ușile închise în Congresul SUA, unde a fost întrebat despre legăturil...",
-    "content_hu": "Jensen Huang, directorul executiv al Nvidia, a răspuns de peste 250 de ori „nu-mi amintesc” și „nu știu” în timpul unei audieri cu ușile închise în Congresul SUA, unde a fost întrebat despre legăturile cu o presupusă spioană chineză și contrabanda cu cipuri Nvidia către China.",
-    "title_ro": "Jensen Huang, șeful Nvidia, a spus de 260 de ori „nu știu” și „nu-mi amintesc” în fața Congresului SUA",
-    "lead_ro": "Jensen Huang, directorul executiv al Nvidia, a răspuns de peste 250 de ori „nu-mi amintesc” și „nu știu” în timpul unei audieri cu ușile închise în Congresul SUA, unde a fost întrebat despre legăturil...",
-    "content_ro": "Jensen Huang, directorul executiv al Nvidia, a răspuns de peste 250 de ori „nu-mi amintesc” și „nu știu” în timpul unei audieri cu ușile închise în Congresul SUA, unde a fost întrebat despre legăturile cu o presupusă spioană chineză și contrabanda cu cipuri Nvidia către China.",
-    "importance_score": 40.0,
-    "top_rank": 45,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_bcfcb19aa9",
-    "slug": "frosinone-inter-in-etapa-14-din-serie-a-deschidere-bcfcb1",
+    "group_id": "group_a5632d5ae5",
+    "slug": "cfr-cluj-rapid-duel-incins-intre-marius-sumudica-s-a5632d",
     "tags": [
       "sport"
     ],
     "category": "Sport",
     "is_synthesized": false,
-    "sources_count": 3,
+    "sources_count": 4,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
-        "title": "Frosinone - Inter, în etapa #14 din Serie A » Deschidere de scor în minutul 2",
-        "link": "https://www.gsp.ro/international/campionate/live-frosinone-inter-serie-a-1006278.html"
+        "title": "CFR Cluj - Rapid » Duel încins între Marius Șumudică și Daniel Pancu + echipele probabile",
+        "link": "https://www.gsp.ro/fotbal/liga-1/live-cfr-cluj-rapid-duel-incins-intre-marius-sumudica-si-daniel-pancu-1005721.html"
       },
       {
         "source": "Mediafax",
-        "title": "Meci dramatic pentru echipa lui Chivu. Inter a revenit de la 1-4 în minutele de final",
-        "link": "https://www.mediafax.ro/sport/meci-dramatic-pentru-echipa-lui-chivu-inter-a-revenit-de-la-1-4-in-minutele-de-final-23854809"
+        "title": "Superliga de fotbal. Rapid câștigă la Cluj-Napoca și urcă pe prima poziție a clasamentului",
+        "link": "https://www.mediafax.ro/sport/superliga-de-fotbal-rapid-castiga-la-cluj-napoca-si-urca-pe-prima-pozitie-a-clasamentului-23854826"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Rapid a câștigat la Cluj, cu CFR, și e din nou lider, cel puțin pentru o zi",
+        "link": "https://adevarul.ro/sport/rapid-a-castigat-la-cluj-cu-cfr-si-e-din-nou-2576839.html"
       },
       {
         "source": "GSP - Gazeta Sporturilor",
-        "title": "Discurs dur despre Inter și Cristi Chivu: „Jenant, iritant, plin de sine!”",
-        "link": "https://www.gsp.ro/international/campionate/emanuele-giaccherini-frosinone-inter-serie-a-1006513.html"
+        "title": "Daniel Pancu: „Rapid a dat FALIMENT! A fost grav”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/daniel-pancu-cfr-cluj-rapid-1006518.html"
       }
     ],
-    "published_at": 1796490200,
-    "title_hu": "Frosinone - Inter, în etapa #14 din Serie A » Deschidere de scor în minutul 2",
-    "lead_hu": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de …",
-    "content_hu": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de la Frosinone au un parcurs remarcabil după revenirea în primul eșalon, ocupând locul 6 în clasament cu 23 de puncte obținute în 13 meciuri (7 victorii, 2 remize și 4 înfrângeri). LIVE. ...",
-    "title_ro": "Frosinone - Inter, în etapa #14 din Serie A » Deschidere de scor în minutul 2",
-    "lead_ro": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de …",
-    "content_ro": "Frosinone primește acum vizita campioanei Inter pe stadionul „Benito Stirpe”, într-o partidă din cadrul etapei a 14-a din Serie A. Meciula început la ora 19:00 și va fi livetext pe GSP.ro. Gazdele de la Frosinone au un parcurs remarcabil după revenirea în primul eșalon, ocupând locul 6 în clasament cu 23 de puncte obținute în 13 meciuri (7 victorii, 2 remize și 4 înfrângeri). LIVE. ...",
+    "published_at": 1796455376,
+    "title_hu": "CFR Kolozsvár - Rapid » Duel încins între Marius Șumudică și Daniel Pancu + echipele probabile",
+    "lead_hu": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur mec…",
+    "content_hu": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur meci în ultimele 20 de partide disputate pe teren propriu, în timp ce giuleștenii au cedat o singură dată în precedentele 12 etape. ...",
+    "title_ro": "CFR Cluj - Rapid » Duel încins între Marius Șumudică și Daniel Pancu + echipele probabile",
+    "lead_ro": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur mec…",
+    "content_ro": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur meci în ultimele 20 de partide disputate pe teren propriu, în timp ce giuleștenii au cedat o singură dată în precedentele 12 etape. ...",
+    "importance_score": 40.0,
+    "top_rank": 48,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_fd603f575a",
+    "slug": "kvekkel-es-botokkal-tamadtak-maria-corina-machado-kiseroautoira-fd603f",
+    "tags": [
+      "venezuela",
+      "maria-corina-machado",
+      "opozitie",
+      "chavism",
+      "guanare"
+    ],
+    "fingerprint": "632ded7a60a1489a5882a54be697c34b",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Convoiul opozantei venezuelene Maria Corina Machado, atacat cu pietre de grupuri chaviste",
+        "link": "https://www.digi24.ro/stiri/externe/convoiul-opozantei-venezuelene-maria-corina-machado-atacat-cu-pietre-de-grupuri-chaviste-4067031"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Atac cu pietre și bâte asupra convoiului Corinei Machado, lidera opoziției din Venezuela. Ce i-au strigat grupurile pro-chaviste",
+        "link": "https://adevarul.ro/stiri-externe/in-lume/atac-cu-pietre-si-bate-asupra-convoiului-corinei-2576820.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Convoiul liderei opoziției din Venezuela, Corina Machado, a fost atacat cu bețe și pietre de simpatizanți ai lui Nicolas Maduro",
+        "link": "https://hotnews.ro/convoiul-liderei-opozitiei-din-venezuela-corina-machado-a-fost-atacat-cu-bete-si-pietre-de-simpatizanti-ai-lui-nicolas-maduro-2423361"
+      }
+    ],
+    "published_at": 1796489391,
+    "title_hu": "Kövekkel és botokkal támadtak Maria Corina Machado kísérőautóira",
+    "lead_hu": "A venezuelai ellenzéki politikust kísérő járműveket chavista csoportok vették célba, miközben a Guanare közelében tartott vallási zarándoklatra tartottak. Személyi sérülésről nem érkezett jelentés, több autón azonban anyagi kár keletkezett.",
+    "content_hu": "• **A támadás Lara állam kijáratánál történt**, miközben Maria Corina Machado konvoja a venezuelai Guanare felé haladt. A politikus a Santa Rosa településről indult zarándoklatra, amelyet a katolikus egyház a jubileumi évhez és Coromoto Szűzanyához kapcsolódva szervezett.\n\n• **A konvoj útját vörös ruhás, chavista csoportok állták el**, majd kövekkel, botokkal és ököllel ütötték a járműveket. A beszámolók szerint az incidens egy útdíjfizető állomás környékén történt, ahol a forgalom miatt az autóknak lassítaniuk kellett.\n\n• **A járművekben több helyen kár keletkezett**, köztük a visszapillantó tükrökben, az ablakokban és a karosszériában. A közölt információk szerint senki sem sérült meg.\n\n• **Néhány támadó maszkot viselt, és Machado ellen irányuló feliratokat mutatott fel.** A demonstrálók a politikust sértő jelzőkkel illették; az egyik üzenet a belügyminiszter által is használt „Sayona” gúnynévre utalt.\n\n• **A páncélozott kísérőautók utasai védekező lépést tettek**, és egy időre kinyitották az ajtókat, hogy távol tartsák az úttorlaszt alkotó csoportokat. A zarándoklaton Edmundo González Urrutia ellenzéki vezető részvételére is számítottak; ő több mint két év spanyolországi száműzetés után tért vissza Venezuelába.",
+    "title_ro": "Convoiul Mariei Corina Machado, atacat cu pietre și bâte în Venezuela",
+    "lead_ro": "Vehiculele care o însoțeau pe opozanta venezueleană au fost atacate de grupuri chaviste în timp ce se îndreptau spre un pelerinaj religios din apropierea orașului Guanare. Nu au fost raportate persoane rănite, însă mai multe mașini au suferit avarii.",
+    "content_ro": "• **Incidentul a avut loc la ieșirea din statul Lara**, în timpul deplasării convoiului Mariei Corina Machado către Guanare. Opozanta pornise din localitatea Santa Rosa spre un pelerinaj organizat de Biserica Catolică în anul jubiliar, dedicat Fecioarei din Coromoto.\n\n• **Mai multe grupuri îmbrăcate în roșu au blocat drumul**, apoi au lovit vehiculele cu pietre, bâte și pumnii. Potrivit relatărilor, atacul s-a produs în apropierea unei stații de taxare, unde mașinile au fost nevoite să încetinească.\n\n• **Au fost avariate oglinzi, geamuri și elemente ale caroseriilor.** Informațiile publicate despre incident nu menționează persoane rănite.\n\n• **Unii dintre participanți purtau cagule și afișau mesaje ostile la adresa lui Machado.** Printre inscripții se afla și o referire la porecla „Sayona”, folosită de ministrul de Interne Diosdado Cabello când vorbește despre lidera opoziției.\n\n• **Ocupanții vehiculelor blindate au încercat să țină grupurile la distanță**, deschizând pentru scurt timp portierele mașinilor. La pelerinaj era așteptată și participarea lui Edmundo González Urrutia, lider al opoziției revenit în Venezuela după mai bine de doi ani de exil în Spania.",
     "importance_score": 38.0,
-    "top_rank": 46,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2755,7 +2919,7 @@
     "lead_ro": "OMS atrage atenția asupra răspândirii virusurilor dengue, chikungunya și Zika, favorizată de schimbări climatice și de alți factori. În Europa au fost depistate infectări locale cu dengue și chikungunya, iar autoritățile evaluează cazul uman de Shamonda identificat în Franța.",
     "content_ro": "• **OMS consideră moderat riscul pentru sănătatea publică la nivel mondial**, însă îl evaluează drept moderat până la ridicat în țările și teritoriile cu focare active sau transmitere persistentă. Avertismentul vizează extinderea dengue, chikungunya și Zika către zone în care aceste virusuri nu circulau anterior.\n\n• **În primele nouă luni din 2026 au fost raportate aproximativ 2,5 milioane de cazuri de dengue**, dintre care 10.884 au fost forme severe, iar 1.503 s-au soldat cu decese. În 38 de țări și teritorii s-au înregistrat 327.086 de cazuri de chikungunya și 98 de decese asociate.\n\n• **Transmiterea locală a ajuns și în Europa:** în timpul verii și toamnei au fost semnalate cazuri de dengue, precum și infectări cu chikungunya. În Franța a fost identificată pentru prima dată la om o infecție cu virusul Shamonda, iar instituțiile europene analizează riscurile acesteia.\n\n• **Zika circulă în prezent la o scară mai redusă**, fără focare de amploare raportate în 2026. Virusul rămâne o preocupare medicală din cauza legăturilor cu malformații congenitale și cu posibile complicații neurologice.\n\n• **Mai mulți factori pot favoriza extinderea acestor infecții:** temperaturile în creștere și modificarea precipitațiilor, precum și răspândirea țânțarilor Aedes aegypti și Aedes albopictus. Rezistența insectelor la insecticide, urbanizarea necontrolată și intensificarea călătoriilor internaționale pot contribui, de asemenea, la apariția virusurilor în noi regiuni.",
     "importance_score": 38.0,
-    "top_rank": 47,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2799,7 +2963,7 @@
     "lead_ro": "Ministrul Finanțelor, Alexandru Nazare, se află la Atena în perioada 3–5 decembrie, în cadrul unei delegații oficiale române. El a discutat cu președintele Greciei și cu reprezentanți ai unor instituții economice și bănci centrale europene despre priorități comune.",
     "content_ro": "• **Alexandru Nazare efectuează o vizită de lucru la Atena între 3 și 5 decembrie.** Ministrul Finanțelor face parte din delegația oficială a României, condusă, potrivit informațiilor publicate, de prim-ministrul Luca Niculescu.\n\n• **Șeful Finanțelor s-a întâlnit cu președintele elen Konstantinos Tasoulas.** La discuție au participat și oficiali din domeniul financiar și monetar din mai multe state europene, între care Franța, Italia și Grecia.\n\n• **Printre participanți s-au numărat reprezentanți ai băncilor centrale din Germania și Franța.** La reuniune au fost prezenți președintele Deutsche Bundesbank și guvernatorul Băncii Centrale a Franței. Întâlnirea a oferit prilejul unui dialog la nivel înalt între România și partenerii europeni.\n\n• **Nazare a susținut că România trebuie să fie implicată în discuțiile care conturează politicile economice europene.** În opinia sa, hotărârile privind competitivitatea, stabilitatea financiară și prioritățile economice comune pot influența direcția Europei pe termen lung.\n\n• **Ministrul a prezentat participarea și relațiile constante drept mijloace de susținere a intereselor românești.** El consideră că prezența în reuniunile europene poate consolida capacitatea de negociere a țării și poate face mai vizibile prioritățile sale economice în procesul decizional comun.",
     "importance_score": 38.0,
-    "top_rank": 48,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2843,94 +3007,7 @@
     "lead_ro": "UNESCO a inclus tradiția preparării baclavalei în Lista reprezentativă a patrimoniului cultural imaterial, după aprobarea candidaturii comune a Turciei și Azerbaidjanului la reuniunea din Xiamen, China. Organizația a recunoscut și fabricarea tradițională a pâslei ca patrimoniu comun pentru opt state.",
     "content_ro": "• **Tradiția preparării baclavalei a fost înscrisă în lista reprezentativă UNESCO.** Candidatura comună a Turciei și Azerbaidjanului a fost aprobată la reuniunea desfășurată la Xiamen, în China. Decizia a fost anunțată de Mehmet Nuri Ersoy, ministrul turc al Culturii.\n\n• **Recunoașterea cuprinde cunoștințele și practicile folosite la prepararea desertului.** Acestea includ întinderea aluatului în foi subțiri și asamblarea straturilor cu nuci și sirop. Este luată în considerare și prezența baclavalei la întâlniri comunitare și sărbători.\n\n• **UNESCO a înscris și fabricarea tradițională a pâslei ca element cultural comun.** Meșteșugul este asociat cu Azerbaidjan, Iran, Kazahstan, Kârgâzstan, Mongolia, Tadjikistan, Turcia și Uzbekistan. Candidatura multinațională a fost coordonată de Kârgâzstan.\n\n• **După aprobarea celor două dosare, numărul elementelor turcești de patrimoniu cultural imaterial înscrise de UNESCO a ajuns la 34.** Ersoy a inclus în acest bilanț atât baclavaua, cât și candidatura privind pâsla.\n\n• **Baclavaua este cunoscută în mai multe țări și regiuni.** Desertul este popular în Turcia și Azerbaidjan, dar și în Grecia, în alte state balcanice și în Orientul Mijlociu.",
     "importance_score": 38.0,
-    "top_rank": 49,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_58e0d1d970",
-    "slug": "december-7-tol-online-intezhetok-a-krnyezetvedelmi-engedelykerelmek-romaniaban-58e0d1",
-    "tags": [
-      "digitalizare",
-      "mediu",
-      "avize-de-mediu",
-      "anmap"
-    ],
-    "fingerprint": "1088211e866b3977699cfa4eb02d3dd2",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Premieră pentru România. Documentele de mediu nu se mai eliberează la ghișeu. Cum se obțin de acum avizele",
-        "link": "https://stirileprotv.ro/stiri/financiar/premiera-pentru-romania-documentele-de-mediu-nu-se-mai-elibereaza-la-ghiseu-cum-se-obtin-de-acum-avizele.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Digitalizare la Agenţia Naţională pentru Mediu şi Arii Protejate: documentele de mediu vor fi depuse doar online de luni, 7 decembrie",
-        "link": "https://www.digi24.ro/stiri/digitalizare-la-agentia-nationala-pentru-mediu-si-arii-protejate-documentele-de-mediu-vor-fi-depuse-doar-online-de-luni-7-decembrie-4066623"
-      },
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Adio dosare la ghișeu: De luni, acordurile și avizele de mediu vor fi solicitate exclusiv online",
-        "link": "https://www.ebihoreanul.ro/stiri/adio-dosare-la-ghiseu-de-luni-acordurile-si-avizele-de-mediu-vor-fi-solicitate-exclusiv-online-207126.html"
-      }
-    ],
-    "published_at": 1796482080,
-    "title_hu": "December 7-től online intézhetők a környezetvédelmi engedélykérelmek Romániában",
-    "lead_hu": "A román környezetvédelmi hatóság december 7-től kizárólag elektronikus úton fogadja az érintettek környezetvédelmi dokumentumait. Az új online szolgáltatás magánszemélyek, vállalkozások és közintézmények számára teszi lehetővé a környezeti megállapodások kérelmezését.",
-    "content_hu": "• **December 7-től megszűnik a papíralapú benyújtás** az érintett környezetvédelmi ügyekben. A román Országos Környezetvédelmi és Védett Területek Ügynöksége (ANMAP) szerint a kérelmeket ettől a naptól kizárólag online lehet beadni; a változás a vállalkozásokat, a hatóságokat és az érintett magánszemélyeket is érinti.\n\n• **Az elektronikus ügyintézés az új szolgáltatási felületen zajlik.** Az ANMAP működésbe állította a környezeti megállapodások kiadására szolgáló közszolgáltatást, ahol a kérelmezők benyújthatják igényüket. A platform címe: serviciipublice.anmap.gov.ro.\n\n• **A szabályozás a 292/2018-as törvény hatálya alá tartozó ügyekre vonatkozik.** Ez a jogszabály egyes köz- és magánprojektek környezeti hatásvizsgálatát szabályozza, a későbbi módosításokkal és kiegészítésekkel együtt. Az érintetteknek ezen előírások alapján kell eljárniuk.\n\n• **Az ügynökség videós útmutatókkal segíti a kérelmezőket.** Az ANMAP YouTube-csatornáján olyan magyarázó anyagokat tett közzé, amelyek a kérelmek kitöltését és online továbbítását ismertetik. A hatóság azt kéri az érintettektől, hogy a felület használata előtt tájékozódjanak ezekből.\n\n• **A digitalizálás célja az ügyintézési folyamat fejlesztése.** Az ügynökség tájékoztatása szerint az online benyújtás a kérelmek feldolgozásának hatékonyabbá tételét, valamint a szakmai szervezeti egységek munkájához szükséges információk kezelésének javítását szolgálja.",
-    "title_ro": "Din 7 decembrie, solicitările de acord de mediu se depun exclusiv online",
-    "lead_ro": "Agenția Națională pentru Mediu și Arii Protejate va primi, începând cu 7 decembrie, numai în format electronic documentele de mediu vizate de schimbare. Noul serviciu permite persoanelor fizice, companiilor și instituțiilor publice să solicite acorduri de mediu printr-o platformă online.",
-    "content_ro": "• **Depunerea pe hârtie este eliminată începând cu 7 decembrie** pentru documentele de mediu vizate. Agenția Națională pentru Mediu și Arii Protejate (ANMAP) a anunțat că solicitările vor putea fi transmise numai electronic, măsura aplicându-se operatorilor economici, autorităților și persoanelor fizice aflate sub incidența legislației relevante.\n\n• **Cererile pentru acorduri de mediu se depun prin noul serviciu online.** ANMAP a pus în funcțiune o componentă de servicii publice dedicată solicitării și obținerii acestor acorduri. Platforma poate fi accesată la serviciipublice.anmap.gov.ro.\n\n• **Schimbarea privește procedurile reglementate de Legea 292/2018.** Actul normativ stabilește cerințele privind evaluarea impactului asupra mediului pentru anumite proiecte publice și private, inclusiv în forma sa actualizată. Solicitanții vizați trebuie să urmeze procedurile prevăzute de lege.\n\n• **Pentru completarea și transmiterea cererilor sunt disponibile materiale video.** Agenția a publicat explicații pe canalul său oficial de YouTube, pentru a-i îndruma pe utilizatori în folosirea platformei și în pregătirea solicitărilor. ANMAP recomandă consultarea acestor resurse înainte de depunere.\n\n• **Digitalizarea urmărește eficientizarea procesării solicitărilor.** Potrivit agenției, transmiterea electronică este menită să îmbunătățească fluxul de lucru și gestionarea informațiilor necesare structurilor de specialitate. Noua modalitate de depunere face parte din procesul mai amplu de modernizare a serviciilor publice de mediu.",
-    "importance_score": 38.0,
-    "top_rank": 50,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_2712ed5d29",
-    "slug": "fogarasban-fogtak-el-az-olaszorszagban-27-evre-itelt-alban-ferfit-2712ed",
-    "tags": [
-      "brasso",
-      "fagaras",
-      "olaszorszag",
-      "kiadatas",
-      "nemzetkozikorozes"
-    ],
-    "fingerprint": "a0084f8eea43775b7d3df2f8c76fc62e",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Un albanez condamnat la 27 de ani de închisoare în Italia, prins în România. Unde se ascundea bărbatul urmărit internațional",
-        "link": "https://stirileprotv.ro/stiri/actualitate/un-albanez-condamnat-la-27-de-ani-de-inchisoare-in-italia-prins-in-romania-unde-se-ascundea-barbatul-urmarit-international.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Un albanez periculos, căutat în Italia pentru jafuri armate, a fost prins în Făgăraș",
-        "link": "https://hotnews.ro/un-albanez-periculos-cautat-in-italia-pentru-jafuri-armate-a-fost-prins-in-fagaras-2423109"
-      },
-      {
-        "source": "Maszol",
-        "title": "Erdélyben fogták el az Olaszországban elítélt albán fegyveres rablót (VIDEÓ)",
-        "link": "https://maszol.ro/belfold/Erdelyben-fogtak-el-az-Olaszorszagban-elitelt-alban-fegyveres-rablot-VIDEO"
-      }
-    ],
-    "published_at": 1796481900,
-    "title_hu": "Fogarasban fogták el az Olaszországban 27 évre ítélt albán férfit",
-    "lead_hu": "A nemzetközi körözés alatt álló Murra Ervist Brassó megyében, Fogarason vették őrizetbe. Az olaszországi fegyveres rablások miatt összesen 27 év börtönre ítélt férfi kiadatásáról a brassói táblabíróság dönt.",
-    "content_hu": "• **Murra Ervist pénteken Fogarason fogták el** a brassói rendőrség nyomozói, miután megállapították, hogy a nemzetközi körözés alatt álló albán férfi a városban rejtőzik. A rendőrség közlése szerint a műveletben helyi és megyei egységek is részt vettek.\n\n• **A férfit két olaszországi ügyben összesen 27 év szabadságvesztésre ítélték:** az egyik ítélet 20 évet szabott ki minősített rablás miatt, a másik pedig további hét évet fegyveres rablásért. Elfogására két európai elfogatóparancsot adtak ki.\n\n• **November 27-én Cavarzerében sikerült elmenekülnie a rendőri intézkedés elől.** Az olaszországi, tűzharccal járó akcióban egy másik albán állampolgár életét vesztette. A hatóságok szerint Ervis fegyverrel is rendelkezhetett, ezért veszélyesnek minősítették.\n\n• **A férfi november végén lépett be Romániába, majd Fogarasra utazott.** A nyomozók feltérképezték az útvonalát és az általa használt járműveket, miközben több helyszínen is tartózkodott. A rendőrség december 4-én azonosította azt az épületet, ahol megtalálták.\n\n• **Elfogása után az ügyészség őrizetbe vételét rendelte el.** A kiadatásáról a brassói táblabíróság határoz majd; a román és az olasz hatóságok a nemzetközi körözés alapján működtek együtt.",
-    "title_ro": "Bărbat condamnat la 27 de ani în Italia, capturat la Făgăraș",
-    "lead_ro": "Murra Ervis, cetățean albanez căutat internațional, a fost prins în municipiul Făgăraș, județul Brașov. Condamnat în Italia la un total de 27 de ani de închisoare pentru tâlhării, acesta urmează să fie extrădat, iar decizia revine Curții de Apel Brașov.",
-    "content_ro": "• **Murra Ervis a fost capturat vineri la Făgăraș** de polițiștii din județul Brașov, după ce anchetatorii au stabilit că bărbatul căutat internațional se afla în oraș. La intervenție au participat și structuri locale și județene de poliție.\n\n• **Instanțele italiene l-au condamnat la un total de 27 de ani de închisoare în două dosare.** O pedeapsă de 20 de ani a fost pronunțată pentru tâlhării calificate, iar alte șapte ani pentru tâlhărie armată. Pe numele său au fost emise două mandate europene de arestare.\n\n• **La 27 noiembrie, bărbatul a scăpat de o operațiune a poliției în Cavarzere.** Intervenția din Italia a fost însoțită de un schimb de focuri, în care un alt cetățean albanez a murit. Autoritățile au apreciat că Ervis ar putea avea asupra sa o armă și că prezenta un grad ridicat de pericol.\n\n• **Ervis a intrat în România la sfârșitul lunii noiembrie și s-a deplasat la Făgăraș.** Anchetatorii i-au reconstituit traseul și au identificat vehiculele folosite, deși acesta și-a schimbat locurile de ședere. La 4 decembrie, polițiștii au localizat clădirea în care se afla.\n\n• **După capturare, procurorii au dispus reținerea bărbatului.** Curtea de Apel Brașov urmează să decidă asupra extrădării. Cazul a implicat cooperarea dintre autoritățile române și cele italiene, în baza mandatelor europene de arestare.",
-    "importance_score": 38.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2973,7 +3050,7 @@
     "lead_ro": "Agenția pentru Cercetare în Domeniul Cancerului a OMS a încadrat fumatul de canabis între factorii probabil cancerigeni. Evaluarea a identificat și o posibilă asociere cu anumite tumori testiculare, însă dovezile privind cancerul la oameni sunt limitate.",
     "content_ro": "• **Fumatul de canabis a fost inclus în grupa 2:** Agenția Internațională pentru Cercetare în Domeniul Cancerului (IARC), organism al OMS, a anunțat vineri că acesta este probabil cancerigen pentru oameni. Clasificarea se referă la consumul prin țigări, pipe sau narghilele.\n\n• **Analiza indică o posibilă legătură cu unele forme de cancer testicular:** evaluarea a fost realizată de 21 de specialiști din zece țări. Experții au apreciat că există dovezi limitate privind asocierea fumatului de canabis cu un risc mai mare de tumori testiculare cu celule germinale. Rezultatele au apărut în revista The Lancet Oncology.\n\n• **Încadrarea nu confirmă o relație cauzală certă:** deoarece datele despre cancer la oameni sunt limitate, fumatul de canabis nu a fost plasat în grupa 1, rezervată factorilor considerați cauze certe. Printre exemplele acestei categorii se numără alcoolul, tutunul, carnea procesată și expunerea la azbest.\n\n• **Evaluarea a vizat canabisul fumat fără tutun:** IARC a luat în calcul și dovezile biologice privind mecanismele asociate cancerului. Fumatul combinat de canabis și tutun fusese deja clasificat de agenție drept cauză certă a cancerului. Analiza actuală nu a formulat concluzii despre consumul oral de canabis.",
     "importance_score": 38.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3016,7 +3093,7 @@
     "lead_ro": "Partidul Național Liberal solicită Guvernului să scoată indexarea cu 7,3% a unor taxe locale din ordonanța privind conducerea unităților sanitare fără paturi. Liberalii contestă atât justificarea măsurii, cât și modul în care a fost pregătită și cer PSD să își asume public răspunderea.",
     "content_ro": "• **PNL cere retragerea indexării de 7,3%.** Formațiunea vrea ca Guvernul să elimine majorarea unor taxe și impozite locale din ordonanța de urgență referitoare la conducerea unităților sanitare fără paturi. Liberalii consideră că măsura fiscală nu are legătură cu obiectul actului normativ.\n\n• **Liberalii au invocat declarații anterioare ale PSD.** Potrivit PNL, Sorin Grindeanu vorbea în februarie despre reducerea unor impozite locale, iar în mai PSD critica Guvernul Bolojan pentru povara fiscală. PNL susține că planul actual de majorare este în contradicție cu acele poziții.\n\n• **PNL afirmă că indexarea nu era necesară pentru amânarea impozitării proprietăților la valoarea de piață.** Partidul amintește că Guvernul Bolojan convenise în iunie, la revizuirea PNRR, să nu aplice în 2027 această regulă. Conform informării oficiale a Guvernului, în 2027 cotele pentru clădiri, terenuri și autovehicule nu pot coborî sub cele din 2026.\n\n• **Formațiunea cere clarificări privind introducerea prevederii.** PNL întreabă de ce aceasta a fost inclusă în ședința de Guvern, deși nu figura pe agenda publică, și ce urgență a justificat decizia. Liberalii spun că contribuabilii trebuie să afle din timp ce taxe vor avea de achitat.\n\n• **PNL solicită explicații și despre informarea miniștrilor PSD.** Lia Olguța Vasilescu a susținut că miniștrii social-democrați nu știau că ordonanța include indexarea. Liberalii au replicat invocând atribuțiile extinse ale vicepremierului Marian Neacșu, inclusiv în avizarea actelor normative de către Ministerul Finanțelor, și cer să se precizeze când au primit miniștrii forma finală a documentului.",
     "importance_score": 38.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3054,7 +3131,7 @@
     "lead_ro": "Un autoturism în care se aflau șapte suporteri ai unei echipe de fotbal feminin din Muntenegru a lovit un stâlp. Mai multe echipaje medicale au intervenit, sâmbătă dimineață, în urma unui accident pro…",
     "content_ro": "Un autoturism în care se aflau șapte suporteri ai unei echipe de fotbal feminin din Muntenegru a lovit un stâlp. Mai multe echipaje medicale au intervenit, sâmbătă dimineață, în urma unui accident produs între Pecica și Turnu. Conform informațiilor transmise de Serviciul de Ambulanță Județean Arad, toate persoanele implicate erau conștiente, iar niciuna nu a rămas încarcerată, potrivit ziuadevest.ro. ...",
     "importance_score": 38.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3097,7 +3174,7 @@
     "lead_ro": "Jaan Tallinn, investitor al Anthropic, consideră că guvernele nu sunt pregătite pentru efectele dezvoltării rapide a inteligenței artificiale. Cofondatorul Skype a propus suspendarea antrenării modelelor și a avertizat asupra riscurilor grave ale pierderii controlului uman.",
     "content_ro": "• **Tallinn propune oprirea temporară a antrenării modelelor.** Investitorul Anthropic și cofondatorul Skype susține un moratoriu asupra dezvoltării prin antrenare a modelelor de inteligență artificială. El se teme că acestea și-ar putea amplifica abilitățile fără intervenție din partea oamenilor.\n\n• **Pierderea controlului ar putea avea urmări extreme.** Într-un interviu pentru BBC, Tallinn a apreciat că ieșirea sistemelor de sub supravegherea umană ar putea duce la dispariția omenirii în câțiva ani. Aceasta este o estimare privind un risc posibil, nu descrierea unui eveniment produs.\n\n• **Guvernele nu ar fi evaluat suficient consecințele.** În emisiunea Sunday with Laura Kuenssberg, Tallinn a spus că atenția autorităților pare să crească, dar că acestea nu au înțeles încă ce efecte ar putea apărea în următorii ani în lipsa unor măsuri de reglementare.\n\n• **Reglementarea internațională rămâne în urma tehnologiei.** Statele au reacții diferite la extinderea inteligenței artificiale, iar normele nu au ținut pasul cu schimbările recente. Tallinn, cofondator al Centrului pentru Studiul Riscului Existențial de la Universitatea Cambridge, se numără printre cei care cer protecții mai eficiente.\n\n• **Capacitățile IA ar avansa exponențial.** Tallinn a atras atenția asupra ritmului accelerat de dezvoltare a acestor sisteme. El a indicat drept un pas favorabil blocarea de către administrația Trump a lansării publice a unuia dintre cele mai avansate modele Anthropic, deși administrația a susținut în general sectorul și o reglementare mai puțin strictă.",
     "importance_score": 38.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3131,7 +3208,7 @@
     "lead_ro": "Hezbollah anunță lansarea unei campanii politice și de mobilizare populară pe termen nedeterminat, pe fondul presiunilor tot mai mari ale autorităților libaneze pentru dezarmarea grupării susținute de...",
     "content_ro": "Hezbollah anunță lansarea unei campanii politice și de mobilizare populară pe termen nedeterminat, pe fondul presiunilor tot mai mari ale autorităților libaneze pentru dezarmarea grupării susținute de Iran. Liderul Hezbollah, Naim Qassem, a declarat că organizația își va apăra existența prin proteste și manifestații, dar a susținut că nu dorește o confruntare cu armata libaneză sau declanșarea unui război civil.",
     "importance_score": 35.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3165,7 +3242,7 @@
     "lead_ro": "Giganții tehnologici Anthropic și OpenAI au dezvăluit că sunt nevoiți să își modifice propriile sisteme pentru a face față provocării pe care inteligența artificială o reprezintă pentru securitatea on...",
     "content_ro": "Giganții tehnologici Anthropic și OpenAI au dezvăluit că sunt nevoiți să își modifice propriile sisteme pentru a face față provocării pe care inteligența artificială o reprezintă pentru securitatea online, transmite Sky News. Cele două companii fac referire la necesitatea actualizării criptării care protejează în prezent internetul și afirmă că „devansează agresiv migrarea propriilor sisteme, de […] © G4Media.ro.",
     "importance_score": 35.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3203,7 +3280,7 @@
     "lead_ro": "Csikszereda și FC Argeș au încheiat la egalitate, 0-0, partida din etapa a 18-a a Superligii. După meci, Robert Moldoveanu, jucător al formației piteștene, a vorbit despre problemele pe care le-a observat la suprafața de joc.",
     "content_ro": "• **Cele două echipe au remizat fără goluri** în etapa a 18-a a Superligii, la partida disputată pe 5 decembrie, la Miercurea Ciuc. Robert Moldoveanu a intrat pe teren ca rezervă și a evoluat timp de 25 de minute, în condiții de temperatură scăzută.\n\n• **Moldoveanu a considerat că starea gazonului a pus în pericol jucătorii.** În declarația de după meci, el a susținut că suprafața înghețată nu era potrivită pentru desfășurarea jocului și că fotbaliștii și-au asumat riscuri pentru sănătate. Acesta și-a exprimat speranța că vor fi luate măsuri pentru ca situații asemănătoare să nu se repete.\n\n• **Atacantul și-a propus să revină la marcarea golurilor.** În actuala stagiune, Moldoveanu a înscris de trei ori în 12 partide. O accidentare l-a ținut departe de teren din august până în octombrie, iar după revenire a fost folosit mai ales din postura de rezervă. A început ca titular meciul de Cupă cu FC Bihor, încheiat 1-1.\n\n• **FC Argeș ocupă locul 11, cu 20 de puncte după 18 etape.** Echipa poate ajunge pe poziția a 12-a dacă UTA Arad obține un rezultat favorabil în partida cu FC Voluntari. Până la finalul anului, piteștenii mai au de jucat cu Universitatea Craiova și Farul.",
     "importance_score": 35.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3241,7 +3318,7 @@
     "lead_ro": "Președintele american a grațiat-o pe Billie Holiday în legătură cu condamnarea din 1947 pentru deținere de narcotice. Decizia are în principal o semnificație simbolică, deoarece artista a murit în 1959.",
     "content_ro": "• **Donald Trump a semnat grațierea postumă a lui Billie Holiday** pentru condamnarea federală din 1947, într-un caz de deținere de narcotice. Documentul a fost semnat miercuri, iar decizia a fost făcută publică vineri; președintele nu a comentat-o până acum.\n\n• **În urma condamnării din 1947, Holiday a primit o pedeapsă de un an și o zi de închisoare.** Departamentul de Justiție al SUA a precizat că măsura actuală are mai ales valoare simbolică. În mod obișnuit, instituția nu examinează cereri de grațiere după decesul persoanei condamnate.\n\n• **Cântăreața a murit în 1959, la vârsta de 44 de ani.** Numele ei la naștere era Eleanora Fagan, iar publicul a cunoscut-o sub numele Billie Holiday. Printre piesele interpretate de ea se numără Strange Fruit, I’ll Be Seeing You, Blue Moon și Solitude.\n\n• **Recunoașterea artistică a continuat și după moartea sa.** Holiday a primit postum patru premii Grammy și a fost inclusă în Rock & Roll Hall of Fame. Este considerată una dintre vocile importante ale jazzului american.\n\n• **Constituția SUA îi permite președintelui să acorde grațieri pentru condamnări federale.** O astfel de măsură poate înlătura consecințele juridice ale condamnării și poate opri executarea pedepselor rămase. Trump a semnat peste 60 de grațieri în această săptămână; printre persoanele grațiate recent postum se numără fostul jucător de baseball Pete Rose și boxerul Joe Louis.",
     "importance_score": 33.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3279,7 +3356,7 @@
     "lead_ro": "Partida dintre Romanian Wolves și formația cehă Bohemia Warriors nu s-a disputat, după ce porțiuni ale gazonului de pe stadionul Arcul de Triumf din București au rămas înghețate. Rugby Europe a consemnat rezultatul întâlnirii ca egalitate.",
     "content_ro": "• **Partida din etapa a patra nu a mai avut loc.** Romanian Wolves, aflată pe locul al treilea în clasamentul SuperCupei Europei, urma să întâlnească echipa cehă Bohemia Warriors la stadionul Arcul de Triumf din București.\n\n• **Ora de start a fost modificată înaintea anulării.** Meciul era programat inițial la ora 14:00, însă organizatorii au mutat începerea la ora 16:00 din cauza stării suprafeței de joc. Oficialii urmau să verifice din nou terenul înaintea partidei.\n\n• **Gheața de pe anumite porțiuni a dus la oprirea planului de disputare.** Responsabilii au apreciat că jocul în aceste condiții ar putea expune rugbyștii riscului de accidentare și au decis să nu permită desfășurarea confruntării.\n\n• **Rugby Europe a înregistrat meciul ca egal.** Cum cele două formații nu au intrat pe teren pentru a juca partida, rezultatul oficial a fost stabilit ca remiză; informațiile publicate nu indică un scor numeric.\n\n• **Temperaturile scăzute au afectat și alte terenuri de rugby din România.** Relatarea menționează că probleme similare au provocat amânarea sau anularea unor partide interne, distincte de întâlnirea dintre Romanian Wolves și Bohemia Warriors.",
     "importance_score": 33.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3317,7 +3394,94 @@
     "lead_ro": "Pe 4 decembrie, o femeie de 28 de ani a fost lovită mortal de un buldoexcavator în cartierul Străulești din București, în timp ce traversa regulamentar. Poliția cercetează împrejurările accidentului și verifică dacă utilajul putea circula pe acel sector de drum.",
     "content_ro": "• **Accidentul s-a produs vineri, 4 decembrie, în Sectorul 1 al Capitalei**, la intersecția Șoselei București–Târgoviște cu strada Aiud. Nicoleta, în vârstă de 28 de ani, se îndrepta spre școala copiilor săi pentru a-i lua acasă.\n\n• **Femeia a fost lovită pe trecerea de pietoni de un buldoexcavator.** Potrivit poliției, utilajul venea dinspre Șoseaua Gheorghe Ionescu Sisești și se deplasa către Rondul Mogoșoaia. Un autoturism de pe prima bandă a oprit pentru a-i permite traversarea, dar vehiculul de pe banda a doua nu s-a oprit.\n\n• **Echipajele medicale au încercat resuscitarea timp de peste o oră, fără să o poată salva.** Buldoexcavatorul era condus de un bărbat de 53 de ani. Testarea cu etilotestul a avut rezultat negativ, iar șoferul le-a spus polițiștilor că nu a observat-o pe femeie.\n\n• **Anchetatorii verifică modul în care s-a produs accidentul și regimul de circulație al utilajului.** Cercetările trebuie să stabilească dacă buldoexcavatorul avea dreptul să folosească drumul public în acel loc. Locuitorii din zonă și-au exprimat în repetate rânduri îngrijorarea privind siguranța circulației pe șosea.\n\n• **Nicoleta era mama a doi copii, în vârstă de șapte și patru ani.** În momentul accidentului, ea mergea să-i ia de la școală. Tatăl copiilor lucrează în străinătate, iar rudele femeii au ajuns la locul tragediei după producerea impactului.",
     "importance_score": 33.0,
-    "top_rank": 61,
+    "top_rank": 62,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_58e0d1d970",
+    "slug": "december-7-tol-online-intezhetok-a-krnyezetvedelmi-engedelykerelmek-romaniaban-58e0d1",
+    "tags": [
+      "digitalizare",
+      "mediu",
+      "avize-de-mediu",
+      "anmap"
+    ],
+    "fingerprint": "1088211e866b3977699cfa4eb02d3dd2",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Premieră pentru România. Documentele de mediu nu se mai eliberează la ghișeu. Cum se obțin de acum avizele",
+        "link": "https://stirileprotv.ro/stiri/financiar/premiera-pentru-romania-documentele-de-mediu-nu-se-mai-elibereaza-la-ghiseu-cum-se-obtin-de-acum-avizele.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Digitalizare la Agenţia Naţională pentru Mediu şi Arii Protejate: documentele de mediu vor fi depuse doar online de luni, 7 decembrie",
+        "link": "https://www.digi24.ro/stiri/digitalizare-la-agentia-nationala-pentru-mediu-si-arii-protejate-documentele-de-mediu-vor-fi-depuse-doar-online-de-luni-7-decembrie-4066623"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Adio dosare la ghișeu: De luni, acordurile și avizele de mediu vor fi solicitate exclusiv online",
+        "link": "https://www.ebihoreanul.ro/stiri/adio-dosare-la-ghiseu-de-luni-acordurile-si-avizele-de-mediu-vor-fi-solicitate-exclusiv-online-207126.html"
+      }
+    ],
+    "published_at": 1796482080,
+    "title_hu": "December 7-től online intézhetők a környezetvédelmi engedélykérelmek Romániában",
+    "lead_hu": "A román környezetvédelmi hatóság december 7-től kizárólag elektronikus úton fogadja az érintettek környezetvédelmi dokumentumait. Az új online szolgáltatás magánszemélyek, vállalkozások és közintézmények számára teszi lehetővé a környezeti megállapodások kérelmezését.",
+    "content_hu": "• **December 7-től megszűnik a papíralapú benyújtás** az érintett környezetvédelmi ügyekben. A román Országos Környezetvédelmi és Védett Területek Ügynöksége (ANMAP) szerint a kérelmeket ettől a naptól kizárólag online lehet beadni; a változás a vállalkozásokat, a hatóságokat és az érintett magánszemélyeket is érinti.\n\n• **Az elektronikus ügyintézés az új szolgáltatási felületen zajlik.** Az ANMAP működésbe állította a környezeti megállapodások kiadására szolgáló közszolgáltatást, ahol a kérelmezők benyújthatják igényüket. A platform címe: serviciipublice.anmap.gov.ro.\n\n• **A szabályozás a 292/2018-as törvény hatálya alá tartozó ügyekre vonatkozik.** Ez a jogszabály egyes köz- és magánprojektek környezeti hatásvizsgálatát szabályozza, a későbbi módosításokkal és kiegészítésekkel együtt. Az érintetteknek ezen előírások alapján kell eljárniuk.\n\n• **Az ügynökség videós útmutatókkal segíti a kérelmezőket.** Az ANMAP YouTube-csatornáján olyan magyarázó anyagokat tett közzé, amelyek a kérelmek kitöltését és online továbbítását ismertetik. A hatóság azt kéri az érintettektől, hogy a felület használata előtt tájékozódjanak ezekből.\n\n• **A digitalizálás célja az ügyintézési folyamat fejlesztése.** Az ügynökség tájékoztatása szerint az online benyújtás a kérelmek feldolgozásának hatékonyabbá tételét, valamint a szakmai szervezeti egységek munkájához szükséges információk kezelésének javítását szolgálja.",
+    "title_ro": "Din 7 decembrie, solicitările de acord de mediu se depun exclusiv online",
+    "lead_ro": "Agenția Națională pentru Mediu și Arii Protejate va primi, începând cu 7 decembrie, numai în format electronic documentele de mediu vizate de schimbare. Noul serviciu permite persoanelor fizice, companiilor și instituțiilor publice să solicite acorduri de mediu printr-o platformă online.",
+    "content_ro": "• **Depunerea pe hârtie este eliminată începând cu 7 decembrie** pentru documentele de mediu vizate. Agenția Națională pentru Mediu și Arii Protejate (ANMAP) a anunțat că solicitările vor putea fi transmise numai electronic, măsura aplicându-se operatorilor economici, autorităților și persoanelor fizice aflate sub incidența legislației relevante.\n\n• **Cererile pentru acorduri de mediu se depun prin noul serviciu online.** ANMAP a pus în funcțiune o componentă de servicii publice dedicată solicitării și obținerii acestor acorduri. Platforma poate fi accesată la serviciipublice.anmap.gov.ro.\n\n• **Schimbarea privește procedurile reglementate de Legea 292/2018.** Actul normativ stabilește cerințele privind evaluarea impactului asupra mediului pentru anumite proiecte publice și private, inclusiv în forma sa actualizată. Solicitanții vizați trebuie să urmeze procedurile prevăzute de lege.\n\n• **Pentru completarea și transmiterea cererilor sunt disponibile materiale video.** Agenția a publicat explicații pe canalul său oficial de YouTube, pentru a-i îndruma pe utilizatori în folosirea platformei și în pregătirea solicitărilor. ANMAP recomandă consultarea acestor resurse înainte de depunere.\n\n• **Digitalizarea urmărește eficientizarea procesării solicitărilor.** Potrivit agenției, transmiterea electronică este menită să îmbunătățească fluxul de lucru și gestionarea informațiilor necesare structurilor de specialitate. Noua modalitate de depunere face parte din procesul mai amplu de modernizare a serviciilor publice de mediu.",
+    "importance_score": 33.0,
+    "top_rank": 63,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2712ed5d29",
+    "slug": "fogarasban-fogtak-el-az-olaszorszagban-27-evre-itelt-alban-ferfit-2712ed",
+    "tags": [
+      "brasso",
+      "fagaras",
+      "olaszorszag",
+      "kiadatas",
+      "nemzetkozikorozes"
+    ],
+    "fingerprint": "a0084f8eea43775b7d3df2f8c76fc62e",
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Un albanez condamnat la 27 de ani de închisoare în Italia, prins în România. Unde se ascundea bărbatul urmărit internațional",
+        "link": "https://stirileprotv.ro/stiri/actualitate/un-albanez-condamnat-la-27-de-ani-de-inchisoare-in-italia-prins-in-romania-unde-se-ascundea-barbatul-urmarit-international.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Un albanez periculos, căutat în Italia pentru jafuri armate, a fost prins în Făgăraș",
+        "link": "https://hotnews.ro/un-albanez-periculos-cautat-in-italia-pentru-jafuri-armate-a-fost-prins-in-fagaras-2423109"
+      },
+      {
+        "source": "Maszol",
+        "title": "Erdélyben fogták el az Olaszországban elítélt albán fegyveres rablót (VIDEÓ)",
+        "link": "https://maszol.ro/belfold/Erdelyben-fogtak-el-az-Olaszorszagban-elitelt-alban-fegyveres-rablot-VIDEO"
+      }
+    ],
+    "published_at": 1796481900,
+    "title_hu": "Fogarasban fogták el az Olaszországban 27 évre ítélt albán férfit",
+    "lead_hu": "A nemzetközi körözés alatt álló Murra Ervist Brassó megyében, Fogarason vették őrizetbe. Az olaszországi fegyveres rablások miatt összesen 27 év börtönre ítélt férfi kiadatásáról a brassói táblabíróság dönt.",
+    "content_hu": "• **Murra Ervist pénteken Fogarason fogták el** a brassói rendőrség nyomozói, miután megállapították, hogy a nemzetközi körözés alatt álló albán férfi a városban rejtőzik. A rendőrség közlése szerint a műveletben helyi és megyei egységek is részt vettek.\n\n• **A férfit két olaszországi ügyben összesen 27 év szabadságvesztésre ítélték:** az egyik ítélet 20 évet szabott ki minősített rablás miatt, a másik pedig további hét évet fegyveres rablásért. Elfogására két európai elfogatóparancsot adtak ki.\n\n• **November 27-én Cavarzerében sikerült elmenekülnie a rendőri intézkedés elől.** Az olaszországi, tűzharccal járó akcióban egy másik albán állampolgár életét vesztette. A hatóságok szerint Ervis fegyverrel is rendelkezhetett, ezért veszélyesnek minősítették.\n\n• **A férfi november végén lépett be Romániába, majd Fogarasra utazott.** A nyomozók feltérképezték az útvonalát és az általa használt járműveket, miközben több helyszínen is tartózkodott. A rendőrség december 4-én azonosította azt az épületet, ahol megtalálták.\n\n• **Elfogása után az ügyészség őrizetbe vételét rendelte el.** A kiadatásáról a brassói táblabíróság határoz majd; a román és az olasz hatóságok a nemzetközi körözés alapján működtek együtt.",
+    "title_ro": "Bărbat condamnat la 27 de ani în Italia, capturat la Făgăraș",
+    "lead_ro": "Murra Ervis, cetățean albanez căutat internațional, a fost prins în municipiul Făgăraș, județul Brașov. Condamnat în Italia la un total de 27 de ani de închisoare pentru tâlhării, acesta urmează să fie extrădat, iar decizia revine Curții de Apel Brașov.",
+    "content_ro": "• **Murra Ervis a fost capturat vineri la Făgăraș** de polițiștii din județul Brașov, după ce anchetatorii au stabilit că bărbatul căutat internațional se afla în oraș. La intervenție au participat și structuri locale și județene de poliție.\n\n• **Instanțele italiene l-au condamnat la un total de 27 de ani de închisoare în două dosare.** O pedeapsă de 20 de ani a fost pronunțată pentru tâlhării calificate, iar alte șapte ani pentru tâlhărie armată. Pe numele său au fost emise două mandate europene de arestare.\n\n• **La 27 noiembrie, bărbatul a scăpat de o operațiune a poliției în Cavarzere.** Intervenția din Italia a fost însoțită de un schimb de focuri, în care un alt cetățean albanez a murit. Autoritățile au apreciat că Ervis ar putea avea asupra sa o armă și că prezenta un grad ridicat de pericol.\n\n• **Ervis a intrat în România la sfârșitul lunii noiembrie și s-a deplasat la Făgăraș.** Anchetatorii i-au reconstituit traseul și au identificat vehiculele folosite, deși acesta și-a schimbat locurile de ședere. La 4 decembrie, polițiștii au localizat clădirea în care se afla.\n\n• **După capturare, procurorii au dispus reținerea bărbatului.** Curtea de Apel Brașov urmează să decidă asupra extrădării. Cazul a implicat cooperarea dintre autoritățile române și cele italiene, în baza mandatelor europene de arestare.",
+    "importance_score": 33.0,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3360,7 +3524,46 @@
     "lead_ro": "Mai multe momente din prima ediție live a sezonului 14 Vocea României au fost afectate de sunetul slab. Tudor Chirilă a explicat ulterior că defectarea unui cablu trifazic a dus la oprirea mixerelor audio.",
     "content_ro": "• **Problemele audio au afectat prestațiile mai multor concurenți în prima ediție live.** În emisiunea de vineri seară, vocea Rebeccăi Zaharia a părut dublată în anumite momente, iar sunetul de pe scenă a fost deosebit de slab în timpul apariției lui Robert Iosifescu. Ambii concurenți fac parte din echipa lui Tudor Chirilă.\n\n• **Potrivit lui Chirilă, incidentul a pornit de la deteriorarea nulului unui cablu trifazic.** Defecțiunea a oprit mixerele folosite pentru transmisia TV, sonorizarea scenei și monitorizarea concurenților prin căști. Astfel, mai multe componente ale sistemului audio au devenit indisponibile în timpul emisiunii.\n\n• **Iosifescu a continuat momentul cu voce live peste acompaniamentul folosit la repetiții.** Monitoarele de pe scenă nu i-au oferit însă un semnal suficient pentru a-și auzi corespunzător vocea și baza muzicală. Numeroși telespectatori au semnalat online că prestația nu se auzea bine.\n\n• **Echipa s-a concentrat pe remedierea defecțiunii, iar emisiunea a continuat.** Programul a fost întrerupt de o pauză publicitară, iar Chirilă a explicat ulterior în direct că era vorba despre o problemă tehnică. Momentul lui Iosifescu nu a fost publicat pe pagina oficială de Facebook a emisiunii; în locul înregistrării a apărut o fotografie a concurentului.\n\n• **A doua zi, Chirilă a prezentat public explicațiile și și-a cerut scuze telespectatorilor.** El a afirmat că resursele echipei au fost direcționate în primul rând spre repararea sistemului audio. Antrenorul a respins speculațiile privind un posibil sabotaj și a indicat drept cauză o defecțiune tehnică.",
     "importance_score": 33.0,
-    "top_rank": 62,
+    "top_rank": 65,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_7e8e59fc06",
+    "slug": "video-autocarul-celor-de-la-manchester-united-blocat-de-fani-in-drumul-spre-meci-7e8e59",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://www.g4media.ro/wp-content/uploads/2024/11/52871846_10156380325557746_7545168996790697984_n.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "VIDEO | Autocarul celor de la Manchester United, blocat de fani în drumul spre meci în semn de protest / Formația de pe Old Trafford ar urma să joace astăzi cu Coventry",
+        "link": "https://www.g4media.ro/video-autocarul-celor-de-la-manchester-united-blocat-de-fani-in-drumul-spre-meci-in-semn-de-protest-formatia-de-pe-old-trafford-ar-urma-sa-joace-astazi-cu-coventry.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Scene ireale la Manchester United » Meciul a fost amânat după incidentele provocate de suporteri",
+        "link": "https://www.gsp.ro/international/campionate/tensiune-maxima-manchester-united-suporteri-blocat-autocar-1006371.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Suporterii lui Manchester United au blocat autobuzul echipei înaintea meciului cu Coventry",
+        "link": "https://stirileprotv.ro/stiri/sport/suporterii-lui-manchester-united-au-blocat-autobuzul-echipei-inaintea-meciului-cu-coventry.html"
+      }
+    ],
+    "published_at": 1796477049,
+    "title_hu": "VIDEO | Autocarul celor de la Manchester United, blocat de fani în drumul spre meci în semn de protest / Formația de pe Old Trafford ar urma să joace astăzi cu Coventry",
+    "lead_hu": "Mai mulți fani ai lui Manchester United au împiedicat echipa să iasă din centrul de antrenament de la Carrington cu autocarul în semn de protest pe fondul unui sezon dezastruos. Man U ar urma să joace...",
+    "content_hu": "Mai mulți fani ai lui Manchester United au împiedicat echipa să iasă din centrul de antrenament de la Carrington cu autocarul în semn de protest pe fondul unui sezon dezastruos. Man U ar urma să joace cu Coventry City pe Old Trafford de la ora 17:00 (ora României), potrivit The Sun. Este o situație fără […] © G4Media.ro.",
+    "title_ro": "VIDEO | Autocarul celor de la Manchester United, blocat de fani în drumul spre meci în semn de protest / Formația de pe Old Trafford ar urma să joace astăzi cu Coventry",
+    "lead_ro": "Mai mulți fani ai lui Manchester United au împiedicat echipa să iasă din centrul de antrenament de la Carrington cu autocarul în semn de protest pe fondul unui sezon dezastruos. Man U ar urma să joace...",
+    "content_ro": "Mai mulți fani ai lui Manchester United au împiedicat echipa să iasă din centrul de antrenament de la Carrington cu autocarul în semn de protest pe fondul unui sezon dezastruos. Man U ar urma să joace cu Coventry City pe Old Trafford de la ora 17:00 (ora României), potrivit The Sun. Este o situație fără […] © G4Media.ro.",
+    "importance_score": 33.0,
+    "top_rank": 66,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3485,7 +3688,46 @@
     "lead_ro": "Vestea despărțirii iminente dintre Ofri Arad (28 de ani) și FCSB a ajuns inclusiv în presa din Israel, țara de origine a mijlocașului. Jurnaliștii israelieni au analizat îndeaproape situația lui Ofri …",
     "content_ro": "Vestea despărțirii iminente dintre Ofri Arad (28 de ani) și FCSB a ajuns inclusiv în presa din Israel, țara de origine a mijlocașului. Jurnaliștii israelieni au analizat îndeaproape situația lui Ofri Arad de la FCSB și consideră că decizia lui patronului este definitivă, fără posibilitatea ca acesta să se răzgândească. ...",
     "importance_score": 33.0,
-    "top_rank": 65,
+    "top_rank": 67,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_abee48b530",
+    "slug": "declaratie-sfidatoare-a-presedintelui-iranului-chiar-daca-intr-o-zi-am-muri-de-f-abee48",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjE4JTJGMjkxNDk1M18yOTE0/OTUzX3Byb2ZpbWVkaWEtMTEyNDY5MDg1/OC5qcGcmaGFzaD1iNTliNDY3YWNiNjg5NmJiZjc1NzAyMjc4YmQyMWE2NQ==.jpg",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Declarație sfidătoare a președintelui Iranului: „Chiar dacă într-o zi am muri de foame, nu ne vom supune intimidării SUA”",
+        "link": "https://www.digi24.ro/stiri/externe/mapamond/declaratie-sfidatoare-a-presedintelui-iranului-chiar-daca-intr-o-zi-am-muri-de-foame-nu-ne-vom-supune-intimidarii-sua-4066861"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Inflația depășește 90% în Iran, iar prețurile alimentelor au crescut cu 114%. ”Chiar dacă murim de foame, nu ne vom înclina”",
+        "link": "https://stirileprotv.ro/stiri/international/inflatia-depaseste-90-in-iran-iar-preturile-alimentelor-au-crescut-cu-114-chiar-daca-murim-de-foame-nu-ne-vom-inclina.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Preşedintele Iranului, sfidător: „Nu ne vom înclina, chiar dacă vom muri de foame”",
+        "link": "https://hotnews.ro/presedintele-iranului-sfidator-nu-ne-vom-inclina-chiar-daca-vom-muri-de-foame-2423139"
+      }
+    ],
+    "published_at": 1796474792,
+    "title_hu": "Declarație sfidătoare a președintelui Iranului: „Chiar dacă într-o zi am muri de foame, nu ne vom supune intimidării SUA”",
+    "lead_hu": "Președintele iranian Masoud Pezeshkian rămâne neclintit în fața crizei economice cu care se confruntă țara sa, agravată de conflictul cu SUA, relatează dpa....",
+    "content_hu": "Președintele iranian Masoud Pezeshkian rămâne neclintit în fața crizei economice cu care se confruntă țara sa, agravată de conflictul cu SUA, relatează dpa.",
+    "title_ro": "Declarație sfidătoare a președintelui Iranului: „Chiar dacă într-o zi am muri de foame, nu ne vom supune intimidării SUA”",
+    "lead_ro": "Președintele iranian Masoud Pezeshkian rămâne neclintit în fața crizei economice cu care se confruntă țara sa, agravată de conflictul cu SUA, relatează dpa....",
+    "content_ro": "Președintele iranian Masoud Pezeshkian rămâne neclintit în fața crizei economice cu care se confruntă țara sa, agravată de conflictul cu SUA, relatează dpa.",
+    "importance_score": 33.0,
+    "top_rank": 68,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3528,7 +3770,7 @@
     "lead_ro": "Potrivit Statului Major al Ucrainei, pierderile totale ale forțelor ruse de la începutul invaziei pe scară largă, la 24 februarie 2022, au ajuns la 1.667.824 de persoane. Pentru noiembrie, instituția a estimat 68.104 de pierderi, un record lunar în propria serie de raportări.",
     "content_ro": "• **Statul Major ucrainean estimează că Rusia a înregistrat peste 1,66 milioane de pierderi militare** de la începutul invaziei pe scară largă. Cea mai recentă actualizare zilnică a adăugat 2.667 de persoane la totalul raportat anterior; cifra include, potrivit instituției, morți, răniți și dispăruți.\n\n• **Pierderile rusești din noiembrie au fost evaluate la 68.104 de persoane**, conform comunicării publicate de Statul Major la 1 decembrie. Instituția a prezentat valoarea drept cel mai ridicat bilanț lunar de la începutul invaziei. Estimarea depășește cu 25% recordul anterior, atribuit lunii octombrie, și echivalează, în calculul ucrainean, cu aproximativ un regiment pe zi.\n\n• **Pentru 8 noiembrie, armata ucraineană a raportat 2.980 de pierderi rusești într-o singură zi.** Statul Major a descris cifra drept cea mai mare valoare zilnică anunțată din februarie 2022. Aceste date reprezintă estimări ale părții ucrainene și nu sunt prezentate ca un bilanț verificat independent.\n\n• **Raportarea ucraineană enumeră și pierderi de echipamente**, între care 12.543 de tancuri, 26.109 vehicule blindate de luptă și 53.293 de sisteme de artilerie. Lista mai cuprinde 457 de avioane, 356 de elicoptere, 36 de nave și ambarcațiuni, precum și două submarine.\n\n• **Mediazona a estimat la aproximativ 700.000 numărul militarilor ruși uciși**, într-o analiză publicată la 23 noiembrie și bazată pe date scurse de la agenția rusă de statistică Rosstat. Această estimare privește decesele, nu totalul ucrainean care include și răniți și dispăruți. Kievul nu a făcut publice propriile pierderi, invocând secretul operațional.",
     "importance_score": 33.0,
-    "top_rank": 66,
+    "top_rank": 69,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3571,7 +3813,7 @@
     "lead_ro": "Comisarul european Andrius Kubilius avertizează că diminuarea fondurilor pentru apărare și spațiu poate afecta proiectele comune de securitate. Propunerea bugetară pentru perioada 2028–2034 prevede o reducere de aproximativ 30%, echivalentă cu circa 40 de miliarde de euro, pentru aceste domenii.",
     "content_ro": "• **Andrius Kubilius, comisarul european pentru apărare și spațiu, se opune diminuării finanțării propuse.** În opinia sa, reducerea ar putea afecta inițiative europene comune din domeniul apărării și al activităților spațiale. El și-a prezentat poziția într-un interviu pentru TVP World.\n\n• **Proiectul bugetar ar micșora cu aproximativ 30% alocările pentru apărare, securitate și sectorul spațial.** Reducerea ar fi de circa 40 de miliarde de euro, față de suma de 131 de miliarde prevăzută inițial pentru aceste domenii.\n\n• **Kubilius și-a motivat îngrijorarea prin creșterea provocărilor de securitate pentru Europa.** Comisarul a menționat și că Rusia își majorează cheltuielile militare cu 30%, apreciind că reducerea finanțării europene ar transmite un mesaj nefavorabil.\n\n• **Negocierile privind bugetul UE pentru anii 2028–2034 nu au produs încă un acord.** Liderii nu au ajuns la o înțelegere la summitul extraordinar de la sfârșitul lunii noiembrie, iar discuțiile sunt programate să continue la Bruxelles, în 17 și 18 decembrie.\n\n• **Antonio Costa a prezentat propunerea de 1,78 trilioane de euro la 21 noiembrie.** Statele membre au poziții diferite: unele cer reducerea cheltuielilor totale, în timp ce altele susțin alocări mai mari pentru securitate și dezvoltare regională.",
     "importance_score": 33.0,
-    "top_rank": 67,
+    "top_rank": 70,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3615,7 +3857,7 @@
     "lead_ro": "Înaintea partidei Farul Constanța–FCSB din 4 decembrie, jandarmii au găsit articole pirotehnice asupra unui băiat de 12 ani și au informat autoritățile de protecție a copilului și părinții acestuia. Un bărbat de 21 de ani a fost predat poliției, iar în legătură cu incidentele dinaintea meciului a fost sancționat și un bărbat de 19 ani.",
     "content_ro": "• **Jandarmii au găsit articole pirotehnice asupra unui băiat de 12 ani.** Controlul a avut loc la accesul în Peluza I, înaintea partidei Farul Constanța–FCSB din 4 decembrie. Potrivit autorităților, minorul ar fi încercat să introducă mai multe astfel de obiecte în stadion.\n\n• **Au fost informați reprezentanții protecției copilului și părinții băiatului.** Gruparea de Jandarmi Mobilă Constanța a precizat că sesizarea a fost făcută pentru ca instituțiile și familia să poată lua măsurile necesare.\n\n• **Un bărbat de 21 de ani avea, de asemenea, articole pirotehnice.** Înainte de startul meciului, în apropierea Peluzei I, jandarmii l-au observat scoțând mai multe obiecte din încălțăminte. A fost întocmită documentația privind o posibilă faptă prevăzută de Legea nr. 126/1995 referitoare la regimul materiilor explozive. Bărbatul a fost predat polițiștilor din Ovidiu pentru continuarea cercetărilor.\n\n• **Un grup de suporteri FCSB a aruncat cu pietre spre jandarmi.** Incidentul s-a produs înaintea partidei, în timp ce suporterii coborau din autocar. După discuțiile dintre personalul de dialog al jandarmeriei și liderii galeriei, situația a fost aplanată.\n\n• **În legătură cu incidentele a fost sancționat și un bărbat de 19 ani.** Informația apare în relatarea despre evenimentele dinaintea meciului, însă sursa nu precizează tipul sancțiunii și nici motivul concret al aplicării acesteia.",
     "importance_score": 33.0,
-    "top_rank": 68,
+    "top_rank": 71,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3659,7 +3901,7 @@
     "lead_ro": "Un bărbat de 27 de ani a fost inculpat pentru tulburarea ordinii publice după un incident petrecut la un eveniment de promovare a filmului Avengers: Doomsday. Acesta a avut loc pe Gold Coast, în Australia, unde Chris Hemsworth participa la o întâlnire cu presa.",
     "content_ro": "• **Incidentul s-a produs la evenimentul de promovare a filmului Avengers: Doomsday**, organizat în Broadbeach Waters, pe Gold Coast. Chris Hemsworth era intervievat de Angela Bishop, jurnalistă la 10 News, când un bărbat a trecut în fugă de un cordon și s-a îndreptat spre actor.\n\n• **Personalul de securitate și un jurnalist l-au imobilizat pe bărbat.** Înregistrările apărute în presa locală arată că acesta a fost apoi scos din zona evenimentului. Hemsworth și Bishop s-au ferit, iar actorul a încercat ulterior să o liniștească pe jurnalistă, care părea afectată de cele întâmplate.\n\n• **Bărbatul, în vârstă de 27 de ani, a fost inculpat pentru tulburarea ordinii publice.** Un purtător de cuvânt al poliției din Queensland a precizat că i s-a interzis și să mai rămână în centrul comercial Pacific Fair, locul desfășurării întâlnirii cu presa.\n\n• **Următoarea înfățișare în instanță este programată pentru 4 ianuarie 2027.** Cazul va ajunge la Southport Magistrates' Court, aflat în apropiere. Data și acuzația au fost comunicate de poliția din Queensland.\n\n• **Angela Bishop a suferit o lovitură la bărbie în timpul incidentului.** Jurnalista a spus că este posibil să fi fost lovită de propriul microfon. Hemsworth a relatat că, la început, a crezut că bărbatul voia să-l îmbrățișeze, înainte ca situația să devină haotică.",
     "importance_score": 33.0,
-    "top_rank": 69,
+    "top_rank": 72,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3702,7 +3944,7 @@
     "lead_ro": "Traficul a fost oprit sâmbătă dimineață pe centura Timișoarei, în apropiere de Ghiroda, după ce a izbucnit un incendiu la remorca unui camion. Autoritățile estimau reluarea circulației după ora 12:00, iar nicio persoană nu a fost raportată ca rănită.",
     "content_ro": "• **Circulația a fost oprită sâmbătă dimineață pe sectorul afectat al centurii Timișoarei**, după ce a luat foc remorca unui ansamblu rutier. Incidentul s-a produs lângă localitatea Ghiroda, în județul Timiș, iar vehiculele nu au putut traversa porțiunea închisă.\n\n• **Pompierii ajunși la fața locului au intervenit pentru stingerea incendiului.** Potrivit informațiilor publicate, operațiunea era în desfășurare în momentul anunțului, iar traficul nu fusese încă reluat.\n\n• **Autoritățile nu au raportat persoane rănite.** Informările au menționat incendiul izbucnit la remorcă și restricționarea circulației, fără să indice victime.\n\n• **Reluarea traficului era estimată după ora 12:00.** Intervalul anunțat reprezenta o estimare, dependentă de încheierea intervenției pompierilor. Șoferii care urmau să tranziteze zona au fost îndemnați să țină cont de restricții și să respecte indicațiile primite la fața locului.",
     "importance_score": 30.0,
-    "top_rank": 70,
+    "top_rank": 73,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3745,45 +3987,7 @@
     "lead_ro": "Nvidia a anunțat că nu va depune la termen raportul Form 10-Q pentru perioada încheiată la 25 octombrie. Compania a legat întârzierea de verificările care îl privesc pe directorul general Jensen Huang și de analiza respectării restricțiilor americane la export.",
     "content_ro": "• **Nvidia va depune mai târziu raportul trimestrial:** compania a informat vineri că nu poate finaliza la termen documentul Form 10-Q pentru perioada încheiată la 25 octombrie. Producătorul intenționează să trimită raportul în intervalul suplimentar permis de legislația americană.\n\n• **Întârzierea este asociată unei verificări interne în curs:** aceasta îl vizează pe directorul general Jensen Huang și analizează posibile încălcări ale regulilor americane privind exporturile. Nvidia a susținut că, în situația actuală, încheierea documentului la termen ar presupune eforturi și cheltuieli nejustificate.\n\n• **Acțiunile companiei au coborât după apariția informației:** titlurile au pierdut 8% în sesiunea obișnuită de vineri, apoi au mai scăzut cu 2% în tranzacțiile extinse. Semafor publicase anterior informația despre posibila amânare.\n\n• **Nvidia a semnalat probleme în mecanismele sale de control intern:** potrivit companiei, responsabilitățile nu erau suficient de bine definite, iar unii membri ai conducerii nu și-au declarat relațiile personale conform codului de conduită. Sunt reevaluate și anumite livrări către Taiwan, inclusiv din perspectiva regulilor de export, a contabilității și a raportării financiare.\n\n• **Investigația privește și posibile livrări de cipuri către China:** parlamentari americani cer clarificări privind respectarea restricțiilor, după acuzații potrivit cărora cipuri pentru inteligență artificială ar fi ajuns acolo prin intermediari neautorizați. Oficialii americani au susținut că Alice Huang ar avea legături cu serviciile de informații chineze, acuzații respinse de Beijing.",
     "importance_score": 30.0,
-    "top_rank": 71,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a5632d5ae5",
-    "slug": "cfr-cluj-rapid-duel-incins-intre-marius-sumudica-s-a5632d",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "is_synthesized": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "CFR Cluj - Rapid » Duel încins între Marius Șumudică și Daniel Pancu + echipele probabile",
-        "link": "https://www.gsp.ro/fotbal/liga-1/live-cfr-cluj-rapid-duel-incins-intre-marius-sumudica-si-daniel-pancu-1005721.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Superliga de fotbal. Rapid câștigă la Cluj-Napoca și urcă pe prima poziție a clasamentului",
-        "link": "https://www.mediafax.ro/sport/superliga-de-fotbal-rapid-castiga-la-cluj-napoca-si-urca-pe-prima-pozitie-a-clasamentului-23854826"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Rapid a câștigat la Cluj, cu CFR, și e din nou lider, cel puțin pentru o zi",
-        "link": "https://adevarul.ro/sport/rapid-a-castigat-la-cluj-cu-cfr-si-e-din-nou-2576839.html"
-      }
-    ],
-    "published_at": 1796455376,
-    "title_hu": "CFR Kolozsvár - Rapid » Duel încins între Marius Șumudică și Daniel Pancu + echipele probabile",
-    "lead_hu": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur mec…",
-    "content_hu": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur meci în ultimele 20 de partide disputate pe teren propriu, în timp ce giuleștenii au cedat o singură dată în precedentele 12 etape. ...",
-    "title_ro": "CFR Cluj - Rapid » Duel încins între Marius Șumudică și Daniel Pancu + echipele probabile",
-    "lead_ro": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur mec…",
-    "content_ro": "CFR Kolozsvár și Rapid se întâlnesc sâmbătă, de la 20:00, în etapa a 19-a din Superliga. Meciul e liveTEXT la GSP.RO și în direct pe Digisport 1 și Primasport 1. Kolozsvárenii au pierdut un singur meci în ultimele 20 de partide disputate pe teren propriu, în timp ce giuleștenii au cedat o singură dată în precedentele 12 etape. ...",
-    "importance_score": 30.0,
-    "top_rank": 72,
+    "top_rank": 74,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3826,7 +4030,7 @@
     "lead_ro": "Previziunile pentru 5 decembrie recomandă prudență financiară mai multor zodii și indică preocupări legate de familie și relații. Horoscopul face referire la sănătatea Racilor, viața sentimentală a Capricornilor și planurile Săgetătorilor, Vărsătorilor și Peștilor.",
     "content_ro": "• **Racii ar trebui să acorde mai multă atenție sănătății.** Previziunea zilei recomandă prudență și în privința igienei, iar înaintea unor achiziții costisitoare sugerează verificarea situației financiare.\n\n• **Pentru Capricorni, relațiile afective pot deveni un subiect central.** Horoscopul anticipează evoluții favorabile în plan sentimental, însă gestionarea responsabilităților și a stresului acumulat va necesita atenție. În privința banilor, cumpărăturile impulsive și cheltuielile fără o necesitate clară ar fi de evitat.\n\n• **Săgetătorii pot avea o stare de sănătate stabilă, chiar dacă programul este încărcat.** Organizarea atentă a activităților le poate fi utilă, la fel ca limitarea sarcinilor care consumă timp fără rezultate concrete. Familia și relația de cuplu pot ocupa un loc important în preocupările zilei.\n\n• **Vărsătorii ar putea identifica oportunități de îmbunătățire a veniturilor.** Previziunea îi îndeamnă să analizeze variantele de câștig suplimentar; pentru clarificarea unei chestiuni juridice, discuția cu un avocat poate fi de ajutor. În relațiile apropiate, tensiunile se pot diminua treptat.\n\n• **Peștii ar putea avea de protejat echilibrul emoțional.** Horoscopul mai subliniază că, într-un cuplu, nevoia fiecăruia de independență nu trebuie confundată cu lipsa afecțiunii. Pentru Capricorni, înțelegerea sentimentelor și a nevoilor partenerului poate susține o relație mai armonioasă.",
     "importance_score": 30.0,
-    "top_rank": 73,
+    "top_rank": 75,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3869,7 +4073,7 @@
     "lead_ro": "Generalul german Carsten Breuer apreciază că cele trei rachete rusești ajunse în Polonia pe 20 noiembrie nu au deviat accidental acolo. În opinia sa, incidentul ar fi putut fi un mesaj al Moscovei către Occident; aceasta este interpretarea sa, nu o concluzie oficială de anchetă prezentată în sursă.",
     "content_ro": "• **Trei rachete de croazieră rusești Kh-101 au ajuns pe teritoriul Poloniei la 20 noiembrie**, în timpul unui atac aerian asupra Ucrainei. Informațiile relatate arată că nu au existat persoane rănite în incident.\n\n• **Breuer a descris incidentul drept o acțiune intenționată**, considerând că Moscova a urmărit să transmită un semnal Occidentului. În interviul acordat televiziunii ARD, generalul a invocat circumstanțele cazului; sursa nu prezintă însă o asemenea interpretare ca rezultat al unei investigații oficiale.\n\n• **Generalul a asociat momentul căderii rachetelor cu desfășurarea unor exerciții militare în Polonia.** La manevre au participat state din Coaliția de Voință, grup care reunește țări ce sprijină militar Ucraina.\n\n• **În ziua destinată vizitatorilor, la exercițiu se aflau și oficiali politici și militari.** Breuer a menționat prezența acestora ca element care, în evaluarea sa, ar putea susține ipoteza unui mesaj intenționat al Rusiei.\n\n• **Breuer ar urma să preia la jumătatea anului viitor președinția Comitetului Militar al NATO.** El este desemnat pentru un mandat de trei ani, în locul amiralului italian Giuseppe Cavo Dragone, și va fi consilier militar al secretarului general al Alianței. Funcția revine, în mod tradițional, unui european sau unui canadian; secretarul general în exercițiu este Mark Rutte.",
     "importance_score": 30.0,
-    "top_rank": 74,
+    "top_rank": 76,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3902,46 +4106,7 @@
     "lead_ro": "Bursele americane au înregistrat scăderi semnificative pe fondul unor noi informații îngrijorătoare privind Nvidia.",
     "content_ro": "Bursele americane au înregistrat scăderi semnificative pe fondul unor noi informații îngrijorătoare privind Nvidia.",
     "importance_score": 28.0,
-    "top_rank": 75,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_fd603f575a",
-    "slug": "kvekkel-es-botokkal-tamadtak-maria-corina-machado-kiseroautoira-fd603f",
-    "tags": [
-      "venezuela",
-      "maria-corina-machado",
-      "opozitie",
-      "chavism",
-      "guanare"
-    ],
-    "fingerprint": "632ded7a60a1489a5882a54be697c34b",
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Convoiul opozantei venezuelene Maria Corina Machado, atacat cu pietre de grupuri chaviste",
-        "link": "https://www.digi24.ro/stiri/externe/convoiul-opozantei-venezuelene-maria-corina-machado-atacat-cu-pietre-de-grupuri-chaviste-4067031"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Atac cu pietre și bâte asupra convoiului Corinei Machado, lidera opoziției din Venezuela. Ce i-au strigat grupurile pro-chaviste",
-        "link": "https://adevarul.ro/stiri-externe/in-lume/atac-cu-pietre-si-bate-asupra-convoiului-corinei-2576820.html"
-      }
-    ],
-    "published_at": 1796489391,
-    "title_hu": "Kövekkel és botokkal támadtak Maria Corina Machado kísérőautóira",
-    "lead_hu": "A venezuelai ellenzéki politikust kísérő járműveket chavista csoportok vették célba, miközben a Guanare közelében tartott vallási zarándoklatra tartottak. Személyi sérülésről nem érkezett jelentés, több autón azonban anyagi kár keletkezett.",
-    "content_hu": "• **A támadás Lara állam kijáratánál történt**, miközben Maria Corina Machado konvoja a venezuelai Guanare felé haladt. A politikus a Santa Rosa településről indult zarándoklatra, amelyet a katolikus egyház a jubileumi évhez és Coromoto Szűzanyához kapcsolódva szervezett.\n\n• **A konvoj útját vörös ruhás, chavista csoportok állták el**, majd kövekkel, botokkal és ököllel ütötték a járműveket. A beszámolók szerint az incidens egy útdíjfizető állomás környékén történt, ahol a forgalom miatt az autóknak lassítaniuk kellett.\n\n• **A járművekben több helyen kár keletkezett**, köztük a visszapillantó tükrökben, az ablakokban és a karosszériában. A közölt információk szerint senki sem sérült meg.\n\n• **Néhány támadó maszkot viselt, és Machado ellen irányuló feliratokat mutatott fel.** A demonstrálók a politikust sértő jelzőkkel illették; az egyik üzenet a belügyminiszter által is használt „Sayona” gúnynévre utalt.\n\n• **A páncélozott kísérőautók utasai védekező lépést tettek**, és egy időre kinyitották az ajtókat, hogy távol tartsák az úttorlaszt alkotó csoportokat. A zarándoklaton Edmundo González Urrutia ellenzéki vezető részvételére is számítottak; ő több mint két év spanyolországi száműzetés után tért vissza Venezuelába.",
-    "title_ro": "Convoiul Mariei Corina Machado, atacat cu pietre și bâte în Venezuela",
-    "lead_ro": "Vehiculele care o însoțeau pe opozanta venezueleană au fost atacate de grupuri chaviste în timp ce se îndreptau spre un pelerinaj religios din apropierea orașului Guanare. Nu au fost raportate persoane rănite, însă mai multe mașini au suferit avarii.",
-    "content_ro": "• **Incidentul a avut loc la ieșirea din statul Lara**, în timpul deplasării convoiului Mariei Corina Machado către Guanare. Opozanta pornise din localitatea Santa Rosa spre un pelerinaj organizat de Biserica Catolică în anul jubiliar, dedicat Fecioarei din Coromoto.\n\n• **Mai multe grupuri îmbrăcate în roșu au blocat drumul**, apoi au lovit vehiculele cu pietre, bâte și pumnii. Potrivit relatărilor, atacul s-a produs în apropierea unei stații de taxare, unde mașinile au fost nevoite să încetinească.\n\n• **Au fost avariate oglinzi, geamuri și elemente ale caroseriilor.** Informațiile publicate despre incident nu menționează persoane rănite.\n\n• **Unii dintre participanți purtau cagule și afișau mesaje ostile la adresa lui Machado.** Printre inscripții se afla și o referire la porecla „Sayona”, folosită de ministrul de Interne Diosdado Cabello când vorbește despre lidera opoziției.\n\n• **Ocupanții vehiculelor blindate au încercat să țină grupurile la distanță**, deschizând pentru scurt timp portierele mașinilor. La pelerinaj era așteptată și participarea lui Edmundo González Urrutia, lider al opoziției revenit în Venezuela după mai bine de doi ani de exil în Spania.",
-    "importance_score": 28.0,
-    "top_rank": 76,
+    "top_rank": 77,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3979,7 +4144,7 @@
     "lead_ro": "Watford a pierdut cu 2-1 în fața lui Millwall, în etapa a 19-a din Championship, pe Vicarage Road. La al doilea său meci ca antrenor al echipei, Edward Iordănescu a înregistrat prima înfrângere, iar Watford a rămas cu 16 puncte, aproape de zona retrogradării.",
     "content_ro": "• **Watford a fost învinsă cu 2-1 de Millwall** în etapa a 19-a din Championship, într-un meci disputat sâmbătă pe Vicarage Road. Pentru Edward Iordănescu, aflat la al doilea joc pe banca echipei, acesta a fost primul rezultat negativ.\n\n• **Gazdele au deschis scorul în minutul 16.** Edoardo Bove a înscris cu un șut din apropierea careului, reușita fiind primul gol al lui Watford după cinci etape de campionat. Echipa antrenată de Iordănescu a păstrat avantajul până la pauză.\n\n• **Josh Coburn a marcat de două ori și a adus victoria oaspeților.** Atacantul a egalat în minutul 55, trimițând cu capul în poartă mingea respinsă de portarul Federico Ravaglia. În minutul 65, Coburn a transformat un penalty acordat după ce Bove l-a faultat în careu.\n\n• **Cu 16 puncte, Watford a rămas în apropierea locurilor de retrogradare.** Rezultatul următorului meci al lui Burnley putea influența poziția echipei în clasament. Millwall a pus capăt unei serii de cinci înfrângeri consecutive prin succesul obținut în deplasare.\n\n• **Watford a avut o ocazie importantă de egalare în prelungiri.** Matty Pollock a trimis mingea cu capul în bară, dar scorul nu s-a mai schimbat. În primul său joc la conducerea echipei, Iordănescu obținuse un 0-0 în deplasare cu Derby; următorul meci al lui Watford este la Birmingham.",
     "importance_score": 28.0,
-    "top_rank": 77,
+    "top_rank": 78,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4018,7 +4183,7 @@
     "lead_ro": "Deputata USR Diana Buzoianu susține că un proiect al Ministerului Mediului ar reduce cerințele de performanță aplicabile conducerii Romsilva. Proiectul de ordonanță a fost publicat vineri pentru consultare publică, iar Buzoianu și-a prezentat criticile sâmbătă, la Suceava.",
     "content_ro": "• **Diana Buzoianu a contestat intenția de a relaxa criteriile pentru conducerea Romsilva.** Deputata USR a criticat sâmbătă, la o conferință de presă organizată la Suceava, un proiect de ordonanță de urgență referitor la legislația silvică. Documentul fusese publicat cu o zi înainte pentru consultare pe site-ul Ministerului Mediului, condus de Natalia Intotero.\n\n• **Potrivit deputatei, proiectul ar elimina pragul actual de două treimi din indicatorii de performanță.** Buzoianu a afirmat că regulile în vigoare cer șefilor de ocoale silvice și directorilor Romsilva să îndeplinească cel puțin această proporție din criteriile stabilite. În opinia sa, noua formulare ar renunța la aplicarea pragului în contractele de mandat ale conducerii.\n\n• **Printre indicatorii menționați de Buzoianu se numără investițiile și monitorizarea pădurilor.** Ea a indicat realizarea programului de investiții, numărul controalelor, supravegherea video a fondului forestier și acoperirea cererii de lemn de foc. Deputata a prezentat aceste domenii drept exemple de responsabilități care ar putea fi evaluate în cazul managerilor instituției.\n\n• **Criticile reflectă poziția exprimată de Buzoianu, iar materialul descrie un proiect aflat în consultare.** Informațiile disponibile nu precizează că ordonanța ar fi fost adoptată sau ar fi intrat în vigoare. Deputata a susținut că propunerile ar slăbi evaluarea performanței conducerii Romsilva.",
     "importance_score": 28.0,
-    "top_rank": 78,
+    "top_rank": 79,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4051,7 +4216,7 @@
     "lead_ro": "Dr. Ronny Berkovitz, specialist în combaterea traficului de droguri și a medicamentelor contrafăcute în cadrul Ministerului Sănătății din Israel, a venit la București pentru lansarea cărții „Dependenț…",
     "content_ro": "Dr. Ronny Berkovitz, specialist în combaterea traficului de droguri și a medicamentelor contrafăcute în cadrul Ministerului Sănătății din Israel, a venit la București pentru lansarea cărții „Dependenți.",
     "importance_score": 28.0,
-    "top_rank": 79,
+    "top_rank": 80,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4090,7 +4255,7 @@
     "lead_ro": "Înotătorul francez a câștigat sâmbătă proba de 400 m mixt la Campionatele Mondiale în bazin scurt de la Beijing, cu un record mondial de 3:52,23. În competiție, Marchand a stabilit patru recorduri mondiale și a obținut argintul alături de ștafeta Franței de 4×200 m liber.",
     "content_ro": "• **Leon Marchand a câștigat sâmbătă proba de 400 m mixt cu un nou record mondial.** Francezul a încheiat cursa de la Beijing în 3:52,23, depășind performanța de 3:54,33 stabilită în acest an de japonezul Tomoyuki Matsushita. Rezultatul său a îmbunătățit și recordul competiției, care data din 2010.\n\n• **Ilia Borodin și Alberto Razzetti au completat podiumul probei.** Rusul a obținut timpul de 3:56,61, iar italianul a încheiat în 3:57,62. În seriile de dimineață, Marchand înotase în 3:58,46, înainte să-și îmbunătățească rezultatul în finală.\n\n• **Bilanțul lui Marchand la Beijing a cuprins patru recorduri mondiale.** El a câștigat cu noi recorduri probele de 200 m mixt și 200 m fluture, pe lângă victoria de la 400 m mixt. Al patrulea record a venit în proba de 200 m liber, în primul schimb al ștafetei franceze de 4×200 m liber, care a cucerit medalia de argint.\n\n• **În primele cinci zile ale competiției de la Beijing au fost stabilite 27 de recorduri mondiale.** La ediția din 2024, desfășurată la Budapesta, numărul fusese de 30. Marchand, campion olimpic de patru ori, a avut astfel un bilanț remarcabil, deși cursa de 400 m mixt l-a solicitat puternic.",
     "importance_score": 28.0,
-    "top_rank": 80,
+    "top_rank": 81,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4129,7 +4294,7 @@
     "lead_ro": "Blaise Metreweli, conducătoarea serviciului britanic MI6, a vorbit la Doha despre pericolele inteligenței artificiale și necesitatea cooperării internaționale. Tehnologia ar putea accelera dezvoltarea armelor și atacurile cibernetice, într-un context marcat de intensificarea conflictelor.",
     "content_ro": "• **Blaise Metreweli și-a concentrat discursul de la Doha asupra implicațiilor de securitate ale inteligenței artificiale.** În a doua sa apariție publică în calitate de șefă a MI6, ea a arătat că evoluția rapidă a tehnologiei, combinată cu tensiunile internaționale, generează riscuri noi. Totodată, a precizat că izbucnirea unui conflict de amploare nu este inevitabilă.\n\n• **Potrivit șefei MI6, inteligența artificială ar putea facilita dezvoltarea unor arme.** Printre riscurile menționate se numără accesul mai ușor la cunoștințe necesare producerii armelor chimice, biologice sau autonome. Tehnologia ar putea fi folosită și în atacuri asupra infrastructurii naționale critice ori pentru afectarea sistemelor de criptare.\n\n• **AI poate accelera atât desfășurarea conflictelor, cât și operațiunile cibernetice.** Metreweli a avertizat că utilizarea acesteia ar putea intensifica ritmul confruntărilor și provoca perturbări informatice extinse și complexe. MI6 urmărește aceste amenințări împreună cu serviciile partenere.\n\n• **Metreweli a pledat pentru cooperare între statele occidentale și China.** Obiectivul indicat de aceasta este păstrarea controlului uman asupra unei tehnologii aflate într-o dezvoltare rapidă. În opinia sa, dezvoltatorii ar trebui să permită verificarea siguranței produselor înainte ca acestea să fie lansate.\n\n• **Discursul a abordat și deteriorarea mediului de securitate european.** Șefa MI6 a menționat extinderea conflictelor și intensificarea activităților Rusiei în Europa. Intervenția sa a avut loc la o zi după ce regele Charles s-a întâlnit cu reprezentanți ai unor companii tehnologice pentru a discuta principiile dezvoltării inteligenței artificiale.",
     "importance_score": 28.0,
-    "top_rank": 81,
+    "top_rank": 82,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4167,7 +4332,7 @@
     "lead_ro": "Potrivit unui procuror iranian, Baran Sadeghi a fost ucisă de tatăl său pe 29 iunie, după ce a refuzat să depună mărturie împotriva mamei în procesul de divorț al părinților. Parchetul din Karaj a anunțat că dosarul a ajuns în etapa trimiterii în judecată.",
     "content_ro": "• **Baran Sadeghi, în vârstă de zece ani, a murit pe 29 iunie, în orașul Karaj.** Localitatea se află în provincia iraniană Alborz, iar parchetul local a precizat că tatăl fetei a fost reținut a doua zi.\n\n• **Fata nu a vrut să depună o mărturie care să fie folosită împotriva mamei sale în divorțul părinților.** Hassan Madadi, procurorul din Karaj, a declarat că tatăl a înjunghiat-o de mai multe ori în zona feței și a corpului, apoi a turnat apă fierbinte peste ea.\n\n• **Potrivit procurorului, cauza a ajuns la etapa trimiterii în judecată.** Mama fetei participă la procedură în calitate de parte vătămată, iar autoritățile cercetează faptele în cadrul dosarului penal.\n\n• **În locuința tatălui a fost găsită metamfetamină în timpul unei percheziții.** Madadi a afirmat că bărbatul era dependent de droguri și de substanțe psihoactive; această informație provine din declarația procurorului.\n\n• **Detaliile cazului au fost făcute publice de parchet la 1 decembrie, potrivit relatării disponibile.** Materialul nu precizează anul acestei comunicări, astfel că acesta nu poate fi stabilit cu certitudine.",
     "importance_score": 28.0,
-    "top_rank": 82,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4205,7 +4370,7 @@
     "lead_ro": "Un bărbat de 35 de ani a fost atacat de un urs sâmbătă, pe un fond cinegetic din comuna Reghiu, județul Vrancea. Rănit în urma incidentului, acesta a fost dus la spital pentru îngrijiri medicale.",
     "content_ro": "• **Un bărbat în vârstă de 35 de ani a fost rănit** sâmbătă, după ce un urs l-a atacat pe fondul cinegetic din comuna Reghiu, județul Vrancea.\n\n• **Bărbatul participa la o partidă de vânătoare** în momentul incidentului. Potrivit verificărilor inițiale ale polițiștilor, activitatea de vânătoare era organizată în condiții legale.\n\n• **Poliția a fost anunțată printr-un apel telefonic** despre atacul unui animal sălbatic asupra unei persoane. Cazul a fost verificat de Inspectoratul de Poliție Județean Vrancea.\n\n• **În urma atacului, bărbatul a avut nevoie de îngrijiri medicale.** Acesta a fost transportat la o unitate medicală pentru a primi asistență de specialitate.\n\n• **Informațiile publicate precizează locul, vârsta victimei și transportul la spital.** Nu este indicată o dată calendaristică exactă și nici nu sunt oferite detalii suplimentare despre rănile suferite sau starea bărbatului.",
     "importance_score": 28.0,
-    "top_rank": 83,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4243,7 +4408,7 @@
     "lead_ro": "Mihai Stoica a anunțat că mama sa, Elena Stoica, a decedat vineri seară, pe 4 decembrie. Înmormântarea este programată pentru 6 decembrie, la o biserică din zona Pipera.",
     "content_ro": "• **Elena Stoica a murit în seara de 4 decembrie.** Fiul ei, Mihai Stoica, a făcut publică vestea pe 5 decembrie. Oficialul sportiv, în vârstă de 61 de ani, a precizat că mama sa se confrunta de multă vreme cu probleme grave de sănătate.\n\n• **Ceremoniile de rămas-bun vor avea loc la biserica de pe Bulevardul Pipera nr. 61.** Pe 5 decembrie, la ora 16:30, părintele Arsenie, conducătorul schitului Darvari, urmează să oficieze slujba numită Stâlpii. Slujba de înmormântare este stabilită pentru 6 decembrie, la ora 13:30.\n\n• **Stoica vorbise și în trecut despre starea mamei sale.** Într-un podcast din 2025, el a relatat că aceasta îl recunoștea, însă boala îi împiedica să poarte conversații consistente. În aceeași discuție a amintit și de o fotografie din copilărie și de istoria familiei.\n\n• **În relatarea sa despre familie, Stoica a menționat că părinții săi au fost căsătoriți 59 de ani.** Tatăl său a murit înainte ca cei doi să ajungă la aniversarea a șase decenii de căsnicie.\n\n• **Anunțul a fost publicat de Stoica pe rețelele sociale.** El a atașat o fotografie din copilărie și a comunicat locul și orele ceremoniilor religioase.",
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4281,7 +4446,7 @@
     "lead_ro": "Investitorul Jaan Tallinn consideră că guvernele nu sunt pregătite pentru consecințele dezvoltării accelerate a inteligenței artificiale. Cofondatorul Skype propune suspendarea temporară a antrenării unor modele și stabilirea unor norme globale de siguranță.",
     "content_ro": "• **Jaan Tallinn solicită acțiuni internaționale pentru limitarea riscurilor asociate IA.** Investitorul estonian afirmă că ritmul dezvoltării se intensifică, iar sistemele existente pot contribui la apariția unor noi capacități tehnologice. În opinia sa, autoritățile nu au evaluat încă suficient efectele posibile ale acestei evoluții.\n\n• **Tallinn propune oprirea temporară a antrenării de noi modele.** Sistemele deja disponibile ar putea rămâne în funcțiune, în timp ce instituțiile publice stabilesc condițiile pentru utilizarea lor în siguranță. Măsura ar permite ca normele de protecție să fie elaborate înainte ca dezvoltarea să avanseze necontrolat.\n\n• **Pierderea controlului uman este prezentată drept un pericol major.** Tallinn avertizează că, dacă sistemele ajung în afara controlului oamenilor, consecințele ar putea amenința însăși supraviețuirea omenirii. El a descris acest risc ca pe o posibilitate relevantă în anii următori.\n\n• **O măsură a administrației americane a fost apreciată de investitor.** Administrația Trump a blocat lansarea publică a unui model deosebit de avansat dezvoltat de Anthropic. Tallinn a considerat decizia un pas util pentru reducerea pericolelor.\n\n• **Reglementarea mai strictă a IA rămâne un subiect controversat.** Și alți reprezentanți ai industriei au cerut măsuri de siguranță mai ample, însă criticii avertizează că restricțiile ar putea avantaja companiile dominante și ar putea reduce concurența. Tallinn este cofondator al Skype și al centrului de la Universitatea Cambridge dedicat studierii riscurilor existențiale.",
     "importance_score": 25.0,
-    "top_rank": 85,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4320,7 +4485,7 @@
     "lead_ro": "Oficiali ruși au acuzat Franța și Regatul Unit că ar urmări prelungirea războiului din Ucraina, invocând o transcriere apărută online și a cărei autenticitate este contestată. Birourile celor doi lideri au negat că discuția ar fi avut loc și au calificat publicarea drept o tentativă de dezinformare.",
     "content_ro": "• **O transcriere publicată de o sursă anonimă se află în centrul disputei:** documentul a apărut online în cursul săptămânii și a fost preluat ulterior de presa rusă. Autenticitatea sa a fost pusă la îndoială inclusiv de unele publicații apropiate Kremlinului.\n\n• **Dmitri Peskov a susținut că presupusa discuție complică participarea europenilor la negocierile de pace.** El s-a referit la tratativele privind Ucraina, mediate de Statele Unite. Moscova a interpretat textul ca pe o dovadă că Parisul și Londra ar dori continuarea războiului cel puțin până în 2029.\n\n• **Rusia a prezentat și afirmații despre presupuse obiective teritoriale menționate în transcriere.** Potrivit versiunii difuzate, Franța și Regatul Unit ar urmări să preia Kaliningradul și Crimeea, anexată de Rusia în 2014. Aceste afirmații provin din conversația contestată și nu au fost confirmate independent.\n\n• **Birourile lui Macron și Burnham au negat împreună că discuția ar fi avut loc.** Declarația lor a criticat atât afirmațiile Moscovei, cât și convocarea ambasadorilor, susținând că Rusia încearcă să abată atenția de la eforturile pentru pace în Ucraina și de la atacurile asupra civililor.\n\n• **Ministerul rus de Externe a avertizat că ar putea adopta măsuri de răspuns.** Potrivit instituției, ambasadorii britanic și francez au fost informați că Rusia își rezervă dreptul de a reacționa dacă politicile considerate de Moscova drept escaladare vor continua. Birourile celor doi lideri au cerut Kremlinului să participe serios la negocieri.",
     "importance_score": 25.0,
-    "top_rank": 86,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4359,7 +4524,7 @@
     "lead_ro": "Bayern München a învins-o cu 1–0 pe Paderborn în Bundesliga, iar Sven Ulreich a fost desemnat jucătorul meciului. După partidă, portarul și-a amintit de fiul său, Len, care a murit.",
     "content_ro": "• **Bayern München a câștigat cu 1–0 partida de vineri cu Paderborn**, din Bundesliga. Sven Ulreich a avut o contribuție importantă la rezultat, iar portarul echipei bavareze a fost desemnat cel mai bun jucător al întâlnirii.\n\n• **Ulreich a respins șase șuturi** în timpul meciului și a fost titular pe Allianz Arena pentru prima oară de la pierderea fiului său. Suporterii gazdelor i-au dedicat de mai multe ori cântece pe parcursul partidei.\n\n• **Absențele din lotul portarilor i-au oferit șansa de a începe meciul:** Manuel Neuer și Jonas Urbig nu au putut juca împotriva lui Paderborn din cauza unor accidentări. Ulreich intrase și cu câteva zile înainte în partida de cupă cu Hertha Berlin, în locul lui Urbig.\n\n• **Familia lui Ulreich a urmărit meciul din tribune.** Într-o intervenție pentru Sky Sport, portarul a spus că prezența familiei și revenirea ca titular pe terenul lui Bayern au făcut ca seara să aibă o semnificație aparte pentru el.\n\n• **La final, Ulreich și-a dedicat prestația fiului său, Len.** În august 2025, portarul german a anunțat că băiatul, în vârstă de șase ani, murise după o boală îndelungată și gravă. Ulreich a descris partida ca pe un moment în care a simțit că fiul său îi era alături și îl ajuta să apere poarta.",
     "importance_score": 23.0,
-    "top_rank": 87,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4397,7 +4562,7 @@
     "lead_ro": "Un bărbat plecat din județul Vrancea a lucrat în Italia ca zidar, după ce fusese jandarm în România, iar în prezent este viceprimar într-o localitate de lângă Roma. El consideră că implicarea în comunitatea italiană poate coexista cu păstrarea identității românești.",
     "content_ro": "• **A plecat din Vrancea și a ajuns viceprimar în apropiere de Roma.** În România a lucrat ca jandarm, iar după mutarea în Italia a avut o slujbă de zidar. Ulterior, a intrat în administrația unei localități din zona capitalei italiene.\n\n• **Se simte apropiat atât de România, cât și de Italia.** În opinia sa, participarea activă la viața publică italiană nu presupune renunțarea la originile românești. Un român poate contribui la comunitatea în care trăiește și poate fi respectat fără să-și piardă identitatea.\n\n• **Transmiterea limbii în familie este esențială pentru generația tânără.** Fiica sa s-a născut în Italia, iar copiii crescuți acolo pot deveni o legătură între cele două țări. Pentru ca această apropiere să se păstreze, el consideră important ca limba română să fie învățată mai întâi acasă.\n\n• **Familiile românești pot solicita sprijin la primărie.** Viceprimarul le îndeamnă să ceară informații și ajutor de la administrația locală. Potrivit relatării sale, solicitările lor sunt tratate la fel ca cele ale celorlalți cetățeni.\n\n• **Pentru cei care pleacă, el pune accent pe curaj, răbdare și perseverență.** Totodată, îi îndeamnă să nu uite locurile din care provin. Parcursul său, de la serviciul de jandarm din România la o funcție publică în Italia, reflectă experiența unei vieți construite între cele două țări.",
     "importance_score": 23.0,
-    "top_rank": 88,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4435,7 +4600,7 @@
     "lead_ro": "La 3 decembrie, o femeie ar fi fost constrânsă să urce într-o altă mașină, în parcarea unui magazin din Pitești, potrivit poliției. Autoturismul a fost depistat în Merișani, iar în cauză a fost deschis un dosar penal.",
     "content_ro": "• **Poliția a fost anunțată la 3 decembrie despre un incident petrecut în parcarea unui magazin din Pitești.** Potrivit sesizării, trei femei și un bărbat ar fi scos o femeie de 30 de ani din autoturismul său și ar fi obligat-o, prin acte de violență, să se urce într-o altă mașină. Grupul a plecat apoi din zonă.\n\n• **Mașina căutată a fost identificată în comuna Merișani.** La volan se afla un bărbat de 24 de ani, iar în vehicul erau femeia de 30 de ani și trei femei din aceeași localitate, în vârstă de 41, 25 și 24 de ani. Polițiștii i-au dus pe toți la sediu pentru verificări.\n\n• **Anchetatorii iau în calcul o dispută legată de o sumă de bani.** Cu câteva zile înainte, femeia de 41 de ani i-ar fi dat celei de 30 de ani aproximativ 1.400 de lei pentru cumpărarea unor țigări. În schimb, ar fi primit o cutie cu obiecte fără valoare. Conform informațiilor preliminare, cei patru ar fi încercat să recupereze banii de la familia femeii de 30 de ani.\n\n• **Cercetările vizează infracțiunea de lipsire ilegală de libertate.** Cei patru suspecți au fost reținuți inițial pentru 24 de ore. Ulterior, autoritățile au dispus ca aceștia să fie cercetați sub control judiciar pentru o perioadă de 60 de zile.\n\n• **Detaliile privind presupusa înșelăciune și rolul fiecărei persoane provin din verificările aflate în desfășurare.** Acestea reprezintă date ale anchetei, iar vinovăția persoanelor implicate nu a fost stabilită printr-o hotărâre definitivă.",
     "importance_score": 23.0,
-    "top_rank": 89,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4468,7 +4633,7 @@
     "lead_ro": "Conflictul dintre Iran și SUA poate fi soluționat dacă Republica Islamică redeschide strâmtoarea Ormuz, în schimbul acceptării de către Washington a dreptului Teheranului de a îmbogăți uraniu pe terit…",
     "content_ro": "Conflictul dintre Iran și SUA poate fi soluționat dacă Republica Islamică redeschide strâmtoarea Ormuz, în schimbul acceptării de către Washington a dreptului Teheranului de a îmbogăți uraniu pe teritoriul propriu, a declarat Antonio Guterres, secretarul general al ONU, aflat la sfârșitul mandatului, relatează The Guardian.",
     "importance_score": 23.0,
-    "top_rank": 90,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4502,7 +4667,7 @@
     "lead_ro": "Közös adventi készülődéssel, népi gyermekjátékokkal és élő népzenével hangolódtak az ünnepekre a miriszlói gyerekek és szüleik....",
     "content_ro": "Közös adventi készülődéssel, népi gyermekjátékokkal és élő népzenével hangolódtak az ünnepekre a miriszlói gyerekek és szüleik.",
     "importance_score": 23.0,
-    "top_rank": 91,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4540,7 +4705,7 @@
     "lead_ro": "Banca Mondială intenționează să mobilizeze cel puțin 100 de miliarde de dolari pentru sprijinirea celor mai sărace 78 de țări ale lumii în următorul ciclu de trei ani. Reprezentanții instituției și ai statelor donatoare discută obiectivul la Tașkent, în contextul constrângerilor bugetare cu care se confruntă finanțatorii.",
     "content_ro": "• **Noul ciclu de finanțare urmărește mobilizarea a cel puțin 100 de miliarde de dolari în trei ani.** Banii sunt destinați celor 78 de state considerate cele mai sărace din lume, iar Banca Mondială speră ca suma finală să depășească pragul propus.\n\n• **Fondurile sunt canalizate prin Asociația Internațională pentru Dezvoltare, IDA.** Instituția combină contribuțiile donatorilor cu rambursările unor împrumuturi și cu resurse atrase de pe piețele de capital. Țările eligibile primesc granturi și credite acordate în condiții avantajoase.\n\n• **Runda precedentă a generat un pachet total de 100 de miliarde de dolari.** Statele donatoare au contribuit atunci cu 23,7 miliarde de dolari, iar IDA a completat suma prin alte surse de finanțare.\n\n• **La Tașkent sunt analizate rezultatele programului actual și pregătită etapa următoare.** IDA21 continuă până în iunie 2028, iar perioada prevăzută pentru IDA22 este iulie 2028–iunie 2031.\n\n• **Presiunile asupra bugetelor donatorilor pot îngreuna atingerea țintei.** Anna Bjerde, director general pentru operațiuni al Băncii Mondiale, a remarcat că numeroși parteneri de dezvoltare și contribuitori ai IDA au resurse bugetare limitate.",
     "importance_score": 23.0,
-    "top_rank": 92,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4579,7 +4744,7 @@
     "lead_ro": "Pompierul kazah Dauren Tungatov a participat la salvarea a 11 persoane, între care patru copii, dintr-un incendiu izbucnit într-un apartament din Astana. Rănit în timpul intervenției, el a fost îngrijit și apoi externat, iar președintele Kassym-Jomart Tokayev i-a acordat o distincție pentru curaj.",
     "content_ro": "• **Tungatov a intervenit vineri dimineață la un incendiu din Astana.** Pompierul în vârstă de 28 de ani a condus o echipă în locuința afectată, aflată la etajul al treilea al unui complex rezidențial. Căldura puternică a deteriorat un furtun, iar alimentarea cu apă a fost întreruptă.\n\n• **El a continuat operațiunea chiar și după ce echipamentul său a fost cuprins de flăcări.** Imaginile intervenției îl arată luptând în continuare cu incendiul. Ministerul pentru Situații de Urgență din Kazahstan a transmis că echipamentul de protecție a avut un rol esențial în supraviețuirea sa.\n\n• **Echipele au scos din clădire 11 persoane, inclusiv patru copii.** O persoană a fost recuperată direct din zona periculoasă, iar alte zece au fost evacuate. Tungatov a suferit răni, a primit îngrijiri medicale și a fost ulterior externat.\n\n• **Președintele Kassym-Jomart Tokayev i-a acordat Ordinul Aibyn, clasa a III-a.** Distincția a fost oferită pentru conduita sa în timpul intervenției. Originar din Petropavlovsk, Tungatov lucrează ca pompier din 2018 și este în prezent pompier-salvator principal la Detașamentul nr. 10 din Astana, având gradul de sergent în cadrul protecției civile.\n\n• **Autoritățile investighează împrejurările incendiului.** Verificările ministerului includ și posibila încălcare a procedurilor în timpul operațiunii.",
     "importance_score": 23.0,
-    "top_rank": 93,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4612,7 +4777,7 @@
     "lead_ro": "Alexandru Rogobete, ministrul Sănătății, prezintă sâmbătă stadiul lucrărilor de la Spitalul Regional de Urgență Craiova. Investiția valorează 738 de milioane de euro „prinde contur”.",
     "content_ro": "Alexandru Rogobete, ministrul Sănătății, prezintă sâmbătă stadiul lucrărilor de la Spitalul Regional de Urgență Craiova. Investiția valorează 738 de milioane de euro „prinde contur”.",
     "importance_score": 23.0,
-    "top_rank": 94,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4651,7 +4816,7 @@
     "lead_ro": "Evaluarea de securitate națională pentru 2025 a Consiliului de Miniștri din Bulgaria identifică Rusia ca principală sursă a amenințărilor hibride la adresa țării. Documentul enumeră instrumente precum dezinformarea și atacurile cibernetice și subliniază importanța strategică a regiunii Mării Negre.",
     "content_ro": "• **Rusia este indicată în raport drept principala sursă de amenințări hibride.** Evaluarea Consiliului de Miniștri bulgar pentru 2025 arată că activitățile atribuite Moscovei urmăresc să afecteze credibilitatea instituțiilor democratice, încrederea în autoritățile statului și susținerea publică pentru orientarea strategică a Bulgariei.\n\n• **Pentru amplificarea mesajelor sunt folosite atât presa tradițională, cât și platformele sociale.** Potrivit documentului, aceste canale sunt utilizate pentru extinderea influenței și diminuarea încrederii populației în instituții. Raportul observă că metodele de influențare au devenit mai bine coordonate, mai flexibile și mai avansate tehnologic.\n\n• **Presiunea hibridă s-a menținut la un nivel ridicat pe parcursul întregului an 2025.** Printre mijloacele menționate se află dezinformarea, atacurile cibernetice, operațiunile informaționale, ingerințele politice și riscul unor acte de sabotaj. Documentul include, de asemenea, acțiunile care urmăresc diminuarea încrederii în instituțiile publice.\n\n• **Raportul acordă Mării Negre o importanță strategică majoră.** Războiul din Ucraina a sporit relevanța regiunii pentru securitatea transatlantică. Potrivit evaluării, o extindere a conflictului dincolo de limitele sale actuale ar putea afecta direct securitatea aliaților NATO aflați pe flancul estic al Alianței.",
     "importance_score": 23.0,
-    "top_rank": 95,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4684,7 +4849,7 @@
     "lead_ro": "Pierderile din reţeaua de termoficare a Capitalei au rămas aproape neschimbate în ultimii cinci ani, susţine compania Electrocentrale Bucureşti S.A. (ELCEN), ca răspuns la afirmaţiile făcute vineri de…",
     "content_ro": "Pierderile din reţeaua de termoficare a Capitalei au rămas aproape neschimbate în ultimii cinci ani, susţine compania Electrocentrale Bucureşti S.A. (ELCEN), ca răspuns la afirmaţiile făcute vineri de către Primarul General, Ciprian Ciucu, referitoare la o presupusă reducere cu 20% a necesarului de apă de adaos şi la livrările de agent termic.",
     "importance_score": 23.0,
-    "top_rank": 96,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4723,7 +4888,7 @@
     "lead_ro": "Petrișor Peiu, liderul senatorilor AUR, susține că PSD și PNL au câștigat alegerile parlamentare din 2024 promițând majorări periodice ale pensiilor. El a criticat faptul că acestea sunt înghețate în 2025 și 2026, în timp ce inflația afectează puterea de cumpărare.",
     "content_ro": "• **Peiu a acuzat PSD și PNL că nu și-au respectat angajamentul privind majorarea pensiilor.** Liderul senatorilor AUR a transmis această critică într-un comunicat publicat sâmbătă, susținând că promisiunea creșterilor anuale a fost prezentată înaintea alegerilor parlamentare din 2024.\n\n• **Regula legală prevedea calcularea majorării în funcție de doi indicatori economici.** Potrivit explicațiilor lui Peiu, la 1 ianuarie trebuiau luate în calcul rata medie a inflației din anul precedent și jumătate din creșterea câștigului salarial mediu brut. El a menționat că această formulă fusese introdusă în legislație.\n\n• **Senatorul afirmă că pensiile au fost menținute la același nivel în 2025 și 2026.** În opinia sa, scumpirile au redus astfel capacitatea pensionarilor de a cumpăra bunuri și servicii. Peiu a estimat că inflația a diminuat cu aproximativ o cincime valoarea obținută prin majorarea pensiilor din 2024.\n\n• **Peiu a evaluat la 34% creșterile care, în opinia sa, nu au mai fost acordate.** El a prezentat procentul drept efectul cumulat al promisiunii neîndeplinite până în prezent. Totodată, a susținut că blocarea pensiilor a contribuit la măsurile de reducere a deficitului bugetar.\n\n• **Datele despre cheltuielile cu pensiile au fost invocate în sprijinul criticilor sale.** În comunicat, Peiu a indicat ponderi de 8,28% din PIB pentru 2024 și 8,1% pentru 2025. El a legat limitarea cheltuielilor de diminuarea planificată a deficitului; cifrele și interpretarea prezentate aparțin politicianului AUR.",
     "importance_score": 23.0,
-    "top_rank": 97,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4756,7 +4921,7 @@
     "lead_ro": "Sven Ulreich (38 de ani), al treilea portar al lui Bayern, a fost MVP-ul meciului în victoria cu Paderborn (1-0) din etapa a 12-a în Bundesliga, în urma căreia bavarezii au trecut pe primul loc, cu do…",
     "content_ro": "Sven Ulreich (38 de ani), al treilea portar al lui Bayern, a fost MVP-ul meciului în victoria cu Paderborn (1-0) din etapa a 12-a în Bundesliga, în urma căreia bavarezii au trecut pe primul loc, cu două puncte deasupra Borussiei Dortmund. Seara de vineri a fost plină de emoții pe Allianz Arena pentru Sven Ulreich. Al treilea goalkeeper al celor de la Bayern a fost titular în duelul cu Paderborn, a doua oară la rând după partida din Cupa Germaniei (6-1) cu Hertha Berlin. ...",
     "importance_score": 23.0,
-    "top_rank": 98,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4794,7 +4959,7 @@
     "lead_ro": "Noua Revistă de Drepturile Omului îi va premia în 2026 pe Smaranda Enache și László Szabó. Ceremonia este programată pentru 12 decembrie, la București.",
     "content_ro": "• **Smaranda Enache și László Szabó sunt laureații ediției din 2026.** Noua Revistă de Drepturile Omului o recompensează pe Enache pentru susținerea dialogului româno-maghiar și a ideii europene. Szabó primește un premiu special pentru felul în care îmbină credința cu implicarea civică în apărarea demnității umane.\n\n• **Festivitatea va avea loc sâmbătă, 12 decembrie, de la ora 18:00, la București.** Publicația care acordă distincțiile a fost înființată în 2005 și apare trimestrial.\n\n• **Smaranda Enache s-a născut în 1950, la Târgu Mureș.** Activistă pentru drepturile omului și ale minorităților, ea se numără printre fondatorii Ligii Pro Europa. Organizația a fost înființată la 30 decembrie 1989 de un grup de intelectuali din oraș.\n\n• **Enache a reprezentat România în Finlanda și Estonia între 1998 și 2001.** Ulterior, a fost vicepreședintă a Partidului Național Liberal în perioada 2008–2010. La alegerile parlamentare din 2024, ea a deschis lista REPER pentru Senat în județul Mureș.\n\n• **László Szabó, originar din Harghita, este implicat în viața religioasă și civică a comunității maghiare din Transilvania.** Activitatea sa include slujirea pastorală, dezvoltarea instituțională, intervenția socială, cercetarea trecutului recent și participarea civică. Motivația distincției menționează apărarea demnității umane, sprijinirea persoanelor vulnerabile, buna funcționare a instituțiilor democratice și cooperarea dintre comunități.",
     "importance_score": 23.0,
-    "top_rank": 99,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4827,7 +4992,7 @@
     "lead_ro": "Povestea dintre Marco și Gabriella, unul dintre subiectele care au atras atenția telespectatorilor în sezonul 10 al emisiunii Insula Iubirii, continuă să stârnească reacții și după încheierea filmăril…",
     "content_ro": "Povestea dintre Marco și Gabriella, unul dintre subiectele care au atras atenția telespectatorilor în sezonul 10 al emisiunii Insula Iubirii, continuă să stârnească reacții și după încheierea filmărilor. Deși cei doi au petrecut mult timp împreună în Thailanda și au lăsat impresia că între ei se formează o legătură tot mai puternică, finalul experienței a […]",
     "importance_score": 23.0,
-    "top_rank": 100,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4865,7 +5030,7 @@
     "lead_ro": "Bisericile creștine marchează în 6 decembrie sărbătoarea Sfântului Nicolae. Numele său este asociat atât cu darurile pregătite pentru copii, cât și cu ajutorarea celor săraci și cu relatări despre minuni.",
     "content_ro": "• **Ziua de 6 decembrie este dedicată Sfântului Nicolae:** Biserica Ortodoxă îl pomenește pe arhiepiscopul din Mira, localitate din Asia Mică. Tradiția îl consideră ocrotitor al copiilor, oamenilor săraci, marinarilor, brutarilor, femeilor necăsătorite și celor acuzați pe nedrept.\n\n• **Obiceiul darurilor începe în seara de 5 decembrie:** copiii își curăță încălțămintea și așteaptă să găsească daruri dimineața, după vizita nocturnă a lui Moș Nicolae. Sărbătoarea este legată și de amintirea faptelor și a vieții religioase atribuite sfântului.\n\n• **Nicolae s-ar fi născut la Patara, în actuala Turcie:** potrivit tradiției bisericești, provenea dintr-o familie înstărită. Unchiul său, episcop în Patara, l-a îndrumat în viața religioasă; Nicolae a locuit o vreme la mănăstirea din localitate, apoi a devenit preot.\n\n• **După moartea părinților, și-a împărțit averea cu cei nevoiași:** ulterior, a fost întemnițat împreună cu alți creștini pentru apărarea credinței. Tradiția creștină îi atribuie și săvârșirea unor minuni, iar generozitatea sa a rămas un element central al sărbătorii.",
     "importance_score": 23.0,
-    "top_rank": 101,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4904,7 +5069,7 @@
     "lead_ro": "Robotaxiul Cybercab va fi prezentat publicului în decembrie, la magazinul Tesla din București. Vehiculul va putea fi văzut într-o expoziție statică și, în prezent, nu este autorizat să circule pe drumurile publice din România.",
     "content_ro": "• **Cybercab va fi expus în decembrie la București:** robotaxiul Tesla va putea fi văzut la magazinul companiei din capitală. Prezentarea face parte dintr-un turneu european, iar vizitatorii vor avea ocazia să examineze vehiculul de aproape.\n\n• **Evenimentul nu marchează lansarea unui serviciu local:** mașina va fi prezentată într-un cadru static și nu are, în acest moment, autorizare pentru circulația pe drumurile publice din România. Expoziția le oferă celor interesați acces la concept, nu la o cursă cu un robotaxi aflat în exploatare locală.\n\n• **Vehiculul are o configurație diferită de cea a unei mașini obișnuite:** Cybercab este proiectat pentru doi pasageri și nu include volan sau pedale. Tesla l-a conceput pentru funcționare autonomă.\n\n• **Modelul se înscrie în planurile Tesla privind transportul fără șofer:** compania are programe de transport autonom în mai multe orașe din Statele Unite. Prezentarea de la București face parte dintr-o inițiativă europeană de familiarizare a publicului cu acest tip de vehicul.\n\n• **Prima prezentare a Cybercab a avut loc în 2024:** modelul a fost dezvăluit la evenimentul „We, Robot”. Robotaxiul se numără printre proiectele de viitor ale Tesla, alături de robotul umanoid Optimus.",
     "importance_score": 23.0,
-    "top_rank": 102,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4942,7 +5107,7 @@
     "lead_ro": "Ministerul Energiei a propus coborârea TVA la electricitate de la 21% la 11% pentru primele trei luni din 2027. Măsura nu a fost aprobată, iar economiile efective ar putea fi influențate de schimbarea tarifelor furnizorilor.",
     "content_ro": "• **Ministerul Energiei a înaintat o propunere temporară de reducere a TVA:** cota ar urma să scadă de la 21% la 11% între 1 ianuarie și 31 martie 2027. Inițiativa i-ar include atât pe consumatorii casnici, cât și pe cei non-casnici. Guvernul nu a aprobat încă măsura.\n\n• **Cu celelalte costuri neschimbate, valoarea facturii s-ar putea reduce cu aproximativ 8,26%:** diferența de zece puncte procentuale dintre cote nu se reflectă integral în suma finală, deoarece taxa se aplică prețului fără TVA. Propunerea nu schimbă direct tarifele furnizorilor și nici celelalte componente ale facturii.\n\n• **Exemplele indică economii lunare de circa 12,40–49,60 lei:** la un preț ipotetic de 1,50 lei/kWh, cu TVA de 21% inclus, un consum de 100 kWh ar costa aproximativ 137,60 lei, față de 150 de lei. Pentru 200 kWh, suma ar coborî de la 300 la circa 275,21 lei, iar la 400 kWh diferența ar ajunge la aproximativ 49,60 lei.\n\n• **Calculele nu reprezintă o garanție a reducerii facturii fiecărui client:** estimările presupun că prețul energiei înainte de taxare, tarifele de rețea și celelalte elemente rămân constante. Oferta furnizorului și zona de distribuție pot influența suma achitată.\n\n• **Unele scumpiri anunțate de furnizori ar putea diminua avantajul fiscal:** companii din domeniu au semnalat tarife mai mari pentru începutul anului viitor. Ministerul Finanțelor analizează efectul bugetar al propunerii, care, dacă va fi adoptată, s-ar aplica numai în primul trimestru din 2027.",
     "importance_score": 23.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4980,8 +5145,8 @@
     "title_ro": "AEP pregătește reguli noi pentru finanțarea partidelor și a campaniilor",
     "lead_ro": "Adrian Țuțuianu, președintele Autorității Electorale Permanente, a anunțat elaborarea unui proiect de lege privind finanțarea partidelor și a campaniilor electorale. Inițiativa ar urma să trateze și tranzacțiile cu criptomonede și să prevadă sancțiuni mai severe pentru utilizarea necorespunzătoare a subvențiilor.",
     "content_ro": "• **AEP elaborează un proiect de lege pentru finanțarea politică.** Președintele instituției, Adrian Țuțuianu, a precizat că propunerea vizează atât activitatea partidelor, cât și campaniile electorale. Documentul se află încă în etapa discuțiilor interne.\n\n• **Noile forme de transfer al banilor, inclusiv prin criptomonede, ar urma să intre în atenția legii.** Țuțuianu consideră că regulile actuale nu țin pasul cu metodele prin care pot fi obținute și mutate fondurile politice. AEP întâmpină dificultăți în depistarea finanțărilor ilegale realizate prin intermediul monedelor digitale.\n\n• **Partidele ar putea primi sancțiuni mai mari dacă folosesc subvențiile în alte scopuri.** Potrivit anunțului, proiectul urmărește să înăsprească răspunderea pentru cheltuirea banilor publici în afara destinațiilor permise de lege.\n\n• **Prezentarea publică a propunerii este estimată pentru luna ianuarie.** După publicare, proiectul ar urma să intre în dezbatere. AEP intenționează apoi să discute cu Guvernul dacă acesta va prelua inițiativa și o va înainta Parlamentului.\n\n• **Instituția anunță și un raport de aproximativ 200 de pagini.** Documentul, așteptat în luna anunțului, va prezenta neregulile financiare identificate la partide în ultimii ani. Pentru îmbunătățirea regulilor privind finanțarea prin criptomonede, AEP vrea să consulte DIICOT și Parchetul General.",
-    "importance_score": 23.0,
-    "top_rank": 104,
+    "importance_score": 20.0,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5019,7 +5184,7 @@
     "lead_ro": "Andrei Muraru, ambasadorul României la Washington, s-a declarat sceptic în privința unei includeri rapide a țării în programul american Visa Waiver. El susține că România a îndeplinit criteriile, dar că Statele Unite au retras ulterior aprobarea acordată inițial.",
     "content_ro": "• **Muraru nu anticipează o decizie rapidă:** ambasadorul s-a arătat rezervat în privința admiterii unor noi state în programul Visa Waiver în următorii doi ani. Estimarea sa se referă și la perspectiva României de a participa la sistemul de călătorii fără viză.\n\n• **Diplomatul afirmă că România a îndeplinit condițiile de aderare.** Potrivit lui Muraru, autoritățile române au respectat toate criteriile solicitate, astfel că, în opinia sa, neparticiparea țării nu este rezultatul unei nerespectări a regulilor de către București.\n\n• **Decizia americană a schimbat statutul aprobat anterior:** România fusese acceptată oficial în Visa Waiver, însă participarea sa a fost apoi anulată printr-o hotărâre unilaterală. Muraru a prezentat această succesiune drept o neîndeplinire a angajamentelor asumate de partea americană.\n\n• **Critica ambasadorului vizează responsabilitatea Washingtonului.** El susține că Statele Unite nu și-au respectat obligațiile față de România și își bazează evaluarea pe aprobarea inițială, urmată de retragerea includerii în program.\n\n• **Calendarul unei eventuale aderări rămâne neclar.** Din declarațiile lui Muraru nu rezultă că România va fi primită din nou în viitorul apropiat. În interviurile sale, ambasadorul a pus accentul pe criteriile îndeplinite de țară și pe efectele deciziei americane de retragere.",
     "importance_score": 20.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5057,7 +5222,7 @@
     "lead_ro": "Al-Nassr a învins-o cu 1-0 pe Al-Qadsiah în campionatul Arabiei Saudite, grație reușitei lui Cristiano Ronaldo. Atacantul portughez i-a cedat unui coleg premiul acordat celui mai bun jucător al partidei.",
     "content_ro": "• **Cristiano Ronaldo a înscris singurul gol** al partidei disputate pe 4 decembrie între Al-Nassr și Al-Qadsiah, câștigată de echipa sa cu 1-0. Reușita a fost golul cu numărul 988 din cariera atacantului portughez, în vârstă de 41 de ani.\n\n• **Golul decisiv a venit în minutul 61:** Ronaldo a trimis mingea în plasă cu o lovitură de cap, după cornerul executat de João Félix. Al-Nassr a păstrat avantajul până la finalul întâlnirii.\n\n• **Ronaldo a fost schimbat în minutul 77.** Antrenorul Ange Postecoglou l-a retras de pe teren, iar colegii săi au apărat rezultatul în timpul rămas. Victoria le-a adus gazdelor trei puncte.\n\n• **Succesul a apropiat-o pe Al-Nassr de liderul clasamentului.** Al-Hilal avea 36 de puncte, cu două mai multe decât formația lui Ronaldo, dar disputase cu un meci mai puțin.\n\n• **Ronaldo i-a oferit lui Rakan Al-Ghamdi premiul pentru jucătorul meciului.** Extrema de 21 de ani a evoluat 67 de minute și a fost primul jucător al gazdelor înlocuit. Ronaldo l-a însoțit personal pentru a-i înmâna distincția.",
     "importance_score": 20.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5095,7 +5260,7 @@
     "lead_ro": "Pe 5 decembrie, sudul și estul țării se vor confrunta cu temperaturi deosebit de scăzute, iar în mai multe zone sunt posibile ninsori slabe și vânt. În sud-est există și risc de polei, în timp ce la începutul săptămânii viitoare temperaturile diurne ar putea crește.",
     "content_ro": "• **Pe 5 decembrie, vremea va fi rece în toată țara, cu o scădere suplimentară a temperaturilor în sud și est.** Ceața poate reduce vizibilitatea în unele zone la începutul zilei. Maximele sunt estimate între minus 3 grade în depresiunile din estul Transilvaniei și 5 grade în Dealurile Olteniei.\n\n• **În Dobrogea și Bărăgan sunt prognozate ninsori slabe și condiții favorabile formării poleiului.** Cerul va rămâne în general înnorat, iar vântul va amplifica senzația de frig. Maxima în Dobrogea este estimată la aproximativ 3 grade, iar șoferii sunt avertizați să țină cont de posibilitatea apariției unor porțiuni alunecoase.\n\n• **Sudul Moldovei și nordul Munteniei vor avea parte de vreme rece și cer acoperit.** Temperaturile maxime nu ar urma să depășească 3 grade, iar vântul poate ajunge local la 40–50 de kilometri pe oră. În nordul Moldovei și în Bucovina sunt posibile ninsori slabe; maximele se vor situa în jurul unui grad, cu o senzație de frig mai accentuată din cauza vântului.\n\n• **În Transilvania, temperaturile diurne vor rămâne sub zero în numeroase localități, iar la munte și în estul provinciei poate ninge.** În Maramureș și nordul Transilvaniei soarele ar putea apărea temporar, însă în zonele montane sunt posibili fulgi. În vest, ceața este așteptată dimineața, iar maximele se vor opri în jurul unui grad.\n\n• **Valorile din timpul zilei ar putea începe să crească la începutul săptămânii viitoare, însă nopțile vor rămâne geroase.** Potrivit estimării meteorologice, săptămâna Crăciunului și a Revelionului ar putea fi, în medie, ceva mai caldă decât în mod obișnuit. Aceasta este o perspectivă pentru perioada sărbătorilor, nu o prognoză locală detaliată.",
     "importance_score": 20.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5133,7 +5298,7 @@
     "lead_ro": "Trei persoane familiarizate cu testul au declarat că, în octombrie, China ar fi folosit un satelit pentru a încerca interceptarea unei rachete lansate de pe Pământ. Nu se știe dacă operațiunea a reușit, iar experții indică obstacole tehnice importante pentru dezvoltarea unei rețele cu acoperire globală.",
     "content_ro": "• **Trei surse citate de Reuters au relatat despre un experiment chinezesc desfășurat spre sfârșitul lunii octombrie:** potrivit acestora, de pe un satelit aflat pe orbită ar fi fost lansat un proiectil pentru a intercepta o rachetă plecată de la sol. Agenția a prezentat testul drept prima demonstrație publică cunoscută a unei asemenea capacități, însă rezultatul nu este clar.\n\n• **În test ar fi fost implicat satelitul Shiyan-33.** Acesta a ajuns pe orbită în martie, lansat cu o rachetă Long March-2C de la centrul spațial Jiuquan, și ar avea dimensiuni comparabile cu ale unui SUV. Presa de stat din China a descris misiunea ca pe o serie de cercetări științifice asupra mediului spațial; sursele Reuters au afirmat că oficiali americani l-au identificat ca armă spațială.\n\n• **Măsurătorile radar ale companiei LeoLabs au indicat mici schimbări de altitudine în perioada experimentului.** Acestea pot sugera manevre avansate ale satelitului, dar nu confirmă nici folosirea unei arme, nici reușita interceptării rachetei.\n\n• **Un astfel de sistem ar putea avea întrebuințări militare diferite, de la interceptarea rachetelor balistice până la amenințarea altor sateliți.** Atacarea unor obiective de la sol ar necesita progrese tehnologice suplimentare. Specialiștii apreciază că o rețea fiabilă, cu acoperire mondială, ar presupune lansarea unui număr mare de sateliți și rezolvarea unor dificultăți tehnice considerabile; mișcarea Pământului ar complica, de asemenea, acoperirea continuă.\n\n• **Ministerul chinez al Apărării și ambasada Chinei la Washington nu au răspuns solicitărilor Reuters, iar Pentagonul nu a oferit comentarii.** O reprezentantă a Secure World Foundation a cerut prudență față de scenariul potrivit căruia o asemenea rețea ar putea amenința întreaga planetă.",
     "importance_score": 20.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5166,7 +5331,7 @@
     "lead_ro": "Ajuns la 5 goluri pentru FCSB, Aymen Boutoutaou (25 de ani), cel mai criticat jucător din acest sezon de către Gigi Becali (68 de ani), a refuzat să ofere detalii despre viitorul său la echipă după lu…",
     "content_ro": "Ajuns la 5 goluri pentru FCSB, Aymen Boutoutaou (25 de ani), cel mai criticat jucător din acest sezon de către Gigi Becali (68 de ani), a refuzat să ofere detalii despre viitorul său la echipă după luni bune în care patronul a declarat în repetate rânduri că renunță la o sumă mare de bani numai să scape de el. Mijlocașul algerian a început ca rezervă meciul care a deschis etapa cu numărul 18 din Superliga, câștigat de FCSB în deplasare cu Farul, scor 2-0. ...",
     "importance_score": 20.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5200,7 +5365,7 @@
     "lead_ro": "Donald Trump a apărat cu vehemență războiul împotriva Iranului în cadrul discursului susținut vineri la Forumul Reagan pentru Apărare Națională, chiar dacă înfrângerea zdrobitoare suferită de partidul...",
     "content_ro": "Donald Trump a apărat cu vehemență războiul împotriva Iranului în cadrul discursului susținut vineri la Forumul Reagan pentru Apărare Națională, chiar dacă înfrângerea zdrobitoare suferită de partidul său la alegerile de la jumătatea mandatului a scos la iveală profunda frustrare a alegătorilor față de acest conflict, relatează The Guardian.",
     "importance_score": 20.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5233,7 +5398,7 @@
     "lead_ro": "Primul weekend din decembrie aduce în București, pe lângă Moș Nicolae , multe evenimente pentru gusturi destul de diferite, de la rock alternativ și post-metal, la blues, muzică electronică și spectac…",
     "content_ro": "Primul weekend din decembrie aduce în București, pe lângă Moș Nicolae , multe evenimente pentru gusturi destul de diferite, de la rock alternativ și post-metal, la blues, muzică electronică și spectacole de sărbători. De exemplu, Ștefan Bănică revine la Sala Palatului cu tradiționalul concert de Crăciun, Smiley și Irina Rimes urcă pe scena Hard Rock …",
     "importance_score": 20.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5267,7 +5432,7 @@
     "lead_ro": "Într-un meci care a opus două foste campioane ale României, și nu cu mulți ani în urmă, FCSB a câștigat cu 2-0 (1-0), în această seară, la Ovidiu, cu Farul Constanţaun meci care a contat pentru etapa ...",
     "content_ro": "Într-un meci care a opus două foste campioane ale României, și nu cu mulți ani în urmă, FCSB a câștigat cu 2-0 (1-0), în această seară, la Ovidiu, cu Farul Constanţaun meci care a contat pentru etapa a 18-a a Superligii de fotbal.",
     "importance_score": 20.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5301,77 +5466,67 @@
     "lead_ro": "Ministrul Apărării, Radu Oprea, a vizitat vineri fabrica IDV Defence Vehicles România, unde sunt produse camioane militare pentru Armata României, și șantierul noii fabrici Hanwha Aerospace din Dâmbov...",
     "content_ro": "Ministrul Apărării, Radu Oprea, a vizitat vineri fabrica IDV Defence Vehicles România, unde sunt produse camioane militare pentru Armata României, și șantierul noii fabrici Hanwha Aerospace din Dâmbovița.",
     "importance_score": 20.0,
-    "top_rank": 113,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_c0bd85dc3b",
-    "slug": "elcen-ii-raspunde-lui-ciucu-in-scandalul-caldurii-bucurestenii-au-nevoie-de-solu-c0bd85",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOSUyRjExJTJGMjM0ODg4MV8yMzQ4/ODgxX0lEMjkwNTE0X0lOUVVBTV9QaG90/b3NfR2VvcmdlX0NhbGluLmpwZyZoYXNo/PTk4NWZlNjQzYmEyZDg3YzViY2ZjZWU0MjZmMzBjOTkx.jpg",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "ELCEN îi răspunde lui Ciucu, în scandalul căldurii: „Bucureştenii au nevoie de soluţii concrete, nu de transferul responsabilităţii”",
-        "link": "https://www.digi24.ro/stiri/actualitate/elcen-ii-raspunde-lui-ciucu-in-scandalul-caldurii-bucurestenii-au-nevoie-de-solutii-concrete-nu-de-transferul-responsabilitatii-4066365"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Răspunsul ELCEN la acuzațiile lui Ciucu privind furnizarea agentului termic. „Nu putem finanța la nesfârșit datoriile acumulate de alt operator”",
-        "link": "https://hotnews.ro/raspunsul-elcen-la-acuzatiile-lui-ciucu-privind-furnizarea-agentului-termic-nu-putem-finanta-la-nesfarsit-datoriile-acumulate-de-alt-operator-2422680"
-      }
-    ],
-    "published_at": 1796417357,
-    "title_hu": "ELCEN îi răspunde lui Ciucu, în scandalul căldurii: „Bucureştenii au nevoie de soluţii concrete, nu de transferul responsabilităţii”",
-    "lead_hu": "ELCEN nu poate fi considerată singura responsabilă pentru problemele unui sistem întreg, pentru că nu se poate discuta despre siguranţa alimentării cu energie termică fără să se ia în considerare star...",
-    "content_hu": "ELCEN nu poate fi considerată singura responsabilă pentru problemele unui sistem întreg, pentru că nu se poate discuta despre siguranţa alimentării cu energie termică fără să se ia în considerare starea reţelelor de termoficare, avariile din reţeaua de termoficare și pierderile de agent termic, susţine compania. Reacția vine după ce primarul general al Capitalei, Ciprian Ciucu, a acuzat ELCEN că livrează agent termic sub necesar și a cerut evaluarea conducerii.",
-    "title_ro": "ELCEN îi răspunde lui Ciucu, în scandalul căldurii: „Bucureştenii au nevoie de soluţii concrete, nu de transferul responsabilităţii”",
-    "lead_ro": "ELCEN nu poate fi considerată singura responsabilă pentru problemele unui sistem întreg, pentru că nu se poate discuta despre siguranţa alimentării cu energie termică fără să se ia în considerare star...",
-    "content_ro": "ELCEN nu poate fi considerată singura responsabilă pentru problemele unui sistem întreg, pentru că nu se poate discuta despre siguranţa alimentării cu energie termică fără să se ia în considerare starea reţelelor de termoficare, avariile din reţeaua de termoficare și pierderile de agent termic, susţine compania. Reacția vine după ce primarul general al Capitalei, Ciprian Ciucu, a acuzat ELCEN că livrează agent termic sub necesar și a cerut evaluarea conducerii.",
-    "importance_score": 20.0,
     "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_94080f6c21",
-    "slug": "mai-putin-decat-nimic-sabau-a-tunat-la-interviu-si-a-dezvaluit-ultima-discutie-c-94080f",
+    "group_id": "group_20f9fc0f52",
+    "slug": "marius-sumudica-dupa-infrangerea-cu-rapid-rezultat-injust-dar-asta-este-norocul--20f9fc",
     "tags": [
       "sport"
     ],
     "category": "Sport",
-    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/07112026/6110d930-7682-4687-bf20-25410e5099ec.jpg?width=290&height=208",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/04122026/750e1184-80f9-47a9-84a8-dd6f03197ba3.jpg?width=290&height=208",
     "is_synthesized": false,
-    "sources_count": 2,
+    "sources_count": 1,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
-        "title": "„Mai puțin decât nimic” » Sabău a tunat la interviu și a dezvăluit ultima discuție cu Alibec: „A venit la mine”",
-        "link": "https://www.gsp.ro/fotbal/liga-1/ioan-ovidiu-sabau-reactie-infrangere-fcsb-discutie-denis-alibec-1006184.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Sabău, fără menajamente după Farul – FCSB 0-2: „Au adus mai puțin decât nimic”",
-        "link": "https://hotnews.ro/sabau-fara-menajamente-dupa-farul-fcsb-0-2-au-adus-mai-putin-decat-nimic-2422681"
+        "title": "Marius Șumudică, după înfrângerea cu Rapid: „Rezultat injust, dar ăsta este norocul meu”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/marius-sumudica-reactie-cfr-cluj-rapid-1006535.html"
       }
     ],
-    "published_at": 1796417219,
-    "title_hu": "„Mai puțin decât nimic” » Sabău a tunat la interviu și a dezvăluit ultima discuție cu Alibec: „A venit la mine”",
-    "lead_hu": "Ioan Ovidiu Sabău (58 de ani), antrenorul Farului Constanța, s-a declarat extrem de dezamăgit de mai mulți jucători de-ai săi după al treilea eșec consecutiv suferit în Superliga, 0-2 pe teren propriu...",
-    "content_hu": "Ioan Ovidiu Sabău (58 de ani), antrenorul Farului Constanța, s-a declarat extrem de dezamăgit de mai mulți jucători de-ai săi după al treilea eșec consecutiv suferit în Superliga, 0-2 pe teren propriu cu FCSB. De asemenea, tehnicianul constănțenilor a dezvăluit că a avut o discuție cu Denis Alibec, jucător care rămâne momentan în continuare în afara lotului, căpitanul fiind exclus în urma scandalului izbucnit acum o săptămână. ...",
-    "title_ro": "„Mai puțin decât nimic” » Sabău a tunat la interviu și a dezvăluit ultima discuție cu Alibec: „A venit la mine”",
-    "lead_ro": "Ioan Ovidiu Sabău (58 de ani), antrenorul Farului Constanța, s-a declarat extrem de dezamăgit de mai mulți jucători de-ai săi după al treilea eșec consecutiv suferit în Superliga, 0-2 pe teren propriu...",
-    "content_ro": "Ioan Ovidiu Sabău (58 de ani), antrenorul Farului Constanța, s-a declarat extrem de dezamăgit de mai mulți jucători de-ai săi după al treilea eșec consecutiv suferit în Superliga, 0-2 pe teren propriu cu FCSB. De asemenea, tehnicianul constănțenilor a dezvăluit că a avut o discuție cu Denis Alibec, jucător care rămâne momentan în continuare în afara lotului, căpitanul fiind exclus în urma scandalului izbucnit acum o săptămână. ...",
-    "importance_score": 20.0,
-    "top_rank": 115,
+    "published_at": 1796503498,
+    "title_hu": "Marius Șumudică, după înfrângerea cu Rapid: „Rezultat injust, dar ăsta este norocul meu”",
+    "lead_hu": "Marius Șumudică, antrenorul celor de la CFR Cluj, a reacționat după ce echipa sa a pierdut pe teren propriu cu Rapid, scor 0-1, într-un meci din etapa #18 din Superliga. Marius Șumudică a fost nemulțu...",
+    "content_hu": "Marius Șumudică, antrenorul celor de la CFR Cluj, a reacționat după ce echipa sa a pierdut pe teren propriu cu Rapid, scor 0-1, într-un meci din etapa #18 din Superliga. Marius Șumudică a fost nemulțumit de rezultatul înregistrat în Gruia și consideră că echipa sa merita victoria cu liderul la zi al Superligii. Marius Șumudică a vorbit și despre omologul Daniel Pancu, dar și despre o eventuală depunctare a echipei. Marius Șumudică: „Rapidul nu merita să câștige. ...",
+    "title_ro": "Marius Șumudică, după înfrângerea cu Rapid: „Rezultat injust, dar ăsta este norocul meu”",
+    "lead_ro": "Marius Șumudică, antrenorul celor de la CFR Cluj, a reacționat după ce echipa sa a pierdut pe teren propriu cu Rapid, scor 0-1, într-un meci din etapa #18 din Superliga. Marius Șumudică a fost nemulțu...",
+    "content_ro": "Marius Șumudică, antrenorul celor de la CFR Cluj, a reacționat după ce echipa sa a pierdut pe teren propriu cu Rapid, scor 0-1, într-un meci din etapa #18 din Superliga. Marius Șumudică a fost nemulțumit de rezultatul înregistrat în Gruia și consideră că echipa sa merita victoria cu liderul la zi al Superligii. Marius Șumudică a vorbit și despre omologul Daniel Pancu, dar și despre o eventuală depunctare a echipei. Marius Șumudică: „Rapidul nu merita să câștige. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
     "is_top_hero": false,
-    "is_top_list": true
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_6b9012e004",
+    "slug": "cristi-chivu-dupa-4-4-cu-frosinone-un-punct-castigat-de-ce-nu-am-schimbat-niciun-6b9012",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/05122026/3425887d-871a-49b7-b884-d6d0b84ad834.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Cristi Chivu, după 4-4 cu Frosinone: „Un punct câștigat. De ce nu am schimbat niciun jucător la pauză?”",
+        "link": "https://www.gsp.ro/international/campionate/cristi-chivu-frosinone-inter-serie-a-1006512.html"
+      }
+    ],
+    "published_at": 1796503393,
+    "title_hu": "Cristi Chivu, după 4-4 cu Frosinone: „Un punct câștigat. De ce nu am schimbat niciun jucător la pauză?”",
+    "lead_hu": "Cristi Chivu (46 de ani), antrenorul lui Inter, a comentat remiza cu Frosinone, 4-4 după ce echipa lui a fost condusă la 3 goluri. Inter a suferit și în etapa 18 din Serie A. Condusă cu 1-4 la pauză, ...",
+    "content_hu": "Cristi Chivu (46 de ani), antrenorul lui Inter, a comentat remiza cu Frosinone, 4-4 după ce echipa lui a fost condusă la 3 goluri. Inter a suferit și în etapa 18 din Serie A. Condusă cu 1-4 la pauză, campioana în exercițiu a revenit spre final și a obținut un punct nesperat. Cristi Chivu: „Având în vedere cum s-a terminat prima repriză, am câștigat un punct” „Știam cât de periculoasă poate fi Frosinone. ...",
+    "title_ro": "Cristi Chivu, după 4-4 cu Frosinone: „Un punct câștigat. De ce nu am schimbat niciun jucător la pauză?”",
+    "lead_ro": "Cristi Chivu (46 de ani), antrenorul lui Inter, a comentat remiza cu Frosinone, 4-4 după ce echipa lui a fost condusă la 3 goluri. Inter a suferit și în etapa 18 din Serie A. Condusă cu 1-4 la pauză, ...",
+    "content_ro": "Cristi Chivu (46 de ani), antrenorul lui Inter, a comentat remiza cu Frosinone, 4-4 după ce echipa lui a fost condusă la 3 goluri. Inter a suferit și în etapa 18 din Serie A. Condusă cu 1-4 la pauză, campioana în exercițiu a revenit spre final și a obținut un punct nesperat. Cristi Chivu: „Având în vedere cum s-a terminat prima repriză, am câștigat un punct” „Știam cât de periculoasă poate fi Frosinone. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_f5f6eede22",
@@ -5861,35 +6016,6 @@
     "title_ro": "Mii de oameni au manifestat la Roma pentru a „apăra sistemul public de sănătate” din Italia",
     "lead_ro": "Mii de oameni, potrivit organizatorilor, au manifestat sâmbătă la Roma ca să apere sistemul public de sănătate din Italia, să ceară mai multe fonduri şi să denunţe privatizările din sistem. Protestul ...",
     "content_ro": "Mii de oameni, potrivit organizatorilor, au manifestat sâmbătă la Roma ca să apere sistemul public de sănătate din Italia, să ceară mai multe fonduri şi să denunţe privatizările din sistem. Protestul s-a concentrat pe deficitul de personal, listele de aşteptare şi inegalităţile regionale, informează EFE, potrivit Agerpres.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_4d122ebef4",
-    "slug": "ucraina-cere-garantii-financiare-din-partea-europei-are-nevoie-de-89-de-miliarde-4d122e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "image": "https://stirileprotv.ro/img/2026/11/02/092009/ucraina-afp-000-36vr2p4.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C682%2C0%2C0&w=1280",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Ucraina cere garanții financiare din partea Europei. Are nevoie de 89 de miliarde de dolari până în 2027",
-        "link": "https://stirileprotv.ro/stiri/international/ucraina-cere-garantii-financiare-din-partea-europei-are-nevoie-de-89-de-miliarde-de-dolari-pana-in-2027.html"
-      }
-    ],
-    "published_at": 1796500261,
-    "title_hu": "Ucraina cere garanții financiare din partea Europei. Are nevoie de 89 de miliarde de dolari până în 2027",
-    "lead_hu": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil....",
-    "content_hu": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil.",
-    "title_ro": "Ucraina cere garanții financiare din partea Europei. Are nevoie de 89 de miliarde de dolari până în 2027",
-    "lead_ro": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil....",
-    "content_ro": "Guvernatorul Băncii Naționale a Ucrainei, Andrii Pîșnîi, estimează că țara sa va avea nevoie de 89 de miliarde de dolari până în 2027 și cere partenerilor europeni sprijin financiar predictibil.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -16959,34 +17085,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_3e27340a8f",
-    "slug": "a-sofat-fara-permis-timp-de-57-de-ani-cum-a-reusit-3e2734",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "A șofat fără permis timp de 57 de ani. Cum a reușit poliția din Franța să-l depisteze",
-        "link": "https://hotnews.ro/a-sofat-fara-permis-timp-de-57-de-ani-cum-a-reusit-politia-din-franta-sa-l-depisteze-2422648"
-      }
-    ],
-    "published_at": 1796417389,
-    "title_hu": "A șofat fără permis timp de 57 de ani. Cum a reușit poliția din Franța să-l depisteze",
-    "lead_hu": "Poliţia franceză a oprit în trafic un şofer în vârstă de 82 de ani în cadrul unui control rutier efectuat în oraşul Le Havre, din Normandia, şi a descoperit că acesta a condus automobile fără să deţin…",
-    "content_hu": "Poliţia franceză a oprit în trafic un şofer în vârstă de 82 de ani în cadrul unui control rutier efectuat în oraşul Le Havre, din Normandia, şi a descoperit că acesta a condus automobile fără să deţină un permis valabil timp de 57 de ani, informează DPA, preluată de Agerpres. Poliţiştii care monitorizau traficul au …",
-    "title_ro": "A șofat fără permis timp de 57 de ani. Cum a reușit poliția din Franța să-l depisteze",
-    "lead_ro": "Poliţia franceză a oprit în trafic un şofer în vârstă de 82 de ani în cadrul unui control rutier efectuat în oraşul Le Havre, din Normandia, şi a descoperit că acesta a condus automobile fără să deţin…",
-    "content_ro": "Poliţia franceză a oprit în trafic un şofer în vârstă de 82 de ani în cadrul unui control rutier efectuat în oraşul Le Havre, din Normandia, şi a descoperit că acesta a condus automobile fără să deţină un permis valabil timp de 57 de ani, informează DPA, preluată de Agerpres. Poliţiştii care monitorizau traficul au …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_90751eb02b",
     "slug": "putin-isi-prezinta-planurile-pentru-arctica-la-lan-90751e",
     "tags": [
@@ -17015,7 +17113,7 @@
     "lead_ro": "Președintele rus Vladimir Putin a cerut accelerarea dezvoltării infrastructurii de transport din Arctica, în special a Rutei Maritime a Nordului, precum și crearea de noi centre industriale și logisti…",
     "content_ro": "Președintele rus Vladimir Putin a cerut accelerarea dezvoltării infrastructurii de transport din Arctica, în special a Rutei Maritime a Nordului, precum și crearea de noi centre industriale și logistice în regiune. El și-a prezentat prioritățile strategice sâmbătă, la ceremonia de lansare la apă a noului spărgător de gheață cu propulsie nucleară „Leningrad”, subliniind avantajul competitiv pe care Rusia îl deține în exploatarea regiunii arctice.",
     "importance_score": 35.0,
-    "top_rank": 116,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
