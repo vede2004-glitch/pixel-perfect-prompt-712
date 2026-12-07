@@ -91,7 +91,7 @@ def main():
     # --------------------------------------------------------------------------
     print(f"\n🤖 2. LÉPÉS: {multi_source_count} db többforrásos hír szintetizálása OpenAI-val...")
     try:
-        cikk_szintetizalas.run_synthesis_batch()
+        cikk_szintetizalas.run_synthesis_direct()
     except Exception as e:
         print(f"❌ Hiba történt az AI szintetizálás során: {e}")
 

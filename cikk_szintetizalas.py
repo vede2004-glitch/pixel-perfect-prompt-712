@@ -5,7 +5,6 @@ import requests
 import hashlib
 import re
 from bs4 import BeautifulSoup
-from difflib import SequenceMatcher
 from concurrent.futures import ThreadPoolExecutor
 from openai import OpenAI
 
@@ -14,6 +13,13 @@ from openai import OpenAI
 # ==============================================================================
 MEMORY_FILE = "erdelyi_hirek_memoria.json"
 OUTPUT_FILE = "src/data/news.json"
+# Az AI által elutasított (nem összetartozó) csoportok ujjlenyomata: csak akkor küldjük
+# újra, ha új cikk került beléjük.
+REJECTED_FILE = "erdelyi_szintezis_elutasitott.json"
+# Egy meglévő AI-cikket csak ennyi új forrás után írunk újra.
+MIN_NEW_SOURCES_FOR_UPDATE = 2
+# Egy AI-híváshoz legfeljebb ennyi forrást töltünk le és küldünk el.
+MAX_SOURCES_PER_CALL = 6
 
 os.makedirs("src/data", exist_ok=True)
 
@@ -82,41 +88,29 @@ def fix_hungarian_names_and_places(text: str) -> str:
             
     return text
 
-def calculate_similarity(text1: str, text2: str) -> float:
-    if not text1 or not text2:
-        return 0.0
-    return SequenceMatcher(None, text1, text2).ratio()
-
-def check_has_new_info_with_ai(existing_summary: str, new_article_text: str) -> bool:
-    truncated_new_text = new_article_text[:1000] if new_article_text else ""
-
-    prompt = f"""
-MEGLÉVŐ ÖSSZEFOGLALÓ / ALAPCIKK:
-{existing_summary}
-
-ÚJ CIKK RÉSZLETE (ELSŐ 2 BEKEZDÉS):
-{truncated_new_text}
-
-FELADAT:
-Tartalmaz az új cikk részlete BÁRMILYEN ÉRDEMI ÚJ TÉNYT, adatot, fejleményt vagy új nyilatkozatot a meglévő tartalomhoz képest?
-Kizárólag egyetlen szóval válaszolj: "IGEN" vagy "NEM".
-"""
-    try:
-        response = client.chat.completions.create(
-            model=MODEL_NAME,
-            messages=[{"role": "user", "content": prompt}],
-            max_completion_tokens=100
-        )
-        answer = response.choices[0].message.content.strip().upper()
-        return "IGEN" in answer
-    except Exception as e:
-        print(f"⚠️ Hiba az AI döntéshozatal során: {e}")
-        return True
-
 def calculate_fingerprint(articles_or_sources: list) -> str:
     links = [item.get("link", "") for item in articles_or_sources if item.get("link")]
     sorted_links = sorted(list(set(links)))
     return hashlib.md5("|".join(sorted_links).encode("utf-8")).hexdigest()
+
+def group_links(articles: list) -> list:
+    return sorted({a.get("link") for a in articles if a.get("link")})
+
+def pick_articles(articles: list, limit: int = MAX_SOURCES_PER_CALL) -> list:
+    """A legfrissebb cikkek, forrásonként előbb egy-egy, hogy minél több nézőpont beférjen."""
+    newest = sorted(articles, key=lambda a: int(a.get("published_at", a.get("fetched_at", 0))), reverse=True)
+    seen, first, rest = set(), [], []
+    for a in newest:
+        (rest if a.get("source") in seen else first).append(a)
+        seen.add(a.get("source"))
+    return (first + rest)[:limit]
+
+def load_json(path: str, default):
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
 
 def fetch_article_snippet_or_full(url: str, mode: str = "snippet") -> str:
     if not url:
@@ -148,11 +142,13 @@ def load_existing_synthesized_articles() -> dict:
 # ==============================================================================
 # 3. CIKKFELDOLGOZÁS ÉS SZINTÉZIS (KÉTNYELVŰ ERDÉLY/RO)
 # ==============================================================================
-def process_group_direct(g_id: str, articles: list, existing_synthesized: dict, group_fingerprint: str):
+def process_group_direct(g_id: str, articles: list, send_articles: list, existing_synthesized: dict, group_fingerprint: str):
+    """Visszatérés: (bejegyzés vagy None, állapot): "ok", "rejected" (új csoport, nem összetartozó),
+    "nochange" (frissítés, de nincs új tény) vagy "error"."""
     is_update = bool(existing_synthesized and existing_synthesized.get("is_synthesized") and not existing_synthesized.get("rejected"))
     tag = "🔄 [FORRÁSBŐVÍTÉS / ÚJRAÍRÁS]" if is_update else "🆕 [ÚJ TÉMA GENERÁLÁSA]"
     
-    print(f"\n{tag} Csoport [{g_id}] feldolgozása indult ({len(articles)} db forrás)...")
+    print(f"\n{tag} Csoport [{g_id}] feldolgozása indult ({len(send_articles)}/{len(articles)} db forrás elküldve)...")
     
     category = articles[0].get("category", "Általános")
     latest_timestamp = max([int(a.get("published_at", a.get("fetched_at", time.time()))) for a in articles])
@@ -169,30 +165,13 @@ def process_group_direct(g_id: str, articles: list, existing_synthesized: dict, 
                 "link": l
             })
 
-    first_art = articles[0]
-    first_full_text = fetch_article_snippet_or_full(first_art.get("link", ""), mode="full") or first_art.get("summary", "")
-
+    # Cikkenként egy letöltés; a kiválogatást (más eseményről szóló forrás kihagyása) a fő AI-hívás végzi.
     selected_articles_for_ai = [{
-        "source": first_art.get("source", ""),
-        "title": first_art.get("title", ""),
-        "link": first_art.get("link", ""),
-        "content": first_full_text
-    }]
-
-    for art in articles[1:]:
-        snippet = fetch_article_snippet_or_full(art.get("link", ""), mode="snippet") or art.get("summary", "")
-        if calculate_similarity(snippet, first_full_text[:500]) > 0.80:
-            continue
-
-        has_new = check_has_new_info_with_ai(first_full_text, snippet)
-        if has_new:
-            full_text = fetch_article_snippet_or_full(art.get("link", ""), mode="full")
-            selected_articles_for_ai.append({
-                "source": art.get("source", ""),
-                "title": art.get("title", ""),
-                "link": art.get("link", ""),
-                "content": full_text if full_text else snippet
-            })
+        "source": art.get("source", ""),
+        "title": art.get("title", ""),
+        "link": art.get("link", ""),
+        "content": fetch_article_snippet_or_full(art.get("link", ""), mode="full") or art.get("summary", "")
+    } for art in send_articles]
 
     new_sources_text = ""
     for idx, res in enumerate(selected_articles_for_ai, 1):
@@ -297,14 +276,7 @@ FORRÁSOK:
         parsed_article = json.loads(content_str)
 
         if parsed_article.get("skip") is True:
-            rejected_entry = {
-                "group_id": g_id,
-                "fingerprint": group_fingerprint,
-                "is_synthesized": False,
-                "rejected": True,
-                "published_at": latest_timestamp
-            }
-            return [rejected_entry], False, is_update
+            return None, ("nochange" if is_update else "rejected")
 
         if is_update and existing_synthesized and "sources" in existing_synthesized:
             for s in existing_synthesized["sources"]:
@@ -330,6 +302,8 @@ FORRÁSOK:
             "slug": final_slug,
             "tags": clean_tags,
             "fingerprint": group_fingerprint,
+            # A csoport összes cikke az összefoglalás pillanatában: ehhez képest számoljuk az új forrásokat.
+            "synth_links": group_links(articles),
             "category": category,
             "is_synthesized": True,
             "rejected": False,
@@ -343,11 +317,11 @@ FORRÁSOK:
             "lead_ro": parsed_article.get("lead_ro", ""),
             "content_ro": parsed_article.get("content_ro", "")
         }
-        return [synthesized_entry], True, is_update
+        return synthesized_entry, "ok"
 
     except Exception as e:
         print(f"⚠️ Hiba a(z) {g_id} feldolgozásakor: {e}")
-        return [], False, is_update
+        return None, "error"
 
 # ==============================================================================
 # 4. FŐ FOLYAMAT
@@ -374,6 +348,8 @@ def run_synthesis_direct():
 
     multi_groups = []
     single_results = []
+    baseline_links = {}
+    rejected = load_json(REJECTED_FILE, {})
     
     CURRENT_TIME = int(time.time())
     AI_PROCESS_CUTOFF = CURRENT_TIME - (12 * 3600)
@@ -418,55 +394,40 @@ def run_synthesis_direct():
         existing_synth = existing_articles.get(g_id)
 
         if existing_synth and existing_synth.get("is_synthesized"):
-            existing_fingerprint = existing_synth.get("fingerprint") or calculate_fingerprint(existing_synth.get("sources", []))
-
-            if existing_fingerprint and current_fingerprint == existing_fingerprint:
+            known = set(existing_synth.get("synth_links") or [])
+            if not known:
+                # Régebbi AI-cikk: a mostani állapot lesz a kiindulópont, újraírás nélkül.
+                baseline_links[g_id] = group_links(articles)
                 continue
-
-            newest_article = max(articles, key=lambda a: int(a.get("published_at", a.get("fetched_at", 0))))
-            new_text = newest_article.get("summary", "") or newest_article.get("title", "")
-            existing_summary = existing_synth.get("content_hu", "")
-            
-            similarity = calculate_similarity(new_text, existing_summary)
-
-            if similarity > 0.85:
-                existing_links = {s.get("link") for s in existing_synth.get("sources", [])}
-                for a in articles:
-                    src_entry = {"source": a.get("source", ""), "title": a.get("title", ""), "link": a.get("link", "")}
-                    if src_entry["link"] and src_entry["link"] not in existing_links:
-                        existing_synth.setdefault("sources", []).append(src_entry)
-                        existing_links.add(src_entry["link"])
-                
-                existing_synth["sources_count"] = len(existing_synth["sources"])
+            new_articles = [a for a in articles if a.get("link") not in known]
+            # Az új forrásokat a scraper már hozzáadja a forráslistához; újraírás csak érdemi bővülésnél.
+            if len(new_articles) < MIN_NEW_SOURCES_FOR_UPDATE:
                 continue
-
-            elif similarity > 0.40:
-                has_new_info = check_has_new_info_with_ai(existing_summary, new_text)
-                if not has_new_info:
-                    existing_links = {s.get("link") for s in existing_synth.get("sources", [])}
-                    for a in articles:
-                        src_entry = {"source": a.get("source", ""), "title": a.get("title", ""), "link": a.get("link", "")}
-                        if src_entry["link"] and src_entry["link"] not in existing_links:
-                            existing_synth.setdefault("sources", []).append(src_entry)
-                            existing_links.add(src_entry["link"])
-                    
-                    existing_synth["sources_count"] = len(existing_synth["sources"])
-                    continue
+            send_articles = pick_articles(new_articles)
+        else:
+            if rejected.get(g_id) == current_fingerprint:
+                continue
+            send_articles = pick_articles(articles)
 
         if latest_timestamp >= AI_PROCESS_CUTOFF:
-            multi_groups.append((g_id, articles, existing_synth, current_fingerprint))
+            multi_groups.append((g_id, articles, send_articles, existing_synth, current_fingerprint))
 
     synthesized_results = []
     if multi_groups:
         with ThreadPoolExecutor(max_workers=5) as executor:
             futures = [
-                executor.submit(process_group_direct, g_id, articles, existing, fingerprint)
-                for g_id, articles, existing, fingerprint in multi_groups
+                (g_id, articles, fingerprint, executor.submit(process_group_direct, g_id, articles, send, existing, fingerprint))
+                for g_id, articles, send, existing, fingerprint in multi_groups
             ]
-            for future in futures:
-                entries, is_synth, is_update = future.result()
-                if is_synth:
-                    synthesized_results.extend(entries)
+            for g_id, articles, fingerprint, future in futures:
+                entry, status = future.result()
+                if status == "ok":
+                    synthesized_results.append(entry)
+                elif status == "rejected":
+                    rejected[g_id] = fingerprint
+                elif status == "nochange":
+                    baseline_links[g_id] = group_links(articles)
+        print(f"🤖 AI-hívások: {len(multi_groups)} (frissítés csak {MIN_NEW_SOURCES_FOR_UPDATE}+ új forrásnál)")
 
     all_final_results = {}
     if os.path.exists(OUTPUT_FILE):
@@ -482,6 +443,13 @@ def run_synthesis_direct():
         all_final_results[item["group_id"]] = item
     for item in synthesized_results:
         all_final_results[item["group_id"]] = item
+    for g_id, links in baseline_links.items():
+        if g_id in all_final_results:
+            all_final_results[g_id]["synth_links"] = links
+
+    # Elutasított csoportok: csak a még élő csoportokat tartjuk meg.
+    with open(REJECTED_FILE, "w", encoding="utf-8") as f:
+        json.dump({g: fp for g, fp in rejected.items() if g in grouped_data}, f, ensure_ascii=False)
 
     fresh_items = [
         item for item in all_final_results.values() 
