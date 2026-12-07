@@ -44,7 +44,7 @@ PUBLIC_RSS_FEEDS = {
     "Mediafax": "https://www.mediafax.ro/rss/",
     "ProTV Stiri": "https://stirileprotv.ro/rss",
     "Ebihoreanul (Nagyvárad/Bihar)": "https://www.ebihoreanul.ro/rss",
-    "Pontmaros": "https://www.pontmaros.ro/feed/"
+    "Pontmaros": "https://www.pontmaros.ro/feed/",
         # --- ÚJ: román források (a Feeder szerint működnek) ---
     "News.ro": "https://www.news.ro/rss",
     "RFI România": "https://www.rfi.fr/ro/rss",
