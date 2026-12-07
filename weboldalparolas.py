@@ -45,6 +45,23 @@ PUBLIC_RSS_FEEDS = {
     "ProTV Stiri": "https://stirileprotv.ro/rss",
     "Ebihoreanul (Nagyvárad/Bihar)": "https://www.ebihoreanul.ro/rss",
     "Pontmaros": "https://www.pontmaros.ro/feed/"
+        # --- ÚJ: román források (a Feeder szerint működnek) ---
+    "News.ro": "https://www.news.ro/rss",
+    "RFI România": "https://www.rfi.fr/ro/rss",
+    "Ziarul Financiar": "http://www.zf.ro/rss.xml",
+    "Săptămâna Financiară": "https://www.sfin.ro/feed/",
+    "Zi de Zi (Marosvásárhely)": "https://www.zi-de-zi.ro/feed/",
+    "Digi24 Politică": "https://www.digi24.ro/rss/stiri/actualitate/politica",
+
+    # --- ÚJ: erdélyi magyar források (nem ellenőrzött, az első futás naplója mutatja, melyik működik) ---
+    "Krónika": "https://kronikaonline.ro/rss",
+    "Székelyhon": "https://szekelyhon.ro/rss",
+    "Szabadság (Kolozsvár)": "https://szabadsag.ro/feed",
+    "Háromszék": "https://www.3szek.ro/rss",
+    "Bihari Napló (Nagyvárad)": "https://www.erdon.ro/rss",
+    "Nyugati Jelen (Arad)": "https://www.nyugatijelen.com/rss",
+    "Népújság (Marosvásárhely)": "https://e-nepujsag.ro/rss",
+    "Erdély.ma": "https://erdely.ma/feed/",
 }
 
 MEMORY_FILE = "erdelyi_hirek_memoria.json"
