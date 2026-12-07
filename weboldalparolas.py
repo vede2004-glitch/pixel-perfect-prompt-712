@@ -53,6 +53,9 @@ ARCHIVE_FILE = "erdelyi_hirek_archivum.json"
 OUTPUT_FILE = "src/data/news.json"
 MANUAL_TOP_FILE = "manual_top.json"
 TOP_SELECTOR_FILE = "top_valaszto.json"
+# Az embeddingek nem kerülnek gitbe (a memóriafájl ~90%-a volt): a GitHub Actions cache
+# őrzi őket a futások között. Ha a cache üres, a hiányzók egyszerűen újraszámolódnak.
+EMBEDDING_CACHE_FILE = ".cache/embeddings.json"
 
 SIMILARITY_THRESHOLD_CROSS_SOURCE = 0.72
 SIMILARITY_THRESHOLD_SAME_SOURCE = 0.80
@@ -144,8 +147,26 @@ def load_manual_top_ids(filename) -> list:
         return []
 
 def save_json_file(filename, data):
-    with open(filename, "w", encoding="utf-8") as f:
+    # Ideiglenes fájlba írunk, majd cserélünk: egy megszakadt futás nem hagy félbe írt JSON-t.
+    tmp = f"{filename}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, filename)
+
+def load_embedding_cache() -> dict:
+    data = load_json_file(EMBEDDING_CACHE_FILE)
+    return data if isinstance(data, dict) else {}
+
+def save_embedding_cache(memory: list):
+    os.makedirs(os.path.dirname(EMBEDDING_CACHE_FILE), exist_ok=True)
+    cache = {m["link"]: m["embedding"] for m in memory if m.get("link") and m.get("embedding")}
+    with open(EMBEDDING_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f)
+
+def _norm(v):
+    a = np.asarray(v, dtype=np.float32)
+    n = np.linalg.norm(a)
+    return a / n if n else a
 
 def clean_text(text):
     if not text:
@@ -205,15 +226,6 @@ def get_embedding(title, summary):
     embedding = get_model().encode(text_to_embed, convert_to_numpy=True)
     return np.round(embedding, 4).tolist()
 
-def cosine_similarity(v1, v2):
-    if not v1 or not v2:
-        return 0.0
-    a, b = np.array(v1), np.array(v2)
-    norm_a, norm_b = np.linalg.norm(a), np.linalg.norm(b)
-    if norm_a == 0 or norm_b == 0:
-        return 0.0
-    return float(np.dot(a, b) / (norm_a * norm_b))
-
 def extract_article_data(entry, source_name, cutoff_24h):
     title = clean_text(entry.get('title', ''))
     link = entry.get('link', '').strip()
@@ -248,7 +260,11 @@ def fetch_single_feed(item_and_cutoff):
     session.headers.update(HEADERS)
     try:
         response = session.get(feed_url, timeout=12, allow_redirects=True)
-        feed = feedparser.parse(response.content if response.status_code == 200 else feed_url)
+        # Nem 200-as válasznál kihagyjuk: a feedparser saját letöltésének nincs időkorlátja.
+        if response.status_code != 200:
+            print(f"⚠️ {source_name}: HTTP {response.status_code}, kihagyva")
+            return extracted
+        feed = feedparser.parse(response.content)
         for entry in feed.entries:
             art = extract_article_data(entry, source_name, cutoff_24h)
             if art and art["title"]:
@@ -291,6 +307,12 @@ def run_pipeline():
     memory = load_json_file(MEMORY_FILE)
     archive = load_json_file(ARCHIVE_FILE)
 
+    # Embeddingek visszatöltése a cache-ből (a régi, embeddinget tartalmazó memóriafájl is működik).
+    emb_cache = load_embedding_cache()
+    for m in memory:
+        if not m.get("embedding") and m.get("link") in emb_cache:
+            m["embedding"] = emb_cache[m["link"]]
+
     fetched_articles = []
     feed_items = [((src, url), cutoff_24h) for src, url in PUBLIC_RSS_FEEDS.items()]
     
@@ -300,8 +322,17 @@ def run_pipeline():
     for article_list in results:
         fetched_articles.extend(article_list)
 
+    by_link = {m["link"]: m for m in memory if m.get("link")}
+    # Normalizált embedding-mátrix: egy mátrixszorzás adja ugyanazt a koszinusz-hasonlóságot,
+    # mint korábban a cikkenkénti Python-ciklus.
+    for m in memory:
+        if not m.get("embedding"):
+            m["embedding"] = get_embedding(m["title"], m.get("summary", ""))
+    vec_rows = [m for m in memory if m.get("embedding")]
+    matrix = np.vstack([_norm(m["embedding"]) for m in vec_rows]) if vec_rows else None
+
     for art in fetched_articles:
-        existing_item = next((m for m in memory if m["link"] == art["link"]), None)
+        existing_item = by_link.get(art["link"])
         if existing_item:
             if art["published_at"] > existing_item.get("fetched_at", 0):
                 existing_item["title"] = art["title"]
@@ -319,15 +350,13 @@ def run_pipeline():
         highest_similarity = -1.0
         best_match_source = ""
 
-        for m_item in memory:
-            if "embedding" not in m_item or not m_item["embedding"]:
-                m_item["embedding"] = get_embedding(m_item['title'], m_item.get('summary', ''))
-
-            sim = cosine_similarity(art_embedding, m_item["embedding"])
-            if sim > highest_similarity:
-                highest_similarity = sim
-                best_match_group_id = m_item["group_id"]
-                best_match_source = m_item["source"]
+        art_vec = _norm(art_embedding)
+        if matrix is not None:
+            sims = matrix @ art_vec
+            best = int(np.argmax(sims))
+            highest_similarity = float(sims[best])
+            best_match_group_id = vec_rows[best]["group_id"]
+            best_match_source = vec_rows[best]["source"]
 
         required_threshold = SIMILARITY_THRESHOLD_SAME_SOURCE if art["source"] == best_match_source else SIMILARITY_THRESHOLD_CROSS_SOURCE
 
@@ -337,7 +366,7 @@ def run_pipeline():
             link_hash = hashlib.md5(art["link"].encode("utf-8")).hexdigest()[:10]
             group_id = f"group_{link_hash}"
 
-        memory.append({
+        new_item = {
             "group_id": group_id,
             "source": art["source"],
             "title": art["title"],
@@ -347,7 +376,11 @@ def run_pipeline():
             "category": art["category"],
             "embedding": art_embedding,
             "fetched_at": art["published_at"]
-        })
+        }
+        memory.append(new_item)
+        by_link[art["link"]] = new_item
+        vec_rows.append(new_item)
+        matrix = art_vec[None, :] if matrix is None else np.vstack([matrix, art_vec])
 
     # ARCHIVÁLÁS
     fresh_memory = []
@@ -364,7 +397,8 @@ def run_pipeline():
                 existing_archive_links.add(item["link"])
                 archive_updated = True
 
-    save_json_file(MEMORY_FILE, fresh_memory)
+    save_embedding_cache(fresh_memory)
+    save_json_file(MEMORY_FILE, [{k: v for k, v in m.items() if k != "embedding"} for m in fresh_memory])
     if archive_updated:
         save_json_file(ARCHIVE_FILE, archive)
 
