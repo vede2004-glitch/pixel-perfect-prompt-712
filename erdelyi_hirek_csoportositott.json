@@ -102,31 +102,6 @@
     ]
   },
   {
-    "group_id": "group_3894249e75",
-    "category": "Általános",
-    "articles_count": 2,
-    "articles": [
-      {
-        "source": "News.ro",
-        "title": "Tesla, sub presiune după eşecul negocierilor de fuziune cu SpaceX; acţiunile au scăzut luni cu 10%",
-        "link": "https://www.news.ro/economic/tesla-sub-presiune-dupa-esecul-negocierilor-de-fuziune-cu-spacex-actiunile-au-scazut-luni-cu-10-1922400608002026120523037744",
-        "image": "http://i0.1616.ro/media/2/2701/33613/23037744/1/tesla-roboti.jpg?width=800",
-        "summary": "Eşecul neaşteptat al negocierilor de fuziune dintre Tesla şi SpaceX amplifică presiunile asupra producătorului american de automobile electrice pentru a demonstra viabilitatea investiţiilor sale costisitoare în tehnologii încă nevalidate comercial, precum taxiurile autonome şi roboţii umanoizi, transmite Reuters.",
-        "category": "Általános",
-        "published_at": 1796699160
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Negocierile Tesla-SpaceX au eșuat, iar acțiunile producătorului auto au scăzut cu 10,2% pe Nasdaq",
-        "link": "https://www.sfin.ro/fuziunea-tesla-spacex-5/",
-        "image": "https://www.sfin.ro/wp-content/uploads/2026/12/1796715354721-80furg6zp2b-150x150.jpg",
-        "summary": "Tesla și SpaceX nu au ajuns la un acord privind fuziunea, iar acțiunile Tesla au scăzut cu 10,2% pe Nasdaq.",
-        "category": "Általános",
-        "published_at": 1796720878
-      }
-    ]
-  },
-  {
     "group_id": "group_202be5de76",
     "category": "Általános",
     "articles_count": 1,
@@ -8242,6 +8217,22 @@
     ]
   },
   {
+    "group_id": "group_3894249e75",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Negocierile Tesla-SpaceX au eșuat, iar acțiunile producătorului auto au scăzut cu 10,2% pe Nasdaq",
+        "link": "https://www.sfin.ro/fuziunea-tesla-spacex-5/",
+        "image": "https://www.sfin.ro/wp-content/uploads/2026/12/1796715354721-80furg6zp2b-150x150.jpg",
+        "summary": "Tesla și SpaceX nu au ajuns la un acord privind fuziunea, iar acțiunile Tesla au scăzut cu 10,2% pe Nasdaq.",
+        "category": "Általános",
+        "published_at": 1796720878
+      }
+    ]
+  },
+  {
     "group_id": "group_7296301d59",
     "category": "Általános",
     "articles_count": 1,
@@ -11302,7 +11293,7 @@
   {
     "group_id": "group_c7390edd86",
     "category": "Általános",
-    "articles_count": 6,
+    "articles_count": 7,
     "articles": [
       {
         "source": "Digi24",
@@ -11357,6 +11348,15 @@
         "summary": "Fostul premier Ilie Bolojan, președintele PNL, afirmă că pensiile ar trebui indexate în 2027, explicând însă că măsura trebuie susținută din reducerea cheltuielilor statului, nu prin creșterea taxelor.",
         "category": "Politika",
         "published_at": 1796763782
+      },
+      {
+        "source": "Adevărul",
+        "title": "Cât ar putea ajunge indicatorul de calcul al pensiilor la 1 ianuarie 2027. Exemple pentru valoarea punctului de referință",
+        "link": "https://adevarul.ro/economie/cat-ar-putea-ajunge-indicatorul-de-calcul-al-2577430.html",
+        "image": "https://cdn.adh.reperio.news/image-d/d77b0d1e-1b52-4fc8-91b6-041f2b32d2ef/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+        "summary": "Punctul de referință ar putea fi majorat de la începutul anului 2027, după doi ani de înghețare. Liderii politici discută o indexare a pensiilor, însă Guvernul nu a luat încă o decizie finală.",
+        "category": "Általános",
+        "published_at": 1796785405
       }
     ]
   },
@@ -23272,6 +23272,22 @@
         "summary": "Mai mulți reprezentanți ai companiei Megaspeed, cu sediul în Singapore, ar fi menținut contacte cu Ministerul Securității Statului din China, principala agenție de spionaj a Beijingului.",
         "category": "Általános",
         "published_at": 1796784925
+      }
+    ]
+  },
+  {
+    "group_id": "group_399bc4f887",
+    "category": "Általános",
+    "articles_count": 1,
+    "articles": [
+      {
+        "source": "News.ro",
+        "title": "Anthropic interzice utilizarea modelelor Claude pentru dezvoltarea de metode de spargere a criptării",
+        "link": "https://www.news.ro/economic/anthropic-interzice-utilizarea-modelelor-claude-pentru-dezvoltarea-de-metode-de-spargere-a-criptarii-1922400109002026120523040166",
+        "image": "http://i0.1616.ro/media/2/2701/33613/23040166/1/anthropic-afp3.jpg?width=800",
+        "summary": "Compania americană Anthropic a anunţat marţi că interzice utilizarea modelelor sale de inteligenţă artificială Claude pentru dezvoltarea unor metode noi sau îmbunătăţite de compromitere a sistemelor criptografice utilizate pe scară largă şi că a extins mecanismele de securitate pentru aplicarea acestei interdicţii, transmite Reuters.",
+        "category": "Általános",
+        "published_at": 1796785260
       }
     ]
   }
