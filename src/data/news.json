@@ -1080,7 +1080,7 @@
     "category": "Sport",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 21,
+    "sources_count": 22,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
@@ -1186,6 +1186,11 @@
         "source": "G4Media",
         "title": "România, meci decisiv cu Elveția la CE de handbal feminin",
         "link": "https://www.g4media.ro/romania-meci-decisiv-cu-elvetia-la-ce-de-handbal-feminin.html"
+      },
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Danemarca - România, debutul în grupa principală de la Campionatul European » Selecționerii contrazic bookmakerii!",
+        "link": "https://www.gsp.ro/sporturi/handbal/danemarca-romania-debutul-in-grupa-principala-de-la-campionatul-european-1007946.html"
       }
     ],
     "published_at": 1796853869,
@@ -1195,7 +1200,7 @@
     "title_ro": "România începe faza principală contra Danemarcei, meci transmis de PRO Arena",
     "lead_ro": "Naționala feminină a României joacă pe 10 decembrie, la Cluj-Napoca, primul meci din faza principală, împotriva Danemarcei. Partida va fi transmisă de PRO Arena și VOYO, iar primele două clasate din grupă se califică în semifinalele din 18 decembrie.",
     "content_ro": "• **România a avansat după victoria cu Elveția.** Pe 8 decembrie, tricolorele s-au impus cu 33–22 și au încheiat grupa B pe locul al doilea. În precedentele partide, au pierdut cu Norvegia, 24–26, și au învins Macedonia de Nord, 32–27.\n\n• **Danemarca este primul adversar din programul clujean.** Meciul începe pe 10 decembrie, la ora 18:30, în BT Arena. Danezele au două puncte la startul fazei principale, după ce au câștigat grupa preliminară, în timp ce România pornește fără puncte.\n\n• **Partida va putea fi urmărită la televizor și online.** PRO Arena și VOYO transmit întâlnirea România–Danemarca. În aceeași zi, tot la BT Arena, Ungaria joacă împotriva Spaniei de la ora 16:00, iar Muntenegru întâlnește Norvegia la ora 21:00.\n\n• **Ungaria este următoarea adversară a României.** Cele două echipe se întâlnesc la Cluj-Napoca pe 12 decembrie, de la 18:30. Maghiarele au ocupat locul al treilea la Euro 2024; apoi România va juca împotriva Muntenegrului, pe 14 decembrie, și a Spaniei, pe 15 decembrie, ambele partide începând la 16:00.\n\n• **Primele două echipe din grupă se califică în semifinale.** România evoluează în grupa principală I, alături de Danemarca, Ungaria, Muntenegru, Norvegia și Spania. Semifinalele sunt programate pe 18 decembrie, iar turneul continental se desfășoară între 3 și 20 decembrie, în cinci țări.",
-    "importance_score": 225.0,
+    "importance_score": 235.0,
     "top_rank": 5,
     "is_top_hero": false,
     "is_top_list": true
@@ -2758,6 +2763,79 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_3e51f6d562",
+    "slug": "a-fed-ujabb-kamatemelese-mellett-tovabbi-szigoritast-is-kilatasba-helyezett-3e51f6",
+    "tags": [
+      "fed",
+      "inflacio",
+      "kamatpolitika",
+      "donald-trump",
+      "usa"
+    ],
+    "fingerprint": "f1bdc935ba717c2c35f301d20af8c82f",
+    "synth_links": [
+      "https://hotnews.ro/rezerva-federala-a-sua-majoreaza-din-nou-dobanda-cheie-in-pofida-presiunilor-lui-trump-2427261",
+      "https://stirileprotv.ro/stiri/international/rezerva-federala-majoreaza-dobanzile-in-ciuda-presiunilor-lui-trump-ce-se-intampla-cu-economia-sua.html",
+      "https://www.news.ro/economic/rezerva-federala-majoreaza-dobanda-de-referinta-si-semnaleaza-alte-doua-cresteri-in-2027-in-pofida-presiunilor-lui-donald-trump-de-relaxare-a-politicii-monetare-1922401109572026122223043468",
+      "https://www.sfin.ro/dobanda-fed/",
+      "https://www.sfin.ro/majorarea-dobanzii-fed-2/",
+      "https://www.zf.ro/business-international/pietele-financiare-lumii-misca-rezerva-federala-americana-continua-creasca-dobanzile-dolar-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-23299843",
+      "https://www.zf.ro/business-international/rezerva-federala-americana-continua-creasca-dobanzile-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-procentuale-23299843"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Fed este așteptată să majoreze dobânda cu 0,25 puncte, a doua creștere din acest an",
+        "link": "https://www.sfin.ro/majorarea-dobanzii-fed-2/"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Fed se pregătește pentru o nouă majorare a dobânzii, în timp ce inflația și piața muncii complică decizia",
+        "link": "https://www.sfin.ro/dobanda-fed/"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Rezerva Federală americană continuă să crească dobânzile pentru a doua oară în acest an. Cea mai importantă bancă centrală a lumii votează în unanimitate creşterea dobânzilor cu 0,25 de puncte procentuale",
+        "link": "https://www.zf.ro/business-international/rezerva-federala-americana-continua-creasca-dobanzile-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-procentuale-23299843"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Rezerva Federală a SUA majorează din nou dobânda-cheie, în pofida presiunilor lui Trump",
+        "link": "https://hotnews.ro/rezerva-federala-a-sua-majoreaza-din-nou-dobanda-cheie-in-pofida-presiunilor-lui-trump-2427261"
+      },
+      {
+        "source": "News.ro",
+        "title": "Rezerva Federală majorează dobânda de referinţă şi semnalează alte două creşteri în 2027, în pofida presiunilor lui Donald Trump de relaxare a politicii monetare",
+        "link": "https://www.news.ro/economic/rezerva-federala-majoreaza-dobanda-de-referinta-si-semnaleaza-alte-doua-cresteri-in-2027-in-pofida-presiunilor-lui-donald-trump-de-relaxare-a-politicii-monetare-1922401109572026122223043468"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Rezerva Federală a majorat dobânzile în ciuda presiunilor lui Trump. Ce se întâmplă cu economia SUA",
+        "link": "https://stirileprotv.ro/stiri/international/rezerva-federala-majoreaza-dobanzile-in-ciuda-presiunilor-lui-trump-ce-se-intampla-cu-economia-sua.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Pieţele financiare ale lumii se mişcă din nou. Rezerva Federală americană continuă să crească dobânzile la dolar pentru a doua oară în acest an: Cea mai importantă bancă centrală a lumii votează în unanimitate creşterea dobânzilor cu 0,25 de puncte procentuale",
+        "link": "https://www.zf.ro/business-international/pietele-financiare-lumii-misca-rezerva-federala-americana-continua-creasca-dobanzile-dolar-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-23299843"
+      }
+    ],
+    "published_at": 1796850864,
+    "title_hu": "A Fed újabb kamatemelése mellett további szigorítást is kilátásba helyezett",
+    "lead_hu": "Az amerikai jegybank 0,25 százalékponttal, 4–4,25 százalékra emelte az irányadó kamatsávot a 2026-os év utolsó ülésén. A döntéshozók előrejelzései 2027-ben legalább két további emelést jeleznek, miközben Donald Trump a kamatok csökkentését sürgeti.",
+    "content_hu": "• **A Fed 0,25 százalékponttal emelte az irányadó kamatsávot**, amely így 4–4,25 százalékra változott. A 2026-os év utolsó monetáris ülésén a döntés egyhangú volt, és az év második emelését jelentette; a piacok számítottak erre a lépésre.\n\n• **Az infláció továbbra is meghaladja a jegybank célját.** A Fed által kiemelten figyelt PCE-mutató októberben éves alapon 3,8 százalékra gyorsult a szeptemberi 3,6-ről, míg az élelmiszer- és energiaárak nélkül számolt érték 3,3 százalék lett. A cél 2 százalék.\n\n• **A jegybanki előrejelzés további kamatemelésekkel számol 2027-ben.** A jelzések legalább két újabb lépést vetítenek előre. A Fed az amerikai GDP idei bővülését 2,9, a jövő évit 2,5 százalékra teszi; a következő évre 4,2 százalékos munkanélküliséget és 2,4 százalékos inflációt vár.\n\n• **A Fed szerint a gazdasági aktivitás és a munkaerőpiac erős, de az árstabilitás továbbra is kihívás.** Kevin Warsh elnök jelezte, hogy a szeptemberi kamatemelés óta szigorodtak a vállalatok és a háztartások finanszírozási feltételei, a hosszú távú inflációs várakozások pedig stabilak. Novemberben ugyanakkor 6000-rel csökkent a foglalkoztatottak száma, a munkanélküliségi ráta 4 százalékra mérséklődött.\n\n• **Donald Trump a kamatcsökkentés mellett érvelt, a Fed azonban a szigorítás mellett döntött.** Az elnök munkatársa, Natalie Harp e-mailben is erre próbálta ösztönözni a jegybank vezetőit; Trump a kormány kamatterheinek mérséklését is a csökkentés mellett szóló érvként említette. A magasabb kamatok az új vagy változó hitelű adósok költségeit növelhetik.",
+    "title_ro": "Fed majorează din nou dobânda și indică noi înăspriri în 2027",
+    "lead_ro": "Banca centrală a SUA a ridicat cu 0,25 puncte procentuale intervalul dobânzii de referință, la 4–4,25%, la ultima ședință din 2026. Proiecțiile Fed indică cel puțin două majorări suplimentare în 2027, deși Donald Trump a cerut reducerea dobânzilor.",
+    "content_ro": "• **Fed a majorat dobânda de referință cu 0,25 puncte procentuale**, până la intervalul de 4–4,25%. Hotărârea unanimă, luată la ultima reuniune monetară din 2026, a fost a doua creștere din acest an și era anticipată de piețe.\n\n• **Inflația rămâne peste nivelul urmărit de banca centrală.** Indicele PCE, urmărit îndeaproape de Fed, a urcat în octombrie la 3,8% față de aceeași lună a anului precedent, de la 3,6% în septembrie. Indicatorul de bază, fără alimente și energie, a ajuns la 3,3%, în timp ce obiectivul Fed este de 2%.\n\n• **Estimările Fed prevăd noi majorări ale dobânzii în 2027.** Semnalele băncii indică cel puțin două creșteri suplimentare. Pentru PIB, proiecția este de 2,9% în acest an și 2,5% anul viitor; pentru anul următor, Fed estimează o rată a șomajului de 4,2% și o inflație de 2,4%.\n\n• **Banca centrală descrie activitatea economică și piața muncii drept solide, dar persistă presiunile asupra prețurilor.** Președintele Kevin Warsh a spus că finanțarea companiilor și a populației s-a înăsprit după majorarea din septembrie, iar așteptările inflaționiste pe termen lung rămân stabile. În noiembrie, numărul persoanelor ocupate a scăzut însă cu 6.000, iar șomajul a coborât la 4%.\n\n• **Donald Trump a cerut scăderea dobânzilor, însă Fed a ales să continue înăsprirea.** Natalie Harp, colaboratoare a președintelui, a transmis prin e-mail un apel în acest sens membrilor conducerii băncii. Trump a invocat și reducerea costurilor cu dobânzile suportate de guvern; dobânzile mai mari pot spori cheltuielile celor cu împrumuturi noi sau cu rate variabile.",
+    "importance_score": 90.0,
+    "top_rank": 21,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_66cd5f6eee",
     "slug": "moszkvai-biralatok-vitatott-frontjelentesek-es-az-europai-kzvelemeny-66cd5f",
     "tags": [
@@ -2835,79 +2913,6 @@
     "title_ro": "Critici de la Moscova, relatări contestate de pe front și percepții europene",
     "lead_ro": "Kremlinul consideră ostilă presupusa intenție a serviciilor germane de informații de a ajuta Ucraina, în timp ce Moscova acuză statele europene că blochează negocierile de pace. Noi afirmații ucrainene contestă relatările rusești despre front, iar un sondaj în UE indică atât percepția unei amenințări ruse, cât și neîncredere față de Statele Unite.",
     "content_ro": "• **Presupusul rol al BND** Potrivit presei germane, serviciul de informații ar putea ajuta Kievul să identifice obiective militare, inclusiv pentru atacuri cu drone cu rază lungă de acțiune. WDR a relatat că activitatea ar urma să înceapă la 1 ianuarie; Dmitri Peskov a spus că Moscova va ține cont de informație în deciziile viitoare.\n\n• **Dispute privind responsabilitatea pentru blocajul diplomatic** Serghei Riabkov a susținut că politicieni vest-europeni au diminuat rezultatele discuțiilor ruso-americane din 2025, desfășurate la Anchorage, și i-a învinuit pentru eșecul negocierilor anterioare de la Istanbul. La Bruxelles, pe 2 decembrie, Marco Rubio a apreciat că Moscova nu negociază serios, în contrast cu pozițiile mai optimiste atribuite lui Trump, Witkoff și Kushner.\n\n• **Relatări contradictorii despre front** Potrivit unei afirmații ucrainene, Valeri Gherasimov i-ar fi comunicat lui Putin că forțele ruse se aflau la mai puțin de doi kilometri de orașul Zaporijjea și că ar fi cucerit Oreșiv. Kievul a respins ambele informații; evaluări ale serviciilor occidentale susțin că liderul rus ar putea primi relatări exagerat de favorabile despre război.\n\n• **Majoritatea europenilor percep Rusia ca pe o amenințare** În sondajul Eurobazooka, realizat între 16 și 26 noiembrie 2026 pe un eșantion de 6.141 de persoane din toate cele 27 de state UE, 58% au spus că Rusia se află deja în război cu Europa. Pentru reacție, 38% au ales sancțiunile, 30% dialogul fără represalii, 25% măsuri similare, iar 1% o intervenție militară.\n\n• **Zelenski este apreciat, iar încrederea în SUA este limitată** Putin a primit opinii nefavorabile de la 81% dintre respondenți, în timp ce Volodimir Zelenski a obținut 52% opinii favorabile. UE a fost descrisă drept vasală a Washingtonului de 42%, dar aliată de numai 14%; 47% s-au îndoit că SUA ar apăra un stat membru atacat. Totodată, 45% s-ar înrola, iar 46% nu ar face acest lucru.",
-    "importance_score": 93.0,
-    "top_rank": 21,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_3e51f6d562",
-    "slug": "a-fed-ujabb-kamatemelese-mellett-tovabbi-szigoritast-is-kilatasba-helyezett-3e51f6",
-    "tags": [
-      "fed",
-      "inflacio",
-      "kamatpolitika",
-      "donald-trump",
-      "usa"
-    ],
-    "fingerprint": "f1bdc935ba717c2c35f301d20af8c82f",
-    "synth_links": [
-      "https://hotnews.ro/rezerva-federala-a-sua-majoreaza-din-nou-dobanda-cheie-in-pofida-presiunilor-lui-trump-2427261",
-      "https://stirileprotv.ro/stiri/international/rezerva-federala-majoreaza-dobanzile-in-ciuda-presiunilor-lui-trump-ce-se-intampla-cu-economia-sua.html",
-      "https://www.news.ro/economic/rezerva-federala-majoreaza-dobanda-de-referinta-si-semnaleaza-alte-doua-cresteri-in-2027-in-pofida-presiunilor-lui-donald-trump-de-relaxare-a-politicii-monetare-1922401109572026122223043468",
-      "https://www.sfin.ro/dobanda-fed/",
-      "https://www.sfin.ro/majorarea-dobanzii-fed-2/",
-      "https://www.zf.ro/business-international/pietele-financiare-lumii-misca-rezerva-federala-americana-continua-creasca-dobanzile-dolar-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-23299843",
-      "https://www.zf.ro/business-international/rezerva-federala-americana-continua-creasca-dobanzile-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-procentuale-23299843"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Fed este așteptată să majoreze dobânda cu 0,25 puncte, a doua creștere din acest an",
-        "link": "https://www.sfin.ro/majorarea-dobanzii-fed-2/"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Fed se pregătește pentru o nouă majorare a dobânzii, în timp ce inflația și piața muncii complică decizia",
-        "link": "https://www.sfin.ro/dobanda-fed/"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Rezerva Federală americană continuă să crească dobânzile pentru a doua oară în acest an. Cea mai importantă bancă centrală a lumii votează în unanimitate creşterea dobânzilor cu 0,25 de puncte procentuale",
-        "link": "https://www.zf.ro/business-international/rezerva-federala-americana-continua-creasca-dobanzile-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-procentuale-23299843"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Rezerva Federală a SUA majorează din nou dobânda-cheie, în pofida presiunilor lui Trump",
-        "link": "https://hotnews.ro/rezerva-federala-a-sua-majoreaza-din-nou-dobanda-cheie-in-pofida-presiunilor-lui-trump-2427261"
-      },
-      {
-        "source": "News.ro",
-        "title": "Rezerva Federală majorează dobânda de referinţă şi semnalează alte două creşteri în 2027, în pofida presiunilor lui Donald Trump de relaxare a politicii monetare",
-        "link": "https://www.news.ro/economic/rezerva-federala-majoreaza-dobanda-de-referinta-si-semnaleaza-alte-doua-cresteri-in-2027-in-pofida-presiunilor-lui-donald-trump-de-relaxare-a-politicii-monetare-1922401109572026122223043468"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Rezerva Federală a majorat dobânzile în ciuda presiunilor lui Trump. Ce se întâmplă cu economia SUA",
-        "link": "https://stirileprotv.ro/stiri/international/rezerva-federala-majoreaza-dobanzile-in-ciuda-presiunilor-lui-trump-ce-se-intampla-cu-economia-sua.html"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Pieţele financiare ale lumii se mişcă din nou. Rezerva Federală americană continuă să crească dobânzile la dolar pentru a doua oară în acest an: Cea mai importantă bancă centrală a lumii votează în unanimitate creşterea dobânzilor cu 0,25 de puncte procentuale",
-        "link": "https://www.zf.ro/business-international/pietele-financiare-lumii-misca-rezerva-federala-americana-continua-creasca-dobanzile-dolar-doua-oara-acest-an-cea-importanta-banca-centrala-lumii-voteaza-unanimitate-cresterea-dobanzilor-0-25-puncte-23299843"
-      }
-    ],
-    "published_at": 1796850864,
-    "title_hu": "A Fed újabb kamatemelése mellett további szigorítást is kilátásba helyezett",
-    "lead_hu": "Az amerikai jegybank 0,25 százalékponttal, 4–4,25 százalékra emelte az irányadó kamatsávot a 2026-os év utolsó ülésén. A döntéshozók előrejelzései 2027-ben legalább két további emelést jeleznek, miközben Donald Trump a kamatok csökkentését sürgeti.",
-    "content_hu": "• **A Fed 0,25 százalékponttal emelte az irányadó kamatsávot**, amely így 4–4,25 százalékra változott. A 2026-os év utolsó monetáris ülésén a döntés egyhangú volt, és az év második emelését jelentette; a piacok számítottak erre a lépésre.\n\n• **Az infláció továbbra is meghaladja a jegybank célját.** A Fed által kiemelten figyelt PCE-mutató októberben éves alapon 3,8 százalékra gyorsult a szeptemberi 3,6-ről, míg az élelmiszer- és energiaárak nélkül számolt érték 3,3 százalék lett. A cél 2 százalék.\n\n• **A jegybanki előrejelzés további kamatemelésekkel számol 2027-ben.** A jelzések legalább két újabb lépést vetítenek előre. A Fed az amerikai GDP idei bővülését 2,9, a jövő évit 2,5 százalékra teszi; a következő évre 4,2 százalékos munkanélküliséget és 2,4 százalékos inflációt vár.\n\n• **A Fed szerint a gazdasági aktivitás és a munkaerőpiac erős, de az árstabilitás továbbra is kihívás.** Kevin Warsh elnök jelezte, hogy a szeptemberi kamatemelés óta szigorodtak a vállalatok és a háztartások finanszírozási feltételei, a hosszú távú inflációs várakozások pedig stabilak. Novemberben ugyanakkor 6000-rel csökkent a foglalkoztatottak száma, a munkanélküliségi ráta 4 százalékra mérséklődött.\n\n• **Donald Trump a kamatcsökkentés mellett érvelt, a Fed azonban a szigorítás mellett döntött.** Az elnök munkatársa, Natalie Harp e-mailben is erre próbálta ösztönözni a jegybank vezetőit; Trump a kormány kamatterheinek mérséklését is a csökkentés mellett szóló érvként említette. A magasabb kamatok az új vagy változó hitelű adósok költségeit növelhetik.",
-    "title_ro": "Fed majorează din nou dobânda și indică noi înăspriri în 2027",
-    "lead_ro": "Banca centrală a SUA a ridicat cu 0,25 puncte procentuale intervalul dobânzii de referință, la 4–4,25%, la ultima ședință din 2026. Proiecțiile Fed indică cel puțin două majorări suplimentare în 2027, deși Donald Trump a cerut reducerea dobânzilor.",
-    "content_ro": "• **Fed a majorat dobânda de referință cu 0,25 puncte procentuale**, până la intervalul de 4–4,25%. Hotărârea unanimă, luată la ultima reuniune monetară din 2026, a fost a doua creștere din acest an și era anticipată de piețe.\n\n• **Inflația rămâne peste nivelul urmărit de banca centrală.** Indicele PCE, urmărit îndeaproape de Fed, a urcat în octombrie la 3,8% față de aceeași lună a anului precedent, de la 3,6% în septembrie. Indicatorul de bază, fără alimente și energie, a ajuns la 3,3%, în timp ce obiectivul Fed este de 2%.\n\n• **Estimările Fed prevăd noi majorări ale dobânzii în 2027.** Semnalele băncii indică cel puțin două creșteri suplimentare. Pentru PIB, proiecția este de 2,9% în acest an și 2,5% anul viitor; pentru anul următor, Fed estimează o rată a șomajului de 4,2% și o inflație de 2,4%.\n\n• **Banca centrală descrie activitatea economică și piața muncii drept solide, dar persistă presiunile asupra prețurilor.** Președintele Kevin Warsh a spus că finanțarea companiilor și a populației s-a înăsprit după majorarea din septembrie, iar așteptările inflaționiste pe termen lung rămân stabile. În noiembrie, numărul persoanelor ocupate a scăzut însă cu 6.000, iar șomajul a coborât la 4%.\n\n• **Donald Trump a cerut scăderea dobânzilor, însă Fed a ales să continue înăsprirea.** Natalie Harp, colaboratoare a președintelui, a transmis prin e-mail un apel în acest sens membrilor conducerii băncii. Trump a invocat și reducerea costurilor cu dobânzile suportate de guvern; dobânzile mai mari pot spori cheltuielile celor cu împrumuturi noi sau cu rate variabile.",
     "importance_score": 90.0,
     "top_rank": 22,
     "is_top_hero": false,
@@ -3155,83 +3160,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_53b43db588",
-    "slug": "kamionnal-utkztt-egy-szemelyvonat-vatra-dornei-tersegeben-53b43d",
-    "tags": [
-      "vatra-dornei",
-      "suceava",
-      "vasuti-baleset",
-      "vasuti-kozlekedes"
-    ],
-    "fingerprint": "1e6100db29d1f1c60ddcf4134d218062",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/suceava/momentul-impactului-devastator-intre-un-tren-si-2577811.html",
-      "https://stirileprotv.ro/stiri/actualitate/un-camion-a-fost-lovit-de-tren-in-vatrea-dornei-un-vagon-a-luat-foc.html",
-      "https://www.digi24.ro/stiri/momentul-in-care-un-tir-este-lovit-de-tren-in-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-4072425",
-      "https://www.g4media.ro/foto-un-autotren-a-luat-foc-dupa-ce-a-fost-lovit-de-trenul-ir-1832-cluj-napoca-galati-pe-raza-orasului-vatra-dornei-soferul-autovehiculului-a-fost-transportat-la-spital.html",
-      "https://www.mediafax.ro/stirile-zilei/accident-grav-la-vatra-dornei-un-tir-a-luat-foc-dupa-ce-a-fost-lovit-de-un-tren-doua-persoane-au-ajuns-la-spital-23856948",
-      "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-1922402609032026121423042164",
-      "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-video-1922402609002026121423042164"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Suceava: TIR lovit de tren, la Vatra Dornei/ În urma impactului, camionul a luat foc/ Două persoane primesc îngrijiri medicale",
-        "link": "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-1922402609032026121423042164"
-      },
-      {
-        "source": "News.ro",
-        "title": "Suceava: TIR lovit de tren, la Vatra Dornei/ În urma impactului, camionul a luat foc/ Două persoane primesc îngrijiri medicale - VIDEO",
-        "link": "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-video-1922402609002026121423042164"
-      },
-      {
-        "source": "Digi24",
-        "title": "Momentul în care un TIR este lovit de tren, în Vatra Dornei. În urma impactului, camionul a luat foc",
-        "link": "https://www.digi24.ro/stiri/momentul-in-care-un-tir-este-lovit-de-tren-in-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-4072425"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Accident grav la Vatra Dornei. Un TIR a luat foc după ce a fost lovit de un tren. Două persoane au ajuns la spital",
-        "link": "https://www.mediafax.ro/stirile-zilei/accident-grav-la-vatra-dornei-un-tir-a-luat-foc-dupa-ce-a-fost-lovit-de-un-tren-doua-persoane-au-ajuns-la-spital-23856948"
-      },
-      {
-        "source": "G4Media",
-        "title": "FOTO Un autotren a luat foc după ce a fost lovit de trenul IR 1832 Cluj-Napoca–Galați pe raza orașului Vatra Dornei / Șoferul autovehiculului a fost transportat la spital",
-        "link": "https://www.g4media.ro/foto-un-autotren-a-luat-foc-dupa-ce-a-fost-lovit-de-trenul-ir-1832-cluj-napoca-galati-pe-raza-orasului-vatra-dornei-soferul-autovehiculului-a-fost-transportat-la-spital.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Momentul impactului devastator între un tren și un TIR la Vatra Dornei. Camionul a luat foc, iar două persoane au ajuns la spital",
-        "link": "https://adevarul.ro/stiri-locale/suceava/momentul-impactului-devastator-intre-un-tren-si-2577811.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Un camion a fost lovit de tren, în Vatrea Dornei. Un vagon a luat foc",
-        "link": "https://stirileprotv.ro/stiri/actualitate/un-camion-a-fost-lovit-de-tren-in-vatrea-dornei-un-vagon-a-luat-foc.html"
-      },
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "FOTO/VIDEO. Un tren cu 60 de pasageri a lovit un TIR! Șoferul, proiectat prin parbriz. Camionul a fost mistuit de flăcări",
-        "link": "https://www.presasm.ro/foto-video-un-tren-cu-60-de-pasageri-a-lovit-un-tir-soferul-proiectat-prin-parbriz-camionul-a-fost/54690"
-      }
-    ],
-    "published_at": 1796837547,
-    "title_hu": "Kamionnal ütközött egy személyvonat Vatra Dornei térségében",
-    "lead_hu": "December 9-én egy kamion és a Kolozsvárról Galacra tartó IR 1832-es vonat ütközött Vatra Dornei közelében. A teherautó kigyulladt, a balesetben a sofőr megsérült, egy utas pedig pánikrohamot kapott; mindkettőjüket kórházba vitték.",
-    "content_hu": "• **Az ütközés körülményei:** December 9-én, nagyjából 13:40-kor a Roșu és Vatra Dornei közötti szakaszon, egy vasúti átjárónál karambolozott az IR 1832-es személyvonat és egy kamion. A rendőrség szerint a bolgár sofőr úgy hajtott át a síneken, hogy előtte nem győződött meg arról, biztonságos-e az átkelés.\n\n• **Tűz ütött ki a járműveknél:** Az ütközés után lángra kapott a kamion vezetőfülkéje, és a tűz a vonat egyik kocsijára is átterjedt. A vontatófülke teljesen kiégett, a vasúti kocsi részlegesen megrongálódott; a beszámolók szerint a kiömlött gázolaj is meggyulladt.\n\n• **Két embert kórházba vittek:** A kamion sérült vezetőjét mentő szállította el, a szerelvény egyik női utasának pedig pánikroham miatt volt szüksége ellátásra. A vonaton hozzávetőleg hatvanan utaztak, a többi utas nem szorult orvosi segítségre.\n\n• **Tűzoltók és mentők avatkoztak be:** A helyszínre három tűzoltóautó, SMURD-mentő és a megyei mentőszolgálat egységei érkeztek. A lángokat körülhatárolták, majd a még égő részek eloltásán dolgoztak; a beavatkozás biztonságáért a felsővezetéket áramtalanították.\n\n• **A vonatút megszakadt:** A szerelvény nem folytathatta útját, az utasokért pedig csak néhány órával később érkezett segítség. A baleset miatt fennakadás alakult ki a Roșu és Vatra Dornei közötti vasúti forgalomban. Az ütközésről videófelvétel is készült.",
-    "title_ro": "Un tren de pasageri s-a ciocnit cu un camion în zona Vatra Dornei",
-    "lead_ro": "Pe 9 decembrie, trenul IR 1832, care circula de la Cluj-Napoca spre Galați, a lovit un camion în apropiere de Vatra Dornei. Cabina camionului a luat foc, iar șoferul și o pasageră au fost transportați la spital.",
-    "content_ro": "• **Împrejurările coliziunii:** În jurul orei 13:40, pe 9 decembrie, trenul IR 1832 și un camion s-au ciocnit la o trecere la nivel cu calea ferată, pe tronsonul dintre Roșu și Vatra Dornei. Poliția a precizat că șoferul bulgar al camionului nu s-ar fi asigurat înainte de traversarea liniilor.\n\n• **Incendiul a cuprins camionul și un vagon:** După impact, cabina camionului a fost cuprinsă de flăcări, care au afectat și parțial unul dintre vagoane. Capul tractor a fost distrus în întregime, iar motorina scursă din vehicul s-a aprins, potrivit relatărilor.\n\n• **Două persoane au ajuns la spital:** Șoferul camionului, care a fost rănit, a fost preluat de un echipaj de ambulanță. O femeie din tren a avut un atac de panică și a primit îngrijiri medicale. În garnitură se aflau aproximativ 60 de călători, iar ceilalți nu au solicitat asistență medicală.\n\n• **Intervenția serviciilor de urgență:** La fața locului au fost trimise trei autospeciale de stingere, o ambulanță SMURD și echipaje ale Serviciului de Ambulanță Județean. Pompierii au localizat incendiul și au acționat pentru lichidarea focarelor rămase; alimentarea liniei electrice a fost întreruptă pentru intervenție.\n\n• **Călătoria trenului a fost întreruptă:** Garnitura nu și-a mai putut continua traseul, iar pasagerii au fost preluați după câteva ore. Circulația feroviară între Roșu și Vatra Dornei a fost afectată. Coliziunea a fost surprinsă și într-o înregistrare video.",
-    "importance_score": 88.0,
-    "top_rank": 26,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_81be39f3e5",
     "slug": "teli-honapokra-megduplaznak-az-energiatamogatast-81be39",
     "tags": [
@@ -3305,7 +3233,7 @@
     "lead_ro": "Guvernul ar putea aproba joi majorarea sprijinului destinat facturilor la electricitate pentru gospodăriile vulnerabile. Luca Niculescu, ministru interimar al Energiei, a avizat proiectul care prevede o plată lunară de 100 de lei, din ianuarie până în martie.",
     "content_ro": "• **Ajutorul lunar ar putea crește de la 50 la 100 de lei până la sfârșitul lunii martie.** Dan Cărbunaru a anunțat că măsura pentru perioada de iarnă urmează să fie discutată și aprobată în ședința de joi a Guvernului.\n\n• **Luca Niculescu a avizat proiectul în calitate de ministru interimar al Energiei.** Dumitru Chisăliță și-a anunțat demisia pe 6 decembrie, iar miercuri președintele Nicușor Dan a semnat decretele prin care a luat act de plecare și l-a desemnat temporar pe premier la conducerea ministerului.\n\n• **Aproximativ 715.000 de gospodării, cu peste două milioane de persoane, primesc în prezent sprijin.** Suma poate fi folosită pentru plata electricității, iar condițiile de eligibilitate rămân neschimbate. Ministerul Muncii va prezenta detaliile la publicarea proiectului în dezbatere; este prevăzută și continuarea programului în 2027.\n\n• **Executivul caută și forme de ajutor pentru companiile cu un consum ridicat de energie.** Niculescu l-a însărcinat pe secretarul de stat Casian Nițulescu să discute la Bruxelles cu partenerii europeni. Autoritățile urmăresc totodată situația aprovizionării cu gaze naturale și electricitate pe durata iernii.\n\n• **Majorarea a fost însoțită și de o observație privind acoperirea limitată a schemei.** George Jiglău, șeful Observatorului Român al Sărăciei Energetice, consideră că sprijinul ar avea un efect mai larg dacă ar include și gazele naturale; unele facturi la electricitate ale beneficiarilor sunt sub 100 de lei.",
     "importance_score": 88.0,
-    "top_rank": 27,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3383,7 +3311,7 @@
     "lead_ro": "Tribunalul București a desființat condamnarea din 2014 și i-a achitat pe toți inculpații din dosarul privatizării ICA, după admiterea revizuirii. Hotărârea nu este definitivă și prevede restituirea unor bunuri și sume confiscate, în timp ce anumite măsuri asigurătorii rămân active.",
     "content_ro": "• **Condamnarea anterioară a fost anulată:** Tribunalul București a admis cererea extraordinară de revizuire depusă de Dan Voiculescu și a rejudecat cauza privind privatizarea Institutului de Cercetări Alimentare, ICA. Instanța a desființat în întregime hotărârea definitivă din 2014 și i-a achitat pe toți cei 13 inculpați; cinci dintre aceștia au decedat între timp.\n\n• **Voiculescu primise o pedeapsă de zece ani:** Decizia definitivă din 8 august 2014 îl sancționa pentru spălare de bani și obținerea unor avantaje necuvenite prin influență. El a executat aproape trei ani de detenție și a fost eliberat condiționat în iulie 2017.\n\n• **Instanța a dispus revenirea la situația anterioară:** Măsura vizează anularea confiscărilor și restituirea sumelor recuperate pentru acoperirea prejudiciului. Hotărârea din 2014 estimase paguba la aproximativ 60,5 milioane de euro.\n\n• **Pretenția ministerului nu a fost soluționată:** Tribunalul nu s-a pronunțat asupra cererii de despăgubire de circa 222 de milioane de lei formulată de Ministerul Agriculturii. Măsurile patrimoniale dispuse de DNA, evaluate la cel mult 222,2 milioane de lei, se mențin însă; ministerul poate deschide un proces civil în 30 de zile de la rămânerea definitivă a hotărârii, altfel acestea încetează.\n\n• **Revizuirea are legătură cu situația unei judecătoare:** Camelia Bogdan a fost exclusă din magistratură în aprilie 2022. O sesizare penală împotriva sa a fost închisă în august 2023, însă în septembrie 2025 Lia Savonea, președinta Înaltei Curți, a pronunțat o hotărâre definitivă în care a indicat posibilitatea ca judecătoarea să fi comis abuz în serviciu prin dispunerea confiscării. Noua hotărâre de achitare poate fi contestată în termen de zece zile de la comunicare.",
     "importance_score": 88.0,
-    "top_rank": 28,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3456,7 +3384,7 @@
     "lead_ro": "Potrivit unor surse anonime citate de presă, directorul FBI, Kash Patel, a călătorit la Moscova și a purtat discuții cu oficiali ruși. Deplasarea nu a fost anunțată în prealabil de FBI sau de Departamentul Justiției, iar scopul întâlnirilor nu este cunoscut.",
     "content_ro": "• **Kash Patel a ajuns duminică la Moscova și a plecat marți.** Relatările bazate pe patru surse familiarizate cu subiectul spun că directorul FBI a folosit o aeronavă a guvernului american; datele de monitorizare a zborurilor au indicat aceeași rută.\n\n• **FBI-ul și Departamentul Justiției nu au anunțat călătoria înainte ca aceasta să aibă loc.** Ulterior, un purtător de cuvânt al FBI a transmis că Patel revenise după întâlniri legate de securitatea națională și apărarea SUA, fără să ofere alte detalii despre agenda discuțiilor.\n\n• **Două dintre sursele citate au spus că Patel s-a întâlnit cu Aleksandr Bortnikov, directorul Serviciului Federal de Securitate al Rusiei.** O relatare îl menționează și pe Serghei Narîșkin, șeful serviciului rus de informații externe, însă celelalte informații publicate nu confirmă această participare. Temele abordate nu au fost făcute publice.\n\n• **Vizita este prima a unui director FBI la Moscova după deplasarea lui Robert Mueller din 2013.** Unele surse au interpretat întâlnirea ca posibil semn al evoluției relațiilor dintre Washington și Moscova, dar această evaluare nu a fost însoțită de o confirmare oficială.\n\n• **O sursă anonimă a afirmat că SUA au cerut Ucrainei să nu atace Moscova cât timp Patel se afla acolo.** Nicio declarație oficială citată în relatări nu a confirmat această informație, iar sursele au descris călătoria drept un subiect sensibil pentru administrația americană.",
     "importance_score": 85.0,
-    "top_rank": 29,
+    "top_rank": 28,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3528,78 +3456,84 @@
     "lead_ro": "Doi cetățeni români au decedat la Hanoi pe 4 decembrie. Cauzele nu au fost stabilite public, iar ancheta autorităților vietnameze este în desfășurare.",
     "content_ro": "• **Doi cetățeni români au murit la Hanoi, la data de 4 decembrie.** Ministerul român de Externe a fost informat de autoritățile vietnameze și a solicitat, prin ambasada de la Hanoi, date oficiale pentru clarificarea împrejurărilor în care s-au produs decesele.\n\n• **Cauzele morții nu sunt cunoscute public.** Verificările autorităților vietnameze continuă, iar MAE a precizat că nu poate oferi deocamdată detalii despre această chestiune. Ipotezele apărute în relatările din presă nu au fost confirmate oficial.\n\n• **Relatările presei îi identifică pe cei decedați drept o mamă și fiul ei adult.** Femeia ar fi avut 47 de ani și ar fi fost medic stomatolog în Piatra Neamț, iar fiul său ar fi fost medic rezident la Cluj. Comunicatul ministerului nu le-a precizat însă identitatea sau profesiile.\n\n• **Potrivit unor informații de presă, cei doi se aflau în Vietnam în vacanță.** Unele publicații au relatat că ar fi luat masa la un restaurant din Hanoi înainte să li se facă rău. MAE nu a confirmat această relatare, iar stabilirea circumstanțelor revine autorităților vietnameze.\n\n• **Ambasada României de la Hanoi oferă sprijin consular familiei.** Misiunea diplomatică ține legătura cu rudele celor doi și le acordă asistență, inclusiv pentru organizarea deplasării unui membru al familiei în Vietnam.",
     "importance_score": 85.0,
-    "top_rank": 30,
+    "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_d13f38834c",
-    "slug": "egyedi-sszeg-megadasat-irja-elo-az-uj-atm-szabaly-d13f38",
+    "group_id": "group_53b43db588",
+    "slug": "kamionnal-utkztt-egy-szemelyvonat-vatra-dornei-tersegeben-53b43d",
     "tags": [
-      "bancomate",
-      "numerar",
-      "carduri-bancare",
-      "servicii-de-plata"
+      "vatra-dornei",
+      "suceava",
+      "vasuti-baleset",
+      "vasuti-kozlekedes"
     ],
-    "fingerprint": "592376dd904fe2256641c21e1cc09be5",
+    "fingerprint": "1e6100db29d1f1c60ddcf4134d218062",
     "synth_links": [
-      "https://adevarul.ro/economie/adio-sume-prestabilite-la-bancomat-parlamentul-2577855.html",
-      "https://www.cancan.ro/noi-reguli-pentru-retragerile-de-la-bancomat-ce-trebuie-sa-stii-daca-ai-cardul-la-o-alta-banca-21562921",
-      "https://www.sfin.ro/retrageri-numerar-bancomate/",
-      "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarei-banci-taxe-comisioane-iar-suma-prestabilita-banca-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-23299555",
-      "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-interfetei-acestora-optiunea-introducerii-unei-23299555",
-      "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-23299555"
+      "https://adevarul.ro/stiri-locale/suceava/momentul-impactului-devastator-intre-un-tren-si-2577811.html",
+      "https://stirileprotv.ro/stiri/actualitate/un-camion-a-fost-lovit-de-tren-in-vatrea-dornei-un-vagon-a-luat-foc.html",
+      "https://www.digi24.ro/stiri/momentul-in-care-un-tir-este-lovit-de-tren-in-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-4072425",
+      "https://www.g4media.ro/foto-un-autotren-a-luat-foc-dupa-ce-a-fost-lovit-de-trenul-ir-1832-cluj-napoca-galati-pe-raza-orasului-vatra-dornei-soferul-autovehiculului-a-fost-transportat-la-spital.html",
+      "https://www.mediafax.ro/stirile-zilei/accident-grav-la-vatra-dornei-un-tir-a-luat-foc-dupa-ce-a-fost-lovit-de-un-tren-doua-persoane-au-ajuns-la-spital-23856948",
+      "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-1922402609032026121423042164",
+      "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-video-1922402609002026121423042164"
     ],
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 7,
+    "sources_count": 8,
     "sources": [
       {
-        "source": "Săptămâna Financiară",
-        "title": "Proiect adoptat: posesorii de carduri vor putea retrage orice sumă de la bancomatul oricărei bănci",
-        "link": "https://www.sfin.ro/retrageri-numerar-bancomate/"
+        "source": "News.ro",
+        "title": "Suceava: TIR lovit de tren, la Vatra Dornei/ În urma impactului, camionul a luat foc/ Două persoane primesc îngrijiri medicale",
+        "link": "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-1922402609032026121423042164"
       },
       {
-        "source": "Ziarul Financiar",
-        "title": "O nouă lege: Românii vor putea retrage bani de la ATM-urile oricărei bănci fără taxe sau comisioane, iar suma nu va mai fi prestabilită de bancă. „Prestatorii de servicii de plată care operează ATM-uri au obligaţia de a pune la dispoziţia utilizatorilor, prin intermediul interfeţei acestora, opţiunea introducerii unei sume personalizate”",
-        "link": "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarei-banci-taxe-comisioane-iar-suma-prestabilita-banca-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-23299555"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "O nouă lege: Românii vor putea retrage bani de la ATM-urile oricărui operator, iar suma nu va mai putea fi prestabilită „Prestatorii de servicii de plată care operează ATM-uri au obligaţia de a pune la dispoziţia utilizatorilor, prin intermediul interfeţei acestora, opţiunea introducerii unei sume personalizate”",
-        "link": "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-23299555"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "O nouă lege: Românii vor putea retrage bani de la ATM-urile oricărui operator, iar suma nu va mai putea fi prestabilită. „Au obligaţia de a pune la dispoziţia utilizatorilor, prin intermediul interfeţei acestora, opţiunea introducerii unei sume personalizate”",
-        "link": "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-interfetei-acestora-optiunea-introducerii-unei-23299555"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Adio sume prestabilite la bancomat. Parlamentul obligă băncile să te lase să scoți exact cât vrei, indiferent de card",
-        "link": "https://adevarul.ro/economie/adio-sume-prestabilite-la-bancomat-parlamentul-2577855.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Noi reguli pentru retragerile de la bancomat. Ce trebuie să știi dacă ai cardul la o altă bancă",
-        "link": "https://www.cancan.ro/noi-reguli-pentru-retragerile-de-la-bancomat-ce-trebuie-sa-stii-daca-ai-cardul-la-o-alta-banca-21562921"
+        "source": "News.ro",
+        "title": "Suceava: TIR lovit de tren, la Vatra Dornei/ În urma impactului, camionul a luat foc/ Două persoane primesc îngrijiri medicale - VIDEO",
+        "link": "https://www.news.ro/eveniment/suceava-tir-lovit-de-tren-la-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-doua-persoane-primesc-ingrijiri-medicale-video-1922402609002026121423042164"
       },
       {
         "source": "Digi24",
-        "title": "Retragerea oricărei sume de la bancomat va fi posibilă și pentru clienții altor bănci, conform unui proiect adoptat în Parlament",
-        "link": "https://www.digi24.ro/stiri/economie/retragerea-oricarei-sume-de-la-bancomat-va-fi-posibila-si-pentru-clientii-altor-banci-conform-unui-proiect-adoptat-in-parlament-4073077"
+        "title": "Momentul în care un TIR este lovit de tren, în Vatra Dornei. În urma impactului, camionul a luat foc",
+        "link": "https://www.digi24.ro/stiri/momentul-in-care-un-tir-este-lovit-de-tren-in-vatra-dornei-in-urma-impactului-camionul-a-luat-foc-4072425"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Accident grav la Vatra Dornei. Un TIR a luat foc după ce a fost lovit de un tren. Două persoane au ajuns la spital",
+        "link": "https://www.mediafax.ro/stirile-zilei/accident-grav-la-vatra-dornei-un-tir-a-luat-foc-dupa-ce-a-fost-lovit-de-un-tren-doua-persoane-au-ajuns-la-spital-23856948"
+      },
+      {
+        "source": "G4Media",
+        "title": "FOTO Un autotren a luat foc după ce a fost lovit de trenul IR 1832 Cluj-Napoca–Galați pe raza orașului Vatra Dornei / Șoferul autovehiculului a fost transportat la spital",
+        "link": "https://www.g4media.ro/foto-un-autotren-a-luat-foc-dupa-ce-a-fost-lovit-de-trenul-ir-1832-cluj-napoca-galati-pe-raza-orasului-vatra-dornei-soferul-autovehiculului-a-fost-transportat-la-spital.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Momentul impactului devastator între un tren și un TIR la Vatra Dornei. Camionul a luat foc, iar două persoane au ajuns la spital",
+        "link": "https://adevarul.ro/stiri-locale/suceava/momentul-impactului-devastator-intre-un-tren-si-2577811.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Un camion a fost lovit de tren, în Vatrea Dornei. Un vagon a luat foc",
+        "link": "https://stirileprotv.ro/stiri/actualitate/un-camion-a-fost-lovit-de-tren-in-vatrea-dornei-un-vagon-a-luat-foc.html"
+      },
+      {
+        "source": "PresaSM (Szatmár)",
+        "title": "FOTO/VIDEO. Un tren cu 60 de pasageri a lovit un TIR! Șoferul, proiectat prin parbriz. Camionul a fost mistuit de flăcări",
+        "link": "https://www.presasm.ro/foto-video-un-tren-cu-60-de-pasageri-a-lovit-un-tir-soferul-proiectat-prin-parbriz-camionul-a-fost/54690"
       }
     ],
-    "published_at": 1796848321,
-    "title_hu": "Egyedi összeg megadását írja elő az új ATM-szabály",
-    "lead_hu": "A képviselőház december 9-én elfogadta a pénzforgalmi szolgáltatásokról szóló törvény módosítását. Hatálybalépése után a romániai pénzügyi intézmények által kibocsátott kártyákkal más bank automatájánál is megadható lesz a kívánt összeg, de a tényleges kifizetést több feltétel korlátozhatja.",
-    "content_hu": "• **December 9-én elfogadta a képviselőház a módosítást**, amely a 209/2019-es, pénzforgalmi szolgáltatásokról szóló törvényt érinti. A szabály a romániai ATM-eket működtető szolgáltatókra vonatkozik; a parlamenti eljárásban a képviselőházi döntés volt a végső szavazás.\n\n• **A kártyabirtokosoknak lehetőségük lesz kézzel beírni a felvenni kívánt összeget**, akkor is, ha a készüléket nem a kártyát kibocsátó bank üzemelteti. A szabály a Romániában tevékenykedő pénzügyi intézmények által kibocsátott kártyákra terjed ki, és nem függ a kártyahálózattól vagy a számla pénznemétől.\n\n• **A gyorsválasztó gombok továbbra is megmaradhatnak az ATM-ek kijelzőjén.** Ezekkel a felkínált összegek továbbra is kiválaszthatók, de nem helyettesíthetik az egyéni összeg beírásának lehetőségét. Jelenleg egyes automaták a saját bankjuk ügyfeleinek engedik ezt, más bank kártyájával viszont csak előre meghatározott értékeket kínálnak.\n\n• **A kézzel megadott összeg kifizetése nem feltétlenül teljesíthető minden esetben.** Számít, mennyi készpénz van az automatában, milyen címletű bankjegyek állnak rendelkezésre, és mit engednek a műszaki, illetve biztonsági korlátok. Ezeknek objektívnek, arányosnak és az ügyfelekre egyenlően alkalmazottnak kell lenniük.\n\n• **A tranzakció díjai és a banki megállapodásban rögzített limitek érvényben maradnak.** Más pénznemben vezetett számlánál átváltási költség is felmerülhet. A képviselőházi szavazáson 240 igen szavazat született; ellenszavazat és tartózkodás nem volt, négyen nem voksoltak. A szenátus szeptember 30-án 96 igen, egy nem és hat tartózkodás mellett támogatta a tervezetet.",
-    "title_ro": "Noile reguli cer bancomatelor să permită introducerea sumei dorite",
-    "lead_ro": "Camera Deputaților a aprobat, pe 9 decembrie, modificarea legii privind serviciile de plată. După intrarea în vigoare, utilizatorii cardurilor emise de instituții financiare active în România vor putea solicita o sumă personalizată și la ATM-urile altor bănci, în limitele numerarului și ale funcționării aparatului.",
-    "content_ro": "• **Camera Deputaților a adoptat proiectul pe 9 decembrie**, modificând Legea nr. 209/2019 privind serviciile de plată. Regula vizează operatorii de bancomate, iar votul deputaților a încheiat parcursul parlamentar al inițiativei.\n\n• **Utilizatorii vor putea introduce manual valoarea pe care vor să o retragă**, inclusiv la ATM-uri operate de o altă bancă decât cea care le-a emis cardul. Măsura privește cardurile emise de instituții financiare care activează în România și nu depinde de rețeaua cardului sau de moneda contului.\n\n• **Opțiunile rapide cu sume prestabilite pot rămâne pe ecranul bancomatelor.** Ele vor oferi în continuare o cale de retragere, dar nu vor putea înlocui introducerea unei valori alese de utilizator. În prezent, această facilitate există la unele aparate pentru clienții băncii care le operează, în timp ce altor clienți li se afișează doar câteva variante.\n\n• **Introducerea unei sume nu garantează că ATM-ul o va putea elibera.** Retragerea depinde de numerarul disponibil, de cupiurile aflate în aparat și de restricțiile tehnice și de securitate. Condițiile aplicate trebuie să fie obiective, proporționale și uniforme pentru utilizatorii aflați în situații comparabile.\n\n• **Comisioanele și plafoanele din contractul dintre client și bancă rămân valabile.** Pentru conturile în altă monedă pot apărea și costuri de conversie. Proiectul a fost votat de 240 de deputați, fără voturi împotrivă sau abțineri; patru nu au votat. Senatul îl aprobase pe 30 septembrie, cu 96 de voturi pentru, unul împotrivă și șase abțineri.",
-    "importance_score": 85.0,
-    "top_rank": 31,
+    "published_at": 1796837547,
+    "title_hu": "Kamionnal ütközött egy személyvonat Vatra Dornei térségében",
+    "lead_hu": "December 9-én egy kamion és a Kolozsvárról Galacra tartó IR 1832-es vonat ütközött Vatra Dornei közelében. A teherautó kigyulladt, a balesetben a sofőr megsérült, egy utas pedig pánikrohamot kapott; mindkettőjüket kórházba vitték.",
+    "content_hu": "• **Az ütközés körülményei:** December 9-én, nagyjából 13:40-kor a Roșu és Vatra Dornei közötti szakaszon, egy vasúti átjárónál karambolozott az IR 1832-es személyvonat és egy kamion. A rendőrség szerint a bolgár sofőr úgy hajtott át a síneken, hogy előtte nem győződött meg arról, biztonságos-e az átkelés.\n\n• **Tűz ütött ki a járműveknél:** Az ütközés után lángra kapott a kamion vezetőfülkéje, és a tűz a vonat egyik kocsijára is átterjedt. A vontatófülke teljesen kiégett, a vasúti kocsi részlegesen megrongálódott; a beszámolók szerint a kiömlött gázolaj is meggyulladt.\n\n• **Két embert kórházba vittek:** A kamion sérült vezetőjét mentő szállította el, a szerelvény egyik női utasának pedig pánikroham miatt volt szüksége ellátásra. A vonaton hozzávetőleg hatvanan utaztak, a többi utas nem szorult orvosi segítségre.\n\n• **Tűzoltók és mentők avatkoztak be:** A helyszínre három tűzoltóautó, SMURD-mentő és a megyei mentőszolgálat egységei érkeztek. A lángokat körülhatárolták, majd a még égő részek eloltásán dolgoztak; a beavatkozás biztonságáért a felsővezetéket áramtalanították.\n\n• **A vonatút megszakadt:** A szerelvény nem folytathatta útját, az utasokért pedig csak néhány órával később érkezett segítség. A baleset miatt fennakadás alakult ki a Roșu és Vatra Dornei közötti vasúti forgalomban. Az ütközésről videófelvétel is készült.",
+    "title_ro": "Un tren de pasageri s-a ciocnit cu un camion în zona Vatra Dornei",
+    "lead_ro": "Pe 9 decembrie, trenul IR 1832, care circula de la Cluj-Napoca spre Galați, a lovit un camion în apropiere de Vatra Dornei. Cabina camionului a luat foc, iar șoferul și o pasageră au fost transportați la spital.",
+    "content_ro": "• **Împrejurările coliziunii:** În jurul orei 13:40, pe 9 decembrie, trenul IR 1832 și un camion s-au ciocnit la o trecere la nivel cu calea ferată, pe tronsonul dintre Roșu și Vatra Dornei. Poliția a precizat că șoferul bulgar al camionului nu s-ar fi asigurat înainte de traversarea liniilor.\n\n• **Incendiul a cuprins camionul și un vagon:** După impact, cabina camionului a fost cuprinsă de flăcări, care au afectat și parțial unul dintre vagoane. Capul tractor a fost distrus în întregime, iar motorina scursă din vehicul s-a aprins, potrivit relatărilor.\n\n• **Două persoane au ajuns la spital:** Șoferul camionului, care a fost rănit, a fost preluat de un echipaj de ambulanță. O femeie din tren a avut un atac de panică și a primit îngrijiri medicale. În garnitură se aflau aproximativ 60 de călători, iar ceilalți nu au solicitat asistență medicală.\n\n• **Intervenția serviciilor de urgență:** La fața locului au fost trimise trei autospeciale de stingere, o ambulanță SMURD și echipaje ale Serviciului de Ambulanță Județean. Pompierii au localizat incendiul și au acționat pentru lichidarea focarelor rămase; alimentarea liniei electrice a fost întreruptă pentru intervenție.\n\n• **Călătoria trenului a fost întreruptă:** Garnitura nu și-a mai putut continua traseul, iar pasagerii au fost preluați după câteva ore. Circulația feroviară între Roșu și Vatra Dornei a fost afectată. Coliziunea a fost surprinsă și într-o înregistrare video.",
+    "importance_score": 83.0,
+    "top_rank": 30,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3676,7 +3610,7 @@
     "lead_ro": "Copila de trei ani a murit marți, la Spitalul Clinic de Pediatrie din Sibiu, la mai puțin de o zi după internarea în stare critică. Familia spune că starea ei s-a înrăutățit după ce a consumat un burger cumpărat de la un fast-food, însă legătura nu a fost confirmată.",
     "content_ro": "• **Familia indică drept posibilă cauză un burger.** Fetița de trei ani a murit marți, la terapia intensivă a Spitalului Clinic de Pediatrie din Sibiu, la mai puțin de 24 de ore de la internarea de urgență. Potrivit familiei, copilul s-a simțit rău după ce a mâncat un burger cumpărat de la un restaurant fast-food; o legătură între aliment și deces nu este stabilită deocamdată.\n\n• **Poliția investighează circumstanțele morții.** A fost deschis un dosar penal pentru ucidere din culpă. Polițiștii au cerut efectuarea necropsiei pentru clarificarea cauzei decesului, iar cercetările urmăresc și reconstituirea împrejurărilor în care s-a produs acesta.\n\n• **DSP verifică localul indicat de familie.** Direcția de Sănătate Publică a fost informată despre deces atât de spital, cât și de Poliție. Instituția a început o anchetă epidemiologică și a trimis inspectori la unitatea de alimentație publică de unde familia afirmă că a cumpărat mâncarea.\n\n• **Sunt analizate probe din mai multe surse.** Au fost recoltate mostre din produsele vândute și din ingredientele folosite la preparare, de pe suprafețele de lucru și de la angajați. Testele se desfășoară în laboratorul DSP, iar rezultatele nu sunt încă disponibile.\n\n• **Nu au fost raportate cazuri similare legate de aceeași sursă.** Datele transmise de celelalte unități medicale din județ nu indică până acum pacienți cu simptome asemănătoare care să fi consumat alimente provenite din același loc. Spitalul desfășoară, separat, propria verificare internă.",
     "importance_score": 83.0,
-    "top_rank": 32,
+    "top_rank": 31,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3754,7 +3688,7 @@
     "lead_ro": "Kingdom Centre din Riad a fost avariat în noaptea de marți spre miercuri, într-un atac atribuit rebelilor houthi, iar 13 persoane au fost rănite. Gruparea ceruse evacuarea clădirii înainte de incident, care a fost al treilea atac asupra unui imobil important din centrul capitalei saudite în mai puțin de o săptămână.",
     "content_ro": "• **Autoritățile au anunțat 13 persoane rănite:** Protecția Civilă saudită a precizat că printre acestea se află șapte cetățeni saudiți și șase rezidenți străini. Incidentul a produs și pagube materiale, fără ca valoarea lor să fie făcută publică.\n\n• **Houthii au cerut evacuarea turnului înaintea atacului:** marți, gruparea a transmis o avertizare în care a descris clădirea ca pe un obiectiv ce putea fi atacat. Coaliția condusă de Arabia Saudită anunțase anterior interceptarea a două rachete balistice lansate spre teritoriul țării.\n\n• **Cauza exactă a avariilor nu este stabilită:** autoritățile verifică natura proiectilului implicat. Deocamdată nu se știe dacă turnul a fost lovit direct sau dacă pagubele au fost provocate de resturi rezultate din interceptarea rachetelor.\n\n• **Mai multe clădiri din Riad au fost vizate într-un interval scurt:** incidentul de la Kingdom Centre a fost al treilea atac asupra unui imobil important din zona centrală a capitalei, în mai puțin de o săptămână. Din noiembrie, șase clădiri înalte din Riad au fost avariate în atacuri.\n\n• **Turnul a fost inaugurat în 2002 și măsoară aproximativ 302 metri:** deschiderea arcuită din partea superioară este traversată de un pod panoramic, iar complexul cuprinde birouri, locuințe, un centru comercial și hotelul Four Seasons. Proprietarul Alwaleed bin Talal a anunțat că lucrările de reparație urmau să fie pregătite în ziua următoare. Arabia Saudită a început intervenția militară în Yemen în martie 2015.",
     "importance_score": 80.0,
-    "top_rank": 33,
+    "top_rank": 32,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3830,6 +3764,77 @@
     "lead_ro": "Un incendiu a izbucnit pe 9 decembrie la biserica aflată în construcție de pe bulevardul Pipera, ridicată de Gigi Becali. Acesta a spus că o scânteie produsă în timpul unor lucrări de sudură a aprins izolația, iar muncitorii au stins focul înainte de sosirea pompierilor.",
     "content_ro": "• **Incendiul s-a produs pe 9 decembrie** la biserica aflată încă în lucru pe bulevardul Pipera, construită de Gigi Becali. Din turlele clădirii s-a ridicat fum alb și dens.\n\n• **Focul a afectat izolația clopotniței.** Pompierii au constatat că arderea s-a manifestat la nivelul hidroizolației; nu au fost oferite informații despre pagube în alte părți ale edificiului.\n\n• **Becali a pus izbucnirea focului pe seama unei lucrări de sudură.** Potrivit explicației sale, o scânteie a ajuns la materialul izolator. Primele relatări nu confirmaseră cauza, iar Becali a descris incidentul ca producând mai mult fum decât flăcări.\n\n• **Muncitorii au stins incendiul înainte de sosirea echipajelor.** Becali a afirmat că aceștia au folosit extinctoare și că nu a existat riscul ca focul să se extindă. La sosire, pompierii au găsit incendiul lichidat.\n\n• **Forțele de intervenție au fost suplimentate la cinci autospeciale de pompieri.** La fața locului au ajuns și o ambulanță, precum și două echipaje de poliție; inițial fuseseră trimise trei autospeciale și două echipaje de poliție. Nu au fost raportate persoane rănite, iar Becali nu cunoștea încă valoarea pagubelor.",
     "importance_score": 80.0,
+    "top_rank": 33,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_d13f38834c",
+    "slug": "egyedi-sszeg-megadasat-irja-elo-az-uj-atm-szabaly-d13f38",
+    "tags": [
+      "bancomate",
+      "numerar",
+      "carduri-bancare",
+      "servicii-de-plata"
+    ],
+    "fingerprint": "592376dd904fe2256641c21e1cc09be5",
+    "synth_links": [
+      "https://adevarul.ro/economie/adio-sume-prestabilite-la-bancomat-parlamentul-2577855.html",
+      "https://www.cancan.ro/noi-reguli-pentru-retragerile-de-la-bancomat-ce-trebuie-sa-stii-daca-ai-cardul-la-o-alta-banca-21562921",
+      "https://www.sfin.ro/retrageri-numerar-bancomate/",
+      "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarei-banci-taxe-comisioane-iar-suma-prestabilita-banca-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-23299555",
+      "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-interfetei-acestora-optiunea-introducerii-unei-23299555",
+      "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-23299555"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Proiect adoptat: posesorii de carduri vor putea retrage orice sumă de la bancomatul oricărei bănci",
+        "link": "https://www.sfin.ro/retrageri-numerar-bancomate/"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "O nouă lege: Românii vor putea retrage bani de la ATM-urile oricărei bănci fără taxe sau comisioane, iar suma nu va mai fi prestabilită de bancă. „Prestatorii de servicii de plată care operează ATM-uri au obligaţia de a pune la dispoziţia utilizatorilor, prin intermediul interfeţei acestora, opţiunea introducerii unei sume personalizate”",
+        "link": "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarei-banci-taxe-comisioane-iar-suma-prestabilita-banca-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-23299555"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "O nouă lege: Românii vor putea retrage bani de la ATM-urile oricărui operator, iar suma nu va mai putea fi prestabilită „Prestatorii de servicii de plată care operează ATM-uri au obligaţia de a pune la dispoziţia utilizatorilor, prin intermediul interfeţei acestora, opţiunea introducerii unei sume personalizate”",
+        "link": "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-prestatorii-servicii-plata-opereaza-atm-uri-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-23299555"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "O nouă lege: Românii vor putea retrage bani de la ATM-urile oricărui operator, iar suma nu va mai putea fi prestabilită. „Au obligaţia de a pune la dispoziţia utilizatorilor, prin intermediul interfeţei acestora, opţiunea introducerii unei sume personalizate”",
+        "link": "https://www.zf.ro/banci-si-asigurari/lege-romanii-vor-putea-retrage-bani-atm-urile-oricarui-operator-iar-suma-putea-prestabilita-au-obligatia-pune-dispozitia-utilizatorilor-intermediul-interfetei-acestora-optiunea-introducerii-unei-23299555"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Adio sume prestabilite la bancomat. Parlamentul obligă băncile să te lase să scoți exact cât vrei, indiferent de card",
+        "link": "https://adevarul.ro/economie/adio-sume-prestabilite-la-bancomat-parlamentul-2577855.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Noi reguli pentru retragerile de la bancomat. Ce trebuie să știi dacă ai cardul la o altă bancă",
+        "link": "https://www.cancan.ro/noi-reguli-pentru-retragerile-de-la-bancomat-ce-trebuie-sa-stii-daca-ai-cardul-la-o-alta-banca-21562921"
+      },
+      {
+        "source": "Digi24",
+        "title": "Retragerea oricărei sume de la bancomat va fi posibilă și pentru clienții altor bănci, conform unui proiect adoptat în Parlament",
+        "link": "https://www.digi24.ro/stiri/economie/retragerea-oricarei-sume-de-la-bancomat-va-fi-posibila-si-pentru-clientii-altor-banci-conform-unui-proiect-adoptat-in-parlament-4073077"
+      }
+    ],
+    "published_at": 1796848321,
+    "title_hu": "Egyedi összeg megadását írja elő az új ATM-szabály",
+    "lead_hu": "A képviselőház december 9-én elfogadta a pénzforgalmi szolgáltatásokról szóló törvény módosítását. Hatálybalépése után a romániai pénzügyi intézmények által kibocsátott kártyákkal más bank automatájánál is megadható lesz a kívánt összeg, de a tényleges kifizetést több feltétel korlátozhatja.",
+    "content_hu": "• **December 9-én elfogadta a képviselőház a módosítást**, amely a 209/2019-es, pénzforgalmi szolgáltatásokról szóló törvényt érinti. A szabály a romániai ATM-eket működtető szolgáltatókra vonatkozik; a parlamenti eljárásban a képviselőházi döntés volt a végső szavazás.\n\n• **A kártyabirtokosoknak lehetőségük lesz kézzel beírni a felvenni kívánt összeget**, akkor is, ha a készüléket nem a kártyát kibocsátó bank üzemelteti. A szabály a Romániában tevékenykedő pénzügyi intézmények által kibocsátott kártyákra terjed ki, és nem függ a kártyahálózattól vagy a számla pénznemétől.\n\n• **A gyorsválasztó gombok továbbra is megmaradhatnak az ATM-ek kijelzőjén.** Ezekkel a felkínált összegek továbbra is kiválaszthatók, de nem helyettesíthetik az egyéni összeg beírásának lehetőségét. Jelenleg egyes automaták a saját bankjuk ügyfeleinek engedik ezt, más bank kártyájával viszont csak előre meghatározott értékeket kínálnak.\n\n• **A kézzel megadott összeg kifizetése nem feltétlenül teljesíthető minden esetben.** Számít, mennyi készpénz van az automatában, milyen címletű bankjegyek állnak rendelkezésre, és mit engednek a műszaki, illetve biztonsági korlátok. Ezeknek objektívnek, arányosnak és az ügyfelekre egyenlően alkalmazottnak kell lenniük.\n\n• **A tranzakció díjai és a banki megállapodásban rögzített limitek érvényben maradnak.** Más pénznemben vezetett számlánál átváltási költség is felmerülhet. A képviselőházi szavazáson 240 igen szavazat született; ellenszavazat és tartózkodás nem volt, négyen nem voksoltak. A szenátus szeptember 30-án 96 igen, egy nem és hat tartózkodás mellett támogatta a tervezetet.",
+    "title_ro": "Noile reguli cer bancomatelor să permită introducerea sumei dorite",
+    "lead_ro": "Camera Deputaților a aprobat, pe 9 decembrie, modificarea legii privind serviciile de plată. După intrarea în vigoare, utilizatorii cardurilor emise de instituții financiare active în România vor putea solicita o sumă personalizată și la ATM-urile altor bănci, în limitele numerarului și ale funcționării aparatului.",
+    "content_ro": "• **Camera Deputaților a adoptat proiectul pe 9 decembrie**, modificând Legea nr. 209/2019 privind serviciile de plată. Regula vizează operatorii de bancomate, iar votul deputaților a încheiat parcursul parlamentar al inițiativei.\n\n• **Utilizatorii vor putea introduce manual valoarea pe care vor să o retragă**, inclusiv la ATM-uri operate de o altă bancă decât cea care le-a emis cardul. Măsura privește cardurile emise de instituții financiare care activează în România și nu depinde de rețeaua cardului sau de moneda contului.\n\n• **Opțiunile rapide cu sume prestabilite pot rămâne pe ecranul bancomatelor.** Ele vor oferi în continuare o cale de retragere, dar nu vor putea înlocui introducerea unei valori alese de utilizator. În prezent, această facilitate există la unele aparate pentru clienții băncii care le operează, în timp ce altor clienți li se afișează doar câteva variante.\n\n• **Introducerea unei sume nu garantează că ATM-ul o va putea elibera.** Retragerea depinde de numerarul disponibil, de cupiurile aflate în aparat și de restricțiile tehnice și de securitate. Condițiile aplicate trebuie să fie obiective, proporționale și uniforme pentru utilizatorii aflați în situații comparabile.\n\n• **Comisioanele și plafoanele din contractul dintre client și bancă rămân valabile.** Pentru conturile în altă monedă pot apărea și costuri de conversie. Proiectul a fost votat de 240 de deputați, fără voturi împotrivă sau abțineri; patru nu au votat. Senatul îl aprobase pe 30 septembrie, cu 96 de voturi pentru, unul împotrivă și șase abțineri.",
+    "importance_score": 78.0,
     "top_rank": 34,
     "is_top_hero": false,
     "is_top_list": true
@@ -5137,7 +5142,7 @@
     "title_ro": "AUR a susținut reducerea impozitării contractelor part-time",
     "lead_ro": "Camera Deputaților a adoptat legea care raportează contribuțiile pentru contractele part-time la timpul efectiv lucrat; actul urmează să fie promulgat. Parlamentarii AUR au votat și ei proiectul, iar reprezentanții formațiunii au criticat PNL pentru regimul fiscal anterior.",
     "content_ro": "• **După votul final din Camera Deputaților, legea urmează să ajungă la promulgare.** Modificarea prevede calcularea contribuțiilor pentru contractele part-time în funcție de orele lucrate, nu prin raportare automată la salariul minim pentru un program complet. Astfel, pentru o activitate de două ore, sarcina fiscală ar urma să fie raportată la acest interval de muncă.\n\n• **Parlamentarii AUR au votat în favoarea proiectului.** Potrivit formațiunii, mai multe inițiative anterioare ale sale privind reducerea taxării muncii part-time nu au trecut de Parlament. AUR a prezentat schimbarea adoptată drept o soluție pentru problema semnalată de partid.\n\n• **Gianina Șerban a criticat PNL pentru regulile introduse în 2022.** Deputata AUR a invocat Ordonanța de Urgență 16, adoptată în perioada guvernului condus de Nicolae Ciucă, și a contestat modul în care liberalii își atribuie acum un rol în corectarea situației. Ea a ridicat și problema sumelor plătite în plus de angajații cu program redus, fără a indica o soluție de restituire.\n\n• **Raluca Turcan estimează că măsura poate încuraja angajarea cu program redus.** Potrivit deputatei PNL, puțin peste 2% dintre contractele din România sunt part-time, în comparație cu o medie de aproximativ 17% în Uniunea Europeană. Printre categoriile care ar putea beneficia se numără tinerii aflați la început de carieră, părinții, persoanele care îngrijesc membri ai familiei, pensionarii și firmele care caută personal pentru ture scurte.\n\n• **George Simion a promis reduceri suplimentare ale taxelor pe muncă.** Liderul AUR a reacționat după vot printr-o postare pe Facebook și a legat o eventuală diminuare a poverii fiscale de intrarea partidului la guvernare. Informațiile disponibile nu precizează când ar urma să intre legea în vigoare.",
-    "importance_score": 63.0,
+    "importance_score": 60.0,
     "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
@@ -11050,48 +11055,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_2ebcc6ae82",
-    "slug": "harminchat-uj-jarmuvet-kapott-a-roman-hatarrendeszet-2ebcc6",
-    "tags": [
-      "politia-frontiera",
-      "stream-2",
-      "autospeciale",
-      "securitate-frontiera"
-    ],
-    "fingerprint": "43012f25d7f87afa0b2c6716b1d7cacf",
-    "synth_links": [
-      "https://www.mediafax.ro/stirile-zilei/36-de-autospeciale-noi-pentru-politia-de-frontiera-investitie-de-peste-7-milioane-de-lei-23857138",
-      "https://www.news.ro/eveniment/politia-de-frontiera-primeste-36-de-autospeciale-noi-pentru-interventii-in-zone-cu-teren-dificil-marian-neacsu-la-frontiera-fiecare-minut-conteaza-1922403509452026121923043025"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "36 de autospeciale noi pentru Poliția de Frontieră. Investiție de peste 7 milioane de lei",
-        "link": "https://www.mediafax.ro/stirile-zilei/36-de-autospeciale-noi-pentru-politia-de-frontiera-investitie-de-peste-7-milioane-de-lei-23857138"
-      },
-      {
-        "source": "News.ro",
-        "title": "Poliţia de Frontieră primeşte 36 de autospeciale noi pentru intervenţii în zone cu teren dificil / Marian Neacşu: La frontieră, fiecare minut contează",
-        "link": "https://www.news.ro/eveniment/politia-de-frontiera-primeste-36-de-autospeciale-noi-pentru-interventii-in-zone-cu-teren-dificil-marian-neacsu-la-frontiera-fiecare-minut-conteaza-1922403509452026121923043025"
-      }
-    ],
-    "published_at": 1796837745,
-    "title_hu": "Harminchat új járművet kapott a román határrendészet",
-    "lead_hu": "December 9-én 36 új szolgálati járművet mutattak be a román határrendészet számára Bukarest-Băneasa képzési központjában. A STREAM 2 európai projektből beszerzett flotta értéke meghaladja a 7,6 millió lejt.",
-    "content_hu": "• **Harminchat új járművel bővült a román határrendészet eszközállománya.** A speciális autókat december 9-én mutatták be a Bukarest-Băneasa területén működő képzési és továbbképzési központban, ahol Marian Neacșu belügyminiszter is részt vett az eseményen.\n\n• **A beszerzés célja a nehezen megközelíthető területeken végzett határőrizeti munka támogatása.** A járművekkel a szolgálatot teljesítők könnyebben juthatnak el olyan helyekre, ahol a terepviszonyok akadályozzák a közlekedést, és gyorsabban reagálhatnak a műveleti feladatokra.\n\n• **A flotta a STREAM 2 európai projekt keretében érkezett.** A 36 gépkocsi együttes értéke meghaladja a 7,6 millió lejt; a beszerzés részleteiről a belügyminisztérium adott tájékoztatást az esemény kapcsán.\n\n• **Neacșu a határőrizeti munka támogatásának részeként beszélt az új felszerelésről.** A miniszter szerint a korszerűbb járművek és a személyzet felkészítése egyaránt hozzájárul a hatékonyabb szolgálathoz, és köszönetet mondott a határrendészek mindennapi munkájáért.\n\n• **A járműbeszerzés egy szélesebb modernizációs folyamatba illeszkedik.** A minisztérium közlése szerint szeptemberben ugyanebben a központban adták át a közel 17 millió lejből felújított adminisztratív pavilont; a beruházást az országos helyreállítási terv finanszírozta.",
-    "title_ro": "Poliția de Frontieră a primit 36 de autospeciale noi",
-    "lead_ro": "La 9 decembrie au fost prezentate 36 de autospeciale destinate Poliției de Frontieră, la centrul de pregătire din București–Băneasa. Vehiculele au fost achiziționate prin proiectul european STREAM 2, iar valoarea lor depășește 7,6 milioane de lei.",
-    "content_ro": "• **Poliția de Frontieră și-a completat dotarea cu 36 de vehicule noi.** Autospecialele au fost prezentate pe 9 decembrie la Centrul de Pregătire și Perfecționare a Cadrelor București–Băneasa. La eveniment a participat și ministrul Afacerilor Interne, Marian Neacșu.\n\n• **Noile vehicule sunt destinate intervențiilor în zone greu accesibile.** Potrivit informațiilor comunicate de Ministerul Afacerilor Interne, acestea îi vor ajuta pe polițiștii de frontieră să ajungă în locuri unde terenul îngreunează deplasarea și să răspundă mai repede în misiunile operative.\n\n• **Autospecialele au fost cumpărate prin proiectul european STREAM 2.** Valoarea cumulată a celor 36 de vehicule este de peste 7,6 milioane de lei, conform datelor prezentate de minister cu ocazia evenimentului.\n\n• **Ministrul a prezentat dotarea ca parte a sprijinului acordat personalului de frontieră.** Neacșu a evidențiat rolul echipamentelor și al pregătirii profesionale pentru activitatea polițiștilor și le-a mulțumit acestora pentru munca depusă zilnic.\n\n• **Achiziția se înscrie într-un proces mai amplu de modernizare a infrastructurii.** Ministerul a amintit că în septembrie a fost inaugurat, în același centru, Pavilionul Administrativ, renovat cu aproape 17 milioane de lei prin Planul Național de Redresare și Reziliență.",
-    "importance_score": 28.0,
-    "top_rank": 174,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7d1ddb6d34",
     "slug": "szigorubb-importellenorzesekkel-vedenek-a-hazai-sertestartokat-7d1ddb",
     "tags": [
@@ -11129,7 +11092,7 @@
     "lead_ro": "Senatorul UDMR de Mureș, Levente Novak, a vorbit în plenul Senatului despre protejarea producției de carne de porc și a fermelor zootehnice din România. El susține verificări mai riguroase pentru carnea proaspătă importată și porcii vii aduși la sacrificare, fără perturbarea aprovizionării.",
     "content_ro": "• **Levente Novak a cerut protejarea sectorului porcin din România** într-o declarație politică susținută în Senat. Senatorul de Mureș a salutat inițiativa ministrului Agriculturii, Florin Barbu, privind verificări mai stricte pentru carnea proaspătă de porc provenită din import și pentru animalele vii transportate în România în vederea sacrificării.\n\n• **Extinderea producției presupune condiții previzibile pentru fermieri**, a arătat Novak. În opinia sa, posibilitatea de a lucra în siguranță susține și investițiile în domeniu. Un focar de pestă porcină africană poate provoca pierderi importante și poate amenința fermele, investițiile și locurile de muncă din mediul rural.\n\n• **Regulile de control trebuie aplicate în mod egal tuturor participanților la piață.** Senatorul susține un sistem fără tratament diferențiat, dar care să evite blocaje nejustificate pentru transporturi și pentru aprovizionarea cu produse alimentare.\n\n• **Verificările eficiente au nevoie de resurse tehnice și de personal calificat.** Novak a menționat capacitatea laboratoarelor, angajații specializați, obținerea rapidă a rezultatelor și posibilitatea de a urmări traseul mărfurilor. El a evidențiat și rolul măsurilor preventive în apărarea sectorului zootehnic.\n\n• **Creșterea porcilor susține veniturile familiilor și ocuparea forței de muncă la sate.** Potrivit senatorului, activitatea are importanță economică atât în județul Mureș, cât și în alte zone ale țării, contribuind la dezvoltarea comunităților locale. Sprijinirea producției interne este relevantă, a afirmat el, pentru investiții, locuri de muncă rurale și securitatea alimentară.",
     "importance_score": 28.0,
-    "top_rank": 175,
+    "top_rank": 174,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11171,7 +11134,7 @@
     "lead_ro": "Premierul Luca Niculescu, care a preluat interimatul la Ministerul Energiei, a prezentat primul proiect de act normativ avizat în această calitate. Propunerea prevede creșterea voucherelor pentru electricitate de la 50 la 100 de lei lunar, în ianuarie, februarie și martie, iar Guvernul caută măsuri și pentru companii, mai ales pentru industria cu un consum ridicat de energie.",
     "content_ro": "• **Luca Niculescu a preluat temporar conducerea Ministerului Energiei.** În calitate de premier, el a anunțat că primul proiect de act normativ avizat după asumarea interimatului vizează modificarea valorii voucherelor pentru energia electrică. Informarea nu a precizat când s-ar putea încheia etapele legislative următoare pentru această propunere.\n\n• **Proiectul propune majorarea sprijinului lunar pentru o perioadă de trei luni.** Pentru ianuarie, februarie și martie, valoarea voucherului ar urma să crească de la 50 la 100 de lei pe lună. Comunicatul a indicat suma și intervalul vizat, fără să ofere alte detalii despre condițiile de eligibilitate.\n\n• **Guvernul caută măsuri de sprijin și pentru mediul de afaceri.** Niculescu a menționat în mod special industriile care folosesc cantități mari de energie. Nu au fost prezentate, însă, o măsură concretă, un buget sau un calendar pentru eventualul sprijin acordat companiilor.\n\n• **Anunțul privește atât consumatorii de electricitate, cât și întreprinderile cu costuri energetice ridicate.** Pentru vouchere a fost avansată o valoare lunară și o perioadă precisă, în timp ce pentru companii a fost comunicată doar intenția de a identifica soluții. Din informațiile prezentate nu reiese în ce formă ar putea fi acordat ajutorul destinat firmelor.",
     "importance_score": 28.0,
-    "top_rank": 176,
+    "top_rank": 175,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11214,7 +11177,7 @@
     "lead_ro": "Comitetul guvernamental irakian pentru mass-media și comunicații a interzis miercuri jocul Grand Theft Auto VI și a avertizat împotriva distribuirii acestuia. Autoritățile și-au motivat decizia prin scenele violente și prin conținutul pe care îl consideră incompatibil cu normele sociale.",
     "content_ro": "• **Autoritățile irakiene au interzis miercuri GTA VI și au avertizat că jocul nu trebuie distribuit.** Măsura a fost adoptată de Comitetul pentru Mass-Media și Comunicații al guvernului, iar informația a fost transmisă de agenția oficială INA.\n\n• **Protejarea copiilor și a minorilor a fost prezentată drept unul dintre motivele principale ale deciziei.** Comitetul a invocat responsabilitățile sale legale de supraveghere a conținutului digital și a susținut că jocul contravine unor norme legate de morala publică și valorile sociale.\n\n• **Printre elementele contestate de autorități se numără infracțiunile, agresiunile și scenele violente.** Jocul include, de asemenea, sânge, nuditate, conținut sexual, limbaj vulgar și reprezentări ale consumului de droguri și alcool. Acesta nu este recomandat persoanelor sub 17 ani.\n\n• **Acțiunea se desfășoară într-un oraș întins, iar jucătorii pot participa la misiuni legate de grupări criminale.** Activitățile descrise includ furtul de mașini și organizarea de jafuri. Titlul Rockstar Games a apărut în noiembrie, la 13 ani după precedentul episod major al francizei.\n\n• **Potrivit editorului, vânzările cu amănuntul au însumat 3,79 miliarde de dolari în prima zi.** Jocul a atras și critici din partea celor care consideră că prezintă favorabil violența și comportamentul infracțional. Accesul la seria Grand Theft Auto a fost limitat anterior în Thailanda și Japonia, iar jocurile nu sunt comercializate oficial în China.",
     "importance_score": 28.0,
-    "top_rank": 177,
+    "top_rank": 176,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11247,7 +11210,7 @@
     "lead_ro": "Două persoane au rămas încarcerate, una fiind inconştientă, după un accident rutier în care au fost implicate un utilaj de deszăpezire şi o maşină.",
     "content_ro": "Două persoane au rămas încarcerate, una fiind inconştientă, după un accident rutier în care au fost implicate un utilaj de deszăpezire şi o maşină.",
     "importance_score": 28.0,
-    "top_rank": 178,
+    "top_rank": 177,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11290,7 +11253,7 @@
     "lead_ro": "Premierul Luca Niculescu a preluat conducerea interimară a Ministerului Energiei după publicarea decretului de numire. El a anunțat majorarea planificată a voucherelor pentru electricitate, discuții privind sprijinul pentru industrie și monitorizarea aprovizionării în timpul iernii.",
     "content_ro": "• **Premierul Luca Niculescu a preluat temporar conducerea Ministerului Energiei**, după ce președintele Nicușor Dan a semnat decretul de numire și a luat act de demisia lui Dumitru Chisăliță. Actul privind interimatul a fost publicat în Monitorul Oficial.\n\n• **Valoarea lunară a voucherelor pentru electricitate ar urma să crească de la 50 la 100 de lei** în ianuarie, februarie și martie. Niculescu a spus că măsura va fi supusă aprobării în următoarea ședință de Guvern și ar putea viza peste 715.000 de gospodării vulnerabile.\n\n• **Guvernul caută formule de sprijin și pentru companiile cu un consum ridicat de energie.** Casian Nițulescu, secretar de stat, a primit sarcina de a discuta la Bruxelles cu partenerii europeni despre variante de ajutor pentru industrie. Demersul urmărește protejarea competitivității firmelor și menținerea locurilor de muncă.\n\n• **Aprovizionarea cu gaze naturale și energie electrică pe durata iernii este urmărită de premier împreună cu instituțiile responsabile.** Niculescu a afirmat că autoritățile trebuie să asigure resursele necesare atât populației, cât și economiei pe parcursul sezonului rece.\n\n• **Dumitru Chisăliță și-a anunțat demisia pe 6 decembrie**, invocând motive personale și principiile care i-au ghidat activitatea. La plecare, el a susținut necesitatea unei administrații energetice independente, profesioniste și orientate spre interesul public.",
     "importance_score": 28.0,
-    "top_rank": 179,
+    "top_rank": 178,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11333,7 +11296,7 @@
     "lead_ro": "Ministerul Energiei a solicitat verificarea ofertelor furnizorilor după ce comparatorul ANRE a afișat prețuri cu diferențe considerabile. În paralel, Guvernul pregătește extinderea sprijinului pentru consumatorii vulnerabili și menținerea tarifelor administrate la gaze până la sfârșitul iernii.",
     "content_ro": "• **Comparatorul ANRE a afișat oferte cuprinse între 1,21 și 2,50 lei/kWh.** Valorile includ TVA. Pavel-Casian Nițulescu, secretar de stat în Ministerul Energiei, a prezentat aceste date miercuri, după reuniunea Comandamentului energetic de iarnă, și a cerut verificarea ofertelor furnizorilor.\n\n• **Ministerul solicită controlarea prețurilor prevăzute în contractele operatorilor.** Nițulescu a afirmat că distanța dintre ofertele de pe piață poate influența semnificativ facturile populației. El a cerut instituțiilor competente, inclusiv administrației fiscale și Consiliului Concurenței, să analizeze condițiile contractuale aplicate de companii.\n\n• **Executivul intenționează să mărească ajutorul destinat consumatorilor vulnerabili.** Potrivit secretarului de stat, tarifele administrate la gaze naturale vor rămâne neschimbate până la încheierea iernii. Măsura este prezentată ca o protecție pentru gospodării în perioada sezonului rece.\n\n• **Menținerea tarifelor la gaze se aplică și operatorilor care produc energie termică.** Pentru aceștia, prețurile administrate sunt păstrate în baza Ordonanței nr. 12/2026. Astfel, măsurile anunțate pentru iarnă includ și companiile implicate în producția de energie termică.\n\n• **Autoritățile continuă discuțiile despre sprijinirea consumatorilor industriali.** Atenția se îndreaptă în special către întreprinderile cu un consum ridicat de energie. Consultările au loc în România, cu participarea producătorilor, a marilor consumatori și a Guvernului, dar și la nivel european, cu implicarea reprezentanților țării.",
     "importance_score": 28.0,
-    "top_rank": 180,
+    "top_rank": 179,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11366,7 +11329,7 @@
     "lead_ro": "Lidera partidului AfD, cunoscută pentru politicile antiimigrație și discursurile critice la adresa românilor care lucrează în Germania, a declarat, după victoria premierului saxon Ulrich Siegmund, că …",
     "content_ro": "Lidera partidului AfD, cunoscută pentru politicile antiimigrație și discursurile critice la adresa românilor care lucrează în Germania, a declarat, după victoria premierului saxon Ulrich Siegmund, că participarea în guvern la nivel federal poate aduce schimbări profunde, mai ales în ceea ce privește Uniunea Europeană.",
     "importance_score": 28.0,
-    "top_rank": 181,
+    "top_rank": 180,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11409,7 +11372,7 @@
     "lead_ro": "Votul din Camera Deputaților referitor la eliminarea CASS pentru mame și veterani a fost urmat de controverse în Partidul Național Liberal. Discuția s-a concentrat asupra retragerii cartelelor de vot și asupra persoanei care ar fi decis această măsură.",
     "content_ro": "• **Votul a generat tensiuni în interiorul PNL:** Camera Deputaților a dezbătut eliminarea contribuției de sănătate, cunoscută drept CASS, pentru mame și veterani. Controversa a vizat modul în care parlamentarii liberali au fost coordonați și felul în care au participat la vot.\n\n• **O relatare de presă a susținut că Ilie Bolojan ar fi cerut retragerea cartelelor:** potrivit informațiilor publicate de Adevărul, Gabriel Andronache ar fi discutat separat cu deputații liberali înaintea votului final și le-ar fi transmis că premierul dorește ca aceștia să scoată cartelele și să nu voteze proiectele.\n\n• **Daniel Fenechiu a negat că premierul ar fi dat o asemenea dispoziție:** liderul senatorilor PNL a arătat că votul a avut loc în Camera Deputaților și a spus că a stat în permanență lângă Bolojan. Declarația sa a contrazis informația potrivit căreia premierul ar fi cerut retragerea cartelelor.\n\n• **Andronache a prezentat retragerea cartelelor drept hotărârea grupului parlamentar:** liderul deputaților PNL a explicat că gestul a fost un protest față de PSD și AUR. Potrivit acestuia, cele două formațiuni nu au susținut majorarea pragului până la care pot fi acordate indemnizațiile pentru mame.\n\n• **În centrul disputei s-a aflat și un amendament propus de parlamentari USR:** Andronache a spus că liberalii susțineau această inițiativă, prin care mamele ar fi putut beneficia de indemnizații mai mari. Relatările disponibile diferă însă în privința faptului dacă retragerea cartelelor a fost decisă de grupul PNL sau la cererea lui Bolojan.",
     "importance_score": 28.0,
-    "top_rank": 182,
+    "top_rank": 181,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11452,7 +11415,7 @@
     "lead_ro": "La o ceremonie organizată la Kremlin, Vladimir Putin și-a exprimat încrederea într-o victorie a Rusiei și a spus că Moscova va decide termenii încheierii conflictului. Conducerea militară rusă a anunțat înaintări teritoriale, însă aceste afirmații sunt contestate de Kiev și de experți occidentali.",
     "content_ro": "• **Putin a afirmat, la un eveniment desfășurat la Kremlin, că se așteaptă la victoria Rusiei.** Potrivit președintelui rus, Moscova va stabili condițiile pentru încheierea conflictului, fără să indice un calendar sau măsuri concrete prin care ar urma să atingă acest obiectiv.\n\n• **Liderul rus susține că armata sa deține inițiativa strategică pe toate sectoarele frontului.** El a declarat că obiectivele militare stabilite la începutul războiului trebuie îndeplinite și a prezentat preluarea completă a regiunii Donețk drept una dintre priorități.\n\n• **Valeri Gherasimov a anunțat că forțele ruse au cucerit Orihiv.** Șeful armatei a mai susținut că unități de asalt ale trupelor aeropurtate au ajuns la mai puțin de doi kilometri de marginea orașului Zaporojie. Aceste informații provin dintr-o relatare a conducerii militare ruse și nu sunt confirmate independent în material.\n\n• **Moscova a revendicat noi progrese teritoriale în Ucraina, dar bilanțul său este contestat.** Kievul și experți occidentali pun la îndoială datele prezentate de Rusia. Potrivit sursei, Sloviansk și Kramatorsk, două centre importante din regiunea Donețk, se află în continuare sub control ucrainean.\n\n• **Putin a recunoscut că operațiunile militare implică pericole și pierderi.** În cadrul ceremoniei, el a acordat unor militari distincții, inclusiv medalii Steaua Roșie pentru rezultate pe front, și a subliniat importanța comemorării celor căzuți.",
     "importance_score": 28.0,
-    "top_rank": 183,
+    "top_rank": 182,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11495,7 +11458,7 @@
     "lead_ro": "Un incendiu a izbucnit pe șantierul ansamblului Astorium Life, în Sectorul 3 al Bucureștiului. Potrivit dezvoltatorului, nu au existat persoane rănite, focul a fost stins, iar termenul de predare a locuințelor nu se modifică.",
     "content_ro": "• **Incendiul a cuprins fațada blocului D, aflat în construcție**, pe șantierul ansamblului Astorium Life de pe Drumul Gura Caliței, în Sectorul 3 al Capitalei. Imobilul nu era finalizat în momentul producerii incidentului.\n\n• **Nu au fost semnalate victime.** Echipaje ale ISU București-Ilfov au intervenit la fața locului, iar dezvoltatorul a anunțat că incendiul a fost stins integral și că situația a ajuns sub control.\n\n• **Evaluarea inițială indică pagube materiale reduse.** Conform comunicării companiei, reparațiile necesare ar avea o amploare limitată, însă vor fi realizate după încheierea verificărilor oficiale.\n\n• **Cercetările autorităților nu erau încheiate la momentul informării.** Astorium a precizat că oferă sprijin instituțiilor competente și că va interveni pentru remedierea daunelor după finalizarea verificărilor. Comunicatul nu a menționat cauza izbucnirii focului.\n\n• **Termenul contractual pentru predarea apartamentelor rămâne, potrivit dezvoltatorului, neschimbat.** Compania afirmă că păstrează calendarul convenit și că va comunica ulterior informații relevante, dacă vor apărea noi date despre incident.",
     "importance_score": 28.0,
-    "top_rank": 184,
+    "top_rank": 183,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11537,7 +11500,7 @@
     "lead_ro": "Noul parlament israelian a programat pentru joi votul de încredere privind guvernul propus de Gadi Eisenkot. Miercuri, legislativul a anulat definitiv patru legi asociate reformei judiciare promovate de Benjamin Netanyahu.",
     "content_ro": "• **Votul de încredere pentru guvernul lui Gadi Eisenkot este prevăzut pentru joi.** Președintele parlamentului a convocat o ședință specială, iar scrutinul a fost adus înaintea termenului-limită stabilit anterior pentru 14 decembrie.\n\n• **Knessetul a abrogat miercuri patru legi legate de reforma judiciară a guvernului Netanyahu.** Reforma provocase anterior proteste ample în Israel. Partidul lui Eisenkot a transmis că noua conducere își propune să remedieze efectele măsurilor adoptate de executivul aflat la putere.\n\n• **Eisenkot trebuie să adune sprijin suficient pentru învestire.** În parlamentul cu 120 de membri sunt necesare cel puțin 61 de voturi. Susținerea celor șapte deputați ultraortodocși i-ar asigura 54 de voturi, astfel că ar mai avea nevoie de sprijin, posibil inclusiv din partea unor partide arabe.\n\n• **Serviciul militar obligatoriu este un subiect disputat în negocierile cu formațiunea ultraortodoxă.** În campanie, Eisenkot a promis eliminarea scutirii de care beneficiază o mare parte dintre bărbații ultraortodocși. Liderii religioși susțin însă că aceștia ar trebui să se concentreze asupra studiului religios.\n\n• **Eisenkot conduce o alianță de politicieni din mai multe zone ale spectrului politic, unită de obiectivul înlăturării lui Netanyahu.** Noul cabinet ar urma să fie unul minoritar, iar anularea reformei judiciare se numără printre prioritățile anunțate.",
     "importance_score": 28.0,
-    "top_rank": 185,
+    "top_rank": 184,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11579,7 +11542,7 @@
     "lead_ro": "Un incendiu a izbucnit miercuri după-amiază într-o hală nefolosită din Ploiești. Fumul dens a determinat autoritățile să avertizeze populația prin RO-ALERT, iar până la momentul informării nu fuseseră raportate victime.",
     "content_ro": "• **Miercuri după-amiază, un incendiu a cuprins o hală dezafectată din municipiul Ploiești.** Potrivit informațiilor comunicate de autorități, focul a afectat deșeuri din cauciuc aflate în interiorul clădirii.\n\n• **Cantitatea mare de fum degajată a determinat transmiterea unei avertizări RO-ALERT.** Mesajul a fost destinat informării locuitorilor din zonă, în timp ce pompierii acționau la locul incendiului.\n\n• **Nu au fost semnalate persoane rănite sau decedate în relatările disponibile.** Autoritățile au precizat că, la momentul informării, nu se înregistraseră victime în urma evenimentului.\n\n• **La intervenție au fost trimise echipe din Ploiești și din localitățile din apropiere.** Au participat detașamentele 1 și 2 din Ploiești, alături de pompieri veniți din Urlați și Lipănești.\n\n• **Pentru stingere au fost mobilizate în total șase autospeciale.** Dispozitivul a inclus și un vehicul S42, o ambulanță SMURD și o autospecială destinată intervențiilor de descarcerare; autoritățile au anunțat că operațiunea era în desfășurare.",
     "importance_score": 25.0,
-    "top_rank": 186,
+    "top_rank": 185,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11621,7 +11584,7 @@
     "lead_ro": "Camera Deputaților a adoptat miercuri proiectul care înlătură supraimpozitarea contractelor cu timp parțial. Fiind for decizional, instituția trimite legea președintelui României pentru promulgare.",
     "content_ro": "• **Camera Deputaților a aprobat miercuri proiectul referitor la taxarea muncii part-time.** Votul a fost dat de camera cu rol decizional, iar următoarea etapă este transmiterea legii către președintele României pentru promulgare.\n\n• **Raluca Turcan, deputată a Partidului Național Liberal, s-a numărat printre inițiatorii propunerii.** Ea a susținut că sistemul fiscal vizat afecta companiile și a asociat situația cu dificultățile întâmpinate de tineri pe piața muncii.\n\n• **Turcan a comparat ponderea contractelor part-time din România cu media Uniunii Europene.** Potrivit cifrelor prezentate de aceasta, în România proporția depășește puțin 2%, în timp ce nivelul mediu european este de circa 17%.\n\n• **Deputata a enumerat categorii pentru care programul redus poate fi relevant.** Între acestea se află tinerii aflați la început de carieră, părinții care revin treptat la serviciu, persoanele care își completează veniturile și cele cu responsabilități de îngrijire.\n\n• **Susținătorii proiectului pledează pentru contribuții raportate la timpul efectiv lucrat.** Turcan a criticat situația în care pentru câteva ore de muncă se ajungea la calcularea unor obligații legate de salariul minim integral. După votul din Parlament, promulgarea prezidențială este pasul următor.",
     "importance_score": 25.0,
-    "top_rank": 187,
+    "top_rank": 186,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11664,7 +11627,7 @@
     "lead_ro": "Ali Karimli, șeful Partidului Frontului Popular din Azerbaidjan, a fost condamnat la 17 ani pentru complot în vederea organizării unei lovituri de stat. Adjunctul său, Mammad Ibrahim, a primit 15 ani, iar partidul afirmă că peste 20 de susținători au fost reținuți la Baku după verdict.",
     "content_ro": "• **Ali Karimli a fost condamnat la 17 ani de închisoare.** Liderul Partidului Frontului Popular din Azerbaidjan a fost găsit vinovat, marți, de organizarea unui complot pentru o lovitură de stat. El a respins acuzațiile.\n\n• **Karimli s-a pronunțat împotriva schimbării violente a guvernului.** Într-un mesaj publicat pe platforma X, a spus că urmărește schimbarea conducerii și creșterea rolului politic al populației, dar nu prin folosirea violenței.\n\n• **Mammad Ibrahim a primit o pedeapsă de 15 ani.** Adjunctul liderului partidului a fost condamnat în același dosar și pentru aceleași acuzații.\n\n• **Partidul susține că peste 20 de simpatizanți au fost reținuți.** Potrivit formațiunii, intervențiile au avut loc la Baku, în timpul unei manifestații organizate după pronunțarea sentinței. Numărul este prezentat ca afirmație a partidului de opoziție.\n\n• **Procesul este contestat pe fondul disputelor privind drepturile opoziției.** Guvernului i s-a reproșat că befolyásolta? Nu; acuzația publică potrivit căreia ar fi influențat procedura și a urmărit pedepsirea criticilor lui Ilham Aliyev rămâne o acuzație. Aliyev conduce țara de peste două decenii; înaintea lui, tatăl său, Heydar Aliyev, a fost la conducere timp de zece ani. Curtea Europeană a Drepturilor Omului a condamnat în repetate rânduri Azerbaidjanul pentru încălcarea drepturilor disidenților și ale politicienilor din opoziție.",
     "importance_score": 25.0,
-    "top_rank": 188,
+    "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11706,7 +11669,7 @@
     "lead_ro": "Executivul britanic urmează să prezinte un plan național de securitate cibernetică, cu peste 40 de măsuri pentru companii și administrații. Printre prevederi se numără interzicerea plății răscumpărărilor în sectorul public și înființarea la Manchester a unui centru dedicat securității cibernetice legate de inteligența artificială.",
     "content_ro": "• **Guvernul britanic prezintă miercuri planul național**, care reunește peste 40 de măsuri pentru firme și instituții publice. Dan Jarvis, ministrul securității, urmează să explice programul în fața unor reprezentanți ai companiilor, la Londra. Inițiativa vine pe fondul intensificării atacurilor informatice și al riscurilor asociate inteligenței artificiale.\n\n• **Plata răscumpărărilor după atacuri ransomware ar urma să fie interzisă în sectorul public.** Măsura ar viza inclusiv școlile, spitalele și operatorii de infrastructuri esențiale. Interdicția fusese anunțată la 3 decembrie și urmărește să reducă stimulentul financiar al infractorilor.\n\n• **Întreprinderile mici și mijlocii ar avea obligația să raporteze atacurile ransomware.** În astfel de incidente, atacatorii blochează datele victimelor prin criptare și solicită bani pentru deblocarea lor. Potrivit planului, raportarea ar contribui la slăbirea modelului financiar folosit de infractori.\n\n• **La Manchester este prevăzut un centru nou, axat pe securitatea cibernetică și inteligența artificială.** Planul a fost elaborat cu participarea serviciilor de informații, a forțelor de ordine și a peste 500 de companii. Potrivit ministrului, vulnerabilitățile scoase la iveală de AI nu pot fi remediate doar prin reglementarea acestei tehnologii; este necesară și îmbunătățirea standardelor de securitate din administrație și din sectorul privat.\n\n• **Mai multe instituții și companii britanice au fost vizate de atacuri informatice.** British Library, Royal Mail și Transport for London s-au numărat printre ținte, atacurile urmărind obținerea de bani. Ministerul Muncii a fost recent afectat de un atac asistat de AI, iar constructorul auto Jaguar Land Rover a fost vizat în anul precedent.",
     "importance_score": 25.0,
-    "top_rank": 189,
+    "top_rank": 188,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11749,7 +11712,7 @@
     "lead_ro": "Transformarea fostului cămin muncitoresc Mociur din Reșița a primit o distincție la SHARE Architecture Awards 2026, eveniment organizat la Londra. Proiectul realizat de biroul The Unit pentru municipalitate a creat 50 de apartamente prin renovarea clădirii existente.",
     "content_ro": "• **Proiectul Mociur a fost remarcat la SHARE Architecture Awards 2026:** echipa de arhitectură The Unit a primit distincția „Highly Commended”, acordată de juriu unui grup de trei proiecte. Lucrarea din Reșița a fost menționată și în categoria dedicată clădirilor rezidențiale finalizate.\n\n• **Investiția se află într-o zonă defavorizată a municipiului Reșița.** The Unit a proiectat intervenția la solicitarea primăriei, ca parte a unei inițiative de revitalizare urbană și incluziune socială. Proiectul a urmărit atât refacerea unei clădiri de locuințe, cât și reorganizarea spațiului din jurul acesteia.\n\n• **Lucrările au fost încheiate în decembrie 2025.** Fostul cămin muncitoresc a fost renovat integral, iar o clădire învecinată, ajunsă într-o stare avansată de degradare, a fost demolată. Eliberarea terenului a permis amenajarea mai coerentă a zonei urbane.\n\n• **Cele 90 de spații locative rudimentare au fost înlocuite cu 50 de apartamente moderne.** Fiecare locuință are bucătărie, baie și balcon propriu. Configurația cuprinde 12 garsoniere, 28 de apartamente cu două camere și 10 cu trei camere, pentru a răspunde unor tipuri diferite de nevoi locative.",
     "importance_score": 25.0,
-    "top_rank": 190,
+    "top_rank": 189,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11791,7 +11754,7 @@
     "lead_ro": "Tribunalul București analizează pe 9 decembrie solicitarea senatoarei Nicoleta Pauliuc de a suspenda efectele unei hotărâri adoptate de PNL la 8 noiembrie. Pauliuc a fost scoasă din grupul parlamentar liberal pe 25 noiembrie, după ce nu a renunțat la acțiunile în instanță împotriva unor decizii ale conducerii partidului.",
     "content_ro": "• **Pauliuc solicită suspendarea efectelor hotărârii PNL din 8 noiembrie.** Tribunalul București începe examinarea cererii pe 9 decembrie, după ce senatoarea a deschis procesul în 25 noiembrie.\n\n• **Senatoarea a fost exclusă din grupul parlamentar liberal în 25 noiembrie.** Monica Anisie a fost vizată de aceeași măsură. Potrivit informațiilor publicate, cele două nu au retras procesele deschise anterior împotriva unor decizii ale partidului și au fost înlocuite și în comisiile parlamentare din care făceau parte.\n\n• **Conducerea națională a PNL stabilise un termen de zece zile pentru retragerea contestațiilor.** Hotărârea din 8 noiembrie le cerea liberalilor care atacaseră decizii ale partidului să își retragă acțiunile și să își clarifice poziția politică. Ilie Bolojan a afirmat ulterior că nerespectarea cerinței putea duce la excluderea din grupurile parlamentare.\n\n• **Un grup de 16 liberali a contestat în instanță măsuri ale conducerii partidului.** Printre aceștia se numără Pauliuc, Anisie, Alina Gorghiu, Ionuț Stroe și Andrei Baciu. Acțiunile au vizat mai multe hotărâri, inclusiv măsuri disciplinare adoptate de formațiune.\n\n• **Unele dintre litigiile liberalilor au avut legătură cu susținerea guvernului propus de Adrian Veștea.** Cererea aflată acum pe rol urmărește suspendarea efectelor hotărârii din 8 noiembrie pe durata procesului; informațiile publicate nu indică faptul că instanța ar fi soluționat deja solicitarea.",
     "importance_score": 25.0,
-    "top_rank": 191,
+    "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -11833,6 +11796,48 @@
     "lead_ro": "O ambulanță care se deplasa spre Câmpulung Muscel a luat foc marți seară pe A1, pe sensul către Pitești. Pacientul și membrii echipajului au ieșit nevătămați, iar cauza incendiului urmează să fie stabilită în urma cercetărilor.",
     "content_ro": "• **Incendiul s-a produs marți seară, la kilometrul 107 al autostrăzii A1, pe direcția Pitești.** Ambulanța aparținea stației din Câmpulung Muscel și revenea din București, unde transportase un pacient pentru un consult medical.\n\n• **După ce a observat o problemă la vehicul, șoferul a oprit pe banda de urgență.** Din zona motorului a ieșit mai întâi fum, apoi au apărut flăcările. Conducătorul auto a încercat să le stingă cu extinctorul din dotare, însă focul s-a extins.\n\n• **Pacientul și cei trei membri ai echipajului au coborât în siguranță, fără să fie rănite persoane.** Înainte ca incendiul să cuprindă ambulanța, au fost recuperate mai multe echipamente medicale, inclusiv butelia de oxigen și defibrilatorul. Un alt echipaj a preluat pacientul și personalul medical.\n\n• **Pompierii au intervenit la fața locului, iar traficul din zonă a fost oprit temporar.** Flăcările au avariat aproape în întregime autospeciala.\n\n• **Vehiculul avea 14 ani și depășise 600.000 de kilometri.** Motorul fusese recondiționat, iar în ziua incidentului ambulanța ajunsese la service pentru o defecțiune a sistemului de încălzire. O verificare tehnică urmează să determine cauza izbucnirii focului.",
     "importance_score": 25.0,
+    "top_rank": 191,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_2ebcc6ae82",
+    "slug": "harminchat-uj-jarmuvet-kapott-a-roman-hatarrendeszet-2ebcc6",
+    "tags": [
+      "politia-frontiera",
+      "stream-2",
+      "autospeciale",
+      "securitate-frontiera"
+    ],
+    "fingerprint": "43012f25d7f87afa0b2c6716b1d7cacf",
+    "synth_links": [
+      "https://www.mediafax.ro/stirile-zilei/36-de-autospeciale-noi-pentru-politia-de-frontiera-investitie-de-peste-7-milioane-de-lei-23857138",
+      "https://www.news.ro/eveniment/politia-de-frontiera-primeste-36-de-autospeciale-noi-pentru-interventii-in-zone-cu-teren-dificil-marian-neacsu-la-frontiera-fiecare-minut-conteaza-1922403509452026121923043025"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "36 de autospeciale noi pentru Poliția de Frontieră. Investiție de peste 7 milioane de lei",
+        "link": "https://www.mediafax.ro/stirile-zilei/36-de-autospeciale-noi-pentru-politia-de-frontiera-investitie-de-peste-7-milioane-de-lei-23857138"
+      },
+      {
+        "source": "News.ro",
+        "title": "Poliţia de Frontieră primeşte 36 de autospeciale noi pentru intervenţii în zone cu teren dificil / Marian Neacşu: La frontieră, fiecare minut contează",
+        "link": "https://www.news.ro/eveniment/politia-de-frontiera-primeste-36-de-autospeciale-noi-pentru-interventii-in-zone-cu-teren-dificil-marian-neacsu-la-frontiera-fiecare-minut-conteaza-1922403509452026121923043025"
+      }
+    ],
+    "published_at": 1796837745,
+    "title_hu": "Harminchat új járművet kapott a román határrendészet",
+    "lead_hu": "December 9-én 36 új szolgálati járművet mutattak be a román határrendészet számára Bukarest-Băneasa képzési központjában. A STREAM 2 európai projektből beszerzett flotta értéke meghaladja a 7,6 millió lejt.",
+    "content_hu": "• **Harminchat új járművel bővült a román határrendészet eszközállománya.** A speciális autókat december 9-én mutatták be a Bukarest-Băneasa területén működő képzési és továbbképzési központban, ahol Marian Neacșu belügyminiszter is részt vett az eseményen.\n\n• **A beszerzés célja a nehezen megközelíthető területeken végzett határőrizeti munka támogatása.** A járművekkel a szolgálatot teljesítők könnyebben juthatnak el olyan helyekre, ahol a terepviszonyok akadályozzák a közlekedést, és gyorsabban reagálhatnak a műveleti feladatokra.\n\n• **A flotta a STREAM 2 európai projekt keretében érkezett.** A 36 gépkocsi együttes értéke meghaladja a 7,6 millió lejt; a beszerzés részleteiről a belügyminisztérium adott tájékoztatást az esemény kapcsán.\n\n• **Neacșu a határőrizeti munka támogatásának részeként beszélt az új felszerelésről.** A miniszter szerint a korszerűbb járművek és a személyzet felkészítése egyaránt hozzájárul a hatékonyabb szolgálathoz, és köszönetet mondott a határrendészek mindennapi munkájáért.\n\n• **A járműbeszerzés egy szélesebb modernizációs folyamatba illeszkedik.** A minisztérium közlése szerint szeptemberben ugyanebben a központban adták át a közel 17 millió lejből felújított adminisztratív pavilont; a beruházást az országos helyreállítási terv finanszírozta.",
+    "title_ro": "Poliția de Frontieră a primit 36 de autospeciale noi",
+    "lead_ro": "La 9 decembrie au fost prezentate 36 de autospeciale destinate Poliției de Frontieră, la centrul de pregătire din București–Băneasa. Vehiculele au fost achiziționate prin proiectul european STREAM 2, iar valoarea lor depășește 7,6 milioane de lei.",
+    "content_ro": "• **Poliția de Frontieră și-a completat dotarea cu 36 de vehicule noi.** Autospecialele au fost prezentate pe 9 decembrie la Centrul de Pregătire și Perfecționare a Cadrelor București–Băneasa. La eveniment a participat și ministrul Afacerilor Interne, Marian Neacșu.\n\n• **Noile vehicule sunt destinate intervențiilor în zone greu accesibile.** Potrivit informațiilor comunicate de Ministerul Afacerilor Interne, acestea îi vor ajuta pe polițiștii de frontieră să ajungă în locuri unde terenul îngreunează deplasarea și să răspundă mai repede în misiunile operative.\n\n• **Autospecialele au fost cumpărate prin proiectul european STREAM 2.** Valoarea cumulată a celor 36 de vehicule este de peste 7,6 milioane de lei, conform datelor prezentate de minister cu ocazia evenimentului.\n\n• **Ministrul a prezentat dotarea ca parte a sprijinului acordat personalului de frontieră.** Neacșu a evidențiat rolul echipamentelor și al pregătirii profesionale pentru activitatea polițiștilor și le-a mulțumit acestora pentru munca depusă zilnic.\n\n• **Achiziția se înscrie într-un proces mai amplu de modernizare a infrastructurii.** Ministerul a amintit că în septembrie a fost inaugurat, în același centru, Pavilionul Administrativ, renovat cu aproape 17 milioane de lei prin Planul Național de Redresare și Reziliență.",
+    "importance_score": 23.0,
     "top_rank": 192,
     "is_top_hero": false,
     "is_top_list": true
@@ -13872,7 +13877,7 @@
     "title_ro": "Ninsoarea viscolită pune probleme șoferilor în Botoșani. Drumarii intervin cu 36 de utilaje",
     "lead_ro": "Mai multe drumuri naționale din județul Botoșani sunt afectate de viscol, iar pe anumite sectoare carosabilul este acoperit cu zăpadă viscolită. Drumarii intervin cu 36 de utilaje și material antidera…",
     "content_ro": "Mai multe drumuri naționale din județul Botoșani sunt afectate de viscol, iar pe anumite sectoare carosabilul este acoperit cu zăpadă viscolită. Drumarii intervin cu 36 de utilaje și material antiderapant.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 243,
     "is_top_hero": false,
     "is_top_list": true
@@ -36636,34 +36641,6 @@
     "title_ro": "Motorina va rămâne scumpă și în 2027. Noua prognoză a americanilor și ce înseamnă aceasta pentru România",
     "lead_ro": "Prețurile motorinei și benzinei vor rămâne semnificativ peste nivelurile anterioare războiului din Iran și în 2027, potrivit celei mai recente prognoze publicate de autoritățile americane. Perspective…",
     "content_ro": "Prețurile motorinei și benzinei vor rămâne semnificativ peste nivelurile anterioare războiului din Iran și în 2027, potrivit celei mai recente prognoze publicate de autoritățile americane. Perspectivele nu sunt încurajatoare nici pentru România, unde un litru de motorină costă în medie peste 10 lei, în ciuda reducerii temporare a accizei.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5526757f1f",
-    "slug": "jucariile-periculoase-de-sub-brad-de-ce-conteaza-d-552675",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Jucăriile periculoase de sub brad. De ce contează de unde cumpărăm cadourile de Crăciun",
-        "link": "https://adevarul.ro/economie/jucariile-periculoase-de-sub-brad-de-ce-conteaza-2577036.html"
-      }
-    ],
-    "published_at": 1796772805,
-    "title_hu": "Jucăriile periculoase de sub brad. De ce contează de unde cumpărăm cadourile de Crăciun",
-    "lead_hu": "Jucăriile sunt a doua categorie de produse periculoase cel mai frecvent semnalată în Uniunea Europeană. Piesele mici care se pot desprinde și substanțele chimice periculoase se numără printre riscuril…",
-    "content_hu": "Jucăriile sunt a doua categorie de produse periculoase cel mai frecvent semnalată în Uniunea Europeană. Piesele mici care se pot desprinde și substanțele chimice periculoase se numără printre riscurile la care pot fi expuși copiii.",
-    "title_ro": "Jucăriile periculoase de sub brad. De ce contează de unde cumpărăm cadourile de Crăciun",
-    "lead_ro": "Jucăriile sunt a doua categorie de produse periculoase cel mai frecvent semnalată în Uniunea Europeană. Piesele mici care se pot desprinde și substanțele chimice periculoase se numără printre riscuril…",
-    "content_ro": "Jucăriile sunt a doua categorie de produse periculoase cel mai frecvent semnalată în Uniunea Europeană. Piesele mici care se pot desprinde și substanțele chimice periculoase se numără printre riscurile la care pot fi expuși copiii.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
