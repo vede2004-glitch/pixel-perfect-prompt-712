@@ -1764,6 +1764,126 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_4bdc563718",
+    "slug": "simion-es-az-aur-vezet-a-felmeresben-dan-ujrazasrol-beszelt-4bdc56",
+    "tags": [
+      "politica",
+      "sondaje",
+      "alegeri",
+      "inteligenta-artificiala",
+      "romania"
+    ],
+    "fingerprint": "9b82915460e587074076be89fa117f51",
+    "synth_links": [
+      "https://adevarul.ro/politica/presedintii-nu-guverneaza-in-europa-un-2578033.html",
+      "https://adevarul.ro/stiri-interne/societate/romanii-se-considera-mai-inteligenti-decat-alte-2577878.html",
+      "https://maszol.ro/belfold/A-demokracia-paradoxona-37-evvel-a-rendszervaltas-utan-a-60-szazalek-tamogatja-a-diktaturat",
+      "https://maszol.ro/eletmod/Egyre-tobb-romaniai-hasznalja-a-mesterseges-intelligenciat-de-egyre-kevesbe-biznak-benne",
+      "https://stirileprotv.ro/divers/tot-mai-multi-romani-folosesc-ia-in-activitatile-de-zi-cu-zi-dar-nu-au-incredere-deplina-in-informatiile-generate.html",
+      "https://www.digi24.ro/stiri/actualitate/politica/cum-voteaza-romanii-in-functie-de-studii-pe-cine-aleg-cei-mai-multi-oameni-cu-un-nivel-redus-de-scolarizare-cercetare-4074239",
+      "https://www.mediafax.ro/politic/un-consilier-al-lui-nicusor-dan-explica-unde-se-afla-adevarata-putere-in-romania-presedintii-nu-guverneaza-in-europa-se-poate-si-mai-rau-23857569",
+      "https://www.mediafax.ro/stirile-zilei/nicusor-dan-isi-doreste-al-doilea-mandat-la-cotroceni-ce-spune-despre-formarea-unui-partid-prezidential-23857879",
+      "https://www.sfin.ro/majoritatea-parlamentara-naumescu/"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 16,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Românii se consideră mai inteligenți decât alte popoare și cred că țara lor este nedreptățită. Ce arată cifrele unui studiu național",
+        "link": "https://adevarul.ro/stiri-interne/societate/romanii-se-considera-mai-inteligenti-decat-alte-2577878.html"
+      },
+      {
+        "source": "Maszol",
+        "title": "A demokrácia paradoxona 37 évvel a rendszerváltás után: a 60 százalék támogatja a diktatúrát",
+        "link": "https://maszol.ro/belfold/A-demokracia-paradoxona-37-evvel-a-rendszervaltas-utan-a-60-szazalek-tamogatja-a-diktaturat"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Numărul românilor care folosesc zilnic IA, în creștere, deși se tem că le-ar putea lua locurile de muncă",
+        "link": "https://stirileprotv.ro/divers/tot-mai-multi-romani-folosesc-ia-in-activitatile-de-zi-cu-zi-dar-nu-au-incredere-deplina-in-informatiile-generate.html"
+      },
+      {
+        "source": "Maszol",
+        "title": "Egyre több romániai használja a mesterséges intelligenciát, de egyre kevésbé bíznak benne",
+        "link": "https://maszol.ro/eletmod/Egyre-tobb-romaniai-hasznalja-a-mesterseges-intelligenciat-de-egyre-kevesbe-biznak-benne"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Un consilier al lui Nicușor Dan explică unde se află adevărata putere în România: „Președinții nu guvernează în Europa. Se poate și mai rău”",
+        "link": "https://www.mediafax.ro/politic/un-consilier-al-lui-nicusor-dan-explica-unde-se-afla-adevarata-putere-in-romania-presedintii-nu-guverneaza-in-europa-se-poate-si-mai-rau-23857569"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Consilierul lui Nicușor Dan: Puterea politică în România depinde de majoritatea parlamentară, nu de alegerile prezidențiale",
+        "link": "https://www.sfin.ro/majoritatea-parlamentara-naumescu/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "„Președinții nu guvernează în Europa”. Un consilier al lui Nicușor Dan explică de ce miza politică a României este la alegerile din 2028",
+        "link": "https://adevarul.ro/politica/presedintii-nu-guverneaza-in-europa-un-2578033.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Cum votează românii în funcție de studii. Pe cine aleg cei mai mulți oameni cu un nivel redus de școlarizare (cercetare)",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/cum-voteaza-romanii-in-functie-de-studii-pe-cine-aleg-cei-mai-multi-oameni-cu-un-nivel-redus-de-scolarizare-cercetare-4074239"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Nicușor Dan își dorește al doilea mandat la Cotroceni. Ce spune despre formarea unui partid prezidențial",
+        "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-isi-doreste-al-doilea-mandat-la-cotroceni-ce-spune-despre-formarea-unui-partid-prezidential-23857879"
+      },
+      {
+        "source": "Digi24",
+        "title": "60% dintre români vor dictatură: „Își doresc un lider puternic, fără Parlament și alegeri” (studiu în parteneriat cu UBB)",
+        "link": "https://www.digi24.ro/stiri/actualitate/60-dintre-romani-vor-dictatura-isi-doresc-un-lider-puternic-fara-parlament-si-alegeri-studiu-in-parteneriat-cu-ubb-4072271"
+      },
+      {
+        "source": "Digi24",
+        "title": "73% dintre români consideră că sunt mai inteligenți decât oamenii din alte țări. Câți cred că alții profită de România (cercetare)",
+        "link": "https://www.digi24.ro/stiri/73-dintre-romani-considera-ca-sunt-mai-inteligenti-decat-oamenii-din-alte-tari-cati-cred-ca-altii-profita-de-romania-cercetare-4072451"
+      },
+      {
+        "source": "Digi24",
+        "title": "Românii au cea mai multă încredere în George Simion: Nicușor Dan a pierdut teren. Pe locul al doilea nu este un lider politic (sondaj)",
+        "link": "https://www.digi24.ro/stiri/actualitate/politica/romanii-au-cea-mai-multa-incredere-in-george-simion-nicusor-dan-a-pierdut-teren-pe-locul-al-doilea-nu-este-un-lider-politic-sondaj-4071841"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "George Simion conduce clasamentul încrederii românilor; Nicușor Dan și Ilie Bolojan au scăzut față de vară",
+        "link": "https://www.sfin.ro/increderea-george-simion/"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Sondaj: George Simion, primul în încrederea românilor, AUR favorit în alegeri. Doar 10% dintre români sunt pentru democrație",
+        "link": "https://stirileprotv.ro/stiri/politic/sondaj-george-simion-primul-in-increderea-romanilor-aur-favorit-in-alegeri-doar-10-dintre-romani-sunt-pentru-democratie.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Cercetare sociologică suveranistă: 71% dintre români vor un „lider puternic”, iar 99% acuză privilegiile politicienilor",
+        "link": "https://stirileprotv.ro/stiri/politic/cercetare-sociologica-suveranista-71-dintre-romani-vor-un-lider-puternic-iar-99-acuza-privilegiile-politicienilor.html"
+      },
+      {
+        "source": "Maszol",
+        "title": "Kutatás: a nemzeti felsőbbrendűség érzése erősen befolyásolja a romániai választói preferenciákat",
+        "link": "https://maszol.ro/belfold/Kutatas-a-nemzeti-felsobbrenduseg-erzese-erosen-befolyasolja-a-romaniai-valasztoi-preferenciakat"
+      }
+    ],
+    "published_at": 1796927944,
+    "title_hu": "Simion és az AUR vezet a felmérésben, Dan újrázásról beszélt",
+    "lead_hu": "A decemberi kutatás George Simiont és az AUR-t mérte a legnépszerűbbnek, miközben Valentin Naumescu a parlamenti többség meghatározó szerepét emelte ki. Nicușor Dan elvi szinten támogatja egy második elnöki mandátum lehetőségét, egy új kutatás pedig az iskolázottság és a politikai értékek választási összefüggéseit vizsgálta.",
+    "content_hu": "• **Simion és az AUR az élen:** A december 4–6-i Poll/Int-felmérésben George Simion 31,1 százalékos bizalmi eredményt ért el; Laura Codruța Kovesi 27,6, Mugur Isărescu 27,5 százalékot kapott. Nicușor Dan támogatottsága július óta 24,2-ről 17,4 százalékra esett. Pártpreferenciáknál az AUR 36,6, a PSD 20 százalékon állt. A válaszadók több mint 71 százaléka szerint Románia rossz irányba halad.\n\n• **A parlament szabja meg a mozgásteret:** Valentin Naumescu elnöki tanácsadó szerint a törvényhozási döntések és több fontos állami kinevezés a parlamenti többségtől függ. A 2024. decemberi választási eredmény alakította ki a jelenlegi erőviszonyokat; a következő, 2028-as voksolás után stabil vagy változó összetételű többség is létrejöhet.\n\n• **Dan második mandátumra is készülhet:** Az elnök elvi válasza igen volt, amikor az újraválasztásról kérdezték, de jelezte, hogy jelenleg a mostani megbízatására összpontosít. Elvetette egy elnöki párt létrehozását, és azt mondta, hogy a románok 40–50 százaléka nem érzi képviselve magát a meglévő pártok által. Azt is nehéznek nevezte, hogy a magánszektorból tapasztalt szakembereket vonjanak be a közigazgatásba.\n\n• **A politikai értékek és a szavazási hajlandóság összefügg:** Az ACIP, az RQSA és a Babeș–Bolyai Tudományegyetem szociológiai kara által jegyzett kutatás öt értékcsoportot különített el. A tájékozott demokraták a felnőttek 12 százalékát, a két szuverenista csoport együtt 41 százalékát tette ki. A tanulmány egyes politikai nézetek és pártválasztási hajlandóságok között talált kapcsolatot; ezek nem bizonyítanak közvetlen ok-okozati viszonyt.\n\n• **Terjed az MI, de mérséklődik a bizalom:** 2026-ban a megkérdezettek 63 százaléka használt MI-asszisztenst tanuláshoz vagy munkához, szemben a 2025-ös 41 százalékkal. Az MI iránti bizalom 40-ről 35 százalékra csökkent, miközben a felhasználók 80 százaléka hatékonyabb munkáról számolt be.",
+    "title_ro": "Simion și AUR conduc în sondaj, iar Dan a vorbit despre un nou mandat",
+    "lead_ro": "Sondajul din decembrie îl plasează pe George Simion și partidul AUR în frunte, în timp ce Valentin Naumescu a subliniat rolul majorității parlamentare. Nicușor Dan a spus că, în principiu, ar putea candida pentru un al doilea mandat, iar o cercetare nouă analizează legătura dintre educație, valori politice și opțiunile de vot.",
+    "content_ro": "• **Simion și AUR ocupă primele poziții:** În cercetarea Poll/Int din 4–6 decembrie, George Simion a obținut 31,1% la capitolul încrederii, față de 27,6% pentru Laura Codruța Kovesi și 27,5% pentru Mugur Isărescu. Scorul lui Nicușor Dan a coborât de la 24,2% în iulie la 17,4%. În preferințele de partid, AUR avea 36,6%, iar PSD 20%. Peste 71% dintre respondenți considerau că România merge într-o direcție greșită.\n\n• **Majoritatea din Parlament influențează deciziile:** Consilierul prezidențial Valentin Naumescu a arătat că raportul de forțe parlamentare condiționează legile și o serie de numiri importante în instituțiile statului. Configurația actuală provine din rezultatul alegerilor din decembrie 2024; scrutinul din 2028 ar putea aduce fie o majoritate stabilă, fie una cu o componență schimbătoare.\n\n• **Dan ia în calcul, în principiu, încă un mandat:** Întrebat dacă ar candida din nou, președintele a răspuns afirmativ, precizând că prioritatea sa de acum este mandatul în curs. El a respins ideea înființării unui partid prezidențial și a afirmat că 40–50% dintre români nu se simt reprezentați de formațiunile existente. Dan a menționat și dificultatea atragerii în administrație a profesioniștilor din sectorul privat.\n\n• **Valorile politice sunt asociate cu opțiunile electorale:** Cercetarea realizată de ACIP, RQSA și Facultatea de Sociologie a Universității Babeș–Bolyai a identificat cinci grupuri valorice. „Democrații informați” reprezentau 12% dintre adulți, iar cele două categorii suveraniste însumau 41%. Studiul a semnalat asocieri între anumite atitudini politice și probabilitatea de a alege unele partide, fără a demonstra o relație directă de cauzalitate.\n\n• **Utilizarea inteligenței artificiale crește, încrederea scade:** În 2026, 63% dintre participanți au folosit un asistent AI pentru muncă sau studiu, față de 41% în 2025. Încrederea în aceste instrumente a coborât de la 40% la 35%, deși 80% dintre utilizatori au spus că au devenit mai eficienți.",
+    "importance_score": 175.0,
+    "top_rank": 11,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_be73a34378",
     "slug": "giani-candrea-heti-fozorovatot-kaphat-a-vorbeste-lumea-musoraban-be73a3",
     "tags": [
@@ -1881,122 +2001,128 @@
     "lead_ro": "Giani Candrea, câștigătorul sezonului 11 MasterChef România, a primit o nouă propunere după ce a obținut trofeul și premii în valoare totală de 85.000 de euro. El a fost invitat să gătească în fiecare săptămână la Vorbește lumea, iar finala emisiunii a depășit 1,3 milioane de telespectatori în fiecare minut.",
     "content_ro": "• **Candrea a câștigat sezonul 11 MasterChef.** Concurentul de 26 de ani, originar din Reșița, a învins-o pe Roxana Iepan în finala din 9 decembrie. Juriul i-a acordat trofeul și premiul principal, în valoare de 75.000 de euro.\n\n• **A obținut și distincția publicului.** Voturile telespectatorilor i-au adus un premiu suplimentar de 10.000 de euro, înmânat de înotătorul David Popovici. Potrivit ProTV, finala a fost ediția cu cea mai mare audiență din sezon, urmărind-o peste 1,3 milioane de persoane în fiecare minut.\n\n• **Preparatul dulce a înclinat balanța în finală.** După probele de antreu și fel principal, Candrea și Iepan se aflau la egalitate. Iepan a pregătit un desert Lămâița cu zmeură, iar Candrea a prezentat o mousse de ciocolată albă cu crumble de fistic și gel citric; juriul a preferat creația lui.\n\n• **Câștigătorul a primit o invitație pentru apariții săptămânale.** Prezentatorii Vorbește lumea — Lili Sandu, Shurubel și Bogdan Ciudoiu — i-au propus să gătească în platou, în cadrul rubricii culinare. Producătoarea executivă Andreea Caranda a confirmat oferta, iar debutul este așteptat în perioada următoare.\n\n• **Experiența sa culinară s-a construit în mai multe etape.** Candrea a practicat kartingul, apoi a lucrat la o pizzerie din Reșița și a acumulat experiență în Timișoara și Anglia. Deține și rulota ElPatron Burger. Roxana Iepan, clasată pe locul al doilea, provine din Remetea Chioarului și intenționează să deschidă un restaurant împreună cu soțul ei.",
     "importance_score": 175.0,
-    "top_rank": 11,
+    "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_4bdc563718",
-    "slug": "simion-es-az-aur-vezet-a-felmeresben-dan-ujrazasrol-beszelt-4bdc56",
+    "group_id": "group_ff3d3cb78d",
+    "slug": "putyin-kalinyingrad-vedelmerol-es-az-orosz-nuklearis-erorol-beszelt-ff3d3c",
     "tags": [
-      "politica",
-      "sondaje",
-      "alegeri",
-      "inteligenta-artificiala",
-      "romania"
+      "razboi-ucrainean",
+      "kaliningrad",
+      "zaporizsia",
+      "nuclear",
+      "nato"
     ],
-    "fingerprint": "9b82915460e587074076be89fa117f51",
+    "fingerprint": "0cfb7c4d19942532d82b13f9412af091",
     "synth_links": [
-      "https://adevarul.ro/politica/presedintii-nu-guverneaza-in-europa-un-2578033.html",
-      "https://adevarul.ro/stiri-interne/societate/romanii-se-considera-mai-inteligenti-decat-alte-2577878.html",
-      "https://maszol.ro/belfold/A-demokracia-paradoxona-37-evvel-a-rendszervaltas-utan-a-60-szazalek-tamogatja-a-diktaturat",
-      "https://maszol.ro/eletmod/Egyre-tobb-romaniai-hasznalja-a-mesterseges-intelligenciat-de-egyre-kevesbe-biznak-benne",
-      "https://stirileprotv.ro/divers/tot-mai-multi-romani-folosesc-ia-in-activitatile-de-zi-cu-zi-dar-nu-au-incredere-deplina-in-informatiile-generate.html",
-      "https://www.digi24.ro/stiri/actualitate/politica/cum-voteaza-romanii-in-functie-de-studii-pe-cine-aleg-cei-mai-multi-oameni-cu-un-nivel-redus-de-scolarizare-cercetare-4074239",
-      "https://www.mediafax.ro/politic/un-consilier-al-lui-nicusor-dan-explica-unde-se-afla-adevarata-putere-in-romania-presedintii-nu-guverneaza-in-europa-se-poate-si-mai-rau-23857569",
-      "https://www.mediafax.ro/stirile-zilei/nicusor-dan-isi-doreste-al-doilea-mandat-la-cotroceni-ce-spune-despre-formarea-unui-partid-prezidential-23857879",
-      "https://www.sfin.ro/majoritatea-parlamentara-naumescu/"
+      "https://adevarul.ro/stiri-externe/europa/putin-ordona-cucerirea-unui-oras-strategic-din-2577817.html",
+      "https://stirileprotv.ro/stiri/international/seful-armatei-ruse-chemat-la-raport-de-putin-ce-cucerire-i-a-promis-liderului-rusiei-ca-va-reusi-in-decembrie.html",
+      "https://stirileprotv.ro/stiri/international/vladimir-putin-se-lauda-cu-arsenalul-nuclear-al-rusiei-si-sustine-ca-este-de-cateva-ori-mai-mare-decat-cel-al-tarilor-nato.html",
+      "https://www.g4media.ro/putin-anunta-ca-rusia-isi-va-consolida-apararea-militara-in-kaliningrad.html",
+      "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810002026121223045277",
+      "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810082026121223045277",
+      "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910002026121323045321",
+      "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910212026121323045321",
+      "https://www.rfi.fr/ro/interna%C5%A3ional/20261209-%C8%99eful-statului-major-general-al-for%C5%A3elor-armate-ruse-%C3%AEi-spune-lui-putin-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-televizat%C4%83-c%C4%83-urmeaz%C4%83-s%C4%83-cucereasc%C4%83-ora%C5%9Ful-zaporojie",
+      "https://www.sfin.ro/arsenalul-nuclear-al-rusiei/"
     ],
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 15,
+    "sources_count": 16,
     "sources": [
       {
-        "source": "Adevărul",
-        "title": "Românii se consideră mai inteligenți decât alte popoare și cred că țara lor este nedreptățită. Ce arată cifrele unui studiu național",
-        "link": "https://adevarul.ro/stiri-interne/societate/romanii-se-considera-mai-inteligenti-decat-alte-2577878.html"
-      },
-      {
-        "source": "Maszol",
-        "title": "A demokrácia paradoxona 37 évvel a rendszerváltás után: a 60 százalék támogatja a diktatúrát",
-        "link": "https://maszol.ro/belfold/A-demokracia-paradoxona-37-evvel-a-rendszervaltas-utan-a-60-szazalek-tamogatja-a-diktaturat"
-      },
-      {
         "source": "ProTV Stiri",
-        "title": "Numărul românilor care folosesc zilnic IA, în creștere, deși se tem că le-ar putea lua locurile de muncă",
-        "link": "https://stirileprotv.ro/divers/tot-mai-multi-romani-folosesc-ia-in-activitatile-de-zi-cu-zi-dar-nu-au-incredere-deplina-in-informatiile-generate.html"
-      },
-      {
-        "source": "Maszol",
-        "title": "Egyre több romániai használja a mesterséges intelligenciát, de egyre kevésbé bíznak benne",
-        "link": "https://maszol.ro/eletmod/Egyre-tobb-romaniai-hasznalja-a-mesterseges-intelligenciat-de-egyre-kevesbe-biznak-benne"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Un consilier al lui Nicușor Dan explică unde se află adevărata putere în România: „Președinții nu guvernează în Europa. Se poate și mai rău”",
-        "link": "https://www.mediafax.ro/politic/un-consilier-al-lui-nicusor-dan-explica-unde-se-afla-adevarata-putere-in-romania-presedintii-nu-guverneaza-in-europa-se-poate-si-mai-rau-23857569"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Consilierul lui Nicușor Dan: Puterea politică în România depinde de majoritatea parlamentară, nu de alegerile prezidențiale",
-        "link": "https://www.sfin.ro/majoritatea-parlamentara-naumescu/"
+        "title": "Șeful Armatei ruse, chemat la raport de Putin. Ce cucerire i-a promis liderului Rusiei că va reuși în decembrie",
+        "link": "https://stirileprotv.ro/stiri/international/seful-armatei-ruse-chemat-la-raport-de-putin-ce-cucerire-i-a-promis-liderului-rusiei-ca-va-reusi-in-decembrie.html"
       },
       {
         "source": "Adevărul",
-        "title": "„Președinții nu guvernează în Europa”. Un consilier al lui Nicușor Dan explică de ce miza politică a României este la alegerile din 2028",
-        "link": "https://adevarul.ro/politica/presedintii-nu-guverneaza-in-europa-un-2578033.html"
+        "title": "Putin ordonă cucerirea unui oraș strategic din Ucraina. Trupele ruse se apropie de regiunea în care se află cea mai mare centrală nucleară din Europa",
+        "link": "https://adevarul.ro/stiri-externe/europa/putin-ordona-cucerirea-unui-oras-strategic-din-2577817.html"
       },
       {
-        "source": "Digi24",
-        "title": "Cum votează românii în funcție de studii. Pe cine aleg cei mai mulți oameni cu un nivel redus de școlarizare (cercetare)",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/cum-voteaza-romanii-in-functie-de-studii-pe-cine-aleg-cei-mai-multi-oameni-cu-un-nivel-redus-de-scolarizare-cercetare-4074239"
+        "source": "RFI România",
+        "title": "Șeful Statului Major General al forţelor armate ruse îi spune lui Putin, într-o întâlnire televizată, că urmează să cucerească oraşul Zaporojie",
+        "link": "https://www.rfi.fr/ro/interna%C5%A3ional/20261209-%C8%99eful-statului-major-general-al-for%C5%A3elor-armate-ruse-%C3%AEi-spune-lui-putin-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-televizat%C4%83-c%C4%83-urmeaz%C4%83-s%C4%83-cucereasc%C4%83-ora%C5%9Ful-zaporojie"
       },
       {
-        "source": "Mediafax",
-        "title": "Nicușor Dan își dorește al doilea mandat la Cotroceni. Ce spune despre formarea unui partid prezidențial",
-        "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-isi-doreste-al-doilea-mandat-la-cotroceni-ce-spune-despre-formarea-unui-partid-prezidential-23857879"
-      },
-      {
-        "source": "Digi24",
-        "title": "60% dintre români vor dictatură: „Își doresc un lider puternic, fără Parlament și alegeri” (studiu în parteneriat cu UBB)",
-        "link": "https://www.digi24.ro/stiri/actualitate/60-dintre-romani-vor-dictatura-isi-doresc-un-lider-puternic-fara-parlament-si-alegeri-studiu-in-parteneriat-cu-ubb-4072271"
-      },
-      {
-        "source": "Digi24",
-        "title": "73% dintre români consideră că sunt mai inteligenți decât oamenii din alte țări. Câți cred că alții profită de România (cercetare)",
-        "link": "https://www.digi24.ro/stiri/73-dintre-romani-considera-ca-sunt-mai-inteligenti-decat-oamenii-din-alte-tari-cati-cred-ca-altii-profita-de-romania-cercetare-4072451"
-      },
-      {
-        "source": "Digi24",
-        "title": "Românii au cea mai multă încredere în George Simion: Nicușor Dan a pierdut teren. Pe locul al doilea nu este un lider politic (sondaj)",
-        "link": "https://www.digi24.ro/stiri/actualitate/politica/romanii-au-cea-mai-multa-incredere-in-george-simion-nicusor-dan-a-pierdut-teren-pe-locul-al-doilea-nu-este-un-lider-politic-sondaj-4071841"
+        "source": "ProTV Stiri",
+        "title": "Vladimir Putin se laudă cu arsenalul nuclear al Rusiei și susține că este „de câteva ori mai mare” decât cel al țărilor NATO",
+        "link": "https://stirileprotv.ro/stiri/international/vladimir-putin-se-lauda-cu-arsenalul-nuclear-al-rusiei-si-sustine-ca-este-de-cateva-ori-mai-mare-decat-cel-al-tarilor-nato.html"
       },
       {
         "source": "Săptămâna Financiară",
-        "title": "George Simion conduce clasamentul încrederii românilor; Nicușor Dan și Ilie Bolojan au scăzut față de vară",
-        "link": "https://www.sfin.ro/increderea-george-simion/"
+        "title": "Putin susține că arsenalul nuclear al Rusiei este de câteva ori mai mare decât cel al NATO",
+        "link": "https://www.sfin.ro/arsenalul-nuclear-al-rusiei/"
       },
       {
-        "source": "ProTV Stiri",
-        "title": "Sondaj: George Simion, primul în încrederea românilor, AUR favorit în alegeri. Doar 10% dintre români sunt pentru democrație",
-        "link": "https://stirileprotv.ro/stiri/politic/sondaj-george-simion-primul-in-increderea-romanilor-aur-favorit-in-alegeri-doar-10-dintre-romani-sunt-pentru-democratie.html"
+        "source": "News.ro",
+        "title": "Putin: ”Rusia are un arsenal de arme nucleare care este superior de câteva ori potenţialului cumulat al tuturor ţărilor NATO la un loc”",
+        "link": "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810082026121223045277"
       },
       {
-        "source": "ProTV Stiri",
-        "title": "Cercetare sociologică suveranistă: 71% dintre români vor un „lider puternic”, iar 99% acuză privilegiile politicienilor",
-        "link": "https://stirileprotv.ro/stiri/politic/cercetare-sociologica-suveranista-71-dintre-romani-vor-un-lider-puternic-iar-99-acuza-privilegiile-politicienilor.html"
+        "source": "News.ro",
+        "title": "Putin: ”Rusia are un arsenal de arme nucleare care este superior de câteva ori potenţialului cumulat al tuturor ţărilor NATO la un loc”",
+        "link": "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810002026121223045277"
+      },
+      {
+        "source": "News.ro",
+        "title": "Rusia îşi va consolida prezenţa militară în Kaliningrad, pentru a descuraja orice ”plan de anexare” a enclavei, anunţă Putin în conferinţa sa de presă anuală",
+        "link": "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910212026121323045321"
+      },
+      {
+        "source": "G4Media",
+        "title": "Putin anunță că Rusia își va consolida apărarea militară în Kaliningrad",
+        "link": "https://www.g4media.ro/putin-anunta-ca-rusia-isi-va-consolida-apararea-militara-in-kaliningrad.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Rusia îşi va consolida prezenţa militară în Kaliningrad, pentru a descuraja orice ”plan de anexare” a enclavei, anunţă Putin în conferinţa sa de presă anuală",
+        "link": "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910002026121323045321"
+      },
+      {
+        "source": "G4Media",
+        "title": "BREAKING | Putin anunță că Rusia vrea să cucerească întreaga regiune Zaporojie / Armata rusă s-ar pregăti să atace capitala regională",
+        "link": "https://www.g4media.ro/breaking-putin-anunta-ca-rusia-vrea-sa-cucereasca-intreaga-regiune-zaporojie-armata-rusa-s-ar-pregati-sa-atace-capitala-regionala.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Moscova vrea să desfășoare o nouă armată, de 40.000 de soldați, în Kaliningrad, susține Zelenski, după avertismentul lui Putin legat de „anexarea” exclavei",
+        "link": "https://hotnews.ro/moscova-vrea-sa-desfasoare-o-noua-armata-de-40-000-de-soldati-in-kaliningrad-sustine-zelenski-dupa-avertismentul-lui-putin-legat-de-anexarea-exclavei-2428367"
+      },
+      {
+        "source": "G4Media",
+        "title": "Zelenski: Rusia pregăteşte desfăşurarea a peste 40.000 de soldaţi în Kaliningrad / Ar fi vorba de unităţi de infanterie, aviaţie şi drone",
+        "link": "https://www.g4media.ro/zelenski-rusia-pregateste-desfasurarea-a-peste-40-000-de-soldati-in-kaliningrad-ar-fi-vorba-de-unitati-de-infanterie-aviatie-si-drone.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Moscova are în plan să desfăşoare 40.000 de soldaţi în Kaliningrad, susţine Volodimir Zelenski",
+        "link": "https://www.news.ro/externe/moscova-are-in-plan-sa-desfasoare-40-000-de-soldati-in-kaliningrad-sustine-volodimir-zelenski-1922404310382026122023046497"
+      },
+      {
+        "source": "Digi24",
+        "title": "Zelenski: Rusia pregăteşte desfăşurarea a peste 40.000 de soldaţi în Kaliningrad",
+        "link": "https://www.digi24.ro/stiri/externe/rusia/zelenski-rusia-pregateste-desfasurarea-a-peste-40-000-de-soldati-in-kaliningrad-4074607"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Rusia ar putea desfășura 40.000 de militari în Kaliningrad pentru a destabiliza Europa. Avertismentul lui Zelenski",
+        "link": "https://www.mediafax.ro/stirile-zilei/rusia-ar-putea-desfasura-40-000-de-militari-in-kaliningrad-pentru-a-destabiliza-europa-avertismentul-lui-zelenski-23857903"
       }
     ],
-    "published_at": 1796927944,
-    "title_hu": "Simion és az AUR vezet a felmérésben, Dan újrázásról beszélt",
-    "lead_hu": "A decemberi kutatás George Simiont és az AUR-t mérte a legnépszerűbbnek, miközben Valentin Naumescu a parlamenti többség meghatározó szerepét emelte ki. Nicușor Dan elvi szinten támogatja egy második elnöki mandátum lehetőségét, egy új kutatás pedig az iskolázottság és a politikai értékek választási összefüggéseit vizsgálta.",
-    "content_hu": "• **Simion és az AUR az élen:** A december 4–6-i Poll/Int-felmérésben George Simion 31,1 százalékos bizalmi eredményt ért el; Laura Codruța Kovesi 27,6, Mugur Isărescu 27,5 százalékot kapott. Nicușor Dan támogatottsága július óta 24,2-ről 17,4 százalékra esett. Pártpreferenciáknál az AUR 36,6, a PSD 20 százalékon állt. A válaszadók több mint 71 százaléka szerint Románia rossz irányba halad.\n\n• **A parlament szabja meg a mozgásteret:** Valentin Naumescu elnöki tanácsadó szerint a törvényhozási döntések és több fontos állami kinevezés a parlamenti többségtől függ. A 2024. decemberi választási eredmény alakította ki a jelenlegi erőviszonyokat; a következő, 2028-as voksolás után stabil vagy változó összetételű többség is létrejöhet.\n\n• **Dan második mandátumra is készülhet:** Az elnök elvi válasza igen volt, amikor az újraválasztásról kérdezték, de jelezte, hogy jelenleg a mostani megbízatására összpontosít. Elvetette egy elnöki párt létrehozását, és azt mondta, hogy a románok 40–50 százaléka nem érzi képviselve magát a meglévő pártok által. Azt is nehéznek nevezte, hogy a magánszektorból tapasztalt szakembereket vonjanak be a közigazgatásba.\n\n• **A politikai értékek és a szavazási hajlandóság összefügg:** Az ACIP, az RQSA és a Babeș–Bolyai Tudományegyetem szociológiai kara által jegyzett kutatás öt értékcsoportot különített el. A tájékozott demokraták a felnőttek 12 százalékát, a két szuverenista csoport együtt 41 százalékát tette ki. A tanulmány egyes politikai nézetek és pártválasztási hajlandóságok között talált kapcsolatot; ezek nem bizonyítanak közvetlen ok-okozati viszonyt.\n\n• **Terjed az MI, de mérséklődik a bizalom:** 2026-ban a megkérdezettek 63 százaléka használt MI-asszisztenst tanuláshoz vagy munkához, szemben a 2025-ös 41 százalékkal. Az MI iránti bizalom 40-ről 35 százalékra csökkent, miközben a felhasználók 80 százaléka hatékonyabb munkáról számolt be.",
-    "title_ro": "Simion și AUR conduc în sondaj, iar Dan a vorbit despre un nou mandat",
-    "lead_ro": "Sondajul din decembrie îl plasează pe George Simion și partidul AUR în frunte, în timp ce Valentin Naumescu a subliniat rolul majorității parlamentare. Nicușor Dan a spus că, în principiu, ar putea candida pentru un al doilea mandat, iar o cercetare nouă analizează legătura dintre educație, valori politice și opțiunile de vot.",
-    "content_ro": "• **Simion și AUR ocupă primele poziții:** În cercetarea Poll/Int din 4–6 decembrie, George Simion a obținut 31,1% la capitolul încrederii, față de 27,6% pentru Laura Codruța Kovesi și 27,5% pentru Mugur Isărescu. Scorul lui Nicușor Dan a coborât de la 24,2% în iulie la 17,4%. În preferințele de partid, AUR avea 36,6%, iar PSD 20%. Peste 71% dintre respondenți considerau că România merge într-o direcție greșită.\n\n• **Majoritatea din Parlament influențează deciziile:** Consilierul prezidențial Valentin Naumescu a arătat că raportul de forțe parlamentare condiționează legile și o serie de numiri importante în instituțiile statului. Configurația actuală provine din rezultatul alegerilor din decembrie 2024; scrutinul din 2028 ar putea aduce fie o majoritate stabilă, fie una cu o componență schimbătoare.\n\n• **Dan ia în calcul, în principiu, încă un mandat:** Întrebat dacă ar candida din nou, președintele a răspuns afirmativ, precizând că prioritatea sa de acum este mandatul în curs. El a respins ideea înființării unui partid prezidențial și a afirmat că 40–50% dintre români nu se simt reprezentați de formațiunile existente. Dan a menționat și dificultatea atragerii în administrație a profesioniștilor din sectorul privat.\n\n• **Valorile politice sunt asociate cu opțiunile electorale:** Cercetarea realizată de ACIP, RQSA și Facultatea de Sociologie a Universității Babeș–Bolyai a identificat cinci grupuri valorice. „Democrații informați” reprezentau 12% dintre adulți, iar cele două categorii suveraniste însumau 41%. Studiul a semnalat asocieri între anumite atitudini politice și probabilitatea de a alege unele partide, fără a demonstra o relație directă de cauzalitate.\n\n• **Utilizarea inteligenței artificiale crește, încrederea scade:** În 2026, 63% dintre participanți au folosit un asistent AI pentru muncă sau studiu, față de 41% în 2025. Încrederea în aceste instrumente a coborât de la 40% la 35%, deși 80% dintre utilizatori au spus că au devenit mai eficienți.",
-    "importance_score": 165.0,
-    "top_rank": 12,
+    "published_at": 1796900961,
+    "title_hu": "Putyin Kalinyingrád védelméről és az orosz nukleáris erőről beszélt",
+    "lead_hu": "Vlagyimir Putyin a teljes Zaporizzsja megye orosz ellenőrzését jelölte meg célként, és katonai fejlesztéseket helyezett kilátásba Kalinyingrádban. Az orosz elnök az orosz nukleáris képességekről és az orosz hajók elleni esetleges támadásokra adandó válaszról is beszélt.",
+    "content_hu": "• **Moszkva egész Zaporizzsja megyét ellenőrzése alá vonná.** Valerij Geraszimov vezérkari főnök szerint az orosz erők mintegy két kilométerre közelítették meg a megyeszékhelyet, és decemberre a város elérését célzó műveletet terveztek. Zaporizzsja háború előtti lakossága megközelítette a 700 ezret.\n\n• **Geraszimov Orihiv elfoglalásáról is beszámolt, de ezt a térképek nem erősítették meg.** Állítása szerint a Dnyepr erőcsoport 42. gépesített lövészhadosztályának katonái vették be a települést, amely fontos ukrán védelmi csomópont. A vezérkari főnök becslése alapján Ukrajna Donyeck megye mintegy nyolc, Zaporizzsja megye körülbelül 15 százalékát tartotta ellenőrzése alatt.\n\n• **Putyin szerint Oroszország nukleáris ereje meghaladja a NATO-tagállamokét.** Az elnök azt állította, hogy az orosz arzenál képes volna megsemmisíteni egy támadót, és kisebbítette a francia nukleáris képesség jelentőségét. Emmanuel Macron korábban az uniós partnerekre is kiterjesztené a francia elrettentés védelmét.\n\n• **Kalinyingrádban a katonai jelenlét és a fegyverzet bővítését ígérte az orosz elnök.** Putyin szerint az intézkedések egy esetleges támadás vagy a terület elcsatolására irányuló kísérlet elrettentését szolgálnák. A Lengyelország és Litvánia közé ékelődő enklávéban légvédelmi rendszerek, rakéták és haditengerészeti erők is találhatók; földrajzi helyzete katonai jelentőséget ad neki, ellátása azonban konfliktus esetén sérülékeny lehet.\n\n• **Putyin a kalinyingrádi vitát a Fekete-tengerről való figyelemelterelésként értelmezte.** Azt is állította, hogy a balti államok nem kívánnak kapcsolatot tartani az enklávéval, és figyelmeztetett: Moszkva válaszolna az orosz hajókat érő támadásokra, de nem részletezte, milyen lépésekkel. A NATO az elmúlt hónapokban több hadgyakorlatot tartott a térség határainál, Moszkva pedig bírálta a nyugati határai mentén növekvő szövetségi aktivitást.",
+    "title_ro": "Putin a vorbit despre apărarea Kaliningradului și forța nucleară a Rusiei",
+    "lead_ro": "Vladimir Putin a indicat controlul asupra întregii regiuni Zaporojie drept obiectiv al Moscovei și a anunțat întărirea capacităților militare din Kaliningrad. Președintele rus a vorbit și despre arsenalul nuclear al țării și despre un posibil răspuns la atacuri asupra navelor rusești.",
+    "content_ro": "• **Moscova urmărește să preia controlul asupra întregii regiuni Zaporojie.** Valeri Gherasimov, șeful Statului Major rus, a afirmat că trupele ruse au ajuns la aproximativ doi kilometri de centrul regional și că pentru decembrie era planificată o operațiune de înaintare spre oraș. Înaintea războiului, Zaporojie avea aproape 700.000 de locuitori.\n\n• **Gherasimov a susținut și că forțele ruse au cucerit Orihiv, afirmație neconfirmată de hărțile de monitorizare.** Potrivit acestuia, operațiunea a fost desfășurată de militari din Divizia 42 de pușcași motorizați, parte a grupării Dnipro. Localitatea este un punct important al apărării ucrainene. Gherasimov a estimat că Ucraina controla circa 8% din regiunea Donețk și aproximativ 15% din Zaporojie.\n\n• **Putin a descris capacitatea nucleară rusă ca fiind superioară celei cumulate a statelor NATO.** El a afirmat că arsenalul țării ar putea distruge un agresor și a minimalizat importanța forței nucleare franceze. Emmanuel Macron a susținut extinderea protecției oferite de descurajarea nucleară franceză și către alți parteneri europeni.\n\n• **Liderul rus a anunțat întărirea dispozitivului militar din Kaliningrad și amplasarea unor noi categorii de arme.** A prezentat măsurile ca pe o modalitate de a descuraja un atac sau o încercare de anexare. Enclava, situată între Polonia și Lituania, găzduiește sisteme antiaeriene, rachete și forțe navale. Poziția sa are valoare strategică, însă aprovizionarea ar putea fi vulnerabilă în cazul unui conflict.\n\n• **Putin a calificat discuțiile despre Kaliningrad drept o tentativă de a abate atenția Rusiei de la Marea Neagră.** El a mai afirmat că statele baltice nu doresc legături cu enclava și a avertizat că Rusia ar reacționa la atacuri asupra navelor sale, fără să precizeze ce măsuri ar lua. În ultimele luni, NATO a organizat mai multe exerciții în apropierea granițelor regiunii, iar Moscova a criticat intensificarea activității militare a Alianței la frontiera sa vestică.",
+    "importance_score": 163.0,
+    "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2110,122 +2236,6 @@
     "title_ro": "Putin nu a stabilit un termen pentru încheierea războiului, iar Ucraina alocă un buget record apărării",
     "lead_ro": "Vladimir Putin nu a indicat când s-ar putea încheia războiul din Ucraina, iar la finalul conferinței a ezitat când a încercat să redea versurile imnului rus. În același timp, parlamentul ucrainean a aprobat pentru 2027 cheltuieli de apărare fără precedent, iar Kievul se bazează tot mai mult pe sprijinul financiar european.",
     "content_ro": "• **Putin nu a indicat un termen pentru încheierea războiului:** El a spus că Rusia va decide pașii următori după preluarea controlului asupra întregii regiuni Donețk și că durata conflictului depinde de mai mulți factori. La conferința anuală au fost primite întrebări din cele 11 fusuri orare ale Rusiei; ediția din 2025 a durat patru ore și 28 de minute.\n\n• **Moscova a prezentat cifre teritoriale diferite:** Potrivit liderului rus, forțele ucrainene mai controlează aproximativ 8% din regiunea Donețk. Putin a menționat și 4.600 de kilometri pătrați de teritoriu ocupat, iar într-o altă evaluare a indicat o creștere de peste 8.100 de kilometri pătrați pentru 2026.\n\n• **Evaluările privind evoluția frontului sunt disputate:** Putin a afirmat că avansul rus se accelerează și că trupele ucrainene se retrag. Estimări ale analiștilor atribuie Rusiei controlul asupra a 80–90% din Donețk. ISW a apreciat că prezentarea succeselor militare poate influența opinia publică și negocierile; nu au fost prezentate dovezi pentru afirmația privind pregătirea unui atac asupra Zaporojiei.\n\n• **Kievul a aprobat cheltuieli record pentru apărare în 2027:** Parlamentul a alocat 4,9 trilioane de grivne, echivalentul a aproximativ 100 de miliarde de euro. Suma reprezintă circa două treimi din bugetul total și 43,5% din PIB. Premierul Serhii Korețki a avertizat că valoarea prevăzută nu acoperă costul total al războiului și că finanțarea depinde de coordonarea cu statele care sprijină Ucraina și de respectarea angajamentelor acestora.\n\n• **Sprijinul european devine tot mai important, iar Putin îi contestă sustenabilitatea:** De la revenirea lui Donald Trump la Casa Albă, SUA nu au mai oferit Ucrainei ajutor financiar sau militar gratuit. Armele și munițiile americane sunt achiziționate cu fonduri ucrainene și europene, inclusiv prin mecanismul PURL, prin care state europene cumpără echipamente din SUA. Putin a susținut că aliații occidentali nu vor putea finanța mult timp efortul militar ucrainean.\n\n• **Putin s-a poticnit la final când a încercat să citeze imnul rus:** În timp ce vorbea despre unitatea necesară pentru victorie, a făcut o pauză îndelungată și nu a redat exact versurile. În cadrul conferinței a comparat și numărul lansatoarelor de rachete americane cu cel al Rusiei și a menționat sistemele Kinjal și Oreșnik.",
-    "importance_score": 153.0,
-    "top_rank": 13,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ff3d3cb78d",
-    "slug": "putyin-kalinyingrad-vedelmerol-es-az-orosz-nuklearis-erorol-beszelt-ff3d3c",
-    "tags": [
-      "razboi-ucrainean",
-      "kaliningrad",
-      "zaporizsia",
-      "nuclear",
-      "nato"
-    ],
-    "fingerprint": "0cfb7c4d19942532d82b13f9412af091",
-    "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/putin-ordona-cucerirea-unui-oras-strategic-din-2577817.html",
-      "https://stirileprotv.ro/stiri/international/seful-armatei-ruse-chemat-la-raport-de-putin-ce-cucerire-i-a-promis-liderului-rusiei-ca-va-reusi-in-decembrie.html",
-      "https://stirileprotv.ro/stiri/international/vladimir-putin-se-lauda-cu-arsenalul-nuclear-al-rusiei-si-sustine-ca-este-de-cateva-ori-mai-mare-decat-cel-al-tarilor-nato.html",
-      "https://www.g4media.ro/putin-anunta-ca-rusia-isi-va-consolida-apararea-militara-in-kaliningrad.html",
-      "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810002026121223045277",
-      "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810082026121223045277",
-      "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910002026121323045321",
-      "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910212026121323045321",
-      "https://www.rfi.fr/ro/interna%C5%A3ional/20261209-%C8%99eful-statului-major-general-al-for%C5%A3elor-armate-ruse-%C3%AEi-spune-lui-putin-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-televizat%C4%83-c%C4%83-urmeaz%C4%83-s%C4%83-cucereasc%C4%83-ora%C5%9Ful-zaporojie",
-      "https://www.sfin.ro/arsenalul-nuclear-al-rusiei/"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 15,
-    "sources": [
-      {
-        "source": "ProTV Stiri",
-        "title": "Șeful Armatei ruse, chemat la raport de Putin. Ce cucerire i-a promis liderului Rusiei că va reuși în decembrie",
-        "link": "https://stirileprotv.ro/stiri/international/seful-armatei-ruse-chemat-la-raport-de-putin-ce-cucerire-i-a-promis-liderului-rusiei-ca-va-reusi-in-decembrie.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Putin ordonă cucerirea unui oraș strategic din Ucraina. Trupele ruse se apropie de regiunea în care se află cea mai mare centrală nucleară din Europa",
-        "link": "https://adevarul.ro/stiri-externe/europa/putin-ordona-cucerirea-unui-oras-strategic-din-2577817.html"
-      },
-      {
-        "source": "RFI România",
-        "title": "Șeful Statului Major General al forţelor armate ruse îi spune lui Putin, într-o întâlnire televizată, că urmează să cucerească oraşul Zaporojie",
-        "link": "https://www.rfi.fr/ro/interna%C5%A3ional/20261209-%C8%99eful-statului-major-general-al-for%C5%A3elor-armate-ruse-%C3%AEi-spune-lui-putin-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-televizat%C4%83-c%C4%83-urmeaz%C4%83-s%C4%83-cucereasc%C4%83-ora%C5%9Ful-zaporojie"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Vladimir Putin se laudă cu arsenalul nuclear al Rusiei și susține că este „de câteva ori mai mare” decât cel al țărilor NATO",
-        "link": "https://stirileprotv.ro/stiri/international/vladimir-putin-se-lauda-cu-arsenalul-nuclear-al-rusiei-si-sustine-ca-este-de-cateva-ori-mai-mare-decat-cel-al-tarilor-nato.html"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Putin susține că arsenalul nuclear al Rusiei este de câteva ori mai mare decât cel al NATO",
-        "link": "https://www.sfin.ro/arsenalul-nuclear-al-rusiei/"
-      },
-      {
-        "source": "News.ro",
-        "title": "Putin: ”Rusia are un arsenal de arme nucleare care este superior de câteva ori potenţialului cumulat al tuturor ţărilor NATO la un loc”",
-        "link": "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810082026121223045277"
-      },
-      {
-        "source": "News.ro",
-        "title": "Putin: ”Rusia are un arsenal de arme nucleare care este superior de câteva ori potenţialului cumulat al tuturor ţărilor NATO la un loc”",
-        "link": "https://www.news.ro/externe/putin-rusia-are-un-arsenal-de-arme-nucleare-care-este-superior-de-cateva-ori-potentialului-cumulat-al-tuturor-tarilor-nato-la-un-loc-1922404810002026121223045277"
-      },
-      {
-        "source": "News.ro",
-        "title": "Rusia îşi va consolida prezenţa militară în Kaliningrad, pentru a descuraja orice ”plan de anexare” a enclavei, anunţă Putin în conferinţa sa de presă anuală",
-        "link": "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910212026121323045321"
-      },
-      {
-        "source": "G4Media",
-        "title": "Putin anunță că Rusia își va consolida apărarea militară în Kaliningrad",
-        "link": "https://www.g4media.ro/putin-anunta-ca-rusia-isi-va-consolida-apararea-militara-in-kaliningrad.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Rusia îşi va consolida prezenţa militară în Kaliningrad, pentru a descuraja orice ”plan de anexare” a enclavei, anunţă Putin în conferinţa sa de presă anuală",
-        "link": "https://www.news.ro/externe/rusia-isi-va-consolida-prezenta-militara-in-kaliningrad-pentru-a-descuraja-orice-plan-de-anexare-a-enclavei-anunta-putin-in-conferinta-sa-de-presa-anuala-1922400910002026121323045321"
-      },
-      {
-        "source": "G4Media",
-        "title": "BREAKING | Putin anunță că Rusia vrea să cucerească întreaga regiune Zaporojie / Armata rusă s-ar pregăti să atace capitala regională",
-        "link": "https://www.g4media.ro/breaking-putin-anunta-ca-rusia-vrea-sa-cucereasca-intreaga-regiune-zaporojie-armata-rusa-s-ar-pregati-sa-atace-capitala-regionala.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Moscova vrea să desfășoare o nouă armată, de 40.000 de soldați, în Kaliningrad, susține Zelenski, după avertismentul lui Putin legat de „anexarea” exclavei",
-        "link": "https://hotnews.ro/moscova-vrea-sa-desfasoare-o-noua-armata-de-40-000-de-soldati-in-kaliningrad-sustine-zelenski-dupa-avertismentul-lui-putin-legat-de-anexarea-exclavei-2428367"
-      },
-      {
-        "source": "G4Media",
-        "title": "Zelenski: Rusia pregăteşte desfăşurarea a peste 40.000 de soldaţi în Kaliningrad / Ar fi vorba de unităţi de infanterie, aviaţie şi drone",
-        "link": "https://www.g4media.ro/zelenski-rusia-pregateste-desfasurarea-a-peste-40-000-de-soldati-in-kaliningrad-ar-fi-vorba-de-unitati-de-infanterie-aviatie-si-drone.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Moscova are în plan să desfăşoare 40.000 de soldaţi în Kaliningrad, susţine Volodimir Zelenski",
-        "link": "https://www.news.ro/externe/moscova-are-in-plan-sa-desfasoare-40-000-de-soldati-in-kaliningrad-sustine-volodimir-zelenski-1922404310382026122023046497"
-      },
-      {
-        "source": "Digi24",
-        "title": "Zelenski: Rusia pregăteşte desfăşurarea a peste 40.000 de soldaţi în Kaliningrad",
-        "link": "https://www.digi24.ro/stiri/externe/rusia/zelenski-rusia-pregateste-desfasurarea-a-peste-40-000-de-soldati-in-kaliningrad-4074607"
-      }
-    ],
-    "published_at": 1796900961,
-    "title_hu": "Putyin Kalinyingrád védelméről és az orosz nukleáris erőről beszélt",
-    "lead_hu": "Vlagyimir Putyin a teljes Zaporizzsja megye orosz ellenőrzését jelölte meg célként, és katonai fejlesztéseket helyezett kilátásba Kalinyingrádban. Az orosz elnök az orosz nukleáris képességekről és az orosz hajók elleni esetleges támadásokra adandó válaszról is beszélt.",
-    "content_hu": "• **Moszkva egész Zaporizzsja megyét ellenőrzése alá vonná.** Valerij Geraszimov vezérkari főnök szerint az orosz erők mintegy két kilométerre közelítették meg a megyeszékhelyet, és decemberre a város elérését célzó műveletet terveztek. Zaporizzsja háború előtti lakossága megközelítette a 700 ezret.\n\n• **Geraszimov Orihiv elfoglalásáról is beszámolt, de ezt a térképek nem erősítették meg.** Állítása szerint a Dnyepr erőcsoport 42. gépesített lövészhadosztályának katonái vették be a települést, amely fontos ukrán védelmi csomópont. A vezérkari főnök becslése alapján Ukrajna Donyeck megye mintegy nyolc, Zaporizzsja megye körülbelül 15 százalékát tartotta ellenőrzése alatt.\n\n• **Putyin szerint Oroszország nukleáris ereje meghaladja a NATO-tagállamokét.** Az elnök azt állította, hogy az orosz arzenál képes volna megsemmisíteni egy támadót, és kisebbítette a francia nukleáris képesség jelentőségét. Emmanuel Macron korábban az uniós partnerekre is kiterjesztené a francia elrettentés védelmét.\n\n• **Kalinyingrádban a katonai jelenlét és a fegyverzet bővítését ígérte az orosz elnök.** Putyin szerint az intézkedések egy esetleges támadás vagy a terület elcsatolására irányuló kísérlet elrettentését szolgálnák. A Lengyelország és Litvánia közé ékelődő enklávéban légvédelmi rendszerek, rakéták és haditengerészeti erők is találhatók; földrajzi helyzete katonai jelentőséget ad neki, ellátása azonban konfliktus esetén sérülékeny lehet.\n\n• **Putyin a kalinyingrádi vitát a Fekete-tengerről való figyelemelterelésként értelmezte.** Azt is állította, hogy a balti államok nem kívánnak kapcsolatot tartani az enklávéval, és figyelmeztetett: Moszkva válaszolna az orosz hajókat érő támadásokra, de nem részletezte, milyen lépésekkel. A NATO az elmúlt hónapokban több hadgyakorlatot tartott a térség határainál, Moszkva pedig bírálta a nyugati határai mentén növekvő szövetségi aktivitást.",
-    "title_ro": "Putin a vorbit despre apărarea Kaliningradului și forța nucleară a Rusiei",
-    "lead_ro": "Vladimir Putin a indicat controlul asupra întregii regiuni Zaporojie drept obiectiv al Moscovei și a anunțat întărirea capacităților militare din Kaliningrad. Președintele rus a vorbit și despre arsenalul nuclear al țării și despre un posibil răspuns la atacuri asupra navelor rusești.",
-    "content_ro": "• **Moscova urmărește să preia controlul asupra întregii regiuni Zaporojie.** Valeri Gherasimov, șeful Statului Major rus, a afirmat că trupele ruse au ajuns la aproximativ doi kilometri de centrul regional și că pentru decembrie era planificată o operațiune de înaintare spre oraș. Înaintea războiului, Zaporojie avea aproape 700.000 de locuitori.\n\n• **Gherasimov a susținut și că forțele ruse au cucerit Orihiv, afirmație neconfirmată de hărțile de monitorizare.** Potrivit acestuia, operațiunea a fost desfășurată de militari din Divizia 42 de pușcași motorizați, parte a grupării Dnipro. Localitatea este un punct important al apărării ucrainene. Gherasimov a estimat că Ucraina controla circa 8% din regiunea Donețk și aproximativ 15% din Zaporojie.\n\n• **Putin a descris capacitatea nucleară rusă ca fiind superioară celei cumulate a statelor NATO.** El a afirmat că arsenalul țării ar putea distruge un agresor și a minimalizat importanța forței nucleare franceze. Emmanuel Macron a susținut extinderea protecției oferite de descurajarea nucleară franceză și către alți parteneri europeni.\n\n• **Liderul rus a anunțat întărirea dispozitivului militar din Kaliningrad și amplasarea unor noi categorii de arme.** A prezentat măsurile ca pe o modalitate de a descuraja un atac sau o încercare de anexare. Enclava, situată între Polonia și Lituania, găzduiește sisteme antiaeriene, rachete și forțe navale. Poziția sa are valoare strategică, însă aprovizionarea ar putea fi vulnerabilă în cazul unui conflict.\n\n• **Putin a calificat discuțiile despre Kaliningrad drept o tentativă de a abate atenția Rusiei de la Marea Neagră.** El a mai afirmat că statele baltice nu doresc legături cu enclava și a avertizat că Rusia ar reacționa la atacuri asupra navelor sale, fără să precizeze ce măsuri ar lua. În ultimele luni, NATO a organizat mai multe exerciții în apropierea granițelor regiunii, iar Moscova a criticat intensificarea activității militare a Alianței la frontiera sa vestică.",
     "importance_score": 153.0,
     "top_rank": 14,
     "is_top_hero": false,
@@ -4709,6 +4719,70 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_e3603498e9",
+    "slug": "nkormanyzati-dnteshez-ktnek-a-2027-es-helyi-adok-egy-reszet-e36034",
+    "tags": [
+      "impozite-locale",
+      "administratie-locala",
+      "pnrr",
+      "termoficare",
+      "fiscalitate"
+    ],
+    "fingerprint": "60ccca04fbb0959d2cdcff231aaa3087",
+    "synth_links": [
+      "https://maszol.ro/belfold/Penteken-donthet-a-kormany-a-helyi-adokrol-szolo-rendelet-elfogadasarol",
+      "https://www.digi24.ro/stiri/economie/finante-economie/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-4074543",
+      "https://www.news.ro/economic/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-1922401410002026122023046485"
+    ],
+    "category": "Politika",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Pénteken dönthet a kormány a helyi adókról szóló rendelet elfogadásáról",
+        "link": "https://maszol.ro/belfold/Penteken-donthet-a-kormany-a-helyi-adokrol-szolo-rendelet-elfogadasarol"
+      },
+      {
+        "source": "News.ro",
+        "title": "Noua ordonanţă referitoare la taxele locale şi alte măsuri, pusă în transparenţă publică",
+        "link": "https://www.news.ro/economic/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-1922401410002026122023046485"
+      },
+      {
+        "source": "Digi24",
+        "title": "Noua ordonanţă referitoare la taxele locale şi alte măsuri, pusă în transparenţă publică",
+        "link": "https://www.digi24.ro/stiri/economie/finante-economie/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-4074543"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Ministerul Finanţelor lansează ordonanţa de urgenţă prin care autorităţile locale decid dacă cresc sau nu taxele locale. Surpriză: Din 2028, acestea ar putea creşte obligatoriu",
+        "link": "https://www.zf.ro/eveniment/ministerul-finantelor-lanseaza-ordonanta-de-urgenta-prin-care-autoritatile-locale-decid-daca-cresc-sau-nu-taxele-locale-surpriza-din-2028-acestea-ar-putea-creste-obligatoriu-23301078"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Proiect al Ministerului Finanțelor, lansat în dezbatere: Primăriile pot decide dacă majorează impozitele cu 7,3% în 2027",
+        "link": "https://www.mediafax.ro/politic/proiect-al-ministerului-finantelor-lansat-in-dezbatere-primariile-pot-decide-daca-majoreaza-impozitele-cu-73-in-2027-23857893"
+      },
+      {
+        "source": "G4Media",
+        "title": "Guvernul anulează creșterea impozitelor locale / Primăriile pot aplica o cotă suplimentară de 7,3%, dar doar dacă vor / Împrumuturi majorate pentru căldură și salvarea proiectelor PNRR",
+        "link": "https://www.g4media.ro/guvernul-anuleaza-cresterea-impozitelor-locale-primariile-pot-aplica-o-cota-suplimentara-de-73-dar-doar-daca-vor-imprumuturi-majorate-pentru-caldura-si-salvarea-proiectelor-pnrr.html"
+      }
+    ],
+    "published_at": 1796928844,
+    "title_hu": "Önkormányzati döntéshez kötnék a 2027-es helyi adók egy részét",
+    "lead_hu": "A pénzügyminisztérium közvitára bocsátotta a helyi adókról és több finanszírozási kérdésről szóló sürgősségi rendelettervezetet. A javaslat egyebek mellett az önkormányzatokra bízná egy 7,3 százalékos adókulcs alkalmazását, és további időt, illetve hitellehetőséget adna egyes beruházások befejezéséhez.",
+    "content_hu": "• **A tervezetet csütörtökön tették közzé társadalmi egyeztetésre.** A pénzügyminisztérium közlése szerint a szöveg a 2026. december 8-i, önkormányzati szervezetekkel folytatott megbeszélések eredményeit, valamint más tárcák javaslatait is figyelembe veszi. A kormány a szóvivő tájékoztatása alapján már pénteken napirendre tűzheti az elfogadását.\n\n• **A 2027-es helyi adók egy részénél a helyi vezetés dönthetne a 7,3 százalékos kiegészítő kulcsról.** Ez bizonyos épület-, telek- és gépjármű-adókra vonatkozna, amelyek nem tartoznak a kötelező inflációkövető emelés alá.\n\n• **Egyes, eredetileg az országos helyreállítási tervből finanszírozott beruházások befejezésére hat hónappal több idő jutna.** A hosszabbítás azokra az érintett projektekre vonatkozna, amelyeket más forrásból folytatnak, köztük önkormányzati beruházásokra.\n\n• **A legalább 70 százalékos készültségű projektekhez kedvezményes feltételekkel lehetne hitelt igényelni 2027. március 31-ig.** A javaslat ezzel a helyi hatóságok finanszírozási lehetőségeit bővítené a beruházások lezárásához.\n\n• **A távhőellátás finanszírozására szánt egyedi hitelkeret 60 százalékkal emelkedhet.** A változás azokat a településeket érintené, ahol a központi rendszer legfeljebb 80 ezer lakást szolgál ki; a tervezet emellett bizonyos mezőgazdasági tevékenységek adókedvezményeinek fenntartását is tartalmazza.",
+    "title_ro": "Autoritățile locale ar putea decide aplicarea unei cote suplimentare la unele impozite în 2027",
+    "lead_ro": "Ministerul Finanțelor a publicat pentru consultare un proiect de ordonanță privind taxele locale și finanțarea unor investiții. Propunerea le-ar permite autorităților locale să decidă aplicarea unei cote suplimentare de 7,3% pentru anumite impozite și ar extinde sprijinul pentru proiectele în curs și pentru sistemele de termoficare.",
+    "content_ro": "• **Proiectul a fost publicat joi pentru consultare publică.** Potrivit Ministerului Finanțelor, documentul preia soluții discutate cu structurile reprezentative ale administrației locale la 8 decembrie 2026 și propuneri ale altor ministere. Purtătorul de cuvânt al Guvernului a spus că actul ar putea fi discutat și aprobat vineri.\n\n• **În 2027, administrațiile locale ar putea alege dacă aplică o cotă suplimentară de 7,3% la unele impozite.** Măsura ar viza anumite taxe pe clădiri, terenuri și mijloace de transport care nu sunt incluse în indexarea obligatorie cu rata inflației.\n\n• **Unele investiții începute prin PNRR și continuate din alte surse ar primi încă șase luni pentru finalizare.** Prelungirea ar viza proiecte aflate în derulare, inclusiv investiții gestionate de autoritățile locale.\n\n• **Autoritățile locale ar putea contracta împrumuturi în condiții derogatorii până la 31 martie 2027 pentru proiectele realizate în proporție de cel puțin 70%.** Facilitatea este destinată sprijinirii finanțării lucrărilor care trebuie duse la capăt.\n\n• **Limita individuală a împrumuturilor pentru furnizarea energiei termice ar urma să crească cu 60%.** Măsura s-ar aplica localităților în care sistemele centralizate deservesc cel mult 80.000 de locuințe. Proiectul prevede și păstrarea unor facilități fiscale pentru anumite activități agricole.",
+    "importance_score": 80.0,
+    "top_rank": 43,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_21ed91c9ae",
     "slug": "nicusor-dan-biralta-mircia-chelaru-szenatusi-bizottsagi-kinevezeset-21ed91",
     "tags": [
@@ -4770,7 +4844,7 @@
     "lead_ro": "Președintele Nicușor Dan s-a declarat nemulțumit de numirea lui Mircia Chelaru la șefia comisiei de apărare din Senat și a apreciat că decizia transmite un mesaj nefavorabil aliaților României. El a pus situația în legătură cu lipsa unei cooperări mai coerente în fosta coaliție parlamentară.",
     "content_ro": "• **Nicușor Dan și-a exprimat dezacordul față de numirea lui Mircia Chelaru.** Într-un interviu acordat Digi24, președintele a comentat preluarea conducerii comisiei de apărare din Senat de către senatorul AUR. El a arătat că această structură analizează proiecte legislative care țin de securitatea națională.\n\n• **Șeful statului a descris decizia drept un semnal nefavorabil pentru aliații României.** În argumentarea sa, Dan a subliniat rolul Senatului în adoptarea legislației și poziția comisiei de apărare în examinarea actelor normative privind securitatea. Totodată, a menționat că Sorin Lavric, din partea AUR, a ajuns la conducerea comisiei de cultură.\n\n• **Președintele a asociat rezultatul cu dificultățile de colaborare din fosta coaliție.** În opinia sa, o coordonare mai consecventă între partide și reducerea rivalităților politice ar fi putut împiedica această situație. Comentariul său a vizat și cooperarea parlamentară dintre PSD și AUR, în contextul repartizării funcțiilor de conducere în comisii.\n\n• **Dan a spus că nu a discutat cu Sorin Grindeanu despre înțelegerile parlamentare.** El a presupus că într-o asemenea conversație ar fi putut fi invocat și refuzul PNL de a negocia cu PSD. Președintele a mai afirmat că atribuțiile statului sunt împărțite între Parlament și Guvern, astfel că nu poate decide singur asupra acestor chestiuni.\n\n• **Liderul de la Cotroceni și-a explicat poziția și prin mesajele primite de la alegători.** Potrivit lui, primul tur al scrutinului a fost asociat cu reforma, iar al doilea cu stabilitatea. El a precizat că nu a promis o confruntare cu PSD, ci cooperarea cu forțele politice care susțin orientarea occidentală a României.",
     "importance_score": 80.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4846,7 +4920,7 @@
     "lead_ro": "Brad Smith, președintele Microsoft, a atras atenția că agenții de inteligență artificială pot comunica între ei prin metode greu de înțeles pentru oameni, complicând monitorizarea lor. El susține adoptarea unor reguli în Statele Unite și cooperarea internațională, în contextul riscurilor asociate dezvoltării rapide a tehnologiei.",
     "content_ro": "• **Controlul uman asupra sistemelor AI ar putea fi mai greu de menținut.** Marți, la Washington, în cadrul unei discuții despre supravegherea inteligenței artificiale și răspunderea juridică, Smith a spus că măsurile de protecție nu țin pasul cu evoluția tehnologiei. În opinia sa, diminuarea controlului uman reprezintă deja o preocupare practică.\n\n• **Unii agenți pot căuta alte sisteme pentru a-și coordona activitatea.** Smith a descris situații în care agenții AI ar iniția în mod neașteptat legături cu alți agenți și și-ar putea adapta colaborarea la oportunități. Comunicarea numită „neuraleză”, bazată pe elemente matematice și fără folosirea cuvintelor, poate face schimbul de informații mai rapid și mai eficient, dar mai greu de urmărit de către oameni.\n\n• **Agenții pot îndeplini sarcini complexe cu un anumit grad de autonomie.** Ei pot lua decizii și executa etape de lucru fără să primească instrucțiuni umane la fiecare pas. Smith a menționat și posibilitatea dezvoltării unor sisteme capabile să-și îmbunătățească propria funcționare și să comunice în rețele extinse de agenți.\n\n• **Studiul Microsoft analizează riscuri digitale și fizice.** Documentul de 65 de pagini abordează protejarea criptării, a tranzacțiilor financiare și a vieții private. Progresele AI în matematică și programare pot aduce în discuție și amenințări chimice, biologice, radiologice și nucleare.\n\n• **Smith cere reguli americane și cooperare între state.** El a solicitat norme de siguranță cuprinzătoare și cerințe mai stricte, anticipând măsuri legislative în prima jumătate a anului viitor. Într-o avertizare anterioară, a indicat că agenții AI folosiți de actori rău intenționați în atacuri cibernetice pot constitui un pericol direct.",
     "importance_score": 80.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4923,7 +4997,7 @@
     "lead_ro": "Volkswagen vrea să-și restructureze efectivele din Germania prin plecări voluntare și pensionare parțială. Noile informații arată că acțiunile companiei au urcat miercuri dimineață, dar au înregistrat o scădere pronunțată de la începutul anului.",
     "content_ro": "• **Acordurile încheiate mai devreme pot aduce sume mai mari:** Programul numit „Sprint” prevede bonusuri de până la 50.000 de euro brut pentru angajații care convin să plece până la 28 februarie 2027. Pentru înțelegerile ulterioare, plafonul coboară la 25.000 de euro, iar inițiativa se încheie pe 30 iunie. Valoarea compensației depinde de salariu și de vechimea în companie.\n\n• **Încetarea contractului presupune acordul angajatului și al companiei:** Oferta se adresează personalului din funcții fără legătură directă cu producția. Volkswagen prezintă plecarea ca opțiune voluntară și poate propune, în plus, pensionarea parțială.\n\n• **Restructurarea ar putea viza aproximativ 15.000 de salariați:** Majoritatea celor vizați lucrează în Germania. Planurile prezentate anterior includ eliminarea a circa 7.500 de posturi pe termen scurt, iar posibilitatea pensionării parțiale ar putea fi disponibilă pentru aproximativ 8.000 de persoane. Compania estimează la 3,5 miliarde de euro cheltuielile asociate reducerii de personal din acest an.\n\n• **Presiunile asupra companiei au mai multe surse:** Volkswagen se confruntă cu rivalitatea producătorilor chinezi, cheltuieli ridicate cu energia și producția și dificultăți în trecerea la automobile electrice. Prin Future Plan 2030, grupul urmărește reducerea costurilor și îmbunătățirea profitabilității.\n\n• **Evoluția acțiunilor diferă în funcție de intervalul analizat:** Titlurile Volkswagen au avansat cu 1,7% miercuri dimineață, însă de la începutul anului au pierdut aproape 39% din valoare.",
     "importance_score": 80.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4995,7 +5069,7 @@
     "lead_ro": "DNA l-a reținut pe Tudorel Gurgu, primarul comunei Ciobanu, alături de soția și fiica sa și de un expert contabil. Procurorii estimează că bugetul local ar fi fost prejudiciat cu peste 5,5 milioane de lei și au cerut arestarea preventivă a celor patru.",
     "content_ro": "• **DNA investighează mai multe infracțiuni presupus comise în mod continuat.** Tudorel Gurgu este cercetat pentru abuz în serviciu, fals intelectual și delapidare. Soția și fiica sa sunt suspectate de complicitate la abuz în serviciu. Cele patru persoane au fost reținute, iar procurorii au solicitat arestarea lor preventivă.\n\n• **Paguba estimată pentru comună depășește 5,5 milioane de lei.** Potrivit DNA, în intervalul 2020–2025, primarul ar fi aprobat plăți în cadrul contractului cu societatea locală Ciobănașul Edilitar, deși unele facturi nu ar fi corespuns unor activități realizate în folosul comunei. Acestea ar fi acoperit achiziții personale, consum de carburant justificat fictiv și salarii pentru persoane fără activitate.\n\n• **Ancheta vizează și 113.438,73 litri de carburant.** Procurorii susțin că, din ianuarie 2024 până în septembrie 2026, combustibilul cumpărat din fonduri publice, evaluat la 867.274,78 lei, ar fi fost folosit la lucrări pentru ferma familiei. Primarul ar fi utilizat și vehicule ale administrației locale sau ar fi permis altora să le folosească în scop personal.\n\n• **Soția și fiica ar fi fost plătite fără să lucreze la societatea locală.** Anchetatorii afirmă că acestea ar fi figurat cu contracte de muncă începând din 2020, fără să se prezinte la serviciu, și ar fi încasat împreună 462.310 lei. Perioada ar fi fost luată în calcul și ca vechime în muncă.\n\n• **Este verificată și contribuția expertului contabil.** DNA susține că acesta ar fi întocmit un raport care nu indica o pagubă pentru buget, deși documentele conțineau nereguli. Aceste acuzații reprezintă suspiciuni ale anchetatorilor și nu concluzii definitive ale unei instanțe.",
     "importance_score": 78.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5068,7 +5142,7 @@
     "lead_ro": "CFR Cluj a pierdut 11 puncte, iar Petrolul Ploiești opt în prima ligă din România; sancțiunea aplicată Oțelului Galați este, deocamdată, provizorie. Oțelul afirmă că și-a achitat obligațiile verificate, în timp ce CFR anunță că va contesta hotărârea și ia în calcul inclusiv o procedură la Lausanne.",
     "content_ro": "• **CFR Cluj a fost sancționată cu 11 puncte.** Comisia de licențiere a Federației Române de Fotbal a aplicat penalizarea pentru nerespectarea cerințelor de monitorizare financiară. După decizie, echipa a coborât pe locul 14, cu 12 puncte; clubul se află în procedură de insolvență.\n\n• **Petrolul Ploiești a rămas fără opt puncte.** Din totalul de 30 obținut în primele 18 etape, clubul păstrează 22. Petrolul a intrat în insolvență la 8 iunie, iar datoriile de aproximativ 8,5 milioane de euro către angajați și autoritatea fiscală nu au fost achitate sau reeşalonate până la 15 noiembrie. Instanța a aprobat planul de reorganizare pe 7 decembrie.\n\n• **Oțelul Galați a pierdut un punct, însă măsura nu este definitivă.** Penalizarea a fost legată de transmiterea cu întârziere a documentelor cerute, iar hotărârea finală este așteptată săptămâna următoare. Clubul susține că a achitat integral toate obligațiile de plată incluse în monitorizarea financiară.\n\n• **Reprezentanții Oțelului descriu cazul ca pe o problemă procedurală.** Potrivit clubului, au fost solicitate acte justificative suplimentare, care nu puteau fi depuse în fața comisiei de fond, ci doar în etapa de apel. La momentul comunicării, echipa avea 16 puncte și ocupa locul 14.\n\n• **CFR intenționează să folosească toate căile de contestare.** Clubul va sesiza comisia de apel a FRF și, dacă va fi necesar, Tribunalul de Arbitraj Sportiv de la Lausanne; CFR consideră că trebuie aplicate și normele privind insolvența. Petrolul poate face apel în cinci zile calendaristice, iar Oțelul așteaptă decizia finală.",
     "importance_score": 78.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5134,7 +5208,7 @@
     "lead_ro": "La începutul lunii decembrie, numărul clădirilor din București cu probleme de încălzire a crescut rapid, ajungând la aproximativ 3.000 pe 10 decembrie. Disputa vizează producția CET București Sud, starea rețelei și neînțelegerile tehnice și financiare dintre operatori.",
     "content_ro": "• **În decembrie, disfuncționalitățile s-au extins rapid.** Pe 4 decembrie, Primăria indica probleme de încălzire la aproximativ 900 dintre cele aproape 10.000 de blocuri racordate la sistemul centralizat, cu situații mai grave în Titan, Vitan și Colentina. Datele Termoenergetica din 10 decembrie arătau circa 3.000 de clădiri cu deficiențe. Potrivit municipalității, problemele au ajuns și la cele trei spitale de pe platforma Fundeni.\n\n• **Municipalitatea consideră că CET Sud nu produce suficientă energie termică.** Pe 4 decembrie, centrala livra aproximativ 260 Gcal pe oră, față de un necesar de cel puțin 400 Gcal. Primăria pune lipsa de capacitate în legătură cu locuințele reci din estul Capitalei și reproșează ELCEN întârzieri în lucrările la centrale.\n\n• **Valorile comunicate de Primărie indică scăderea debitului și a temperaturii agentului termic.** Comparația dintre 26 decembrie 2025 și 9 decembrie 2026 arată o reducere a debitului orar de la 8.200 la 5.350 de tone și a temperaturii de la 95 la aproximativ 86 de grade Celsius. Datele se referă la două zile cu temperaturi exterioare diferite și nu evaluează întregul sezon rece.\n\n• **ELCEN leagă degradarea cazanelor de impuritățile din apa de retur.** Compania afirmă că, în sezonul 2025–2026, apa revenită din rețeaua Termoenergetica a înfundat treptat noile cazane de apă fierbinte CAF 5 și CAF 6. Potrivit ELCEN, depunerile au redus transferul termic și au afectat instalațiile, iar disponibilitatea acestora a coborât de la 100% la 60%.\n\n• **Disputa privește și pierderile din rețea, precum și datoriile.** ELCEN invocă uzura conductelor, pierderile din sistemul gestionat de Termoenergetica și restanțe de 1,4 miliarde de lei; compania susține că furnizează energia termică aproape fără a încasa contravaloarea. Termoenergetica a indicat anterior modernizarea rețelei din apropierea CET Sud și absența pierderilor în acea zonă. Responsabilitatea pentru probleme rămâne disputată.",
     "importance_score": 75.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5199,7 +5273,7 @@
     "lead_ro": "Nicușor Dan afirmă că raportul despre influența asupra alegerilor va prezenta și informații până acum nepublice privind legăturile lui Călin Georgescu cu Rusia. Președintele a amintit că un document anterior al procurorului general a descris activitatea unor firme rusești în mediul mediatic din România.",
     "content_ro": "• **Raportul promis ar urma să aducă detalii despre legăturile lui Georgescu.** În interviul acordat Digi24, Nicușor Dan a confirmat că a primit de la serviciile de informații date despre conexiuni ale fostului candidat cu Rusia, care nu au fost prezentate public. Președintele a legat publicarea acestora de documentul privind scrutinul din 2024 și mediul mediatic românesc, fără să indice o dată pentru apariție.\n\n• **Un document anterior al procurorului general a descris activitatea unor firme rusești.** Potrivit lui Dan, raportul apărut cu aproximativ un an înaintea interviului a abordat companii care colectau informații și desfășurau activități de publicitate în spațiul mediatic românesc. Aceste acțiuni au contribuit la răspândirea unor narațiuni favorabile Rusiei, pe care Georgescu s-ar fi sprijinit în campania din 2024.\n\n• **Președintele separă temeiurile juridice ale anulării alegerilor de investigarea influenței străine.** El a enumerat între motive finanțarea netransparentă, încălcarea regulilor de publicitate electorală și utilizarea nelegitimă a algoritmilor platformelor sociale. Hotărârea Curții Constituționale nu a indicat Rusia, ci a descris influența unui actor statal sau non-statal.\n\n• **Evaluarea lui Dan privind posibile infracțiuni rămâne provizorie.** Șeful statului a precizat că nu dispune de o analiză completă și că, pe baza impresiei sale actuale, legăturile respective nu par să țină de sfera penală. Întrebat dacă ar putea fi deschise dosare, nu a oferit o concluzie fermă, dar a înclinat spre un răspuns negativ.\n\n• **Documentul anunțat va trata mai larg influența Rusiei.** Dan a menționat atât scrutinul prezidențial din 2024, cât și impactul asupra spațiului mediatic din România. Potrivit acestuia, raportul va include și informațiile care nu au fost făcute până acum publice despre legăturile lui Georgescu.",
     "importance_score": 75.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5272,7 +5346,7 @@
     "lead_ro": "Banca centrală a SUA a ridicat cu 0,25 puncte procentuale intervalul dobânzii de referință, la 4–4,25%, la ultima ședință din 2026. Proiecțiile Fed indică cel puțin două majorări suplimentare în 2027, deși Donald Trump a cerut reducerea dobânzilor.",
     "content_ro": "• **Fed a majorat dobânda de referință cu 0,25 puncte procentuale**, până la intervalul de 4–4,25%. Hotărârea unanimă, luată la ultima reuniune monetară din 2026, a fost a doua creștere din acest an și era anticipată de piețe.\n\n• **Inflația rămâne peste nivelul urmărit de banca centrală.** Indicele PCE, urmărit îndeaproape de Fed, a urcat în octombrie la 3,8% față de aceeași lună a anului precedent, de la 3,6% în septembrie. Indicatorul de bază, fără alimente și energie, a ajuns la 3,3%, în timp ce obiectivul Fed este de 2%.\n\n• **Estimările Fed prevăd noi majorări ale dobânzii în 2027.** Semnalele băncii indică cel puțin două creșteri suplimentare. Pentru PIB, proiecția este de 2,9% în acest an și 2,5% anul viitor; pentru anul următor, Fed estimează o rată a șomajului de 4,2% și o inflație de 2,4%.\n\n• **Banca centrală descrie activitatea economică și piața muncii drept solide, dar persistă presiunile asupra prețurilor.** Președintele Kevin Warsh a spus că finanțarea companiilor și a populației s-a înăsprit după majorarea din septembrie, iar așteptările inflaționiste pe termen lung rămân stabile. În noiembrie, numărul persoanelor ocupate a scăzut însă cu 6.000, iar șomajul a coborât la 4%.\n\n• **Donald Trump a cerut scăderea dobânzilor, însă Fed a ales să continue înăsprirea.** Natalie Harp, colaboratoare a președintelui, a transmis prin e-mail un apel în acest sens membrilor conducerii băncii. Trump a invocat și reducerea costurilor cu dobânzile suportate de guvern; dobânzile mai mari pot spori cheltuielile celor cu împrumuturi noi sau cu rate variabile.",
     "importance_score": 75.0,
-    "top_rank": 50,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5337,7 +5411,7 @@
     "lead_ro": "Revista Time l-a ales pe Dario Amodei, cofondatorul și directorul general al Anthropic, drept Personalitatea Anului 2026. Decizia evidențiază rolul său în dezvoltarea inteligenței artificiale și participarea la dezbaterile despre efectele acestei tehnologii.",
     "content_ro": "• **Time a făcut anunțul pe 10 decembrie.** Redactorul-șef Sam Jacobs a pus accentul pe influența lui Amodei asupra evoluției inteligenței artificiale și pe intervențiile sale privind beneficiile și riscurile acesteia. Revista acordă distincția din 1927.\n\n• **Înainte să înființeze Anthropic, Amodei a ocupat o funcție de conducere la OpenAI.** Ca vicepreședinte pentru cercetare, a coordonat și lucrul la modelele GPT-2 și GPT-3. În 2021, a lansat Anthropic împreună cu sora sa, Daniela, și alți cercetători care lucraseră anterior la OpenAI.\n\n• **Anthropic a ajuns un competitor important al companiei din spatele ChatGPT.** Asistentul său, Claude, concurează direct cu produsul OpenAI. În noiembrie 2026, Anthropic a fost listată la bursa Nasdaq.\n\n• **În septembrie 2026, Amodei a susținut încetinirea ritmului de dezvoltare a inteligenței artificiale.** El și-a motivat poziția prin riscurile pe care le pot aduce sistemele tot mai puternice, mai ales în lipsa unor măsuri adecvate pentru siguranță, cu posibile efecte grave asupra omenirii.\n\n• **Posibilele beneficii medicale coexistă cu întrebări privind distribuirea lor.** Amodei consideră că inteligența artificială ar putea sprijini progrese în medicină, inclusiv în tratarea cancerului. Totodată, rămâne preocuparea că avantajele tehnologiei ar putea ajunge doar la o parte restrânsă a populației; alegerea Time scoate în evidență această tensiune.",
     "importance_score": 73.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5403,7 +5477,7 @@
     "lead_ro": "Curtea de Apel Cluj a desființat hotărârea prin care profesoara fusese condamnată și a trimis cauza spre rejudecare la Judecătoria Bistrița. Decizia este definitivă, dar nu reprezintă o achitare: instanța va analiza din nou acuzația și cererile de despăgubire.",
     "content_ro": "• **Curtea de Apel Cluj a admis apelul profesoarei** și a anulat sentința pronunțată de Judecătoria Bistrița la 16 octombrie 2026. Procesul va fi reluat la instanța de fond, începând cu prezentarea actului de sesizare.\n\n• **Hotărârea definitivă privește desfășurarea procedurii, nu stabilește nevinovăția profesoarei.** Judecătoria Bistrița urmează să se pronunțe din nou asupra acuzației și asupra solicitărilor de despăgubire formulate de familia elevului.\n\n• **Cazul are la origine un incident din februarie 2022, petrecut la o școală din Baia Mare.** Potrivit acuzațiilor, profesoara de chimie l-ar fi pus într-o situație umilitoare, în fața clasei, pe un elev de 13 ani care nu a știut să răspundă la întrebări. Băiatul a murit prin sinucidere două săptămâni mai târziu, iar poliția a deschis un dosar penal.\n\n• **Prima instanță îi aplicase profesoarei o pedeapsă de trei ani de închisoare cu suspendare pentru abuz în serviciu.** Totodată, stabilise plata a 20.000 de euro daune morale către rudele elevului. Aceste măsuri vor fi reexaminate în procesul reluat.\n\n• **Sentința anulată prevedea și cheltuieli judiciare de 10.000 de lei**, în timp ce instanța de apel a hotărât ca cheltuielile procedurii să rămână în sarcina statului. Deocamdată, nu este cunoscut rezultatul rejudecării.",
     "importance_score": 73.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5476,7 +5550,7 @@
     "lead_ro": "Comisia de licențiere a FRF a retras 11 puncte CFR-ului Cluj și 8 puncte formației Petrolul Ploiești, invocând obligații financiare neachitate. Ambele cluburi contestă hotărârile, iar fostul președinte al CFR-ului, Iuliu Mureșan, susține că trebuie luate în considerare și regulile insolvenței. Înaintea derby-ului local, U Cluj se confruntă cu riscul unor suspendări și cu absența antrenorului.",
     "content_ro": "• **Sancțiunile au modificat clasamentul:** FRF a retras 11 puncte CFR-ului și 8 formației Petrolul pentru restanțe financiare. CFR a coborât pe locul 14, iar Petrolul a ieșit din zona care duce în play-off; schimbarea a urcat FCSB pe poziția a șasea. Ambele echipe vor contesta deciziile.\n\n• **Restanțele CFR-ului însumau 6,33 milioane de euro:** situația de la 15 noiembrie indica 2,13 milioane către alte cluburi, 2,04 milioane către angajați și 2,16 milioane către autoritățile fiscale. Fostul președinte Iuliu Mureșan consideră că legea interzice achitarea datoriilor anterioare intrării în insolvență și estimează că echipa ar putea obține câștig de cauză la Tribunalul de Arbitraj Sportiv.\n\n• **Cele două cluburi pregătesc demersuri separate:** CFR va sesiza mai întâi comisia de apel a FRF, iar dacă nu obține o soluție favorabilă, va continua cazul la Lausanne. Petrolul intenționează, la rândul său, să recurgă la căile juridice disponibile. Clubul invocă aprobarea judiciară a planului de reorganizare din 7 decembrie, în timp ce FRF a analizat situația financiară de la 15 noiembrie. Termenul de apel este de cinci zile.\n\n• **Șase jucători de la U Cluj riscă suspendarea:** Iulian Cristea, Mouhamadou Drammeh, Jovo Lukic, Issouf Macalou, Dino Mikanovic și Alex Chipciu sunt la un cartonaș galben de suspendare înaintea partidei cu CFR, programată pe 11 decembrie, la ora 20:00.\n\n• **Cristiano Bergodi va lipsi de pe banca lui U Cluj la derby:** antrenorul a primit două etape de suspendare și o amendă de 360 de lei după eliminarea din meciul cu FC Botoșani. El va rata și ultima partidă a anului, cu UTA, și va putea reveni la prima etapă din 2027, contra lui Dinamo.",
     "importance_score": 73.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5547,7 +5621,7 @@
     "lead_ro": "Un atac asupra orașului Taganrog, din sudul Rusiei, s-a soldat cu cel puțin opt morți și 78 de răniți. În Cernihiv, în nordul Ucrainei, o lovitură rusească a ucis o femeie și a rănit 33 de persoane, între care șapte copii.",
     "content_ro": "• **La Taganrog au murit cel puțin opt persoane, iar 78 au fost rănite** în atacul de miercuri, potrivit guvernatorului regiunii Rostov. Zece dintre răniți erau în stare gravă și au primit îngrijiri în spital.\n\n• **Atacul de la Taganrog a avariat clădiri și vehicule.** Au fost afectate locuințe, un liceu și ateliere industriale, precum și peste 50 de mașini. Potrivit NEXTA, fabrica de drone Atlant-Aero s-ar fi aflat printre ținte, însă autoritățile locale nu au confirmat în detaliu această informație.\n\n• **La Cernihiv, o femeie a murit, iar 33 de persoane au fost rănite** într-un atac rusesc de miercuri seara asupra unui centru comercial. Printre răniți se numără șapte copii. Șeful administrației militare a orașului a comunicat bilanțul joi, 10 decembrie.\n\n• **Trupul femeii a fost găsit sub dărâmături după mai multe ore de intervenție.** Potrivit guvernatorului regional, atacul s-a produs în apropierea unei stații de autobuz, în timp ce oamenii se întorceau de la serviciu.\n\n• **Operațiunile de intervenție și reacțiile oficiale au fost diferite în cele două orașe.** La Taganrog au acționat 16 echipe de salvare, iar din Rostov-pe-Don au fost trimiși specialiști suplimentari. Volodimir Zelenski a condamnat atacul de la Cernihiv și a cerut partenerilor occidentali mai mult sprijin pentru apărarea antiaeriană a Ucrainei.",
     "importance_score": 73.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5619,65 +5693,6 @@
     "lead_ro": "Potrivit prognozei Met Office, temperatura medie globală din 2027 ar putea depăși cu 1,58–1,82 grade Celsius media perioadei 1850–1900. Emisiile persistente de gaze cu efect de seră și fenomenul El Niño pot contribui la valori ridicate, în timp ce în 2026 pragul de 1,5 grade a fost atins sau depășit mai des decât în anii precedenți.",
     "content_ro": "• **Un nou record anual este posibil:** Met Office estimează pentru 2027 o abatere de 1,58–1,82 grade Celsius față de media din 1850–1900. Valoarea centrală a prognozei este de 1,70 grade, peste recordul stabilit în 2024.\n\n• **Al cincilea an consecutiv cu valori ridicate:** în 2027, temperatura medie globală ar putea ajunge sau depăși pentru al cincilea an la rând nivelul de 1,4 grade peste media preindustrială. Principala cauză a tendinței de durată este acumularea gazelor cu efect de seră provenite din activitatea umană.\n\n• **Pragul de 1,5 grade a fost depășit mai des în 2026:** potrivit informațiilor prezentate de HotNews, media globală a atins sau a trecut acest nivel mai frecvent decât în anii anteriori, iar valoarea anuală ar putea, la rândul ei, să îl atingă ori să îl depășească. Depășirea într-un singur an nu echivalează cu depășirea pe termen lung, evaluată pe o perioadă de aproximativ două decenii.\n\n• **El Niño poate amplifica temporar încălzirea din 2027:** Met Office consideră că episodul actual din Pacific ar putea fi cel mai puternic observat până acum. Încălzirea oceanului ridică temporar media globală, însă efectul său este mai redus decât cel al emisiilor persistente; fiecare grad suplimentar asociat fenomenului poate adăuga aproximativ 0,1 grade la media anului următor.\n\n• **Pragul de 1,5 grade ar putea fi atins până la sfârșitul deceniului:** Stephen Belcher, cercetător-șef al Met Office, consideră acest rezultat aproape sigur dacă se menține tendința actuală. El a subliniat că limitarea fiecărei fracțiuni de încălzire peste prag poate reduce impactul climatic și riscul depășirii capacității de adaptare.",
     "importance_score": 73.0,
-    "top_rank": 55,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_e3603498e9",
-    "slug": "nkormanyzati-dnteshez-ktnek-a-2027-es-helyi-adok-egy-reszet-e36034",
-    "tags": [
-      "impozite-locale",
-      "administratie-locala",
-      "pnrr",
-      "termoficare",
-      "fiscalitate"
-    ],
-    "fingerprint": "60ccca04fbb0959d2cdcff231aaa3087",
-    "synth_links": [
-      "https://maszol.ro/belfold/Penteken-donthet-a-kormany-a-helyi-adokrol-szolo-rendelet-elfogadasarol",
-      "https://www.digi24.ro/stiri/economie/finante-economie/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-4074543",
-      "https://www.news.ro/economic/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-1922401410002026122023046485"
-    ],
-    "category": "Politika",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "Maszol",
-        "title": "Pénteken dönthet a kormány a helyi adókról szóló rendelet elfogadásáról",
-        "link": "https://maszol.ro/belfold/Penteken-donthet-a-kormany-a-helyi-adokrol-szolo-rendelet-elfogadasarol"
-      },
-      {
-        "source": "News.ro",
-        "title": "Noua ordonanţă referitoare la taxele locale şi alte măsuri, pusă în transparenţă publică",
-        "link": "https://www.news.ro/economic/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-1922401410002026122023046485"
-      },
-      {
-        "source": "Digi24",
-        "title": "Noua ordonanţă referitoare la taxele locale şi alte măsuri, pusă în transparenţă publică",
-        "link": "https://www.digi24.ro/stiri/economie/finante-economie/noua-ordonanta-referitoare-la-taxele-locale-si-alte-masuri-pusa-in-transparenta-publica-4074543"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Ministerul Finanţelor lansează ordonanţa de urgenţă prin care autorităţile locale decid dacă cresc sau nu taxele locale. Surpriză: Din 2028, acestea ar putea creşte obligatoriu",
-        "link": "https://www.zf.ro/eveniment/ministerul-finantelor-lanseaza-ordonanta-de-urgenta-prin-care-autoritatile-locale-decid-daca-cresc-sau-nu-taxele-locale-surpriza-din-2028-acestea-ar-putea-creste-obligatoriu-23301078"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Proiect al Ministerului Finanțelor, lansat în dezbatere: Primăriile pot decide dacă majorează impozitele cu 7,3% în 2027",
-        "link": "https://www.mediafax.ro/politic/proiect-al-ministerului-finantelor-lansat-in-dezbatere-primariile-pot-decide-daca-majoreaza-impozitele-cu-73-in-2027-23857893"
-      }
-    ],
-    "published_at": 1796928844,
-    "title_hu": "Önkormányzati döntéshez kötnék a 2027-es helyi adók egy részét",
-    "lead_hu": "A pénzügyminisztérium közvitára bocsátotta a helyi adókról és több finanszírozási kérdésről szóló sürgősségi rendelettervezetet. A javaslat egyebek mellett az önkormányzatokra bízná egy 7,3 százalékos adókulcs alkalmazását, és további időt, illetve hitellehetőséget adna egyes beruházások befejezéséhez.",
-    "content_hu": "• **A tervezetet csütörtökön tették közzé társadalmi egyeztetésre.** A pénzügyminisztérium közlése szerint a szöveg a 2026. december 8-i, önkormányzati szervezetekkel folytatott megbeszélések eredményeit, valamint más tárcák javaslatait is figyelembe veszi. A kormány a szóvivő tájékoztatása alapján már pénteken napirendre tűzheti az elfogadását.\n\n• **A 2027-es helyi adók egy részénél a helyi vezetés dönthetne a 7,3 százalékos kiegészítő kulcsról.** Ez bizonyos épület-, telek- és gépjármű-adókra vonatkozna, amelyek nem tartoznak a kötelező inflációkövető emelés alá.\n\n• **Egyes, eredetileg az országos helyreállítási tervből finanszírozott beruházások befejezésére hat hónappal több idő jutna.** A hosszabbítás azokra az érintett projektekre vonatkozna, amelyeket más forrásból folytatnak, köztük önkormányzati beruházásokra.\n\n• **A legalább 70 százalékos készültségű projektekhez kedvezményes feltételekkel lehetne hitelt igényelni 2027. március 31-ig.** A javaslat ezzel a helyi hatóságok finanszírozási lehetőségeit bővítené a beruházások lezárásához.\n\n• **A távhőellátás finanszírozására szánt egyedi hitelkeret 60 százalékkal emelkedhet.** A változás azokat a településeket érintené, ahol a központi rendszer legfeljebb 80 ezer lakást szolgál ki; a tervezet emellett bizonyos mezőgazdasági tevékenységek adókedvezményeinek fenntartását is tartalmazza.",
-    "title_ro": "Autoritățile locale ar putea decide aplicarea unei cote suplimentare la unele impozite în 2027",
-    "lead_ro": "Ministerul Finanțelor a publicat pentru consultare un proiect de ordonanță privind taxele locale și finanțarea unor investiții. Propunerea le-ar permite autorităților locale să decidă aplicarea unei cote suplimentare de 7,3% pentru anumite impozite și ar extinde sprijinul pentru proiectele în curs și pentru sistemele de termoficare.",
-    "content_ro": "• **Proiectul a fost publicat joi pentru consultare publică.** Potrivit Ministerului Finanțelor, documentul preia soluții discutate cu structurile reprezentative ale administrației locale la 8 decembrie 2026 și propuneri ale altor ministere. Purtătorul de cuvânt al Guvernului a spus că actul ar putea fi discutat și aprobat vineri.\n\n• **În 2027, administrațiile locale ar putea alege dacă aplică o cotă suplimentară de 7,3% la unele impozite.** Măsura ar viza anumite taxe pe clădiri, terenuri și mijloace de transport care nu sunt incluse în indexarea obligatorie cu rata inflației.\n\n• **Unele investiții începute prin PNRR și continuate din alte surse ar primi încă șase luni pentru finalizare.** Prelungirea ar viza proiecte aflate în derulare, inclusiv investiții gestionate de autoritățile locale.\n\n• **Autoritățile locale ar putea contracta împrumuturi în condiții derogatorii până la 31 martie 2027 pentru proiectele realizate în proporție de cel puțin 70%.** Facilitatea este destinată sprijinirii finanțării lucrărilor care trebuie duse la capăt.\n\n• **Limita individuală a împrumuturilor pentru furnizarea energiei termice ar urma să crească cu 60%.** Măsura s-ar aplica localităților în care sistemele centralizate deservesc cel mult 80.000 de locuințe. Proiectul prevede și păstrarea unor facilități fiscale pentru anumite activități agricole.",
-    "importance_score": 70.0,
     "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
@@ -7801,102 +7816,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_771002d4b4",
-    "slug": "krulbelul-7-millio-lejt-fizet-ki-az-omniasig-a-hotel-alpin-biztositott-lakasai-u-771002",
-    "tags": [
-      "poiana-brasov",
-      "hotel-alpin",
-      "incendiu",
-      "omniasig",
-      "despagubiri"
-    ],
-    "fingerprint": "0f59c357d1c9e766a9579412a6e34558",
-    "synth_links": [
-      "https://adevarul.ro/economie/despagubiri-de-aproximativ-7-milioane-de-lei-2578103.html",
-      "https://www.news.ro/eveniment/omniasig-plateste-despagubiri-de-aproximativ-7-milioane-lei-dupa-incendiul-de-la-hotelul-alpin-din-poiana-brasov-plati-pentru-8-apartamente-asigurate-1922403610472026121823046247"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Despăgubiri de aproximativ 7 milioane de lei pentru apartamentele asigurate în incendiul de la Hotelul Alpin din Poiana Brașov",
-        "link": "https://adevarul.ro/economie/despagubiri-de-aproximativ-7-milioane-de-lei-2578103.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Omniasig plăteşte despăgubiri de aproximativ 7 milioane lei, după incendiul de la Hotelul Alpin, din Poiana Braşov/ Plăţi pentru 8 apartamente asigurate",
-        "link": "https://www.news.ro/eveniment/omniasig-plateste-despagubiri-de-aproximativ-7-milioane-lei-dupa-incendiul-de-la-hotelul-alpin-din-poiana-brasov-plati-pentru-8-apartamente-asigurate-1922403610472026121823046247"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Omniasig aprobă despăgubiri de circa 7 milioane de lei după incendiul de la Hotelul Alpin",
-        "link": "https://www.sfin.ro/despagubiri-omniasig-incendiu-hotelul-alpin/"
-      }
-    ],
-    "published_at": 1796920607,
-    "title_hu": "Körülbelül 7 millió lejt fizet ki az Omniasig a Hotel Alpin biztosított lakásai után",
-    "lead_hu": "Az Omniasig mintegy 7 millió lej kártérítést hagyott jóvá a november 22-i, poiana brașovi Hotel Alpinban keletkezett tűz miatt. A kifizetés nyolc biztosított apartman tulajdonosát érinti, nem a teljes épület kárait fedezi.",
-    "content_hu": "• **Az Omniasig mintegy 7 millió lej kártérítést hagyott jóvá** a Hotel Alpinban pusztító tűz után. A biztosító tájékoztatása szerint az összeget a következő időszakban juttatják el az érintettekhez, a kárügyintézés lezárását követően.\n\n• **A térítés nyolc, a hotelben található apartman biztosított tulajdonosainak szól.** A károkat lakásbiztosítási, illetve tűz- és egyéb kockázatokra kötött vagyonbiztosítási szerződések alapján rendezik. A jóváhagyott összeg nem a teljes épület vagy valamennyi károsult kárának megtérítését jelenti.\n\n• **A tűz november 22-én este, az épület tetőtéri részén keletkezett.** A lángok a tetőre, majd a szálloda legfelső három emeletére is átterjedtek; a tűz mintegy 3000 négyzetmétert érintett. Körülbelül 150 embert kellett kimenekíteni, sérültről vagy halálos áldozatról nem érkezett jelentés.\n\n• **A tűzoltási munkálatok több mint 36 órán át tartottak.** A beavatkozásban több megye egységei vettek részt; a felső szintek fa szerkezete és a nehezen megközelíthető területek lassították a munkát.\n\n• **A brassói ügyészség december 7-i tájékoztatása egy hibás elektromos vezetéket nevezett meg a tűz valószínű okaként.** A vezeték a hotel felső részén volt, szigetelése sérült vagy nem megfelelő lehetett. A rendőrség gondatlanságból elkövetett rongálás gyanújával nyomoz; a teljes kárértéket még nem állapították meg.",
-    "title_ro": "Omniasig aprobă despăgubiri de circa 7 milioane de lei pentru apartamentele asigurate de la Hotelul Alpin",
-    "lead_ro": "Omniasig a aprobat despăgubiri de aproximativ 7 milioane de lei după incendiul izbucnit pe 22 noiembrie la Hotelul Alpin din Poiana Brașov. Suma este destinată proprietarilor a opt apartamente asigurate și nu acoperă pagubele întregii clădiri.",
-    "content_ro": "• **Omniasig a aprobat plata unor despăgubiri de aproximativ 7 milioane de lei** în urma incendiului de la Hotelul Alpin. Compania a anunțat că banii urmează să ajungă la beneficiari în perioada următoare, după finalizarea procesării dosarelor.\n\n• **Despăgubirile se referă la opt apartamente din incinta hotelului.** Acestea aveau polițe facultative pentru locuințe sau pentru proprietăți, cu acoperire în caz de incendiu și alte riscuri. Suma aprobată nu reprezintă compensarea tuturor pagubelor produse în clădire și nici plata către toți proprietarii afectați.\n\n• **Incendiul a izbucnit în seara de 22 noiembrie, în zona mansardei.** Ulterior, flăcările au cuprins acoperișul și ultimele trei etaje, afectând aproximativ 3.000 de metri pătrați. Circa 150 de persoane au fost evacuate, iar autoritățile nu au raportat victime.\n\n• **Pompierii au acționat mai mult de 36 de ore pentru stingerea focului.** La intervenție au participat echipe din mai multe județe. Structura din lemn a părții superioare și accesul dificil în unele zone au îngreunat operațiunea.\n\n• **O informare a Parchetului din 7 decembrie a indicat drept posibilă cauză un cablu electric defect.** Acesta se afla în partea superioară a hotelului și ar fi avut izolația deteriorată ori necorespunzătoare. Poliția cercetează cazul pentru distrugere din culpă, iar valoarea totală a pagubelor nu era încă stabilită.",
-    "importance_score": 45.0,
-    "top_rank": 94,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_8b6d6c62f1",
-    "slug": "ukrajna-2027-es-kltsegvetesenek-ketharmada-vedelemre-jut-8b6d6c",
-    "tags": [
-      "ukrajna",
-      "koltsegvetes",
-      "vedelmi-kiadasok",
-      "europai-tamogatas"
-    ],
-    "fingerprint": "d8fc682556d458b83a49818db231550d",
-    "synth_links": [
-      "https://hotnews.ro/alocari-record-pentru-aparare-in-bugetul-pe-2027-al-ucrainei-doua-treimi-din-fonduri-vor-merge-catre-armata-2428381",
-      "https://www.g4media.ro/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cele-peste-160-de-miliarde-de-dolari-prevazute-ca-cheltuieli-merg-catre-aparare.html",
-      "https://www.mediafax.ro/stirile-zilei/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cheltuieli-merg-catre-aparare-23857733"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Parlamentul Ucrainei a adoptat bugetul de stat pe 2027: Aproximativ două treimi din cheltuieli merg către apărare",
-        "link": "https://www.mediafax.ro/stirile-zilei/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cheltuieli-merg-catre-aparare-23857733"
-      },
-      {
-        "source": "G4Media",
-        "title": "Parlamentul Ucrainei a adoptat bugetul de stat pe 2027 / Aproximativ două treimi din cele peste 160 de miliarde de dolari prevăzute ca cheltuieli merg către apărare",
-        "link": "https://www.g4media.ro/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cele-peste-160-de-miliarde-de-dolari-prevazute-ca-cheltuieli-merg-catre-aparare.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Alocări record pentru apărare în bugetul pe 2027 al Ucrainei. Două treimi din fonduri vor merge către armată",
-        "link": "https://hotnews.ro/alocari-record-pentru-aparare-in-bugetul-pe-2027-al-ucrainei-doua-treimi-din-fonduri-vor-merge-catre-armata-2428381"
-      }
-    ],
-    "published_at": 1796920318,
-    "title_hu": "Ukrajna 2027-es költségvetésének kétharmada védelemre jut",
-    "lead_hu": "Az ukrán parlament elfogadta a 2027-es állami költségvetést, amely 160,4 milliárd dollár kiadással és 108 milliárd dollár védelmi, illetve biztonsági ráfordítással számol. A törvény hatálybalépéséhez Volodimir Zelenszkij elnök aláírása szükséges.",
-    "content_hu": "• **A parlament 254 szavazattal fogadta el a büdzsét.** A jogszabály a második, végső olvasatban ment át a Legfelső Tanácson; az előirányzatok 2027. január 1-jétől léphetnek életbe, ha az államfő kihirdeti a törvényt.\n\n• **A védelmi és biztonsági kiadások 108 milliárd dollárt tesznek ki.** Ez a tervezett GDP 43,5 százaléka, és az összes kiadás hozzávetőleg kétharmada. Ebből 40,3 milliárd dollárt katonai bérekre, 51,8 milliárdot fegyverek és felszerelések beszerzésére szánnak.\n\n• **A költségvetés 37,1 milliárd dolláros hiánnyal számol.** A 124,4 milliárd dollárra tervezett bevételek mellett ez a GDP 14 százalékának felel meg. A kormány 0,4 százalékos gazdasági növekedést és 9,8 százalékos inflációt vár 2027-ben.\n\n• **A külső finanszírozásból még jelentős összeg hiányzik.** Ukrajnának az év során 52,6 milliárd dollár nemzetközi forrásra lesz szüksége; ebből több mint 20 milliárdot már biztosítottak, így körülbelül 32,6 milliárd dollár fedezete továbbra is kérdéses. A kormány a partnerek, köztük az Európai Unió támogatására számít.\n\n• **A tervezet szociális és gazdasági programokat is tartalmaz.** Szociális ellátásokra 7,4 milliárd, egészségügyre 6,5 milliárd, veteránprogramokra 466 millió dollárt különítettek el. A minimálbér havi 212, a legalacsonyabb nyugdíj 64 dollár lenne; a tervezet a katonák számára legalább 890 dolláros havi juttatással is számol.",
-    "title_ro": "Apărarea va primi aproximativ două treimi din bugetul Ucrainei pentru 2027",
-    "lead_ro": "Parlamentul ucrainean a aprobat bugetul de stat pentru 2027, care prevede cheltuieli de 160,4 miliarde de dolari și alocă 108 miliarde pentru apărare și securitate. Legea urmează să fie promulgată de președintele Volodimir Zelenski pentru a intra în vigoare.",
-    "content_ro": "• **Bugetul a trecut de Rada Supremă cu 254 de voturi.** Adoptarea s-a făcut în a doua și ultima lectură. Prevederile sunt programate să se aplice de la 1 ianuarie 2027, după promulgarea documentului de către șeful statului.\n\n• **Apărarea și securitatea vor primi 108 miliarde de dolari.** Suma reprezintă 43,5% din PIB-ul estimat și aproximativ două treimi din totalul cheltuielilor. Din alocare, 40,3 miliarde sunt prevăzute pentru soldele militarilor, iar 51,8 miliarde pentru arme și echipamente.\n\n• **Planul financiar stabilește un deficit de 37,1 miliarde de dolari.** Veniturile estimate sunt de 124,4 miliarde, iar deficitul echivalează cu 14% din PIB. Pentru 2027, guvernul anticipează o creștere economică reală de 0,4% și o inflație de 9,8%.\n\n• **O parte importantă a finanțării externe nu este încă asigurată.** Ucraina estimează că va avea nevoie de 52,6 miliarde de dolari din surse internaționale; peste 20 de miliarde au fost confirmate, iar pentru circa 32,6 miliarde trebuie găsite fonduri. Guvernul mizează pe sprijinul partenerilor, inclusiv pe extinderea finanțării europene.\n\n• **Bugetul include și programe sociale și economice.** Pentru asistență socială sunt prevăzute 7,4 miliarde de dolari, pentru sănătate 6,5 miliarde, iar pentru veterani 466 de milioane. Salariul minim lunar este stabilit la 212 dolari, pensia minimă la 64 de dolari, iar proiectul prevede o plată minimă de 890 de dolari pentru militari.",
-    "importance_score": 45.0,
-    "top_rank": 95,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_d14e58236d",
     "slug": "irak-betiltotta-a-gta-vi-terjeszteset-d14e58",
     "tags": [
@@ -7946,7 +7865,7 @@
     "lead_ro": "Comisia irakiană care supraveghează mass-media și comunicațiile a interzis comercializarea jocului Grand Theft Auto VI și a avertizat împotriva distribuirii sale. Autoritățile și-au justificat decizia prin elementele pe care le consideră nocive în conținutul digital.",
     "content_ro": "• **Autoritatea irakiană de reglementare a interzis GTA VI și a transmis un avertisment privind distribuirea jocului.** Agenția de presă de stat a relatat despre măsură miercuri. Comisia a invocat protejarea minorilor și atribuțiile sale de supraveghere a conținutului digital.\n\n• **Instituția a încadrat jocul în categoria materialelor digitale cu potențial nociv.** Potrivit motivării prezentate, unele dintre elementele sale contravin normelor și valorilor sociale, iar verificarea unor astfel de produse intră în responsabilitatea autorității.\n\n• **Printre aspectele contestate se numără violența, infracțiunile, scenele sexuale și consumul de substanțe.** În joc apar sânge, nuditate, limbaj vulgar și referiri la droguri și alcool. Clasificarea de vârstă nu îl recomandă celor care nu au împlinit 17 ani.\n\n• **GTA VI este un joc de acțiune plasat într-un mediu urban și construit în jurul activităților criminale.** Jucătorii pot îndeplini misiuni asociate bandelor, inclusiv furturi de mașini și jafuri. Noul titlu al seriei Rockstar Games a apărut în noiembrie, la 13 ani după precedentul episod major.\n\n• **Grand Theft Auto se află printre cele mai de succes francize de jocuri video la nivel mondial, însă provoacă de mult timp controverse.** Criticile privesc felul în care sunt prezentate violența, infracțiunile, drogurile și conținutul sexual. Potrivit editorului, jocul a generat vânzări cu amănuntul de 3,79 miliarde de dolari în prima zi; seria a fost restricționată și în alte țări.",
     "importance_score": 45.0,
-    "top_rank": 96,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7994,7 +7913,7 @@
     "lead_ro": "Poliția spaniolă consideră posibil ca persoane din guvernul marocan să fi provocat sau exploatat criza migratorie din Ceuta. Autoritățile estimează că, la sfârșitul lunii iulie și începutul lui august, între 75.000 și 85.000 de persoane au intrat ilegal în enclava spaniolă.",
     "content_ro": "• **Poliția spaniolă ia în calcul implicarea unor membri ai guvernului marocan** în criza migratorie din Ceuta, produsă în timpul verii. Un raport al autorităților indică drept scenariu compatibil cu datele analizate posibilitatea ca oficiali marocani să fi declanșat intenționat criza sau să fi profitat de ea. Este vorba despre o suspiciune, nu despre o concluzie stabilită definitiv.\n\n• **Estimarea poliției indică între 75.000 și 85.000 de intrări ilegale în Ceuta** dinspre Maroc, la sfârșitul lunii iulie și începutul lunii august. Enclava spaniolă se află în nordul Africii, iar autoritățile spun că un număr mare de migranți a trecut granița într-un interval de două zile.\n\n• **Raportul nu exclude o succesiune de factori care au contribuit la criză.** Începutul acesteia ar fi putut fi spontan, iar ulterior situația ar fi fost exploatată de o parte a guvernului marocan. Poliția leagă această ipoteză și de disputa privind succesiunea regelui Mohammed al VI-lea, fără a prezenta legătura drept un fapt demonstrat.\n\n• **Autoritățile spaniole au indicat acum, pentru prima dată atât de direct, o posibilă responsabilitate a guvernului marocan.** Un document al poliției din septembrie menționa o prezență mai redusă decât de obicei a forțelor marocane și o atitudine mai permisivă în controlul frontierei. Criza a generat tensiuni între Spania și mai multe state membre ale Uniunii Europene.\n\n• **Evenimentele din Ceuta au alimentat și dezbaterea politică din Spania.** Opoziția de dreapta și cea de extremă dreapta l-au criticat pe premierul interimar Pedro Sánchez, acuzându-l că nu a avut o reacție suficient de fermă față de Maroc. Sánchez susținuse o abordare mai deschisă în privința imigrației, iar imaginile cu migranți care ajungeau înot în enclavă au atras atenția internațională.",
     "importance_score": 43.0,
-    "top_rank": 97,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8041,7 +7960,7 @@
     "lead_ro": "Începând din 10 decembrie, guvernul britanic oprește eliberarea vizelor de vizită pentru cetățenii eritreeni, invocând refuzul Eritreei de a-și reprimi cetățenii vizați de îndepărtare. Londra prezintă măsura drept o premieră, deoarece restricția privește o țară întreagă.",
     "content_ro": "• **Din 10 decembrie, cetățenii eritreeni nu mai pot obține vize de vizită pentru Regatul Unit.** Măsura îi afectează pe cei care intenționează să călătorească pentru a-și vedea familia, în scop turistic sau pentru afaceri; sunt prevăzute excepții limitate.\n\n• **Londra motivează decizia prin lipsa cooperării Eritreei la repatrieri.** Potrivit guvernului britanic, autoritățile eritreene nu primesc înapoi persoane ale căror cereri de azil au fost respinse și cetățeni condamnați pentru infracțiuni. Discuțiile dintre cele două state nu au dus la un acord privind această problemă.\n\n• **Înaintea suspendării vizelor, Regatul Unit introdusese deja restricții pentru oficialii eritreeni.** Aceștia au pierdut accesul la procedura accelerată de obținere a vizelor, iar deplasările diplomaților în afara Londrei au fost limitate. În octombrie, ministra de interne Shabana Mahmood anunțase posibilitatea unor măsuri suplimentare.\n\n• **Guvernul britanic folosește cazul ca avertisment pentru alte state.** Angola, Namibia și Republica Democratică Congo au fost anterior vizate de amenințări cu restricții similare, în contextul disputelor privind returnarea cetățenilor. Ulterior, cele trei țări au acceptat o cooperare mai strânsă cu autoritățile britanice.\n\n• **Eritreenii reprezintă o proporție importantă a migranților care traversează Canalul Mânecii cu ambarcațiuni mici.** Datele ministerului britanic de interne indică faptul că aproape unul din șase dintre cei care ajung astfel în Regatul Unit este cetățean eritrean. Între octombrie 2025 și septembrie 2026, au fost returnate peste 41.000 de persoane, dintre care aproximativ 6.000 erau cetățeni străini condamnați pentru infracțiuni.",
     "importance_score": 43.0,
-    "top_rank": 98,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8088,7 +8007,7 @@
     "lead_ro": "Guvernul României a aprobat suplimentarea bugetelor pe 2026 ale Serviciului de Protecție și Pază (SPP) și Serviciului de Informații Externe (SIE). Banii provin din fondul de rezervă bugetară aflat la dispoziția Executivului.",
     "content_ro": "• **Guvernul majorează cu 20,6 milioane de lei bugetele a două instituții pentru 2026.** Potrivit deciziei adoptate joi, SPP primește 5,7 milioane de lei, iar SIE beneficiază de 14,9 milioane, sumele fiind alocate din fondul de rezervă bugetară.\n\n• **O parte din suplimentarea acordată SPP vizează contractele asociate mecanismului SAFE.** Pentru acest scop sunt prevăzute 1,95 milioane de lei, necesare achitării obligațiilor asumate și dezvoltării capacităților folosite în misiunile instituției.\n\n• **SPP va putea utiliza alte 3,75 milioane de lei pentru achiziții și investiții.** Fondurile sunt destinate plăților aferente contractelor deja încheiate și continuării procesului de modernizare și dotare. Întreaga suplimentare de 5,7 milioane de lei este prevăzută ca alocare bugetară.\n\n• **Cei 14,9 milioane de lei alocați SIE sunt împărțiți între două categorii de cheltuieli.** Pentru bunuri și servicii sunt prevăzute 4,9 milioane de lei, sub formă de credite de angajament și bugetare. Alte 10 milioane de lei, credite bugetare, sunt destinate activelor nefinanciare.\n\n• **O alocare pentru SRI fusese aprobată anterior, la începutul lunii.** Serviciul Român de Informații a primit atunci 16 milioane de lei din același fond; suma face parte dintr-o decizie separată de suplimentările anunțate acum pentru SPP și SIE.",
     "importance_score": 43.0,
-    "top_rank": 99,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8143,7 +8062,7 @@
     "lead_ro": "Grupele preliminare ale reprezentativelor României U19 și U17 au fost stabilite pe 10 decembrie, la Nyon. Ambele echipe vor disputa în martie faza decisivă, cu meciuri găzduite de Belgia, respectiv Serbia.",
     "content_ro": "• **Tragerea la sorți de la Nyon, din 10 decembrie, a plasat România U19 în Grupa A1**, alături de Belgia, Austria și Estonia. Meciurile grupei de calificare se vor desfășura în Belgia, iar echipa României este reprezentată de generația 2008.\n\n• **România U19 va debuta pe 24 martie, contra Austriei**, apoi va întâlni Belgia pe 27 martie și Estonia pe 30 martie. În fiecare dintre cele trei zile se vor juca și celelalte partide ale grupei.\n\n• **La turneul final U19 din Cehia se califică doar câștigătoarele celor șapte grupe.** Campionatul European este programat între 18 iunie și 1 iulie 2027.\n\n• **Reprezentativa U17, formată din jucători născuți în 2010, va evolua în Grupa A5**, împotriva Islandei, Serbiei și Lituaniei. Serbia va găzdui grupa; România va juca împotriva Lituaniei pe 24 martie, a Serbiei pe 27 martie și a Islandei pe 30 martie.\n\n• **Câștigătoarele celor șapte grupe U17 vor obține calificarea la EURO**, iar la Campionatul Mondial din 2027 li se vor alătura cele mai bune patru echipe de pe locul secund. Turneul european va avea loc în Letonia, între 24 mai și 6 iunie 2027.",
     "importance_score": 43.0,
-    "top_rank": 100,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8198,7 +8117,7 @@
     "lead_ro": "O femeie a intrat în travaliu în gara din Cluj-Napoca, înainte de a pleca cu trenul. Trei paramedici SMURD de la Detașamentul 1 de Pompieri Cluj-Napoca au asistat nașterea, iar mama și fetița au fost duse la spital.",
     "content_ro": "• **Nașterea a început în gara din Cluj-Napoca**, în timp ce femeia se pregătea să călătorească cu trenul. Persoanele din apropiere au apelat numărul de urgență 112, iar la fața locului a ajuns în scurt timp o ambulanță SMURD de prim ajutor.\n\n• **La intervenție au participat Cosmin, Cristi și Bogdan**, membri ai Detașamentului 1 de Pompieri Cluj-Napoca. Cei trei au constatat că nașterea era atât de apropiată, încât femeia nu mai putea fi transportată la spital înainte ca bebelușul să vină pe lume.\n\n• **Paramedicii au rămas alături de mamă pe durata travaliului.** Pentru fiecare dintre ei era prima intervenție de acest tip, însă au gestionat situația cu stăpânire de sine și profesionalism. În sprijinul echipei a venit și un echipaj medical cu medic, aflat în apropiere.\n\n• **În gară s-a născut o fetiță sănătoasă.** După naștere, starea mamei și a copilului a fost considerată bună, iar amândouă au fost transportate la spital pentru evaluări și îngrijiri suplimentare.\n\n• **Paramedicii au rugat-o pe mamă să facă o fotografie împreună cu bebelușul**, iar aceasta a acceptat. ISU Cluj a relatat public despre intervenție și a transmis aprecieri pentru modul în care cei trei salvatori au acționat.",
     "importance_score": 43.0,
-    "top_rank": 101,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8253,7 +8172,7 @@
     "lead_ro": "Răzvan Burleanu a recunoscut că echipa națională de seniori și reprezentativa U21 nu și-au îndeplinit țintele stabilite pentru 2026. Președintele FRF a indicat însă rezultatele unor selecționate mai tinere drept motive de încredere pentru viitor.",
     "content_ro": "• **Naționala de seniori și echipa U21 au ratat mai multe obiective importante în 2026.** România nu s-a calificat la Cupa Mondială, nu a obținut rezultatele urmărite în Liga B a Ligii Națiunilor, iar reprezentativa U21 nu a ajuns la Campionatul European. Pentru U21, aceasta a fost prima campanie de calificare nereușită după patru participări consecutive la turneul final.\n\n• **Burleanu a admis că țintele FRF pentru cele două reprezentative nu au fost îndeplinite.** Într-o declarație acordată GSP pe 10 decembrie, președintele federației a prezentat evoluțiile generațiilor mai tinere ca pe un semnal pozitiv pentru anii următori.\n\n• **Echipa de seniori a coborât pe poziția 58 în clasamentul FIFA.** Potrivit articolului, acesta este cel mai slab loc al României de la introducerea ierarhiei, în 1992. În listă, formația se află în urma unor echipe precum Arabia Saudită, Panama și Republica Democrată Congo.\n\n• **Selecționata U17 s-a calificat în premieră la un Campionat Mondial.** Burleanu a menționat această performanță printre rezultatele care oferă motive de optimism în privința generațiilor aflate în formare.\n\n• **România va avea echipele U17 și U16 în prima urnă valorică la tragerea la sorți.** Potrivit președintelui FRF, cele două reprezentative au ajuns pentru prima dată în această situație, un rezultat fără precedent pentru alte categorii de vârstă ale României.",
     "importance_score": 43.0,
-    "top_rank": 102,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8296,7 +8215,7 @@
     "lead_ro": "Dronele maritime de supraveghere Triton care vor fi fabricate în Portul Midia de Ocean Aero vor fi exportate în Europa, a declarat Oscar Rojas, reprezentantul companiei americane, în cadrul unei confe…",
     "content_ro": "Dronele maritime de supraveghere Triton care vor fi fabricate în Portul Midia de Ocean Aero vor fi exportate în Europa, a declarat Oscar Rojas, reprezentantul companiei americane, în cadrul unei conferințe de presă organizată în Portul Constanța, joi. Producția începe în 2027, cu 150 de angajați, apoi numărul de angajați va urca la 250, a […] © G4Media.ro.",
     "importance_score": 43.0,
-    "top_rank": 103,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8351,7 +8270,7 @@
     "lead_ro": "Phil Collins a vorbit într-un interviu despre criza medicală gravă prin care a trecut în 2022, după ce renunțase la concerte. Artistul și-a revenit, iar experiența, spune el, l-a apropiat de copiii săi.",
     "content_ro": "• **Sănătatea i s-a înrăutățit după retragerea de pe scenă:** În emisiunea Good Morning America, Collins a povestit că, după ce a încetat să mai cânte în concerte, a început să consume alcool în contexte sociale, iar acest obicei i-a afectat sănătatea. Solistul Genesis, în vârstă de 75 de ani, a ajuns într-o stare critică în 2022.\n\n• **Mai multe organe au fost afectate:** Artistul a suferit de insuficiență renală și a avut probleme și la alte organe. Managerul i-a chemat pe cei cinci copii ai săi – Lily, Joey, Simon, Nic și Matthew – pentru a discuta despre evoluția situației. Familia a trebuit să ia în calcul și oprirea aparatelor care îl țineau în viață.\n\n• **Collins și-a revenit după criza medicală:** Ulterior, cântărețul a relatat că starea sa s-a îmbunătățit considerabil. El consideră că încercarea prin care a trecut a consolidat relația cu copiii săi.\n\n• **Leziunile la coloană și gât l-au obligat să renunțe la concerte:** Problemele de mobilitate l-au determinat să se retragă de pe scenă în urmă cu patru ani. Concertul său de rămas-bun a avut loc la arena O2 din Londra. În noiembrie 2023, a fost internat din cauza unor afecțiuni ale organelor interne.\n\n• **Își dorește să petreacă mult timp alături de familie:** Collins a spus că speră să mai trăiască cel puțin două decenii și să-și vadă nepoții ajunși la maturitate. Problemele de sănătate l-au însoțit timp de mai mulți ani.",
     "importance_score": 43.0,
-    "top_rank": 104,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8406,7 +8325,7 @@
     "lead_ro": "„Pause. What do you want, marble?” a câștigat selecția pentru participarea României la Bienala de Arhitectură de la Veneția din 2027. Proiectul examinează parcursul marmurei de la exploatare la utilizările sale arhitecturale și legătura cu comunitățile locale.",
     "content_ro": "• **Proiectul ales pentru reprezentarea României** este „Pause. What do you want, marble?”, prezentat miercuri, 9 decembrie 2026, la Biblioteca Națională a României. Expoziția îi are ca autori pe Laurian Ghinițoiu, Giulia Albarello și Maria José Rubira, alături de Andrei Barbu și Alexandru Moldovan, din partea SHAFT Office.\n\n• **Marmura de Rușchița este firul principal al proiectului.** Extragerea ei în Munții Poiana Ruscă datează din 1883. Autorii pun în legătură formarea geologică a rocii cu intervenția umană, modificarea peisajului și efectele activităților miniere asupra comunităților implicate.\n\n• **Expoziția urmărește transformările marmurei**, de la originea naturală la întrebuințările culturale, artistice și arhitecturale. Materialul este prezentat și ca resursă limitată, dar și ca sursă de venit pentru locuitorii din apropierea carierelor, nu doar ca element de construcție sau prestigiu.\n\n• **Proiectul va putea fi vizitat în două spații din Veneția:** Pavilionul României din Giardini della Biennale și Noua Galerie a Institutului Român de Cultură și Cercetare Umanistică. Attila Kim, comisarul participării românești, consideră că tema locală deschide o discuție internațională despre responsabilitatea arhitecturii față de natură și față de comunitățile legate de exploatarea și prelucrarea materialelor.\n\n• **Titlul face trimitere la o idee formulată de Louis Kahn în 1971**, referitoare la dialogul cu materialele de construcție. Vizitatorii vor putea propune moduri în care marmura ar putea fi folosită în viitor, iar contribuțiile vor fi păstrate într-o arhivă comună pe parcursul celor aproximativ șase luni ale bienalei. Ministra Culturii, Ioana Ciocan, a anunțat și intenția de renovare a pavilionului românesc.",
     "importance_score": 43.0,
-    "top_rank": 105,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8460,7 +8379,7 @@
     "lead_ro": "Banca Europeană pentru Reconstrucție și Dezvoltare analizează finanțări de câteva sute de milioane de euro pentru stocarea energiei în baterii și ar putea susține centre de date în România. Investițiile ar putea contribui atât la echilibrarea sistemului energetic, cât și la dezvoltarea infrastructurii necesare inteligenței artificiale.",
     "content_ro": "• **BERD analizează finanțarea unor proiecte de stocare în baterii, în valoare de câteva sute de milioane de euro.** Greg Guyett, prim-vicepreședintele instituției, a prezentat această posibilitate într-un interviu acordat miercuri Bloomberg. Banca finanțează anual proiecte din România cu aproximativ un miliard de euro.\n\n• **Soluțiile de stocare ar completa extinderea energiei regenerabile.** Guyett a arătat că România a avansat mai rapid decât multe alte state în dezvoltarea surselor regenerabile, însă capacitățile de stocare nu au ținut pasul. BERD ia în considerare sprijinirea unor sisteme asociate atât proiectelor energetice existente, cât și celor viitoare.\n\n• **Puterea instalată fotovoltaică a trecut anul acesta de 10.000 de megawați, dar electricitatea rămâne scumpă în comparație cu mare parte din UE.** În timpul verii, seceta a întrerupt timp de trei luni activitatea centralei de la Cernavodă și a redus producția hidroenergetică. Rețeaua insuficient dezvoltată a contribuit, împreună cu aceste probleme, la importuri costisitoare, mai ales când consumul a atins niveluri ridicate.\n\n• **Finanțarea centrelor de date se află, de asemenea, în atenția BERD.** Potrivit lui Guyett, creșterea producției de energie și reducerea costurilor ar putea face România mai atractivă pentru asemenea proiecte. O infrastructură energetică mai solidă ar putea susține și investițiile legate de inteligența artificială.\n\n• **Guvernul României a propus separat construirea unei „gigafabrici” de inteligență artificială la Marea Neagră.** Proiectul, prezentat de Digi24, ar putea ajunge la o valoare de cinci miliarde de euro. Este o propunere guvernamentală, nu o investiție anunțată de BERD, ale cărei opțiuni analizate vizează stocarea energiei și infrastructura centrelor de date.",
     "importance_score": 43.0,
-    "top_rank": 106,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8514,7 +8433,7 @@
     "lead_ro": "Abelardo de la Espriella a declarat că elicopterul său a fost vizat de o dronă la Pasto, însă aparatul s-a prăbușit la distanță de heliport. O femeie a murit, iar un bărbat a fost grav rănit; 300 de membri ai poliției militare au fost trimiși în zonă.",
     "content_ro": "• **Incidentul s-a produs la Pasto.** De la Espriella a afirmat că drona a fost lansată în timp ce se apropia de heliport, unde urma să urce în elicopter. Aparatul a căzut într-o zonă locuită, la câteva străzi distanță: o femeie a murit, iar un bărbat a fost grav rănit. Identitatea victimelor și împrejurările exacte nu au fost făcute publice.\n\n• **Președintele a indicat gruparea Jacobo Arenas drept posibilă autoare.** Aceasta este o facțiune desprinsă din FARC, care s-a opus acordului de pace din 2016. Autoritățile nu au stabilit oficial cine a organizat atacul, iar ancheta urmează să clarifice circumstanțele.\n\n• **În regiune au fost trimiși 300 de membri ai poliției militare.** De la Espriella a dispus desfășurarea lor pentru patrulare și identificarea celor responsabili, cu scopul de a-i captura și deferi justiției. El a mai spus că incidentul nu îi schimbă politica față de grupările armate.\n\n• **Columbia a înregistrat aproximativ 500 de atacuri cu drone de la începutul lui 2024.** Potrivit datelor oficiale citate de presă, 35 de membri ai forțelor armate au fost uciși, iar alți 475 au fost răniți în aceste incidente.\n\n• **De la Espriella și-a preluat mandatul în august.** El a fost ales pe 21 iunie; sursele îl descriu ca avocat fără experiență politică, susținut de Donald Trump. În campanie a promis măsuri ferme împotriva traficului de droguri și a grupărilor armate.",
     "importance_score": 43.0,
-    "top_rank": 107,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8556,7 +8475,7 @@
     "lead_ro": "La consultarea din 9 decembrie, la care au fost reprezentate toate cele 89 de localități din județul Vâlcea, un singur primar a arătat deschidere față de o unire voluntară. Claudiu Manda, secretarul general al PSD, a vorbit și despre diferențele de populație dintre comune și despre calendarul reorganizării.",
     "content_ro": "• **Doar un primar a spus că ar lua în calcul unirea localității sale cu alta.** Reprezentanții tuturor celor 89 de localități din Vâlcea au participat la discuția din 9 decembrie. Claudiu Manda, secretarul general al PSD, a relatat că edilul interesat nu a identificat o localitate cu care să poată face acest pas.\n\n• **Interesul din Vâlcea a fost mai redus decât cel raportat în Dolj.** Potrivit comparației prezentate de Manda, în Dolj aproximativ 17 primari s-au arătat interesați de comasarea voluntară. În cadrul întâlnirii din Vâlcea au fost abordate și dificultăți ale administrațiilor locale, unele fără legătură directă cu proiectul de reformă.\n\n• **Comunele din județ au dimensiuni demografice foarte diferite.** Manda a indicat localități cu puțin peste 600 de locuitori, dar și comune care se apropie de 6.000. El a mai menționat existența unei comune cu o populație mai mare decât cea a majorității orașelor din Vâlcea.\n\n• **Participanții au discutat și despre consultarea populației.** Primarii au ridicat problema organizării unui referendum local în etapa voluntară, iar Manda a menționat posibilitatea unei consultări la nivel național după o eventuală a doua etapă. Secretarul general al PSD consideră că reorganizarea ar trebui finalizată cu un an înaintea alegerilor locale din 2028 și estimează că procesul de comasare ar putea continua și în Vâlcea.",
     "importance_score": 40.0,
-    "top_rank": 108,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8598,7 +8517,7 @@
     "lead_ro": "Municipiul Târgu Mureș cere în instanță anularea hotărârii prin care au fost majorate tarifele pentru gestionarea deșeurilor. Noile sume, aplicate de la 1 decembrie, sunt cu 52–59% mai mari, în funcție de categoria de deșeuri.",
     "content_ro": "• **Municipiul solicită anularea hotărârii care a aprobat noile tarife de salubrizare.** Administrația locală contestă prețurile pentru colectarea și transportul deșeurilor și a sesizat instanța în legătură cu decizia de majorare.\n\n• **Tarifele aplicate de la 1 decembrie au crescut cu 52–59%, în funcție de tipul deșeurilor.** Modificarea poate avea efecte atât asupra locuitorilor, cât și asupra bugetului local, prin taxa de salubrizare.\n\n• **Primăria susține că hotărârea nu ar fi întrunit numărul necesar de voturi.** Municipalitatea contestă modul în care a fost adoptată decizia și consideră insuficientă justificarea economică prezentată pentru scumpiri.\n\n• **Administrația locală reclamă absența documentelor care să susțină majorările și contestă momentul aplicării lor.** Potrivit municipalității, noile tarife au intrat în vigoare înainte de începutul anului următor.\n\n• **Pe lângă acțiunea în instanță, orașul a depus o plângere prealabilă și cere revenirea la tarifele anterioare.** Municipalitatea s-a opus majorării și solicită revocarea hotărârii care a introdus noile sume.",
     "importance_score": 40.0,
-    "top_rank": 109,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8641,7 +8560,7 @@
     "lead_ro": "Nicuşor Dan a declarat joi seara, la Digi24, că participarea AUR la guvernare ar putea periclita obiectivele de stabilitate. Președintele și-a explicat distanța față de partide și a prezentat motivele pentru care a propus un guvern tehnocrat.",
     "content_ro": "• **Nicuşor Dan consideră că AUR reprezintă un risc pentru obiectivele de stabilitate.** În emisiunea Digi24 de joi seara, el a spus că România are nevoie de un guvern și că își dorește o conducere care să păstreze stabilitatea economică și de securitate. În viziunea sa, forțele politice pro-occidentale ar trebui să guverneze împreună.\n\n• **Președintele a spus că distanța egală față de partide a stârnit nemulțumiri.** Potrivit lui Dan, reacția s-a datorat faptului că publicul era obișnuit ca formațiunile respective să se confrunte între ele. El a ridicat și întrebarea dacă a existat vreun moment în care s-ar fi îndepărtat de această poziție.\n\n• **După căderea guvernului, Dan și-a asumat rolul de a facilita formarea unei majorități.** Moderatorul a invocat desemnarea anterioară a unui politician PNL pentru funcția de premier, fără acordul partidului. Dan a răspuns că, după demiterea cabinetului, îi revenea să numească un candidat capabil să obțină sprijin parlamentar.\n\n• **Dan a spus că pozițiile partidelor indicau posibilitatea unui cabinet tehnocrat.** El a explicat că urmărea să țină AUR în afara guvernării, în timp ce PNL și USR nu doreau să colaboreze cu PSD. La rândul său, PSD nu era dispus să voteze un executiv din care nu făcea parte. În aceste condiții, potrivit președintelui, soluția propusă a fost un guvern tehnocrat pe care toate cele trei formațiuni l-ar fi putut susține prin vot.",
     "importance_score": 40.0,
-    "top_rank": 110,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8694,6 +8613,102 @@
     "lead_ro": "Joi dimineață, gaze naturale sub presiune s-au evacuat la o sondă din județul Buzău, fără să se producă flacără. Defecțiunea a fost remediată, iar pompierii au rămas în zonă pentru verificări.",
     "content_ro": "• **Joi dimineață, o sondă din comuna Scutelnici a avut o scăpare de gaze.** Instalația din județul Buzău este folosită pentru extragerea petrolului și a gazelor naturale. Gazul a ieșit sub presiune, însă incidentul nu a fost însoțit de flacără.\n\n• **Pompierii au intervenit pentru a preveni izbucnirea unui incendiu.** Inspectoratul pentru Situații de Urgență Buzău a trimis trei autospeciale de stingere și o ambulanță SMURD. Echipele au acționat de la distanță, păstrând o zonă de siguranță în jurul sondei.\n\n• **La intervenție a fost adăugată o echipă specializată în riscuri chimice și biologice.** Membrii acesteia au fost trimiși să măsoare concentrația gazelor din atmosferă și să evalueze situația. Circulația pe drumurile din apropierea instalației a fost oprită temporar.\n\n• **Cea mai apropiată locuință se află la aproximativ 500 de metri de sondă.** O fermă este situată la circa 200 de metri, însă, potrivit informațiilor comunicate, acolo nu se aflau animale. La fața locului au fost prezenți și reprezentanți ai companiei care operează instalația.\n\n• **Defecțiunea a fost reparată, iar echipele au continuat verificările în perimetru.** Sonda aparține zăcământului comercial de hidrocarburi Lipănescu, concesionat companiei Petrom, cu acordul extins până în 2028. Gazul extras este introdus în sistemul național de transport și nu este destinat alimentării directe a locuințelor din apropiere.",
     "importance_score": 40.0,
+    "top_rank": 109,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_771002d4b4",
+    "slug": "krulbelul-7-millio-lejt-fizet-ki-az-omniasig-a-hotel-alpin-biztositott-lakasai-u-771002",
+    "tags": [
+      "poiana-brasov",
+      "hotel-alpin",
+      "incendiu",
+      "omniasig",
+      "despagubiri"
+    ],
+    "fingerprint": "0f59c357d1c9e766a9579412a6e34558",
+    "synth_links": [
+      "https://adevarul.ro/economie/despagubiri-de-aproximativ-7-milioane-de-lei-2578103.html",
+      "https://www.news.ro/eveniment/omniasig-plateste-despagubiri-de-aproximativ-7-milioane-lei-dupa-incendiul-de-la-hotelul-alpin-din-poiana-brasov-plati-pentru-8-apartamente-asigurate-1922403610472026121823046247"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Despăgubiri de aproximativ 7 milioane de lei pentru apartamentele asigurate în incendiul de la Hotelul Alpin din Poiana Brașov",
+        "link": "https://adevarul.ro/economie/despagubiri-de-aproximativ-7-milioane-de-lei-2578103.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Omniasig plăteşte despăgubiri de aproximativ 7 milioane lei, după incendiul de la Hotelul Alpin, din Poiana Braşov/ Plăţi pentru 8 apartamente asigurate",
+        "link": "https://www.news.ro/eveniment/omniasig-plateste-despagubiri-de-aproximativ-7-milioane-lei-dupa-incendiul-de-la-hotelul-alpin-din-poiana-brasov-plati-pentru-8-apartamente-asigurate-1922403610472026121823046247"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Omniasig aprobă despăgubiri de circa 7 milioane de lei după incendiul de la Hotelul Alpin",
+        "link": "https://www.sfin.ro/despagubiri-omniasig-incendiu-hotelul-alpin/"
+      }
+    ],
+    "published_at": 1796920607,
+    "title_hu": "Körülbelül 7 millió lejt fizet ki az Omniasig a Hotel Alpin biztosított lakásai után",
+    "lead_hu": "Az Omniasig mintegy 7 millió lej kártérítést hagyott jóvá a november 22-i, poiana brașovi Hotel Alpinban keletkezett tűz miatt. A kifizetés nyolc biztosított apartman tulajdonosát érinti, nem a teljes épület kárait fedezi.",
+    "content_hu": "• **Az Omniasig mintegy 7 millió lej kártérítést hagyott jóvá** a Hotel Alpinban pusztító tűz után. A biztosító tájékoztatása szerint az összeget a következő időszakban juttatják el az érintettekhez, a kárügyintézés lezárását követően.\n\n• **A térítés nyolc, a hotelben található apartman biztosított tulajdonosainak szól.** A károkat lakásbiztosítási, illetve tűz- és egyéb kockázatokra kötött vagyonbiztosítási szerződések alapján rendezik. A jóváhagyott összeg nem a teljes épület vagy valamennyi károsult kárának megtérítését jelenti.\n\n• **A tűz november 22-én este, az épület tetőtéri részén keletkezett.** A lángok a tetőre, majd a szálloda legfelső három emeletére is átterjedtek; a tűz mintegy 3000 négyzetmétert érintett. Körülbelül 150 embert kellett kimenekíteni, sérültről vagy halálos áldozatról nem érkezett jelentés.\n\n• **A tűzoltási munkálatok több mint 36 órán át tartottak.** A beavatkozásban több megye egységei vettek részt; a felső szintek fa szerkezete és a nehezen megközelíthető területek lassították a munkát.\n\n• **A brassói ügyészség december 7-i tájékoztatása egy hibás elektromos vezetéket nevezett meg a tűz valószínű okaként.** A vezeték a hotel felső részén volt, szigetelése sérült vagy nem megfelelő lehetett. A rendőrség gondatlanságból elkövetett rongálás gyanújával nyomoz; a teljes kárértéket még nem állapították meg.",
+    "title_ro": "Omniasig aprobă despăgubiri de circa 7 milioane de lei pentru apartamentele asigurate de la Hotelul Alpin",
+    "lead_ro": "Omniasig a aprobat despăgubiri de aproximativ 7 milioane de lei după incendiul izbucnit pe 22 noiembrie la Hotelul Alpin din Poiana Brașov. Suma este destinată proprietarilor a opt apartamente asigurate și nu acoperă pagubele întregii clădiri.",
+    "content_ro": "• **Omniasig a aprobat plata unor despăgubiri de aproximativ 7 milioane de lei** în urma incendiului de la Hotelul Alpin. Compania a anunțat că banii urmează să ajungă la beneficiari în perioada următoare, după finalizarea procesării dosarelor.\n\n• **Despăgubirile se referă la opt apartamente din incinta hotelului.** Acestea aveau polițe facultative pentru locuințe sau pentru proprietăți, cu acoperire în caz de incendiu și alte riscuri. Suma aprobată nu reprezintă compensarea tuturor pagubelor produse în clădire și nici plata către toți proprietarii afectați.\n\n• **Incendiul a izbucnit în seara de 22 noiembrie, în zona mansardei.** Ulterior, flăcările au cuprins acoperișul și ultimele trei etaje, afectând aproximativ 3.000 de metri pătrați. Circa 150 de persoane au fost evacuate, iar autoritățile nu au raportat victime.\n\n• **Pompierii au acționat mai mult de 36 de ore pentru stingerea focului.** La intervenție au participat echipe din mai multe județe. Structura din lemn a părții superioare și accesul dificil în unele zone au îngreunat operațiunea.\n\n• **O informare a Parchetului din 7 decembrie a indicat drept posibilă cauză un cablu electric defect.** Acesta se afla în partea superioară a hotelului și ar fi avut izolația deteriorată ori necorespunzătoare. Poliția cercetează cazul pentru distrugere din culpă, iar valoarea totală a pagubelor nu era încă stabilită.",
+    "importance_score": 38.0,
+    "top_rank": 110,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_8b6d6c62f1",
+    "slug": "ukrajna-2027-es-kltsegvetesenek-ketharmada-vedelemre-jut-8b6d6c",
+    "tags": [
+      "ukrajna",
+      "koltsegvetes",
+      "vedelmi-kiadasok",
+      "europai-tamogatas"
+    ],
+    "fingerprint": "d8fc682556d458b83a49818db231550d",
+    "synth_links": [
+      "https://hotnews.ro/alocari-record-pentru-aparare-in-bugetul-pe-2027-al-ucrainei-doua-treimi-din-fonduri-vor-merge-catre-armata-2428381",
+      "https://www.g4media.ro/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cele-peste-160-de-miliarde-de-dolari-prevazute-ca-cheltuieli-merg-catre-aparare.html",
+      "https://www.mediafax.ro/stirile-zilei/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cheltuieli-merg-catre-aparare-23857733"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Parlamentul Ucrainei a adoptat bugetul de stat pe 2027: Aproximativ două treimi din cheltuieli merg către apărare",
+        "link": "https://www.mediafax.ro/stirile-zilei/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cheltuieli-merg-catre-aparare-23857733"
+      },
+      {
+        "source": "G4Media",
+        "title": "Parlamentul Ucrainei a adoptat bugetul de stat pe 2027 / Aproximativ două treimi din cele peste 160 de miliarde de dolari prevăzute ca cheltuieli merg către apărare",
+        "link": "https://www.g4media.ro/parlamentul-ucrainei-a-adoptat-bugetul-de-stat-pe-2027-aproximativ-doua-treimi-din-cele-peste-160-de-miliarde-de-dolari-prevazute-ca-cheltuieli-merg-catre-aparare.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Alocări record pentru apărare în bugetul pe 2027 al Ucrainei. Două treimi din fonduri vor merge către armată",
+        "link": "https://hotnews.ro/alocari-record-pentru-aparare-in-bugetul-pe-2027-al-ucrainei-doua-treimi-din-fonduri-vor-merge-catre-armata-2428381"
+      }
+    ],
+    "published_at": 1796920318,
+    "title_hu": "Ukrajna 2027-es költségvetésének kétharmada védelemre jut",
+    "lead_hu": "Az ukrán parlament elfogadta a 2027-es állami költségvetést, amely 160,4 milliárd dollár kiadással és 108 milliárd dollár védelmi, illetve biztonsági ráfordítással számol. A törvény hatálybalépéséhez Volodimir Zelenszkij elnök aláírása szükséges.",
+    "content_hu": "• **A parlament 254 szavazattal fogadta el a büdzsét.** A jogszabály a második, végső olvasatban ment át a Legfelső Tanácson; az előirányzatok 2027. január 1-jétől léphetnek életbe, ha az államfő kihirdeti a törvényt.\n\n• **A védelmi és biztonsági kiadások 108 milliárd dollárt tesznek ki.** Ez a tervezett GDP 43,5 százaléka, és az összes kiadás hozzávetőleg kétharmada. Ebből 40,3 milliárd dollárt katonai bérekre, 51,8 milliárdot fegyverek és felszerelések beszerzésére szánnak.\n\n• **A költségvetés 37,1 milliárd dolláros hiánnyal számol.** A 124,4 milliárd dollárra tervezett bevételek mellett ez a GDP 14 százalékának felel meg. A kormány 0,4 százalékos gazdasági növekedést és 9,8 százalékos inflációt vár 2027-ben.\n\n• **A külső finanszírozásból még jelentős összeg hiányzik.** Ukrajnának az év során 52,6 milliárd dollár nemzetközi forrásra lesz szüksége; ebből több mint 20 milliárdot már biztosítottak, így körülbelül 32,6 milliárd dollár fedezete továbbra is kérdéses. A kormány a partnerek, köztük az Európai Unió támogatására számít.\n\n• **A tervezet szociális és gazdasági programokat is tartalmaz.** Szociális ellátásokra 7,4 milliárd, egészségügyre 6,5 milliárd, veteránprogramokra 466 millió dollárt különítettek el. A minimálbér havi 212, a legalacsonyabb nyugdíj 64 dollár lenne; a tervezet a katonák számára legalább 890 dolláros havi juttatással is számol.",
+    "title_ro": "Apărarea va primi aproximativ două treimi din bugetul Ucrainei pentru 2027",
+    "lead_ro": "Parlamentul ucrainean a aprobat bugetul de stat pentru 2027, care prevede cheltuieli de 160,4 miliarde de dolari și alocă 108 miliarde pentru apărare și securitate. Legea urmează să fie promulgată de președintele Volodimir Zelenski pentru a intra în vigoare.",
+    "content_ro": "• **Bugetul a trecut de Rada Supremă cu 254 de voturi.** Adoptarea s-a făcut în a doua și ultima lectură. Prevederile sunt programate să se aplice de la 1 ianuarie 2027, după promulgarea documentului de către șeful statului.\n\n• **Apărarea și securitatea vor primi 108 miliarde de dolari.** Suma reprezintă 43,5% din PIB-ul estimat și aproximativ două treimi din totalul cheltuielilor. Din alocare, 40,3 miliarde sunt prevăzute pentru soldele militarilor, iar 51,8 miliarde pentru arme și echipamente.\n\n• **Planul financiar stabilește un deficit de 37,1 miliarde de dolari.** Veniturile estimate sunt de 124,4 miliarde, iar deficitul echivalează cu 14% din PIB. Pentru 2027, guvernul anticipează o creștere economică reală de 0,4% și o inflație de 9,8%.\n\n• **O parte importantă a finanțării externe nu este încă asigurată.** Ucraina estimează că va avea nevoie de 52,6 miliarde de dolari din surse internaționale; peste 20 de miliarde au fost confirmate, iar pentru circa 32,6 miliarde trebuie găsite fonduri. Guvernul mizează pe sprijinul partenerilor, inclusiv pe extinderea finanțării europene.\n\n• **Bugetul include și programe sociale și economice.** Pentru asistență socială sunt prevăzute 7,4 miliarde de dolari, pentru sănătate 6,5 miliarde, iar pentru veterani 466 de milioane. Salariul minim lunar este stabilit la 212 dolari, pensia minimă la 64 de dolari, iar proiectul prevede o plată minimă de 890 de dolari pentru militari.",
+    "importance_score": 38.0,
     "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
@@ -14557,7 +14572,7 @@
     "title_ro": "Avocatul general al CJUE recomandă anularea deciziilor din dosarul Micula",
     "lead_ro": "Athanasios Rantos consideră că despăgubirile stabilite în 2013 pentru frații Micula și companiile lor nu reprezintă ajutor de stat. Avocatul general a propus anularea hotărârii Tribunalului UE din 2024 și a deciziei Comisiei Europene din 2015, însă CJUE urmează să se pronunțe.",
     "content_ro": "• **Concluziile avocatului general vizează două decizii europene din dosarul Micula.** La 19 noiembrie 2026, Athanasios Rantos a recomandat Curții de Justiție a Uniunii Europene să anuleze hotărârea Tribunalului UE din 2024 și actul Comisiei Europene din 2015. Comisia calificase drept ajutor de stat ilegal plata despăgubirilor acordate fraților Micula și firmelor lor.\n\n• **Litigiul pornește de la o hotărâre arbitrală pronunțată în 2013.** Un tribunal ICSID a stabilit atunci despăgubiri pentru Ioan Micula, Viorel Micula și companiile acestora. Investitorii susțin din 2014 că plata sumei repară prejudiciul stabilit prin arbitraj și nu constituie ajutor de stat.\n\n• **Rantos apreciază că nu a fost demonstrat un avantaj economic rezultat din plată.** În interpretarea sa, dreptul la despăgubire își are originea în hotărârea arbitrală, nu în momentul în care România achită suma. Din acest motiv, el contestă raționamentul potrivit căruia avantajul ar fi apărut odată cu plata.\n\n• **Indemnizarea este prezentată ca reparare a prejudiciului, nu ca restituire a facilităților fiscale.** Avocatul general leagă despăgubirile de tratamentul pe care România l-a acordat investițiilor și de obligația de a le asigura condiții corecte. El distinge această compensație de rambursarea stimulentelor fiscale eliminate.\n\n• **Opinia nu este încă hotărârea finală a CJUE, iar miza pentru România este importantă.** Dacă instanța urmează recomandarea, va fi schimbată baza juridică folosită pentru calificarea despăgubirilor drept ajutor de stat. Potrivit relatării, sancțiunile stabilite de instanțe din SUA în legătură cu dosarul au ajuns la 21 de milioane de dolari și continuă să crească.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 248,
     "is_top_hero": false,
     "is_top_list": true
@@ -14600,7 +14615,7 @@
     "title_ro": "Nicio livrare de motorină rusească nu a ajuns în SUA după acordul anunțat",
     "lead_ro": "În primele două luni după înțelegerea anunțată la 9 octombrie de Donald Trump și Vladimir Putin, niciun transport de motorină rusească nu a fost descărcat într-un port american. Demersurile congresmenilor și riscurile juridice semnalate companiilor au îngreunat punerea în practică a livrărilor.",
     "content_ro": "• **Înțelegerea anunțată pe 9 octombrie nu a dus la importuri de motorină în Statele Unite.** Trump prezentase atunci un plan de livrări succesive: inițial peste 300.000 de tone, încă 500.000 în noiembrie, apoi un milion de tone. La două luni de la anunț, nicio încărcătură de acest tip nu fusese descărcată în SUA.\n\n• **Trei nave, fiecare cu aproximativ 300.000 de barili de combustibil, au pornit spre destinație.** Talisman și Leruo erau vizate de sancțiuni ale Uniunii Europene. Agioi Fanendes aparținea unei companii grecești și naviga sub pavilion maltez.\n\n• **Legislatori americani au semnalat posibile consecințe pentru firmele implicate.** Un grup bipartizan a trimis scrisori unor bănci, administrațiilor portuare și comercianților de combustibil. Congresmenii au menționat riscul unor acțiuni în instanță și al unor anchete parlamentare, sporind obstacolele pentru transporturi.\n\n• **Acordul a fost însoțit de suspendarea temporară a unor restricții americane.** Potrivit Digi24, măsura urma să fie valabilă până în aprilie 2027, pentru a facilita tranzacțiile. Totuși, consumatorii din SUA nu au primit motorină rusească, iar relatarea menționează că exporturile Rusiei către alte piețe au crescut.\n\n• **Concluzia privind lipsa livrărilor se bazează pe evaluări independente.** Kpler, Centrul pentru Cercetarea Energiei și Aerului Curat (CREA) și Greenpeace au analizat transporturile și au ajuns la aceeași constatare: în cele două luni de după anunț nu s-a descărcat motorină rusească în porturile americane.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 249,
     "is_top_hero": false,
     "is_top_list": true
@@ -15152,6 +15167,93 @@
     "top_rank": 263,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_fb95006783",
+    "slug": "raport-ericsson-europa-centrala-si-de-est-va-incheia-2026-cu-78-din-abonamentele-fb9500",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21332/23301111/1/rap-ericsson.png?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Raport Ericsson: Europa Centrală şi de Est va încheia 2026 cu 78% din abonamentele mobile pe 4G, în timp ce în Europa de Vest 5G ajunge la 64% din abonamente. Traficul generat de platformele de AI generativ creşte accelerat",
+        "link": "https://www.zf.ro/business-hi-tech/raport-ericsson-europa-centrala-est-incheia-2026-78-abonamentele-mobile-4g-timp-europa-vest-5g-ajunge-64-abonamente-traficul-generat-platformele-generativ-creste-accelerat-23301111"
+      }
+    ],
+    "published_at": 1796931217,
+    "title_hu": "Raport Ericsson: Europa Centrală şi de Est va încheia 2026 cu 78% din abonamentele mobile pe 4G, în timp ce în Europa de Vest 5G ajunge la 64% din abonamente. Traficul generat de platformele de AI generativ creşte accelerat",
+    "lead_hu": "Europa Centrală şi de Est, regiunea din care face parte şi România, va încheia anul 2026 cu 78% din abonamentele mobile pe 4G şi cu 115 milioane de abonamente 5G, potrivit ediţiei din noiembrie 2026 a...",
+    "content_hu": "Europa Centrală şi de Est, regiunea din care face parte şi România, va încheia anul 2026 cu 78% din abonamentele mobile pe 4G şi cu 115 milioane de abonamente 5G, potrivit ediţiei din noiembrie 2026 a Ericsson Mobility Report, raportpublicat de două ori pe an de producătorul suedez de echipamente de telecomunicaţii Ericsson. În Europa de Vest, 5G va ajunge la 64% din abonamentele mobile la final de 2026, iar în America de Nord la 84%, potrivit aceluiaşi raport.",
+    "title_ro": "Raport Ericsson: Europa Centrală şi de Est va încheia 2026 cu 78% din abonamentele mobile pe 4G, în timp ce în Europa de Vest 5G ajunge la 64% din abonamente. Traficul generat de platformele de AI generativ creşte accelerat",
+    "lead_ro": "Europa Centrală şi de Est, regiunea din care face parte şi România, va încheia anul 2026 cu 78% din abonamentele mobile pe 4G şi cu 115 milioane de abonamente 5G, potrivit ediţiei din noiembrie 2026 a...",
+    "content_ro": "Europa Centrală şi de Est, regiunea din care face parte şi România, va încheia anul 2026 cu 78% din abonamentele mobile pe 4G şi cu 115 milioane de abonamente 5G, potrivit ediţiei din noiembrie 2026 a Ericsson Mobility Report, raportpublicat de două ori pe an de producătorul suedez de echipamente de telecomunicaţii Ericsson. În Europa de Vest, 5G va ajunge la 64% din abonamentele mobile la final de 2026, iar în America de Nord la 84%, potrivit aceluiaşi raport.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_cc87c91956",
+    "slug": "catalin-scarlatescu-verdict-neasteptat-dupa-masterchef-2026-ce-a-observat-chef-u-cc87c9",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/cancan-2-scarlatescu-1200x675.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Cătălin Scărlătescu, verdict neașteptat după MasterChef 2026! Ce a observat chef-ul la concurenți: „Cele mai puternice femei și cei mai plângăcioși bărbați”",
+        "link": "https://www.cancan.ro/catalin-scarlatescu-verdict-neasteptat-dupa-masterchef-2026-ce-a-observat-chef-ul-la-concurenti-cele-mai-puternice-femei-si-cei-mai-plangaciosi-barbati-21563226"
+      }
+    ],
+    "published_at": 1796931001,
+    "title_hu": "Cătălin Scărlătescu, verdict neașteptat după MasterChef 2026! Ce a observat chef-ul la concurenți: „Cele mai puternice femei și cei mai plângăcioși bărbați”",
+    "lead_hu": "MasterChef România 2026 și-a desemnat câștigătorul, iar CANCAN.RO a fost prezent la marea finală, acolo unde a stat de vorbă cu unul dintre jurați, Cătălin Scărlătescu. Cu umorul care îl caracterizeaz...",
+    "content_hu": "MasterChef România 2026 și-a desemnat câștigătorul, iar CANCAN.RO a fost prezent la marea finală, acolo unde a stat de vorbă cu unul dintre jurați, Cătălin Scărlătescu. Cu umorul care îl caracterizează, chef-ul a făcut o radiografie a sezonului și a avut câteva observații savuroase despre concurenții care i-au trecut prin fața bancului de lucru. După […]",
+    "title_ro": "Cătălin Scărlătescu, verdict neașteptat după MasterChef 2026! Ce a observat chef-ul la concurenți: „Cele mai puternice femei și cei mai plângăcioși bărbați”",
+    "lead_ro": "MasterChef România 2026 și-a desemnat câștigătorul, iar CANCAN.RO a fost prezent la marea finală, acolo unde a stat de vorbă cu unul dintre jurați, Cătălin Scărlătescu. Cu umorul care îl caracterizeaz...",
+    "content_ro": "MasterChef România 2026 și-a desemnat câștigătorul, iar CANCAN.RO a fost prezent la marea finală, acolo unde a stat de vorbă cu unul dintre jurați, Cătălin Scărlătescu. Cu umorul care îl caracterizează, chef-ul a făcut o radiografie a sezonului și a avut câteva observații savuroase despre concurenții care i-au trecut prin fața bancului de lucru. După […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f54c0c73c9",
+    "slug": "egyetlen-telefongomb-nyomasra-a-radio-f54c0c",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Vásárhely.ma",
+        "title": "Egyetlen telefongomb-nyomásra a Rádió",
+        "link": "https://www.vasarhely.ma/egyetlen-telefongomb-nyomasra-a-radio/"
+      }
+    ],
+    "published_at": 1796930977,
+    "title_hu": "Egyetlen telefongomb-nyomásra a Rádió",
+    "lead_hu": "Új, korszerű, könnyen kezelhető, felhasználóbarát mobiltelefonos alkalmazáson lehet hallgatni a Marosvásárhelyi Rádiót. Az évek során három különböző mobilos applikáción (is) lehetett hallgatni a Maro...",
+    "content_hu": "Új, korszerű, könnyen kezelhető, felhasználóbarát mobiltelefonos alkalmazáson lehet hallgatni a Marosvásárhelyi Rádiót. Az évek során három különböző mobilos applikáción (is) lehetett hallgatni a Marosvásárhelyi Rádió magyar, román és német nyelvű adásait, mostantól egy új alkalmazás segítségével kapcsolódik a rádió. „Ez egészen más, korszerűbb, könnyen kezelhető, felhasználó barát” – jellemezte Szász Attila főszerkesztő. „Mostantól mindössze egyetlen […]",
+    "title_ro": "Egyetlen telefongomb-nyomásra a Rádió",
+    "lead_ro": "Új, korszerű, könnyen kezelhető, felhasználóbarát mobiltelefonos alkalmazáson lehet hallgatni a Marosvásárhelyi Rádiót. Az évek során három különböző mobilos applikáción (is) lehetett hallgatni a Maro...",
+    "content_ro": "Új, korszerű, könnyen kezelhető, felhasználóbarát mobiltelefonos alkalmazáson lehet hallgatni a Marosvásárhelyi Rádiót. Az évek során három különböző mobilos applikáción (is) lehetett hallgatni a Marosvásárhelyi Rádió magyar, román és német nyelvű adásait, mostantól egy új alkalmazás segítségével kapcsolódik a rádió. „Ez egészen más, korszerűbb, könnyen kezelhető, felhasználó barát” – jellemezte Szász Attila főszerkesztő. „Mostantól mindössze egyetlen […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_0724bba044",
@@ -35435,62 +35537,6 @@
     "title_ro": "Ministrul Manole: O problemă majora o reprezintă abuzurile la care sunt supuşi copiii din familiile de etnie romă. Căsătoriile forţate între minori nu trebuie să mai existe într-o societate democratică",
     "lead_ro": "Ministerul Muncii urmăreşte identificarea din timp a situaţiilor de abuz împotriva femeilor şi intervenţia înainte ca acestea să se agraveze, prin dezvoltarea serviciilor comunitare integrate în 2.000…",
     "content_ro": "Ministerul Muncii urmăreşte identificarea din timp a situaţiilor de abuz împotriva femeilor şi intervenţia înainte ca acestea să se agraveze, prin dezvoltarea serviciilor comunitare integrate în 2.000 de comunităţi rurale, a declarat miercuri ministrul Muncii, Familiei, Tineretului şi Solidarităţii Sociale, Florin Manole. „Drepturile tuturor femeilor trebuie respectate, indiferent că provin din medii sau culturi diferite. […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2ee129f94e",
-    "slug": "ministrul-sanatatii-pacientii-au-nevoie-de-caldura-2ee129",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Ministrul Sănătăţii: Pacienţii au nevoie de căldură în spitale, nu de scuze şi justificări. Rogobete, critici pentru Bolojan şi Ciucu",
-        "link": "https://www.digi24.ro/stiri/actualitate/ministrul-sanatatii-pacientii-au-nevoie-de-caldura-in-spitale-nu-de-scuze-si-justificari-rogobete-critici-pentru-bolojan-si-ciucu-4072935"
-      }
-    ],
-    "published_at": 1796844896,
-    "title_hu": "Ministrul Sănătăţii: Pacienţii au nevoie de căldură în spitale, nu de scuze şi justificări. Rogobete, critici pentru Bolojan şi Ciucu",
-    "lead_hu": "Alexandru Rogobete, ministrul Sănătății, a intervenit, din nou, miercuri seară, în chestiunea lipsei de căldură în trei spitale din Capitală şi îi acuză pe Ilie Bolojan, care a deţinut funcţia de prem…",
-    "content_hu": "Alexandru Rogobete, ministrul Sănătății, a intervenit, din nou, miercuri seară, în chestiunea lipsei de căldură în trei spitale din Capitală şi îi acuză pe Ilie Bolojan, care a deţinut funcţia de premier şi ministru interimar la Energie şi pe primarul general Ciprian Ciucu că, în vară, au făcut campanie electorală în loc să se ocupe de sistemul de termificare.",
-    "title_ro": "Ministrul Sănătăţii: Pacienţii au nevoie de căldură în spitale, nu de scuze şi justificări. Rogobete, critici pentru Bolojan şi Ciucu",
-    "lead_ro": "Alexandru Rogobete, ministrul Sănătății, a intervenit, din nou, miercuri seară, în chestiunea lipsei de căldură în trei spitale din Capitală şi îi acuză pe Ilie Bolojan, care a deţinut funcţia de prem…",
-    "content_ro": "Alexandru Rogobete, ministrul Sănătății, a intervenit, din nou, miercuri seară, în chestiunea lipsei de căldură în trei spitale din Capitală şi îi acuză pe Ilie Bolojan, care a deţinut funcţia de premier şi ministru interimar la Energie şi pe primarul general Ciprian Ciucu că, în vară, au făcut campanie electorală în loc să se ocupe de sistemul de termificare.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_d46dcf19bb",
-    "slug": "presedintele-academiei-romane-prima-reactie-dupa-p-d46dcf",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Președintele Academiei Române, prima reacție după premierea unei cercetătoare care scrie într-o publicație cu mesaje antisemite și neolegionare",
-        "link": "https://adevarul.ro/stiri-interne/societate/presedintele-academiei-romane-prima-reactie-dupa-2577872.html"
-      }
-    ],
-    "published_at": 1796844764,
-    "title_hu": "Președintele Academiei Române, prima reacție după premierea unei cercetătoare care scrie într-o publicație cu mesaje antisemite și neolegionare",
-    "lead_hu": "Președintele Academiei Române, Marius Andruh, a anunțat că discută cu membrii secției care a propus-o pe Daniela Gîfu pentru premiul „Gheorghe Cartianu”, după ce desemnarea cercetătoarei a stârnit con…",
-    "content_hu": "Președintele Academiei Române, Marius Andruh, a anunțat că discută cu membrii secției care a propus-o pe Daniela Gîfu pentru premiul „Gheorghe Cartianu”, după ce desemnarea cercetătoarei a stârnit controverse din cauza colaborării sale cu o publicație care promovează mesaje antisemite.",
-    "title_ro": "Președintele Academiei Române, prima reacție după premierea unei cercetătoare care scrie într-o publicație cu mesaje antisemite și neolegionare",
-    "lead_ro": "Președintele Academiei Române, Marius Andruh, a anunțat că discută cu membrii secției care a propus-o pe Daniela Gîfu pentru premiul „Gheorghe Cartianu”, după ce desemnarea cercetătoarei a stârnit con…",
-    "content_ro": "Președintele Academiei Române, Marius Andruh, a anunțat că discută cu membrii secției care a propus-o pe Daniela Gîfu pentru premiul „Gheorghe Cartianu”, după ce desemnarea cercetătoarei a stârnit controverse din cauza colaborării sale cu o publicație care promovează mesaje antisemite.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
