@@ -4836,78 +4836,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_aac874fb1c",
-    "slug": "biztonsagi-ellenorzesek-miatt-szunetel-a-seap-elerese-aac874",
-    "tags": [
-      "seap",
-      "securitate-cibernetica",
-      "microsoft",
-      "achizitii-publice"
-    ],
-    "fingerprint": "acee6521a14387608b8e688177de7cd6",
-    "synth_links": [
-      "https://hotnews.ro/seap-platforma-prin-care-statul-roman-face-toate-achizitiile-publice-a-fost-oprita-motivul-anuntat-de-autoritati-2428158",
-      "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-temporar-indisponibila-specialistii-verifica-securitatea-sistemului.html",
-      "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605",
-      "https://www.g4media.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html",
-      "https://www.mediafax.ro/economic/platforma-seap-indisponibila-temporar-vulnerabilitati-critice-de-securitate-identificate-de-microsoft-23857790",
-      "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271",
-      "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310172026121823046271"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "SEAP, platforma prin care statul român face toate achizițiile publice, a fost oprită. Motivul anunțat de autorități",
-        "link": "https://hotnews.ro/seap-platforma-prin-care-statul-roman-face-toate-achizitiile-publice-a-fost-oprita-motivul-anuntat-de-autoritati-2428158"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Platforma SEAP este temporar indisponibilă. Specialiștii verifică securitatea sistemului",
-        "link": "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-temporar-indisponibila-specialistii-verifica-securitatea-sistemului.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Sistemul electronic de achiziții publice (SEAP) este momentan indisponibil / Directoratul Național de Securitate Cibernetică a decis suspendarea accesului pe platformă din cauza unor vulnerabilități critice raportate de Microsoft",
-        "link": "https://www.g4media.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Platforma SEAP, indisponibilă temporar. Vulnerabilități critice de securitate identificate de Microsoft",
-        "link": "https://www.mediafax.ro/economic/platforma-seap-indisponibila-temporar-vulnerabilitati-critice-de-securitate-identificate-de-microsoft-23857790"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
-        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310172026121823046271"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
-        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271"
-      },
-      {
-        "source": "Digi24",
-        "title": "Sistemul Electronic de Achiziţii Publice, temporar indisponibil, în urma alertei DNSC privind vulnerabilități critice de securitate",
-        "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605"
-      }
-    ],
-    "published_at": 1796930976,
-    "title_hu": "Biztonsági ellenőrzések miatt szünetel a SEAP elérése",
-    "lead_hu": "A Romániai Digitalizációs Hatóság (ADR) csütörtökön átmenetileg korlátozta a SEAP felhasználói hozzáférését, miután a DNSC kritikus Microsoft-sérülékenységekre figyelmeztetett. A platform biztonsági vizsgálata és javítása folyamatban van; az újraindítás időpontját nem közölték.",
-    "content_hu": "• **A felhasználók átmenetileg nem férnek hozzá a SEAP-hoz.** Az ADR közlése szerint a korlátozás megelőző lépés, amely a közbeszerzési rendszer informatikai infrastruktúrájának védelmét szolgálja. A hatóság nem nevezett meg konkrét időpontot az elérés helyreállítására.\n\n• **A műszaki csapatok ellenőrzéseket és biztonsági beavatkozásokat végeznek.** A hozzáférést akkor állíthatják vissza, ha a működés biztonságos. Az ADR célja, hogy a közbeszerzési és odaítélési eljárások a platformon megfelelően folytatódhassanak; a kiesés esetleges eljárási következményeiről később adhat tájékoztatást.\n\n• **Két, Windows-környezetben használt összetevőhöz kötődő hibára figyelmeztetett a DNSC.** Az érintett sérülékenységek azonosítója CVE-2026-142748, illetve CVE-2026-145705; a NemesIIS és IIS2Bleed elnevezéseket is használják rájuk.\n\n• **A hibák eltérő módon veszélyeztethetik a rendszereket.** Az egyik távoli kódfuttatást tehet lehetővé, a másik pedig érzékeny adatok kikerüléséhez vezethet a rendszer memóriájából. A lehetséges következmények a bizalmasságot, az adatok sértetlenségét és a szolgáltatások elérhetőségét is érinthetik.\n\n• **A Microsoft javításokat adott ki, a DNSC pedig gyors intézkedést javasol.** Az üzemeltetőknek ellenőrizniük kell, hogy használnak-e érintett összetevőket vagy verziókat, és telepíteniük kell a megfelelő frissítéseket. Az eddigi közlések nem jeleztek SEAP elleni kibertámadást.",
-    "title_ro": "Accesul la SEAP este suspendat în timpul verificărilor de securitate",
-    "lead_ro": "Autoritatea pentru Digitalizarea României (ADR) a restricționat temporar accesul utilizatorilor la SEAP, joi, după ce DNSC a semnalat vulnerabilități critice în produse Microsoft. Verificările și intervențiile de securitate sunt în desfășurare, însă nu a fost anunțată o oră pentru reluarea accesului.",
-    "content_ro": "• **Utilizatorii nu pot accesa temporar SEAP.** Potrivit ADR, restricția este o măsură preventivă pentru protejarea infrastructurii informatice a platformei de achiziții publice. Autoritatea nu a precizat când va fi restabilit accesul.\n\n• **Echipele tehnice verifică sistemul și aplică măsuri de securitate.** Accesul va putea fi reluat după ce funcționarea platformei este considerată sigură. ADR urmărește ca achizițiile publice și procedurile de atribuire să se poată desfășura în condiții corespunzătoare; eventualele efecte asupra procedurilor ar urma să fie clarificate ulterior.\n\n• **DNSC a atras atenția asupra a două vulnerabilități asociate unor componente folosite în medii Windows.** Acestea au identificatorii CVE-2026-142748 și CVE-2026-145705 și sunt cunoscute și sub numele NemesIIS, respectiv IIS2Bleed.\n\n• **Defecțiunile pot expune sistemele unor riscuri diferite.** Una ar putea permite executarea de cod de la distanță, iar cealaltă ar putea duce la divulgarea unor date sensibile aflate în memoria sistemului. Printre efectele posibile se numără afectarea confidențialității, integrității datelor și disponibilității serviciilor.\n\n• **Microsoft a publicat remedieri, iar DNSC recomandă intervenții rapide.** Administratorii sunt îndemnați să verifice dacă folosesc componente sau versiuni vulnerabile și să instaleze actualizările potrivite. Comunicările disponibile nu au indicat că SEAP ar fi fost ținta unui atac cibernetic.",
-    "importance_score": 78.0,
-    "top_rank": 46,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_627db7bee6",
     "slug": "ittas-sofor-utkztt-het-autoval-es-egy-rendorrel-bukarestben-627db7",
     "tags": [
@@ -4975,7 +4903,7 @@
     "lead_ro": "În dimineața de 10 decembrie, în jurul orei 08:05, un șofer de 60 de ani a avariat șapte autoturisme și a lovit un polițist, la București. Aparatul a indicat 1,06 mg/l alcool în aerul expirat, iar agentul, în vârstă de 25 de ani, a fost rănit ușor.",
     "content_ro": "• **Accidentul s-a produs în dimineața de 10 decembrie**, la intersecția Căii Ferentari cu Calea Rahovei. Șoferul, în vârstă de aproximativ 60 de ani, venea dinspre strada Năsăud, a pierdut controlul mașinii și a lovit trei autoturisme parcate pe marginea drumului.\n\n• **Conducătorul auto nu a oprit la semnalul polițistului.** Agentul dirija traficul și i-a cerut să tragă pe dreapta pentru verificări, însă bărbatul și-a continuat deplasarea, l-a lovit pe polițistul de 25 de ani, apoi a avariat alte patru mașini oprite la semafor.\n\n• **Polițiștii l-au scos din vehicul și l-au imobilizat.** În mașină a fost găsită o sticlă de băutură desfăcută, în apropierea schimbătorului de viteze. Testarea șoferului a indicat 1,06 mg/l alcool în aerul expirat.\n\n• **Polițistul a fost singura persoană rănită în accident.** Acesta a suferit leziuni ușoare la picioare și a fost dus la spital pentru îngrijiri și investigații. Ulterior, a fost externat și s-a prezentat la Institutul Național de Medicină Legală pentru obținerea unui certificat medico-legal.\n\n• **Cazul este cercetat de autorități.** După câteva ore de așteptare, șoferul a putut fi audiat, apoi a fost dus în fața procurorilor de la Sectorul 5, care urmau să decidă dacă solicită arestarea preventivă. Dacă va fi găsit vinovat de conducere sub influența alcoolului, vătămare corporală și distrugere, acesta riscă o pedeapsă cu închisoarea.",
     "importance_score": 78.0,
-    "top_rank": 47,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5041,6 +4969,78 @@
     "lead_ro": "Sculptura „Cumințenia pământului”, realizată de Constantin Brâncuși în 1907, este expusă la Art Safari New Museum din București între 10 și 20 decembrie. Lucrarea, păstrată într-o colecție privată, revine în fața publicului din România după mai bine de un deceniu.",
     "content_ro": "• **Sculptura este prezentată la București între 10 și 20 decembrie.** Art Safari New Museum se află pe strada Piața Amzei nr. 13; în perioada expoziției, muzeul primește vizitatori zilnic între orele 11 și 20 și anunță un program extins.\n\n• **Lucrarea este inclusă în expoziția „Brâncuși și muzele sale”.** Doina Lemny este curatoarea evenimentului, care reunește peste 200 de obiecte și documente, alături de zeci de fotografii originale prezentate pentru prima dată la nivel mondial.\n\n• **Sculptura din calcar, datată 1907, figurează în Tezaurul Național.** Aflată într-o colecție particulară, aceasta nu a mai fost expusă public în România de peste zece ani. Opera marchează o etapă importantă în îndepărtarea lui Brâncuși de influența lui Auguste Rodin și în conturarea unei noi direcții artistice.\n\n• **Istoria lucrării cuprinde mai multe schimbări de custodie.** Inginerul Gheorghe Romașcu a cumpărat-o în 1910. În 1957 a ajuns în custodia unui muzeu de artă de stat, iar în 2010 a fost restituită moștenitorilor familiei.\n\n• **Inițiativa statului de a cumpăra sculptura în 2016 nu s-a concretizat.** Proprietarii solicitau 11 milioane de euro, iar autoritățile urmăreau să obțină șase milioane din donații și să achite restul de la buget. Peste 100.000 de persoane au contribuit, însă suma strânsă a fost de aproximativ 1,3 milioane de euro. Art Safari estimează că valoarea internațională actuală depășește 100 de milioane de euro; proprietarul nu și-a făcut publică identitatea.",
     "importance_score": 75.0,
+    "top_rank": 47,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_aac874fb1c",
+    "slug": "biztonsagi-ellenorzesek-miatt-szunetel-a-seap-elerese-aac874",
+    "tags": [
+      "seap",
+      "securitate-cibernetica",
+      "microsoft",
+      "achizitii-publice"
+    ],
+    "fingerprint": "acee6521a14387608b8e688177de7cd6",
+    "synth_links": [
+      "https://hotnews.ro/seap-platforma-prin-care-statul-roman-face-toate-achizitiile-publice-a-fost-oprita-motivul-anuntat-de-autoritati-2428158",
+      "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-temporar-indisponibila-specialistii-verifica-securitatea-sistemului.html",
+      "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605",
+      "https://www.g4media.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html",
+      "https://www.mediafax.ro/economic/platforma-seap-indisponibila-temporar-vulnerabilitati-critice-de-securitate-identificate-de-microsoft-23857790",
+      "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271",
+      "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310172026121823046271"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
+    "sources": [
+      {
+        "source": "HotNews.ro",
+        "title": "SEAP, platforma prin care statul român face toate achizițiile publice, a fost oprită. Motivul anunțat de autorități",
+        "link": "https://hotnews.ro/seap-platforma-prin-care-statul-roman-face-toate-achizitiile-publice-a-fost-oprita-motivul-anuntat-de-autoritati-2428158"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Platforma SEAP este temporar indisponibilă. Specialiștii verifică securitatea sistemului",
+        "link": "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-temporar-indisponibila-specialistii-verifica-securitatea-sistemului.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Sistemul electronic de achiziții publice (SEAP) este momentan indisponibil / Directoratul Național de Securitate Cibernetică a decis suspendarea accesului pe platformă din cauza unor vulnerabilități critice raportate de Microsoft",
+        "link": "https://www.g4media.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Platforma SEAP, indisponibilă temporar. Vulnerabilități critice de securitate identificate de Microsoft",
+        "link": "https://www.mediafax.ro/economic/platforma-seap-indisponibila-temporar-vulnerabilitati-critice-de-securitate-identificate-de-microsoft-23857790"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
+        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310172026121823046271"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
+        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271"
+      },
+      {
+        "source": "Digi24",
+        "title": "Sistemul Electronic de Achiziţii Publice, temporar indisponibil, în urma alertei DNSC privind vulnerabilități critice de securitate",
+        "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605"
+      }
+    ],
+    "published_at": 1796930976,
+    "title_hu": "Biztonsági ellenőrzések miatt szünetel a SEAP elérése",
+    "lead_hu": "A Romániai Digitalizációs Hatóság (ADR) csütörtökön átmenetileg korlátozta a SEAP felhasználói hozzáférését, miután a DNSC kritikus Microsoft-sérülékenységekre figyelmeztetett. A platform biztonsági vizsgálata és javítása folyamatban van; az újraindítás időpontját nem közölték.",
+    "content_hu": "• **A felhasználók átmenetileg nem férnek hozzá a SEAP-hoz.** Az ADR közlése szerint a korlátozás megelőző lépés, amely a közbeszerzési rendszer informatikai infrastruktúrájának védelmét szolgálja. A hatóság nem nevezett meg konkrét időpontot az elérés helyreállítására.\n\n• **A műszaki csapatok ellenőrzéseket és biztonsági beavatkozásokat végeznek.** A hozzáférést akkor állíthatják vissza, ha a működés biztonságos. Az ADR célja, hogy a közbeszerzési és odaítélési eljárások a platformon megfelelően folytatódhassanak; a kiesés esetleges eljárási következményeiről később adhat tájékoztatást.\n\n• **Két, Windows-környezetben használt összetevőhöz kötődő hibára figyelmeztetett a DNSC.** Az érintett sérülékenységek azonosítója CVE-2026-142748, illetve CVE-2026-145705; a NemesIIS és IIS2Bleed elnevezéseket is használják rájuk.\n\n• **A hibák eltérő módon veszélyeztethetik a rendszereket.** Az egyik távoli kódfuttatást tehet lehetővé, a másik pedig érzékeny adatok kikerüléséhez vezethet a rendszer memóriájából. A lehetséges következmények a bizalmasságot, az adatok sértetlenségét és a szolgáltatások elérhetőségét is érinthetik.\n\n• **A Microsoft javításokat adott ki, a DNSC pedig gyors intézkedést javasol.** Az üzemeltetőknek ellenőrizniük kell, hogy használnak-e érintett összetevőket vagy verziókat, és telepíteniük kell a megfelelő frissítéseket. Az eddigi közlések nem jeleztek SEAP elleni kibertámadást.",
+    "title_ro": "Accesul la SEAP este suspendat în timpul verificărilor de securitate",
+    "lead_ro": "Autoritatea pentru Digitalizarea României (ADR) a restricționat temporar accesul utilizatorilor la SEAP, joi, după ce DNSC a semnalat vulnerabilități critice în produse Microsoft. Verificările și intervențiile de securitate sunt în desfășurare, însă nu a fost anunțată o oră pentru reluarea accesului.",
+    "content_ro": "• **Utilizatorii nu pot accesa temporar SEAP.** Potrivit ADR, restricția este o măsură preventivă pentru protejarea infrastructurii informatice a platformei de achiziții publice. Autoritatea nu a precizat când va fi restabilit accesul.\n\n• **Echipele tehnice verifică sistemul și aplică măsuri de securitate.** Accesul va putea fi reluat după ce funcționarea platformei este considerată sigură. ADR urmărește ca achizițiile publice și procedurile de atribuire să se poată desfășura în condiții corespunzătoare; eventualele efecte asupra procedurilor ar urma să fie clarificate ulterior.\n\n• **DNSC a atras atenția asupra a două vulnerabilități asociate unor componente folosite în medii Windows.** Acestea au identificatorii CVE-2026-142748 și CVE-2026-145705 și sunt cunoscute și sub numele NemesIIS, respectiv IIS2Bleed.\n\n• **Defecțiunile pot expune sistemele unor riscuri diferite.** Una ar putea permite executarea de cod de la distanță, iar cealaltă ar putea duce la divulgarea unor date sensibile aflate în memoria sistemului. Printre efectele posibile se numără afectarea confidențialității, integrității datelor și disponibilității serviciilor.\n\n• **Microsoft a publicat remedieri, iar DNSC recomandă intervenții rapide.** Administratorii sunt îndemnați să verifice dacă folosesc componente sau versiuni vulnerabile și să instaleze actualizările potrivite. Comunicările disponibile nu au indicat că SEAP ar fi fost ținta unui atac cibernetic.",
+    "importance_score": 73.0,
     "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
@@ -36832,34 +36832,6 @@
     "title_ro": "Magic concediază o treime din angajați și respinge evaluarea de 10 miliarde de dolari pentru siguranța AI",
     "lead_ro": "Startupul Magic renunță la modele tot mai capabile, concediază o treime din personal și lansează cercetarea Longrun pentru siguranța AI.",
     "content_ro": "Startupul Magic renunță la modele tot mai capabile, concediază o treime din personal și lansează cercetarea Longrun pentru siguranța AI.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_97b2408f71",
-    "slug": "trump-recurge-la-strategia-pamantului-parjolit-si--97b240",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Trump recurge la strategia „pământului pârjolit” și îi deschide lui Putin o fereastră de oportunitate. Europa, prinsă în jocul președintelui SUA",
-        "link": "https://adevarul.ro/stiri-externe/sua/trump-recurge-la-strategia-pamantului-parjolit-2577839.html"
-      }
-    ],
-    "published_at": 1796866045,
-    "title_hu": "Trump recurge la strategia „pământului pârjolit” și îi deschide lui Putin o fereastră de oportunitate. Europa, prinsă în jocul președintelui SUA",
-    "lead_hu": "Amenințarea președintelui american Donald Trump de a reduce sprijinul pentru Ucraina și de a retrage trupele americane din Europa, dacă proiectul său bugetar nu va fi aprobat de Congres, introduce o n…",
-    "content_hu": "Amenințarea președintelui american Donald Trump de a reduce sprijinul pentru Ucraina și de a retrage trupele americane din Europa, dacă proiectul său bugetar nu va fi aprobat de Congres, introduce o nouă dimensiune în politica externă a Washingtonului.",
-    "title_ro": "Trump recurge la strategia „pământului pârjolit” și îi deschide lui Putin o fereastră de oportunitate. Europa, prinsă în jocul președintelui SUA",
-    "lead_ro": "Amenințarea președintelui american Donald Trump de a reduce sprijinul pentru Ucraina și de a retrage trupele americane din Europa, dacă proiectul său bugetar nu va fi aprobat de Congres, introduce o n…",
-    "content_ro": "Amenințarea președintelui american Donald Trump de a reduce sprijinul pentru Ucraina și de a retrage trupele americane din Europa, dacă proiectul său bugetar nu va fi aprobat de Congres, introduce o nouă dimensiune în politica externă a Washingtonului.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
