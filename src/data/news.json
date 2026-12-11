@@ -2213,7 +2213,7 @@
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 12,
+    "sources_count": 13,
     "sources": [
       {
         "source": "Mediafax",
@@ -2274,6 +2274,11 @@
         "source": "News.ro",
         "title": "UPDATE - Zelenski declară că este de acord cu un armistiţiu de sărbători. El anunţă că a discutat aproape o oră la telefon cu Trump",
         "link": "https://www.news.ro/externe/update-zelenski-declara-ca-este-de-acord-cu-un-armistitiu-de-sarbatori-el-anunta-ca-a-discutat-aproape-o-ora-la-telefon-cu-trump-1922400511002026122323049325"
+      },
+      {
+        "source": "News.ro",
+        "title": "Convorbirea telefonică dintre Trump şi Putin „a avut loc la iniţiativa noastră”, susţine Rusia. Putin ameninţă cu o „reacţie fermă” în cazul în care atacurile ucrainene asupra Kaliningradului se vor intensifica",
+        "link": "https://www.news.ro/externe/convorbirea-telefonica-dintre-trump-putin-avut-loc-initiativa-noastra-sustine-rusia-putin-ameninta-reactie-ferma-cazul-atacurile-ucrainene-asupra-kaliningradului-vor-intensifica-1922402012442026120023049364"
       }
     ],
     "published_at": 1797025495,
@@ -2283,7 +2288,7 @@
     "title_ro": "Zelenski susține armistițiile de sărbători și cere o pace durabilă",
     "lead_ro": "Volodimir Zelenski a anunțat că Ucraina susține armistițiul propus pentru 24–26 decembrie, 31 decembrie–2 ianuarie și 6–8 ianuarie. În convorbirea de aproximativ 50 de minute cu Donald Trump a fost discutat și schimbul de prizonieri, planificat provizoriu pentru 15–16 decembrie.",
     "content_ro": "• **Ucraina susține toate cele trei perioade:** Zelenski a declarat pentru Sky News și într-o postare pe X că Kievul acceptă propunerea americană privind o pauză de sărbători. El a inclus și intervalul 24–26 decembrie, asupra căruia părțile încă discutau, alături de perioadele 31 decembrie–2 ianuarie și 6–8 ianuarie.\n\n• **Putin a propus două pauze pe întreaga linie a frontului:** Potrivit lui Iuri Ușakov, prima ar începe pe 31 decembrie la ora 00:01 și s-ar încheia pe 2 ianuarie, la aceeași oră. A doua ar urma să se desfășoare între 6 ianuarie, ora 00:01, și 8 ianuarie, ora 00:01. Trump a spus că propunerea pentru zilele de Crăciun este încă analizată.\n\n• **Zelenski urmărește și un acord de durată:** Discuția telefonică dintre președintele ucrainean și Trump a durat aproximativ 50 de minute și a inclus echipele de negociere. Zelenski a spus că armistițiul ar putea crea condiții pentru discuții în vederea încheierii războiului și că dorește ca luptele să nu reînceapă după pauză.\n\n• **Schimbul de prizonieri ar putea avea loc la mijlocul lunii:** Ușakov a declarat că operațiunea amplă, cu participarea Statelor Unite, este programată provizoriu pentru 15–16 decembrie. Trump a anunțat anterior predarea a câte 1.702 de prizonieri de fiecare parte; Zelenski a spus că pregătirile continuă și că ar putea fi cel mai mare schimb din război.\n\n• **Zelenski a descris și intensificarea atacurilor rusești:** Potrivit liderului ucrainean, din vară Rusia și-a schimbat metodele, folosind rachete și drone împotriva civililor. El a menționat o explozie provocată de o mașină capcană, în care au murit patru ofițeri militari, inclusiv un general de rang înalt, precum și atacuri asupra unor autobuze, soldate cu 25 de morți.",
-    "importance_score": 135.0,
+    "importance_score": 145.0,
     "top_rank": 13,
     "is_top_hero": false,
     "is_top_list": true
@@ -4328,6 +4333,65 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_ebe8e66e34",
+    "slug": "felmillio-ryanair-utas-szemelyes-adatai-kerulhettek-illetektelenekhez-ebe8e6",
+    "tags": [
+      "ryanair",
+      "protectia-datelor",
+      "securitate-cibernetica",
+      "apexx",
+      "date-pasageri"
+    ],
+    "fingerprint": "eb59941edb069b4054e0c7f148ce8cc5",
+    "synth_links": [
+      "https://www.g4media.ro/compania-ryanair-afectata-de-o-bresa-de-securitate-a-datelor-care-a-vizat-500-000-de-calatori.html",
+      "https://www.mediafax.ro/externe/datele-personale-a-500-000-de-pasageri-ryanair-compromise-in-urma-unei-brese-de-securitate-ce-informatii-au-fost-expuse-23858537",
+      "https://www.news.ro/externe/datele-personale-a-jumatate-de-milion-de-pasageri-ai-companiei-ryanair-au-fost-compromise-in-urma-unei-brese-de-securitate-1922403911392026122223049267"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 5,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Compania Ryanair, afectată de o breşă de securitate a datelor care a vizat 500.000 de călători",
+        "link": "https://www.g4media.ro/compania-ryanair-afectata-de-o-bresa-de-securitate-a-datelor-care-a-vizat-500-000-de-calatori.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Datele personale a 500.000 de pasageri Ryanair, compromise în urma unei breșe de securitate. Ce informații au fost expuse",
+        "link": "https://www.mediafax.ro/externe/datele-personale-a-500-000-de-pasageri-ryanair-compromise-in-urma-unei-brese-de-securitate-ce-informatii-au-fost-expuse-23858537"
+      },
+      {
+        "source": "News.ro",
+        "title": "Datele personale a jumătate de milion de pasageri ai companiei Ryanair au fost compromise în urma unei breşe de securitate",
+        "link": "https://www.news.ro/externe/datele-personale-a-jumatate-de-milion-de-pasageri-ai-companiei-ryanair-au-fost-compromise-in-urma-unei-brese-de-securitate-1922403911392026122223049267"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Datele a 500.000 de pasageri Ryanair, printre care și români, au ajuns pe mâna hackerilor. Ce trebuie să știe cei care au rezervări",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/datele-a-500000-de-pasageri-ryanair-printre-care-2578451.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Datele a jumătate de milion de pasageri ai Ryanair au fost compromise în urma unei breşe de securitate",
+        "link": "https://www.digi24.ro/stiri/economie/companii/datele-a-jumatate-de-milion-de-pasageri-ai-ryanair-au-fost-compromise-in-urma-unei-brese-de-securitate-4076255"
+      }
+    ],
+    "published_at": 1797021579,
+    "title_hu": "Félmillió Ryanair-utas személyes adatai kerülhettek illetéktelenekhez",
+    "lead_hu": "A Ryanair tájékoztatása szerint az APEXX fizetési szolgáltató rendszereit érintő biztonsági incidens mintegy 500 ezer utast érintett. A légitársaság közlése alapján banki és fizetési adatok nem kerültek veszélybe.",
+    "content_hu": "• **Mintegy 500 ezer utast érintett az incidens:** a Ryanair pénteken közölte, hogy egyik fizetési szolgáltató partnerénél, az APEXX-nél történt informatikai biztonsági esemény során utasok személyes adatai válhattak hozzáférhetővé. A légitársaság szerint az eset az APEXX informatikai környezetére korlátozódott.\n\n• **Az érintett adatok között nevek és elérhetőségek szerepeltek:** a Ryanair tájékoztatása szerint a foglalásokhoz kapcsolódó hivatkozási számok is az érintett információk közé tartoztak. A közlés nem részletezte, hogy az adatokkal visszaéltek-e.\n\n• **Pénzügyi információk nem kerültek veszélybe:** a vállalat szerint a banki adatokhoz és a fizetésekre vonatkozó információkhoz nem fértek hozzá az incidens során. A bejelentés a személyes és foglalási adatok érintettségére vonatkozott.\n\n• **A légitársaság értesítette az érintetteket és az adatvédelmi hatóságokat:** a Ryanair közlése szerint az illetékes szerveket, valamint az érintett utasokat is tájékoztatták az esetről.\n\n• **Az APEXX átmenetileg leállította a Ryanairnek végzett fizetésfeldolgozást:** a szolgáltató a biztonsági probléma rendezéséig nem kezel a légitársaság nevében fizetéseket. A Ryanair dublini székhelyű, és Európa legnagyobb utasforgalmú légitársasága.",
+    "title_ro": "Datele personale a circa 500.000 de pasageri Ryanair, afectate de un incident informatic",
+    "lead_ro": "Ryanair a anunțat că o problemă de securitate din sistemele furnizorului său de servicii de plată APEXX a vizat aproximativ 500.000 de pasageri. Potrivit companiei, informațiile bancare și cele despre plăți nu au fost compromise.",
+    "content_ro": "• **Incidentul a vizat aproximativ 500.000 de pasageri:** Ryanair a anunțat vineri că datele unor clienți au putut deveni accesibile în urma unui eveniment de securitate informatică la APEXX, unul dintre furnizorii săi de servicii de plată. Compania a precizat că problema s-a produs în infrastructura IT a furnizorului.\n\n• **Printre informațiile afectate se numără nume și date de contact:** potrivit Ryanair, au fost vizate și coduri de referință asociate rezervărilor. Compania nu a oferit detalii despre o eventuală folosire abuzivă a acestor date.\n\n• **Informațiile financiare nu au fost expuse, conform companiei:** Ryanair a transmis că incidentul nu a compromis date bancare sau detalii referitoare la plăți. Comunicarea sa s-a referit la date personale și la informații asociate rezervărilor.\n\n• **Pasagerii vizați și autoritățile de protecție a datelor au fost informați:** transportatorul a declarat că a notificat instituțiile competente și persoanele afectate de incident.\n\n• **APEXX a suspendat procesarea plăților pentru Ryanair până la remedierea problemei:** furnizorul nu mai efectuează temporar operațiuni de plată în numele companiei aeriene. Ryanair are sediul la Dublin și transportă cel mai mare număr de pasageri dintre companiile aeriene din Europa.",
+    "importance_score": 65.0,
+    "top_rank": 39,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_ff95d5e043",
     "slug": "bulgaria-lehet-az-elso-unios-tagallam-amely-birsagot-kap-a-tulzott-hiany-miatt-ff95d5",
     "tags": [
@@ -4388,66 +4452,7 @@
     "title_ro": "Bulgaria ar putea deveni primul stat UE amendat pentru deficit excesiv",
     "lead_ro": "Miniștrii de finanțe ai UE consideră insuficiente măsurile Bulgariei pentru reducerea deficitului, ceea ce permite Comisiei Europene să pregătească o amendă fără precedent. Sancțiunea ar putea ajunge la 23 de milioane de euro și ar putea fi reînnoită semestrial.",
     "content_ro": "• **Măsuri considerate insuficiente** Miniștrii de finanțe ai UE au concluzionat vineri că Bulgaria nu a acționat suficient pentru corectarea deficitului bugetar excesiv. Evaluarea deschide calea unei propuneri de amendă din partea Comisiei, însă sancțiunea nu a fost încă decisă.\n\n• **Limita deficitului și zona euro** Regulile europene stabilesc plafonul deficitului bugetar la 3% din PIB. Depășirea pragului poate duce la proceduri disciplinare, termene pentru reducerea deficitului și restricții asupra creșterii cheltuielilor publice nete. O criză fiscală poate avea efecte și asupra celorlalte state din zona euro, care cuprinde 21 de țări.\n\n• **Constrângeri pentru Sofia** Metodi Metodiev, adjunct al ministrului de finanțe, a indicat angajamentele de cheltuieli din anii anteriori și adoptarea întârziată a bugetului pentru 2026 drept obstacole în calea unor măsuri rapide. Bugetul pe 2027 prevede consolidare suplimentară, iar Bulgaria urmărește să reducă deficitul la 3,5% din PIB în acel an.\n\n• **Valoarea posibilă a sancțiunii** Un stat din zona euro poate primi o amendă de până la 0,02% din PIB-ul anului precedent dacă nu urmează recomandările. Pentru Bulgaria, suma ar putea atinge 23 de milioane de euro, iar sancțiunea poate fi reînnoită o dată la șase luni.\n\n• **Calendar și precedent** Comisarul european pentru economie, Valdis Dombrovskis, a anunțat că propunerea Comisiei este așteptată la începutul anului viitor. De la introducerea regulilor fiscale europene, în 1997, nu a mai fost aplicată o asemenea amendă; Franța s-a apropiat de una în 2014, după încălcări repetate ale limitei deficitului.",
-    "importance_score": 68.0,
-    "top_rank": 39,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_ebe8e66e34",
-    "slug": "felmillio-ryanair-utas-szemelyes-adatai-kerulhettek-illetektelenekhez-ebe8e6",
-    "tags": [
-      "ryanair",
-      "protectia-datelor",
-      "securitate-cibernetica",
-      "apexx",
-      "date-pasageri"
-    ],
-    "fingerprint": "eb59941edb069b4054e0c7f148ce8cc5",
-    "synth_links": [
-      "https://www.g4media.ro/compania-ryanair-afectata-de-o-bresa-de-securitate-a-datelor-care-a-vizat-500-000-de-calatori.html",
-      "https://www.mediafax.ro/externe/datele-personale-a-500-000-de-pasageri-ryanair-compromise-in-urma-unei-brese-de-securitate-ce-informatii-au-fost-expuse-23858537",
-      "https://www.news.ro/externe/datele-personale-a-jumatate-de-milion-de-pasageri-ai-companiei-ryanair-au-fost-compromise-in-urma-unei-brese-de-securitate-1922403911392026122223049267"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Compania Ryanair, afectată de o breşă de securitate a datelor care a vizat 500.000 de călători",
-        "link": "https://www.g4media.ro/compania-ryanair-afectata-de-o-bresa-de-securitate-a-datelor-care-a-vizat-500-000-de-calatori.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Datele personale a 500.000 de pasageri Ryanair, compromise în urma unei breșe de securitate. Ce informații au fost expuse",
-        "link": "https://www.mediafax.ro/externe/datele-personale-a-500-000-de-pasageri-ryanair-compromise-in-urma-unei-brese-de-securitate-ce-informatii-au-fost-expuse-23858537"
-      },
-      {
-        "source": "News.ro",
-        "title": "Datele personale a jumătate de milion de pasageri ai companiei Ryanair au fost compromise în urma unei breşe de securitate",
-        "link": "https://www.news.ro/externe/datele-personale-a-jumatate-de-milion-de-pasageri-ai-companiei-ryanair-au-fost-compromise-in-urma-unei-brese-de-securitate-1922403911392026122223049267"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Datele a 500.000 de pasageri Ryanair, printre care și români, au ajuns pe mâna hackerilor. Ce trebuie să știe cei care au rezervări",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/datele-a-500000-de-pasageri-ryanair-printre-care-2578451.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Datele a jumătate de milion de pasageri ai Ryanair au fost compromise în urma unei breşe de securitate",
-        "link": "https://www.digi24.ro/stiri/economie/companii/datele-a-jumatate-de-milion-de-pasageri-ai-ryanair-au-fost-compromise-in-urma-unei-brese-de-securitate-4076255"
-      }
-    ],
-    "published_at": 1797021579,
-    "title_hu": "Félmillió Ryanair-utas személyes adatai kerülhettek illetéktelenekhez",
-    "lead_hu": "A Ryanair tájékoztatása szerint az APEXX fizetési szolgáltató rendszereit érintő biztonsági incidens mintegy 500 ezer utast érintett. A légitársaság közlése alapján banki és fizetési adatok nem kerültek veszélybe.",
-    "content_hu": "• **Mintegy 500 ezer utast érintett az incidens:** a Ryanair pénteken közölte, hogy egyik fizetési szolgáltató partnerénél, az APEXX-nél történt informatikai biztonsági esemény során utasok személyes adatai válhattak hozzáférhetővé. A légitársaság szerint az eset az APEXX informatikai környezetére korlátozódott.\n\n• **Az érintett adatok között nevek és elérhetőségek szerepeltek:** a Ryanair tájékoztatása szerint a foglalásokhoz kapcsolódó hivatkozási számok is az érintett információk közé tartoztak. A közlés nem részletezte, hogy az adatokkal visszaéltek-e.\n\n• **Pénzügyi információk nem kerültek veszélybe:** a vállalat szerint a banki adatokhoz és a fizetésekre vonatkozó információkhoz nem fértek hozzá az incidens során. A bejelentés a személyes és foglalási adatok érintettségére vonatkozott.\n\n• **A légitársaság értesítette az érintetteket és az adatvédelmi hatóságokat:** a Ryanair közlése szerint az illetékes szerveket, valamint az érintett utasokat is tájékoztatták az esetről.\n\n• **Az APEXX átmenetileg leállította a Ryanairnek végzett fizetésfeldolgozást:** a szolgáltató a biztonsági probléma rendezéséig nem kezel a légitársaság nevében fizetéseket. A Ryanair dublini székhelyű, és Európa legnagyobb utasforgalmú légitársasága.",
-    "title_ro": "Datele personale a circa 500.000 de pasageri Ryanair, afectate de un incident informatic",
-    "lead_ro": "Ryanair a anunțat că o problemă de securitate din sistemele furnizorului său de servicii de plată APEXX a vizat aproximativ 500.000 de pasageri. Potrivit companiei, informațiile bancare și cele despre plăți nu au fost compromise.",
-    "content_ro": "• **Incidentul a vizat aproximativ 500.000 de pasageri:** Ryanair a anunțat vineri că datele unor clienți au putut deveni accesibile în urma unui eveniment de securitate informatică la APEXX, unul dintre furnizorii săi de servicii de plată. Compania a precizat că problema s-a produs în infrastructura IT a furnizorului.\n\n• **Printre informațiile afectate se numără nume și date de contact:** potrivit Ryanair, au fost vizate și coduri de referință asociate rezervărilor. Compania nu a oferit detalii despre o eventuală folosire abuzivă a acestor date.\n\n• **Informațiile financiare nu au fost expuse, conform companiei:** Ryanair a transmis că incidentul nu a compromis date bancare sau detalii referitoare la plăți. Comunicarea sa s-a referit la date personale și la informații asociate rezervărilor.\n\n• **Pasagerii vizați și autoritățile de protecție a datelor au fost informați:** transportatorul a declarat că a notificat instituțiile competente și persoanele afectate de incident.\n\n• **APEXX a suspendat procesarea plăților pentru Ryanair până la remedierea problemei:** furnizorul nu mai efectuează temporar operațiuni de plată în numele companiei aeriene. Ryanair are sediul la Dublin și transportă cel mai mare număr de pasageri dintre companiile aeriene din Europa.",
-    "importance_score": 65.0,
+    "importance_score": 63.0,
     "top_rank": 40,
     "is_top_hero": false,
     "is_top_list": true
@@ -5248,6 +5253,55 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_a9c28bb16e",
+    "slug": "a-kormanyzati-leallas-elkeruleserol-szavazott-az-amerikai-szenatus-a9c28b",
+    "tags": [
+      "sua",
+      "congres",
+      "bugetfederal",
+      "inchidereguvernamentala",
+      "oradevara"
+    ],
+    "fingerprint": "b3a6f0c9fe7cdcfe6fc0def5e9573da9",
+    "synth_links": [
+      "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611002026122123049107",
+      "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611532026122123049107",
+      "https://www.sfin.ro/finantarea-guvernului-american/"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Senatul SUA se pregătește să aprobe finanțarea guvernului pentru a evita blocarea activității federale",
+        "link": "https://www.sfin.ro/finantarea-guvernului-american/"
+      },
+      {
+        "source": "News.ro",
+        "title": "Senatul SUA pregăteşte votul pentru a evita închiderea administraţiei la miezul nopţii, dar o dispută în legătură cu ora de vară ameninţă să provoace întârzieri",
+        "link": "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611532026122123049107"
+      },
+      {
+        "source": "News.ro",
+        "title": "Senatul SUA pregăteşte votul pentru a evita închiderea administraţiei la miezul nopţii, dar o dispută în legătură cu ora de vară ameninţă să provoace întârzieri",
+        "link": "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611002026122123049107"
+      }
+    ],
+    "published_at": 1797018413,
+    "title_hu": "A kormányzati leállás elkerüléséről szavazott az amerikai szenátus",
+    "lead_hu": "Az amerikai szenátus pénteken előrelépést tett a szövetségi kormány finanszírozását meghosszabbító törvényjavaslat ügyében, néhány órával a pénzforrások lejárta előtt. A végső döntést késleltette Rick Scott republikánus szenátor vitája a nyári időszámítás állandóvá tételéről.",
+    "content_hu": "• **A szenátusi eljárás folytatása mellett 85-en szavaztak, 14-en ellene.** Ez a voksolás lehetővé tette a finanszírozási javaslat további tárgyalását, de önmagában még nem jelentette a törvény elfogadását. A vezetők azt tervezték, hogy a végső döntés után Donald Trump elnök elé kerülhet a dokumentum.\n\n• **A finanszírozás szombaton, helyi idő szerint 00:01-kor járt volna le.** A képviselőház által elfogadott tervezet a legtöbb szövetségi ügynökség működésére március 19-ig biztosítana pénzt. A törvényhozóknak ezért szűk idő állt rendelkezésükre, hogy elkerüljék a kormányzati szolgáltatások megszakadását.\n\n• **Rick Scott egy, az óraátállítás megszüntetését célzó javaslatról is szavazást sürgetett.** A floridai republikánus szenátor állandó nyári időszámítást szeretne; az elképzelést Donald Trump is támogatja, és a képviselőház korábban már jóváhagyta. A szenátusban azonban légitársaságok és más érdekcsoportok ellenállása miatt elakadt.\n\n• **Scott fellépése lassította a költségvetési javaslat végső elfogadását.** A szenátor a finanszírozási törvény tárgyalásának továbblendítése ellen szavazó négy republikánus és tíz demokrata között volt. A két párt vezetői ugyanakkor egyaránt a kormány működésének fenntartását szorgalmazták.\n\n• **A képviselőház szerdán 344–74 arányban támogatta a finanszírozási csomagot.** A szűkebb javaslatot azért választották, hogy a kormányzati működés biztosítására összpontosítsanak; a szenátusi vezetés korábban mezőgazdasági intézkedéseket és további védelmi forrásokat is bevont volna egy szélesebb csomagba.",
+    "title_ro": "Senatul SUA a avansat proiectul pentru evitarea blocării guvernului",
+    "lead_ro": "Vineri, Senatul american a făcut un pas procedural pentru prelungirea finanțării administrației federale, înainte de expirarea fondurilor. Votul final a fost întârziat de insistențele senatorului republican Rick Scott privind eliminarea schimbării sezoniere a orei.",
+    "content_ro": "• **Continuarea dezbaterii proiectului bugetar a primit 85 de voturi, față de 14 împotrivă.** Acest rezultat a permis parcurgerea unei noi etape legislative, fără să însemne însă adoptarea definitivă a măsurii. Liderii sperau ca textul să ajungă la președintele Donald Trump după votul final.\n\n• **Finanțarea existentă urma să expire sâmbătă, la ora locală 00:01.** Proiectul aprobat de Camera Reprezentanților ar menține finanțarea pentru majoritatea agențiilor federale până la 19 martie. Legiuitorii aveau, astfel, puțin timp la dispoziție pentru a preveni întreruperea activității guvernamentale.\n\n• **Rick Scott a cerut și un vot privind menținerea permanentă a orei de vară.** Senatorul republican din Florida susține renunțarea la schimbarea orei de două ori pe an, propunere sprijinită și de Donald Trump și aprobată anterior de Camera Reprezentanților. În Senat, inițiativa a rămas blocată în urma opoziției companiilor aeriene și a altor grupuri.\n\n• **Demersul lui Scott a întârziat adoptarea finală a măsurii de finanțare.** El s-a numărat printre cei patru republicani și zece democrați care au votat împotriva continuării procedurii. Reprezentanții ambelor partide au afirmat totuși că vor să păstreze funcționarea administrației federale.\n\n• **Camera Reprezentanților a aprobat proiectul miercuri, cu 344 de voturi pentru și 74 împotrivă.** Varianta restrânsă s-a concentrat pe asigurarea continuității guvernului. Conducerea Senatului luase în calcul un pachet mai amplu, cu măsuri agricole și fonduri suplimentare pentru apărare, dar a renunțat la această abordare.",
+    "importance_score": 50.0,
+    "top_rank": 54,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_f0d0a43a61",
     "slug": "japan-raketarendszert-telepitett-hokkaidon-peking-is-tiltakozik-f0d0a4",
     "tags": [
@@ -5302,55 +5356,6 @@
     "title_ro": "Japonia a desfășurat rachete în Hokkaido, iar Beijingul protestează",
     "lead_ro": "Japonia a anunțat vineri intrarea în serviciu a sistemului hipersonic Type-25, amplasat la baza Kamifurano din Hokkaido. China și-a exprimat îngrijorarea, în timp ce Rusia contestase deja desfășurarea, pe fondul tensiunilor regionale.",
     "content_ro": "• **Sistemul Type-25 a fost instalat vineri la baza Kamifurano din Hokkaido.** Ministerul japonez al Apărării a prezentat desfășurarea ca parte a unui plan mai vechi, prin care Tokyo își dezvoltă capacitatea de ripostă pentru a descuraja eventuale atacuri.\n\n• **Amplasarea de la Kamifurano este a treia desfășurare japoneză pe uscat a unor rachete destinate ripostei.** Baza se află la aproximativ 250 de kilometri de Kunashir. Rusia controlează insula de la sfârșitul celui de-al Doilea Război Mondial, iar Japonia o revendică drept parte a grupului numit de Tokyo Teritoriile de Nord.\n\n• **Beijingul a transmis vineri că este îngrijorat de rachetele japoneze cu rază lungă de acțiune.** Mao Ning, purtătoarea de cuvânt a Ministerului chinez de Externe, a susținut că amplasarea acestor arme depășește apărarea strictă și indică o intensificare a rolului militar al Japoniei. Ea a cerut Tokyo-ului să nu adopte măsuri care sporesc tensiunile regionale.\n\n• **Moscova consideră desfășurarea o problemă de securitate și a amenințat cu măsuri de răspuns.** Rusia a transmis luni un protest Japoniei prin ambasada sa de la Tokyo, susținând că instalarea rachetelor poate afecta pacea și stabilitatea din nord-estul Asiei.\n\n• **Desfășurarea survine într-un context marcat de dispute teritoriale și relații deteriorate.** Tokyo și Moscova nu au rezolvat disputa privind Insulele Kurile, iar relațiile lor au fost tensionate și de cazuri care au implicat un jurnalist japonez și bunuri ale unei companii nipone. Legăturile dintre Japonia și China s-au înrăutățit în noiembrie 2025, după ce premierul Sanae Takaichi a evocat o posibilă intervenție militară japoneză în eventualitatea unui atac chinez asupra Taiwanului.",
-    "importance_score": 53.0,
-    "top_rank": 54,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a9c28bb16e",
-    "slug": "a-kormanyzati-leallas-elkeruleserol-szavazott-az-amerikai-szenatus-a9c28b",
-    "tags": [
-      "sua",
-      "congres",
-      "bugetfederal",
-      "inchidereguvernamentala",
-      "oradevara"
-    ],
-    "fingerprint": "b3a6f0c9fe7cdcfe6fc0def5e9573da9",
-    "synth_links": [
-      "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611002026122123049107",
-      "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611532026122123049107",
-      "https://www.sfin.ro/finantarea-guvernului-american/"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Senatul SUA se pregătește să aprobe finanțarea guvernului pentru a evita blocarea activității federale",
-        "link": "https://www.sfin.ro/finantarea-guvernului-american/"
-      },
-      {
-        "source": "News.ro",
-        "title": "Senatul SUA pregăteşte votul pentru a evita închiderea administraţiei la miezul nopţii, dar o dispută în legătură cu ora de vară ameninţă să provoace întârzieri",
-        "link": "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611532026122123049107"
-      },
-      {
-        "source": "News.ro",
-        "title": "Senatul SUA pregăteşte votul pentru a evita închiderea administraţiei la miezul nopţii, dar o dispută în legătură cu ora de vară ameninţă să provoace întârzieri",
-        "link": "https://www.news.ro/externe/senatul-sua-pregateste-votul-pentru-a-evita-inchiderea-administratiei-la-miezul-noptii-dar-o-disputa-in-legatura-cu-ora-de-vara-ameninta-sa-provoace-intarzieri-1922404611002026122123049107"
-      }
-    ],
-    "published_at": 1797018413,
-    "title_hu": "A kormányzati leállás elkerüléséről szavazott az amerikai szenátus",
-    "lead_hu": "Az amerikai szenátus pénteken előrelépést tett a szövetségi kormány finanszírozását meghosszabbító törvényjavaslat ügyében, néhány órával a pénzforrások lejárta előtt. A végső döntést késleltette Rick Scott republikánus szenátor vitája a nyári időszámítás állandóvá tételéről.",
-    "content_hu": "• **A szenátusi eljárás folytatása mellett 85-en szavaztak, 14-en ellene.** Ez a voksolás lehetővé tette a finanszírozási javaslat további tárgyalását, de önmagában még nem jelentette a törvény elfogadását. A vezetők azt tervezték, hogy a végső döntés után Donald Trump elnök elé kerülhet a dokumentum.\n\n• **A finanszírozás szombaton, helyi idő szerint 00:01-kor járt volna le.** A képviselőház által elfogadott tervezet a legtöbb szövetségi ügynökség működésére március 19-ig biztosítana pénzt. A törvényhozóknak ezért szűk idő állt rendelkezésükre, hogy elkerüljék a kormányzati szolgáltatások megszakadását.\n\n• **Rick Scott egy, az óraátállítás megszüntetését célzó javaslatról is szavazást sürgetett.** A floridai republikánus szenátor állandó nyári időszámítást szeretne; az elképzelést Donald Trump is támogatja, és a képviselőház korábban már jóváhagyta. A szenátusban azonban légitársaságok és más érdekcsoportok ellenállása miatt elakadt.\n\n• **Scott fellépése lassította a költségvetési javaslat végső elfogadását.** A szenátor a finanszírozási törvény tárgyalásának továbblendítése ellen szavazó négy republikánus és tíz demokrata között volt. A két párt vezetői ugyanakkor egyaránt a kormány működésének fenntartását szorgalmazták.\n\n• **A képviselőház szerdán 344–74 arányban támogatta a finanszírozási csomagot.** A szűkebb javaslatot azért választották, hogy a kormányzati működés biztosítására összpontosítsanak; a szenátusi vezetés korábban mezőgazdasági intézkedéseket és további védelmi forrásokat is bevont volna egy szélesebb csomagba.",
-    "title_ro": "Senatul SUA a avansat proiectul pentru evitarea blocării guvernului",
-    "lead_ro": "Vineri, Senatul american a făcut un pas procedural pentru prelungirea finanțării administrației federale, înainte de expirarea fondurilor. Votul final a fost întârziat de insistențele senatorului republican Rick Scott privind eliminarea schimbării sezoniere a orei.",
-    "content_ro": "• **Continuarea dezbaterii proiectului bugetar a primit 85 de voturi, față de 14 împotrivă.** Acest rezultat a permis parcurgerea unei noi etape legislative, fără să însemne însă adoptarea definitivă a măsurii. Liderii sperau ca textul să ajungă la președintele Donald Trump după votul final.\n\n• **Finanțarea existentă urma să expire sâmbătă, la ora locală 00:01.** Proiectul aprobat de Camera Reprezentanților ar menține finanțarea pentru majoritatea agențiilor federale până la 19 martie. Legiuitorii aveau, astfel, puțin timp la dispoziție pentru a preveni întreruperea activității guvernamentale.\n\n• **Rick Scott a cerut și un vot privind menținerea permanentă a orei de vară.** Senatorul republican din Florida susține renunțarea la schimbarea orei de două ori pe an, propunere sprijinită și de Donald Trump și aprobată anterior de Camera Reprezentanților. În Senat, inițiativa a rămas blocată în urma opoziției companiilor aeriene și a altor grupuri.\n\n• **Demersul lui Scott a întârziat adoptarea finală a măsurii de finanțare.** El s-a numărat printre cei patru republicani și zece democrați care au votat împotriva continuării procedurii. Reprezentanții ambelor partide au afirmat totuși că vor să păstreze funcționarea administrației federale.\n\n• **Camera Reprezentanților a aprobat proiectul miercuri, cu 344 de voturi pentru și 74 împotrivă.** Varianta restrânsă s-a concentrat pe asigurarea continuității guvernului. Conducerea Senatului luase în calcul un pachet mai amplu, cu măsuri agricole și fonduri suplimentare pentru apărare, dar a renunțat la această abordare.",
     "importance_score": 50.0,
     "top_rank": 55,
     "is_top_hero": false,
@@ -6892,54 +6897,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_01817343b0",
-    "slug": "george-simion-az-eu-intezmenyeinek-atalakitasarol-beszelt-a-romai-atrejun-018173",
-    "tags": [
-      "george-simion",
-      "atreju",
-      "aur",
-      "uniunea-europeana",
-      "initiativa-celor-trei-mari"
-    ],
-    "fingerprint": "46d4dca92ba21a797197e11e6dd25446",
-    "synth_links": [
-      "https://www.mediafax.ro/comunicate/george-simion-presedinte-aur-la-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-noi-conservatorii-si-reformistii-e-23858433",
-      "https://www.news.ro/politic-intern/george-simion-reuniunea-liderilor-nationalisti-extrema-dreapta-europa-liderul-aur-avut-doua-interventii-vorbit-anularea-alegerilor-dosare-politice-simion-europa-casa-noastra-casa-autodistruge-10-15-1922402511122026121823048700"
-    ],
-    "category": "Politika",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "George Simion (președinte AUR), la Atreju: „Europa este casa noastră, o casă care se autodistruge de 10-15 ani. Singurele soluții realiste sunt cele pe care noi, conservatorii și reformiștii europeni, le propunem”",
-        "link": "https://www.mediafax.ro/comunicate/george-simion-presedinte-aur-la-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-noi-conservatorii-si-reformistii-e-23858433"
-      },
-      {
-        "source": "News.ro",
-        "title": "George Simion, la reuniunea liderilor naţionalişti şi de extremă dreaptă din Europa / Liderul AUR a avut două intervenţii / A vorbit despre anularea alegerilor şi dosare politice / Simion: Europa este casa noastră, o casă care se autodistruge de 10-15 ani",
-        "link": "https://www.news.ro/politic-intern/george-simion-reuniunea-liderilor-nationalisti-extrema-dreapta-europa-liderul-aur-avut-doua-interventii-vorbit-anularea-alegerilor-dosare-politice-simion-europa-casa-noastra-casa-autodistruge-10-15-1922402511122026121823048700"
-      },
-      {
-        "source": "Mediafax",
-        "title": "George Simion, critici dure la adresa Comisiei Europene, de pe scena Atreju: „Europa este casa noastră, o casă care se autodistruge de 10-15 ani. Singurele soluții realiste sunt cele pe care noi, conservatorii și reformiștii europeni, le propunem”",
-        "link": "https://www.mediafax.ro/politic/george-simion-critici-dure-la-adresa-comisiei-europene-de-pe-scena-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-n-23858497"
-      }
-    ],
-    "published_at": 1797006312,
-    "title_hu": "George Simion az EU intézményeinek átalakításáról beszélt a római Atrejun",
-    "lead_hu": "Az AUR elnöke az Atreju római politikai találkozóján az uniós intézményrendszer és az európai együttműködés jövőjét ismertette. Beszédeiben Románia helyzetéről, valamint a választások érvénytelenítéséről és az általa politikainak nevezett ügyekről is szólt.",
-    "content_hu": "• **George Simion két alkalommal szólalt fel az Atrejun.** Az AUR elnöke és az Európai Konzervatívok és Reformerek Pártjának alelnöke ötödik egymást követő évben vett részt a római találkozón. A Fratelli d’Italia által szervezett rendezvény 27. kiadását tartották.\n\n• **Simion az Európai Bizottság hatáskörének szűkítését szorgalmazta.** Szerinte az uniós intézmény szerepét korlátozni kellene, miközben az Európai Tanács nagyobb súlyt kaphatna. A nemzeti szuverenitásra épülő együttműködést állította szembe az általa túlzottan központosítottnak tartott működéssel.\n\n• **Románia európai szerepéről a kölcsönös tiszteletet hangsúlyozta.** A politikus a tagállamok közötti egyenrangú viszony mellett érvelt, és az olasz, francia, spanyol, portugál és román együttműködés egyik lehetséges irányaként beszélt a közös latin gyökerekről és a konzervatív értékekről.\n\n• **A Három Tenger Kezdeményezést is fontos együttműködési keretként említette.** Simion a kezdeményezés történeti előzményeit Józef Piłsudski nevéhez kötötte, és kiemelte jelentőségét a NATO keleti szárnya számára; a projektet Andrzej Duda korábbi lengyel elnökhöz is kapcsolta.\n\n• **A romániai belpolitikai fejleményekre is kitért.** Simion az érvénytelenített választásokról és az általa politikai indíttatásúnak minősített, ügyészségi eljárásokról beszélt. Felszólalásai során az olaszországi román közösséget is megemlítette.",
-    "title_ro": "George Simion a vorbit la Atreju despre schimbarea instituțiilor UE",
-    "lead_ro": "Președintele AUR a prezentat la reuniunea politică Atreju, de la Roma, viziunea sa privind instituțiile europene și cooperarea dintre state. În intervențiile sale a abordat și situația politică din România, inclusiv anularea alegerilor și dosarele pe care le-a descris drept politice.",
-    "content_ro": "• **George Simion a avut două intervenții la reuniunea Atreju.** Liderul AUR, care este și vicepreședinte al Partidului Conservatorilor și Reformiștilor Europeni, a participat pentru al cincilea an consecutiv la evenimentul de la Roma. Organizată de partidul Fratelli d’Italia, reuniunea a ajuns la ediția cu numărul 27.\n\n• **Simion a cerut limitarea atribuțiilor Comisiei Europene.** În opinia sa, rolul acesteia ar trebui restrâns, iar Consiliul European ar trebui să aibă o influență mai mare. El a susținut o cooperare europeană care pune accent pe suveranitatea statelor, în locul unui model pe care îl consideră prea centralizat.\n\n• **În privința României, a susținut relații egale între state.** Politicianul a indicat cooperarea dintre Italia, Franța, Spania, Portugalia și România drept o posibilă direcție, menționând rădăcinile latine comune și valorile conservatoare.\n\n• **Inițiativa celor Trei Mări a fost prezentată ca un alt cadru de cooperare.** Simion a asociat originile istorice ale proiectului cu Józef Piłsudski și a subliniat importanța sa pentru flancul estic al NATO. În același context l-a menționat pe fostul președinte polonez Andrzej Duda.\n\n• **Liderul AUR a abordat și evoluțiile politice interne.** El a vorbit despre anularea alegerilor din România și despre dosare instrumentate de procurori, pe care le-a caracterizat drept motivate politic. În cadrul intervențiilor a făcut referire și la comunitatea românească din Italia.",
-    "importance_score": 38.0,
-    "top_rank": 85,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_7f3cc5e7a3",
     "slug": "meghosszabbitjak-egyes-pnrr-beruhazasok-hataridejet-ujabb-forras-jut-az-anghel-s-7f3cc5",
     "tags": [
@@ -6983,7 +6940,7 @@
     "lead_ro": "Guvernul României a extins până la 30 iunie 2027 termenul de finalizare pentru anumite investiții finanțate prin PNRR și a prevăzut opțiuni noi de finanțare pentru proiectele aflate în execuție. Totodată, Ministerul Dezvoltării va primi peste 1,4 miliarde de lei pentru plata lucrărilor realizate prin programul Anghel Saligny.",
     "content_ro": "• **Guvernul a modificat regulile aplicabile unor investiții finanțate prin PNRR:** termenul de finalizare pentru anumite categorii a fost extins până la 30 iunie 2027. Ordonanța de urgență adoptată introduce și variante suplimentare de finanțare pentru proiectele aflate în diferite faze de execuție, cu scopul de a sprijini continuarea acestora de către administrațiile locale.\n\n• **La 31 august, data încheierii perioadei de implementare a programului, 455 de proiecte se aflau încă în diverse stadii de realizare.** Valoarea lor cumulată era de 5,4 miliarde de lei. Potrivit premierului Luca Niculescu, măsurile adoptate vizează inclusiv proiectele cu niveluri diferite de progres.\n\n• **Ministerul Dezvoltării va beneficia de peste 1,4 miliarde de lei în plus** pentru achitarea lucrărilor executate prin Anghel Saligny. Sumele sunt destinate unor proiecte precum modernizarea drumurilor, rețelele de alimentare cu apă și de canalizare, precum și distribuția gazelor naturale.\n\n• **Achitarea facturilor poate susține lichiditățile companiilor de construcții.** Niculescu a arătat că firmele au nevoie de bani pentru a-și plăti furnizorii, subcontractorii și angajații. Reprezentanți ai administrațiilor locale au contribuit cu propuneri la elaborarea ordonanței adoptate de Guvern.",
     "importance_score": 38.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7031,7 +6988,7 @@
     "lead_ro": "Coaliția de guvernare din Italia susține o propunere care ar accelera clarificarea situației unor clădiri construite sau renovate fără respectarea legii. Măsura ar putea aduce peste 8 miliarde de euro la buget, însă a stârnit obiecții privind siguranța și miza politică.",
     "content_ro": "• **În Italia este dezbătut un plan de amploare pentru reglementarea situației unor proprietăți:** inițiativa ar permite clarificarea statutului juridic al unor clădiri ridicate sau renovate cu încălcarea normelor. Partidul Liga, parte a coaliției conduse de Giorgia Meloni, sprijină propunerea.\n\n• **Măsura ar putea fi inclusă ca amendament în bugetul pentru anul viitor.** Accelerarea soluționării cererilor rămase în așteptare după programe anterioare ar putea genera pentru stat și administrațiile locale venituri fiscale de peste 8 miliarde de euro.\n\n• **Autoritățile locale ar avea șase luni pentru examinarea solicitărilor.** În dosarele care necesită verificări suplimentare de siguranță sau avize privind zone protejate, perioada de analiză ar putea ajunge la 18 luni. Forma propunerii nu este definitivă.\n\n• **Susținătorii afirmă că unele zone cu riscuri ridicate ar fi exceptate.** Excluderea ar viza, potrivit planului, terenuri expuse alunecărilor de teren ori inundațiilor, precum și amplasamente unde exista deja o interdicție de construire înainte de efectuarea lucrărilor.\n\n• **Reprezentanți ai mai multor partide avertizează asupra riscurilor pentru siguranța locuințelor și contestă miza politică.** Mariolina Castellone, senatoare a Mișcării Cinci Stele, a pus sub semnul întrebării responsabilitatea în cazul unei viitoare tragedii. Criticii consideră că inițiativa ar putea atrage votanți, mai ales în sudul țării, înaintea alegerilor din 2027. Votul asupra planului este așteptat până la sfârșitul lunii decembrie, odată cu bugetul.",
     "importance_score": 38.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7079,7 +7036,7 @@
     "lead_ro": "Ursula von der Leyen și António Costa urmează să se întâlnească duminică, la Miami, cu președintele chinez Xi Jinping, în marja summitului G20. Discuția are loc pe fondul tensiunilor comerciale dintre UE și China și după anunțarea unor măsuri europene de reducere a dependențelor economice.",
     "content_ro": "• **Întâlnirea celor trei lideri este programată duminică, la Miami.** Președinta Comisiei Europene, Ursula von der Leyen, și președintele Consiliului European, António Costa, vor discuta cu Xi Jinping în marja summitului G20. Comisia a confirmat reuniunea la 11 decembrie. Cei doi oficiali europeni s-au întâlnit cu liderul chinez și la Beijing, în 2025.\n\n• **Dezechilibrul schimburilor comerciale se află în centrul tensiunilor.** UE consideră nesustenabil excedentul comercial al Chinei și estimează că acesta ar putea atinge un nou record în 2026. O relatare indică un deficit european de aproximativ un miliard de euro pe zi în relația cu Beijingul. Importurile chinezești ieftine și efectul lor asupra producătorilor europeni reprezintă, de asemenea, motive de îngrijorare.\n\n• **Bruxelles-ul vrea să-și reducă dependența economică de furnizorii chinezi.** Miercuri, Comisia Europeană a prezentat un pachet de propuneri pentru consolidarea instrumentelor de apărare comercială și diminuarea expunerii UE. Uniunea încearcă totodată să obțină concesii suplimentare din partea Beijingului, inclusiv în domenii legate de produse și tehnologii strategice.\n\n• **Reprezentanții mediului de afaceri chinez au criticat direcția propusă de UE.** Camera de Comerț a Chinei pe lângă Uniunea Europeană a avertizat asupra riscului ca noile măsuri să deterioreze relațiile economice și să ridice bariere comerciale suplimentare. Organizația consideră că folosirea comerțului și a investițiilor în competiția geopolitică poate afecta interesele ambelor părți.\n\n• **Discuțiile directe îi permit UE să prezinte Beijingului preocupările sale economice.** Conducerea europeană încearcă să păstreze dialogul cu China, dar și să apere piața comună și să diversifice sursele de aprovizionare. Potrivit relatărilor, negocierile comerciale dintre cele două părți sunt în desfășurare din iunie, iar întâlnirea de la Miami are loc în acest context.",
     "importance_score": 38.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7113,7 +7070,7 @@
     "lead_ro": "Sâmbătă, este o zi perfectă pentru odihnă, întâlniri cu prietenii, momente romantice cu persoana iubită ori activitățile casnice amânate peste săptămână. Unele se vor relaxa, în timp ce altele fac cum...",
     "content_ro": "Sâmbătă, este o zi perfectă pentru odihnă, întâlniri cu prietenii, momente romantice cu persoana iubită ori activitățile casnice amânate peste săptămână. Unele se vor relaxa, în timp ce altele fac cumpărături și mâncăruri gustoase. Iată cum va decurge ziua de sâmbătă pentru fiecare dintre zodii!",
     "importance_score": 35.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7146,7 +7103,7 @@
     "lead_ro": "Poliția a intervenit vineri în urma unui incident armat la Centrul Islamic Dawa din Milwaukee, SUA, unde ar fi existat „mai multe victime”, potrivit biroului primarului. Departamentul de Poliție din M…",
     "content_ro": "Poliția a intervenit vineri în urma unui incident armat la Centrul Islamic Dawa din Milwaukee, SUA, unde ar fi existat „mai multe victime”, potrivit biroului primarului. Departamentul de Poliție din Milwaukee solicită cetățenilor să evite zona ȘTIRE ÎN CURS DE ACTUALIZARE © G4Media.ro.",
     "importance_score": 35.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7179,7 +7136,7 @@
     "lead_ro": "Yolanda Creţescu, psiholog, preşedintele Asociaţiei Happy Minds, a atras atenţia că efectele pe care substanţele sintetice le dau consumatorilor sunt dintre cele mai ciudate - de la halucinaţii, la se…",
     "content_ro": "Yolanda Creţescu, psiholog, preşedintele Asociaţiei Happy Minds, a atras atenţia că efectele pe care substanţele sintetice le dau consumatorilor sunt dintre cele mai ciudate - de la halucinaţii, la senzaţie de sufocare sau chiar probleme cu vederea ori paralizii.",
     "importance_score": 35.0,
-    "top_rank": 91,
+    "top_rank": 90,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7221,7 +7178,7 @@
     "lead_ro": "Pe 14 noiembrie, Voyager 1 a încetat să mai transmită date științifice și tehnice, deși semnalul radio al sondei a rămas activ. Potrivit informării NASA din 10 decembrie, după resetarea sistemului de date de zbor, au început să ajungă din nou pe Pământ informații tehnice de la aparatul aflat în spațiul interstelar.",
     "content_ro": "• **Transmiterea datelor s-a întrerupt pe 14 noiembrie:** informațiile științifice și tehnice ale sondei nu au mai ajuns la centrul de control de pe Pământ. Semnalul radio purtător a continuat însă să fie recepționat, ceea ce le-a indicat responsabililor misiunii că aparatul funcționa în continuare și că defecțiunea putea fi investigată.\n\n• **Legătura pentru date a fost restabilită după aproape o lună:** conform anunțului NASA din 10 decembrie, echipa a resetat subsistemul de date de zbor, cunoscut ca FDS. Unitatea de la bord adună informațiile tehnice și științifice și le pregătește pentru transmiterea către Terra.\n\n• **Telemetria tehnică a început din nou să sosească:** aceste informații permit evaluarea stării sondei și a funcționării componentelor sale. NASA a confirmat revenirea datelor tehnice, fără ca informarea să stabilească și restabilirea completă a transmiterii măsurătorilor științifice.\n\n• **Cauza exactă a întreruperii este încă cercetată:** una dintre ipoteze vizează o eroare în parametrii care descriu starea subsistemului FDS. Aceștia reflectă configurația de moment a instrumentelor și sistemelor de la bord și contribuie la coordonarea funcționării computerelor sondei.\n\n• **Istoricul misiunii oferă posibile repere pentru analiză:** echipa de control a mai întâlnit situații în care Voyager 1 nu a transmis date, în 1981 și în 2023. Investigația privind incidentul actual continuă, iar NASA nu a prezentat deocamdată o explicație definitivă.",
     "importance_score": 35.0,
-    "top_rank": 92,
+    "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7264,7 +7221,7 @@
     "lead_ro": "Formațiunile de extremă dreaptă au avansat în mai multe state europene și ar putea obține noi rezultate electorale în perioada următoare. Deși împărtășesc unele obiective, pozițiile lor diferă considerabil în privința politicii externe și a economiei.",
     "content_ro": "• **Partidele de extremă dreaptă se consolidează în mai multe țări:** formațiuni din această zonă participă la guvernare în cinci state membre ale UE, iar în următoarele 12 luni sunt așteptate alegeri importante în Franța, Polonia și Italia. Analiza subliniază că avansul electoral nu le transformă într-o tabără politică unitară.\n\n• **Formațiunea spaniolă Vox a obținut 16,1% la scrutinul parlamentar anticipat:** rezultatul i-a deschis calea spre o posibilă participare la guvernare. Ulterior, Marine Le Pen și liderul Vox, Santiago Abascal, au fost prezenți la Roma, la un eveniment al partidului premierului Giorgia Meloni, alimentând discuțiile despre o colaborare naționalistă în sudul Europei.\n\n• **Ulrich Siegmund a fost ales ministru-președinte al Saxoniei-Anhalt:** reprezentantul Alternativei pentru Germania (AfD) este primul lider regional de extremă dreaptă ajuns în această funcție în perioada de după al Doilea Război Mondial. Alegerea sa marchează un succes politic important pentru partid.\n\n• **Atitudinea față de Rusia și Ucraina separă formațiunile:** Giorgia Meloni și partidul polonez PiS sprijină NATO și ajutorul militar pentru Ucraina, în timp ce AfD și Partidul Libertății din Austria cer ridicarea sancțiunilor impuse Moscovei. Viktor Orbán și Robert Fico susțin menținerea relațiilor cu Kremlinul. Le Pen ar opri finanțarea Ucrainei de către Franța, dar ar păstra ajutorul defensiv și instruirea militară.\n\n• **Limitarea imigrației și întărirea deciziilor naționale sunt obiective comune:** partidele susțin reguli de azil mai restrictive și reducerea influenței instituțiilor europene, contestând totodată o serie de măsuri climatice. În privința economiei, însă, nu au o poziție comună, iar divergențele de politică externă complică și ele cooperarea.",
     "importance_score": 35.0,
-    "top_rank": 93,
+    "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7306,7 +7263,7 @@
     "lead_ro": "Ryanair a anunțat că o breșă informatică apărută la furnizorul său de servicii de plată, APEXX, a vizat datele personale ale aproximativ 500.000 de pasageri. Compania precizează că informațiile de plată nu au fost afectate.",
     "content_ro": "• **Incidentul a vizat datele personale ale circa 500.000 de pasageri.** Ryanair a făcut anunțul vineri, precizând că breșa s-a produs în sistemele furnizorului APEXX, nu în infrastructura informatică proprie a companiei aeriene.\n\n• **Printre informațiile compromise se numără numele, datele de contact și referințele rezervărilor.** Potrivit Ryanair, atacatorii nu au obținut date bancare și nici informații despre plăți.\n\n• **Pasagerii afectați și autoritățile de protecție a datelor au fost informați.** Ryanair colaborează cu APEXX pentru a clarifica modul în care s-a produs breșa și pentru a evalua impactul asupra persoanelor vizate. Compania spune că ia măsuri pentru protejarea rezervărilor.\n\n• **APEXX a suspendat procesarea plăților pentru Ryanair până la remedierea problemei.** Între timp, compania aeriană monitorizează rezervările afectate, iar furnizorul se ocupă de soluționarea incidentului. Informațiile publicate nu precizează când a avut loc breșa și nici cine s-ar afla în spatele acesteia.",
     "importance_score": 35.0,
-    "top_rank": 94,
+    "top_rank": 93,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7354,7 +7311,7 @@
     "lead_ro": "Poliția a fost anunțată în seara de 10 decembrie despre furtul unui autoturism din Golești. Mașina s-a ciocnit cu un camion în Râmnicu Vâlcea, iar agenții au tras trei focuri de avertisment înainte de a-i imobiliza pe cei doi ocupanți.",
     "content_ro": "• **Sesizarea a fost primită în jurul orei 22:45, pe 10 decembrie**, prin numărul de urgență 112, și viza un autoturism luat din localitatea Golești. Persoanele bănuite se îndreptau spre Râmnicu Vâlcea, astfel că polițiștii aflați în teren au fost informați despre vehicul și au organizat filtre de control.\n\n• **Mașina a fost observată ulterior în municipiul Râmnicu Vâlcea**, însă șoferul nu a oprit la semnalul polițiștilor. Echipajele au pornit în urmărirea autoturismului, care s-a izbit de un camion în zona de nord a orașului.\n\n• **După coliziune, cei doi ocupanți au încercat să fugă.** Polițiștii au făcut somațiile prevăzute și au tras trei focuri de avertisment în plan vertical. În urma intervenției, ambii bărbați au fost opriți și identificați de echipaje.\n\n• **Cei reținuți au 28 și 30 de ani și sunt din județul Sălaj.** Inspectoratul de Poliție Județean Vâlcea a precizat că verificările continuă pentru clarificarea tuturor împrejurărilor, iar măsurile legale vor fi stabilite în funcție de rezultatul cercetărilor. Informațiile disponibile nu precizează dacă au existat persoane rănite.",
     "importance_score": 35.0,
-    "top_rank": 95,
+    "top_rank": 94,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7402,7 +7359,7 @@
     "lead_ro": "Navi Pillay, laureată a Premiului Nobel pentru Pace și fostă reprezentantă FIFA, a exprimat îngrijorări privind conducerea forului și a cerut o supraveghere mai eficientă. Ea a contestat și remunerația lui Gianni Infantino, precum și felul în care FIFA tratează cazul cluburilor israeliene din teritoriile palestiniene ocupate.",
     "content_ro": "• **Pillay consideră că modul de conducere al FIFA ridică probleme serioase.** Într-un interviu acordat postului norvegian NRK, laureata Nobel l-a criticat pe președintele Gianni Infantino și a susținut că mecanismele de control ale organizației trebuie consolidate.\n\n• **Fosta reprezentantă FIFA cere o supraveghere competentă a respectării regulilor.** În opinia sa, organismele de control ar trebui să includă persoane capabile să verifice dacă forul mondial acționează potrivit propriilor norme.\n\n• **Pillay a părăsit FIFA în 2017, în semn de protest.** Decizia a venit după îndepărtarea lui Miguel Maduro din funcția de conducere a comitetului pentru guvernanță al organizației. Laureata a semnalat deficiențe în administrarea FIFA și a pus sub semnul întrebării salariul de milioane de dolari al lui Infantino.\n\n• **Ea a îndemnat suporterii să ceară FIFA să clarifice situația cluburilor din așezările israeliene.** Aceste echipe participă la competiții israeliene, iar criticii susțin că acest lucru ar putea contraveni regulilor FIFA. Forul a descris chestiunea drept una complicată din punct de vedere juridic.\n\n• **În martie, FIFA a anunțat că nu va lua măsuri împotriva cluburilor vizate.** Asociația Palestiniană de Fotbal afirmase că echipele activează pe teritoriu palestinian, în timp ce FIFA a invocat statutul juridic nerezolvat al Cisiordaniei. Pillay a cerut, de asemenea, ca opiniile suporterilor să fie luate în considerare.",
     "importance_score": 35.0,
-    "top_rank": 96,
+    "top_rank": 95,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7445,7 +7402,7 @@
     "lead_ro": "O roată gigantică s-a răsturnat pe 6 decembrie într-un parc de distracții din Caraibinhas, statul brazilian Alagoas. Cel puțin 13 persoane, între care trei copii, au fost rănite, iar autoritățile verifică mai multe posibile cauze ale accidentului.",
     "content_ro": "• **O roată gigantică s-a răsturnat pe 6 decembrie într-un parc de distracții din Caraibinhas.** În zonă se aflau numeroși vizitatori, iar mai multe persoane aflate în apropierea instalației au fost lovite în momentul prăbușirii. Cei prezenți au încercat să se îndepărteze de structură.\n\n• **Bilanțul comunicat este de cel puțin 13 răniți, inclusiv trei copii de 10, 11 și 13 ani.** Cinci victime sunt internate la terapie intensivă. O femeie de 45 de ani a suferit fracturi la craniu, torace și șold și a fost conectată la un ventilator. O altă femeie, în vârstă de 50 de ani, a fost operată după un traumatism cranian grav.\n\n• **Anchetatorii iau în calcul o defecțiune la o componentă a axului instalației.** Piesa urmează să fie examinată în laborator pentru a se verifica dacă prezintă deteriorări structurale. Până la finalizarea analizelor, cauza accidentului nu este stabilită definitiv.\n\n• **O întrerupere bruscă a iluminatului a fost menționată în relatările despre incident, fără să fie confirmată drept cauză.** Autoritățile verifică și dacă numărul mare de vizitatori ar fi putut contribui la producerea accidentului. Nici această ipoteză nu a fost confirmată.\n\n• **Organizația regională a inginerilor din Alagoas cere reguli de siguranță mai stricte pentru atracțiile temporare.** Investigația autorităților urmărește să clarifice împrejurările prăbușirii și să stabilească dacă instalația funcționa în condiții corespunzătoare.",
     "importance_score": 33.0,
-    "top_rank": 97,
+    "top_rank": 96,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7487,7 +7444,7 @@
     "lead_ro": "La 9 decembrie 2026, Secția pentru judecători în materie disciplinară a CSM a decis, cu majoritate, excluderea din magistratură a unei judecătoare din Brăila. Măsura a vizat argumentele și formulările din motivare, nu soluția pronunțată în dosar, iar hotărârea nu este definitivă.",
     "content_ro": "• **Secția disciplinară a hotărât excluderea judecătoarei din magistratură.** Decizia, adoptată cu majoritate la 9 decembrie 2026, privește motivarea unei încheieri prin care fusese analizată arestarea preventivă într-un dosar penal. Potrivit informațiilor publicate, hotărârea disciplinară poate fi contestată și nu este definitivă.\n\n• **Persoana vătămată era o femeie de 88 de ani, care se deplasa cu ajutorul unui baston.** Trei persoane cu fețele acoperite ar fi intrat în locuința ei și ar fi agresat-o. Suspecții erau cercetați pentru tentativă la tâlhărie, iar femeia avea o stare de sănătate precară și primea ajutorul unui vecin în activitățile cotidiene.\n\n• **În motivare, judecătoarea a considerat că vârsta și folosirea bastonului nu demonstrau singure vulnerabilitatea victimei.** Secția disciplinară a apreciat că argumentarea a apelat la explicații generale și nu a examinat suficient particularitățile cazului, probele existente și normele juridice relevante.\n\n• **Tribunalul din Brăila criticase anterior evaluarea situației victimei.** Instanța a analizat și diferența de vârstă dintre femeie și cei trei presupuși autori, care aveau 15, 33 și 46 de ani. Potrivit prezentării Secției disciplinare, unele dintre celelalte aprecieri din încheiere nu corespundeau probelor din dosar.\n\n• **A fost luată în calcul și o motivare ulterioară a judecătoarei.** La 12 iunie 2026, aceasta a pronunțat o nouă încheiere, în care ar fi reluat argumentul privind vulnerabilitatea victimei. CSM a precizat că sancțiunea nu a fost aplicată pentru soluția inițială, ci pentru modul în care au fost construite și exprimate argumentele.",
     "importance_score": 33.0,
-    "top_rank": 98,
+    "top_rank": 97,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7520,49 +7477,55 @@
     "lead_ro": "Partidele politice primesc în luna decembrie subvenții de peste 37 de milioane de lei, cea mai mare sumă lunară din 2026. Aproximativ 21 de milioane de lei ar fi putut rămâne la bugetul de stat dacă G…",
     "content_ro": "Partidele politice primesc în luna decembrie subvenții de peste 37 de milioane de lei, cea mai mare sumă lunară din 2026. Aproximativ 21 de milioane de lei ar fi putut rămâne la bugetul de stat dacă Guvernul ar fi decis reducerea fondurilor destinate partidelor la rectificarea bugetară din octombrie. Întrebat, vineri, cine a inițiat măsura prin care aceste sume sunt acordate formațiunilor politice, purtătorul de cuvânt al Executivului, Dan Cărbunaru, a invocat legalitatea deciziei, fără să ofere un răspuns concret, și a susținut că Ministerul Finanțelor poate explica motivele care au stat la baza acesteia.",
     "importance_score": 33.0,
-    "top_rank": 99,
+    "top_rank": 98,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_b1af6ab2a7",
-    "slug": "felfuggesztettek-a-serteshus-forgalmazasi-rendeletet-a-miniszterium-modositast-i-b1af6a",
+    "group_id": "group_01817343b0",
+    "slug": "george-simion-az-eu-intezmenyeinek-atalakitasarol-beszelt-a-romai-atrejun-018173",
     "tags": [
-      "carne-porc",
-      "florin-barbu",
-      "siguranta-alimentara",
-      "curtea-apel-bucuresti"
+      "george-simion",
+      "atreju",
+      "aur",
+      "uniunea-europeana",
+      "initiativa-celor-trei-mari"
     ],
-    "fingerprint": "357c069a8f0a35a77f9283c4551b835a",
+    "fingerprint": "46d4dca92ba21a797197e11e6dd25446",
     "synth_links": [
-      "https://maszol.ro/belfold/Birosagi-indoklasra-var-a-miniszterium-a-serteshus-forgalmazasarol-szolo-rendelet-modositasahoz",
-      "https://www.mediafax.ro/economic/prima-reactie-a-minisitrului-agriculturii-dupa-suspendarea-ordinului-comun-privind-carnea-de-porc-florin-barbu-vom-veni-cu-o-reglementare-clara-care-sa-nu-mai-lase-loc-de-interpretari-23858306"
+      "https://www.mediafax.ro/comunicate/george-simion-presedinte-aur-la-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-noi-conservatorii-si-reformistii-e-23858433",
+      "https://www.news.ro/politic-intern/george-simion-reuniunea-liderilor-nationalisti-extrema-dreapta-europa-liderul-aur-avut-doua-interventii-vorbit-anularea-alegerilor-dosare-politice-simion-europa-casa-noastra-casa-autodistruge-10-15-1922402511122026121823048700"
     ],
-    "category": "Általános",
+    "category": "Politika",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 2,
+    "sources_count": 3,
     "sources": [
       {
         "source": "Mediafax",
-        "title": "Prima reacție a minisitrului Agriculturii după suspendarea ordinului comun privind carnea de porc. Florin Barbu: „Vom veni cu o reglementare clară, care să nu mai lase loc de interpretări”",
-        "link": "https://www.mediafax.ro/economic/prima-reactie-a-minisitrului-agriculturii-dupa-suspendarea-ordinului-comun-privind-carnea-de-porc-florin-barbu-vom-veni-cu-o-reglementare-clara-care-sa-nu-mai-lase-loc-de-interpretari-23858306"
+        "title": "George Simion (președinte AUR), la Atreju: „Europa este casa noastră, o casă care se autodistruge de 10-15 ani. Singurele soluții realiste sunt cele pe care noi, conservatorii și reformiștii europeni, le propunem”",
+        "link": "https://www.mediafax.ro/comunicate/george-simion-presedinte-aur-la-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-noi-conservatorii-si-reformistii-e-23858433"
       },
       {
-        "source": "Maszol",
-        "title": "Bírósági indoklásra vár a minisztérium a sertéshús forgalmazásáról szóló rendelet módosításához",
-        "link": "https://maszol.ro/belfold/Birosagi-indoklasra-var-a-miniszterium-a-serteshus-forgalmazasarol-szolo-rendelet-modositasahoz"
+        "source": "News.ro",
+        "title": "George Simion, la reuniunea liderilor naţionalişti şi de extremă dreaptă din Europa / Liderul AUR a avut două intervenţii / A vorbit despre anularea alegerilor şi dosare politice / Simion: Europa este casa noastră, o casă care se autodistruge de 10-15 ani",
+        "link": "https://www.news.ro/politic-intern/george-simion-reuniunea-liderilor-nationalisti-extrema-dreapta-europa-liderul-aur-avut-doua-interventii-vorbit-anularea-alegerilor-dosare-politice-simion-europa-casa-noastra-casa-autodistruge-10-15-1922402511122026121823048700"
+      },
+      {
+        "source": "Mediafax",
+        "title": "George Simion, critici dure la adresa Comisiei Europene, de pe scena Atreju: „Europa este casa noastră, o casă care se autodistruge de 10-15 ani. Singurele soluții realiste sunt cele pe care noi, conservatorii și reformiștii europeni, le propunem”",
+        "link": "https://www.mediafax.ro/politic/george-simion-critici-dure-la-adresa-comisiei-europene-de-pe-scena-atreju-europa-este-casa-noastra-o-casa-care-se-autodistruge-de-10-15-ani-singurele-solutii-realiste-sunt-cele-pe-care-n-23858497"
       }
     ],
-    "published_at": 1797006300,
-    "title_hu": "Felfüggesztették a sertéshús-forgalmazási rendeletet, a minisztérium módosítást ígér",
-    "lead_hu": "A bukaresti ítélőtábla december 11-én felfüggesztette a friss sertéshús forgalmazását szabályozó közös rendelet végrehajtását. Florin Barbu mezőgazdasági miniszter közölte: a bírósági indoklás kézhezvétele után a tárca felülvizsgálja és pontosítja az előírásokat.",
-    "content_hu": "• **A bíróság leállította a rendelet alkalmazását:** a bukaresti ítélőtábla december 11-én helyt adott a Romániai Húsipari Szövetség és a Periş vágóhíd kérelmének. A mezőgazdasági minisztérium, az ANSVSA és az ANPC közös szabályozásának végrehajtása az ügy érdemi elbírálásáig szünetel.\n\n• **A döntés az egész rendeletre kiterjed:** az előírás többek között legfeljebb nyolc napot engedett volna a friss, hűtött sertéshús levágástól számított forgalmazására. A szabályozás december 19-én lépett volna hatályba, néhány nappal karácsony előtt.\n\n• **A végzés azonnal végrehajtható, de megtámadható:** a bírósági határozat nem jogerős, a közlésétől számított öt napon belül lehet fellebbezni. Az ügy érdemi lezárásáig a rendeletet nem lehet alkalmazni.\n\n• **Barbu a bírósági indoklásra vár:** a miniszter szerint a tárca jogászai annak kézhezvétele után mérlegelik a szükséges jogi lépéseket. A minisztérium az ANSVSA-val és az ANPC-vel együttműködve akarja átdolgozni a szabályokat, hogy azok egyértelműek legyenek.\n\n• **Az iparág korábban ellátási és gazdasági kockázatokra figyelmeztetett:** a feldolgozók és kereskedők szerint az új előírások logisztikai nehézségeket okozhattak volna, különösen az importhús esetében. A minisztérium célként jelölte meg a fogyasztók védelmét és a hazai termelés támogatását.",
-    "title_ro": "Curtea a suspendat ordinul privind carnea de porc; ministerul pregătește modificări",
-    "lead_ro": "Curtea de Apel București a suspendat, la 11 decembrie, aplicarea ordinului comun care reglementa comercializarea cărnii proaspete de porc. Ministrul Agriculturii, Florin Barbu, a anunțat că ministerul va analiza motivarea instanței și va revizui prevederile.",
-    "content_ro": "• **Instanța a oprit aplicarea ordinului:** la 11 decembrie, Curtea de Apel București a admis cererile formulate de Asociația Română a Cărnii și abatorul Periș. Executarea actului comun al ministerului Agriculturii, ANSVSA și ANPC rămâne suspendată până la judecarea pe fond a cauzei.\n\n• **Suspendarea vizează întregul act normativ:** acesta prevedea, între altele, o perioadă de cel mult opt zile de la sacrificare pentru comercializarea cărnii proaspete refrigerate de porc. Regulile urmau să se aplice din 19 decembrie, cu puțin timp înainte de Crăciun.\n\n• **Hotărârea produce efecte imediat, dar poate fi contestată:** decizia nu este definitivă, iar părțile o pot ataca în termen de cinci zile de la comunicare. Până la soluționarea cauzei pe fond, ordinul nu poate fi pus în aplicare.\n\n• **Florin Barbu așteaptă motivarea instanței:** ministrul a precizat că juriștii ministerului vor analiza demersurile legale după primirea documentului. MADR intenționează să lucreze cu ANSVSA și ANPC la modificarea regulilor, pentru ca prevederile să fie clare.\n\n• **Reprezentanții industriei semnalaseră riscuri economice și logistice:** procesatorii și comercianții avertizaseră că noile cerințe ar putea afecta aprovizionarea, mai ales în cazul cărnii importate. Ministerul a indicat protecția consumatorilor și sprijinirea producției autohtone drept obiective ale reglementării.",
+    "published_at": 1797006312,
+    "title_hu": "George Simion az EU intézményeinek átalakításáról beszélt a római Atrejun",
+    "lead_hu": "Az AUR elnöke az Atreju római politikai találkozóján az uniós intézményrendszer és az európai együttműködés jövőjét ismertette. Beszédeiben Románia helyzetéről, valamint a választások érvénytelenítéséről és az általa politikainak nevezett ügyekről is szólt.",
+    "content_hu": "• **George Simion két alkalommal szólalt fel az Atrejun.** Az AUR elnöke és az Európai Konzervatívok és Reformerek Pártjának alelnöke ötödik egymást követő évben vett részt a római találkozón. A Fratelli d’Italia által szervezett rendezvény 27. kiadását tartották.\n\n• **Simion az Európai Bizottság hatáskörének szűkítését szorgalmazta.** Szerinte az uniós intézmény szerepét korlátozni kellene, miközben az Európai Tanács nagyobb súlyt kaphatna. A nemzeti szuverenitásra épülő együttműködést állította szembe az általa túlzottan központosítottnak tartott működéssel.\n\n• **Románia európai szerepéről a kölcsönös tiszteletet hangsúlyozta.** A politikus a tagállamok közötti egyenrangú viszony mellett érvelt, és az olasz, francia, spanyol, portugál és román együttműködés egyik lehetséges irányaként beszélt a közös latin gyökerekről és a konzervatív értékekről.\n\n• **A Három Tenger Kezdeményezést is fontos együttműködési keretként említette.** Simion a kezdeményezés történeti előzményeit Józef Piłsudski nevéhez kötötte, és kiemelte jelentőségét a NATO keleti szárnya számára; a projektet Andrzej Duda korábbi lengyel elnökhöz is kapcsolta.\n\n• **A romániai belpolitikai fejleményekre is kitért.** Simion az érvénytelenített választásokról és az általa politikai indíttatásúnak minősített, ügyészségi eljárásokról beszélt. Felszólalásai során az olaszországi román közösséget is megemlítette.",
+    "title_ro": "George Simion a vorbit la Atreju despre schimbarea instituțiilor UE",
+    "lead_ro": "Președintele AUR a prezentat la reuniunea politică Atreju, de la Roma, viziunea sa privind instituțiile europene și cooperarea dintre state. În intervențiile sale a abordat și situația politică din România, inclusiv anularea alegerilor și dosarele pe care le-a descris drept politice.",
+    "content_ro": "• **George Simion a avut două intervenții la reuniunea Atreju.** Liderul AUR, care este și vicepreședinte al Partidului Conservatorilor și Reformiștilor Europeni, a participat pentru al cincilea an consecutiv la evenimentul de la Roma. Organizată de partidul Fratelli d’Italia, reuniunea a ajuns la ediția cu numărul 27.\n\n• **Simion a cerut limitarea atribuțiilor Comisiei Europene.** În opinia sa, rolul acesteia ar trebui restrâns, iar Consiliul European ar trebui să aibă o influență mai mare. El a susținut o cooperare europeană care pune accent pe suveranitatea statelor, în locul unui model pe care îl consideră prea centralizat.\n\n• **În privința României, a susținut relații egale între state.** Politicianul a indicat cooperarea dintre Italia, Franța, Spania, Portugalia și România drept o posibilă direcție, menționând rădăcinile latine comune și valorile conservatoare.\n\n• **Inițiativa celor Trei Mări a fost prezentată ca un alt cadru de cooperare.** Simion a asociat originile istorice ale proiectului cu Józef Piłsudski și a subliniat importanța sa pentru flancul estic al NATO. În același context l-a menționat pe fostul președinte polonez Andrzej Duda.\n\n• **Liderul AUR a abordat și evoluțiile politice interne.** El a vorbit despre anularea alegerilor din România și despre dosare instrumentate de procurori, pe care le-a caracterizat drept motivate politic. În cadrul intervențiilor a făcut referire și la comunitatea românească din Italia.",
     "importance_score": 33.0,
-    "top_rank": 100,
+    "top_rank": 99,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7611,7 +7574,7 @@
     "lead_ro": "Liderul PSD Sorin Grindeanu l-a criticat pe Ilie Bolojan pentru perioada în care a condus Ministerul Energiei, după ce șeful PNL a contestat numirea lui Cristian Bușoi în funcție. Grindeanu a cerut măsuri pentru reducerea costurilor la energie și continuarea investițiilor în producție și stocarea gazelor.",
     "content_ro": "• **Cristian Bușoi a preluat vineri conducerea Ministerului Energiei**, după ce plecarea lui Dumitru Chisăliță din funcție a devenit oficială pe 9 decembrie. Bușoi fusese secretar de stat din partea PNL și a demisionat din partid înainte de numirea ca ministru; era membru din 1996.\n\n• **Numirea a provocat un schimb de critici între liderii PSD și PNL.** Ilie Bolojan, președintele liberalilor, a reproșat social-democraților că nu și-ar fi asumat direct conducerea ministerului și a contestat soluția aleasă. Sorin Grindeanu i-a răspuns, atribuindu-i responsabilitatea pentru efectele unor decizii guvernamentale anterioare.\n\n• **Grindeanu a amintit că Bolojan a condus Ministerul Energiei timp de șase luni.** În opinia liderului PSD, unele hotărâri din acea perioadă au consecințe vizibile și în sezonul rece actual. El a mai susținut că Bolojan acordă prioritate confruntării politice în locul problemelor concrete din sectorul energetic.\n\n• **Liderul PSD a indicat facturile de iarnă drept o preocupare pentru populație și companii.** Gospodăriile vor să își poată estima cheltuielile, iar firmele au nevoie de claritate privind costurile necesare pentru menținerea producției și a locurilor de muncă.\n\n• **Grindeanu a cerut noului ministru acțiuni pentru ieftinirea energiei și sprijinirea consumatorilor.** El a solicitat și ducerea la bun sfârșit a investițiilor care pot crește producția de energie și capacitatea de stocare a gazelor naturale.",
     "importance_score": 33.0,
-    "top_rank": 101,
+    "top_rank": 100,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7658,7 +7621,7 @@
     "lead_ro": "Banca Națională a României va pune în vânzare, din 14 decembrie 2026, un set dedicat momentului din 1866 în care Carol I a devenit domnitor. Colecția costă 100 de lei, TVA inclus, și va avea un tiraj de 2.000 de exemplare.",
     "content_ro": "• **Setul marchează 160 de ani de la venirea lui Carol I pe tronul României.** BNR îl lansează la 14 decembrie 2026, iar prețul anunțat este de 100 de lei, cu TVA inclus. Vor fi realizate 2.000 de exemplare.\n\n• **Colecția cuprinde cinci monede emise în 2026.** Sunt incluse piesele de 1, 5, 10 și 50 de bani, precum și o a doua monedă de 50 de bani, dedicată împlinirii a 150 de ani de la nașterea lui Constantin Brâncuși. Monedele sunt așezate în suporturi speciale.\n\n• **Pachetul este completat de o medalie din cupru.** Piesa are diametrul de 28 de milimetri și o puritate de 99,9%. Suprafața a fost sablată și patinată, iar marginea este netedă.\n\n• **Cele două fețe ale medaliei ilustrează repere legate de BNR și Carol I.** Pe una apare un detaliu al Palatului Vechi al Băncii Naționale, alături de inscripția ROMANIA și anul 2026. Cealaltă prezintă portretul regelui și o scenă a sosirii sale în țară, împreună cu numele CAROL I și anul 1866.\n\n• **Rezervările se fac prin intermediul site-ului BNR.** Setul reunește monedele și medalia într-un ambalaj special, iar numărul disponibil este limitat la cele 2.000 de exemplare anunțate de bancă.",
     "importance_score": 33.0,
-    "top_rank": 102,
+    "top_rank": 101,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7706,7 +7669,7 @@
     "lead_ro": "FIFA a aprobat componența arbitrilor români pentru competițiile internaționale din 2027: 11 arbitri de centru, 18 asistenți și 12 arbitri VAR. George Roman apare în grupul arbitrilor de centru, iar România va avea un loc în plus pentru arbitrele asistente.",
     "content_ro": "• **FIFA a aprobat lista pentru anul 2027:** aceasta cuprinde 11 arbitri de centru, 18 arbitri asistenți, 12 arbitri VAR, patru oficiali de futsal și trei de fotbal pe plajă. Validarea a fost solicitată de Comisia Centrală a Arbitrilor din cadrul Federației Române de Fotbal.\n\n• **George Roman se află între cei 11 arbitri de centru:** lista îi include, între alții, pe Istvan Kovacs, Marian Barbu, Horațiu Feșnic, Rareș Vidican, Szabolcs Kovacs și Andrei Chivulete. Din grup fac parte și Iuliana Demetrescu, Alina Peșu, Ana Maria Terteleac și Roxana Timiș.\n\n• **România va avea opt poziții pentru arbitre asistente:** începând din 2027, cota crește de la șapte locuri la opt. În noua componență, Mirabela Druică o înlocuiește pe Roxana Ivanov, iar György Matica ocupă poziția suplimentară.\n\n• **Radu Petrescu este inclus în grupul arbitrilor VAR:** lista de 12 persoane îi cuprinde și pe Ovidiu Hațegan, Cătălin Popa și Sorin Costreie. Petrescu nu apare în categoria arbitrilor de centru, ci în cea a oficialilor responsabili de asistența video.\n\n• **Sunt desemnați și arbitri pentru futsal și fotbal pe plajă:** grupul de futsal are patru membri, iar cel de fotbal pe plajă, trei. Pentru ultima categorie au fost nominalizați Attila Balint, Liviu Dârjan și Ghiță Scînteie.",
     "importance_score": 33.0,
-    "top_rank": 103,
+    "top_rank": 102,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7754,7 +7717,7 @@
     "lead_ro": "Universitatea Craiova încheie faza principală a Conference League pe 17 decembrie, pe teren propriu, împotriva formației FC Copenhaga. Echipa și-a asigurat deja continuarea parcursului european, dar poate încă viza calificarea directă în optimi; Oleksandr Romanchuk și Vladimir Screciu vor lipsi.",
     "content_ro": "• **Craiova ocupă locul al optulea, cu 10 puncte** și un golaveraj de +3, după ce a învins-o cu 3–0 pe Kairat Almaty, în deplasare, în Kazahstan. Rezultatul i-a garantat prezența în faza următoare a competiției, în primăvară.\n\n• **Meciul cu FC Copenhaga se joacă joi, 17 decembrie, la Craiova**, cu începere de la ora 22:00. Partidele ultimei etape sunt programate simultan. Primele opt echipe avansează direct în optimi, iar formațiile clasate de la locul 9 până la 24 vor disputa un play-off.\n\n• **Victoria ar oferi Craiovei cea mai bună șansă de a prinde primele opt locuri**, ducând echipa la 13 puncte. Totuși, rezultatul nu ar garanta singur calificarea în orice scenariu, deoarece contează și performanțele rivalelor, precum și criteriile UEFA de departajare, inclusiv golaverajul. Un egal poate păstra o posibilitate de calificare directă, în funcție de celelalte rezultate.\n\n• **Oleksandr Romanchuk este suspendat** după ce a primit un cartonaș galben în partida cu Kairat și a ajuns la limita avertismentelor. Fundașul ucrainean a adunat 30 de apariții în acest sezon pentru Craiova, cu trei goluri și trei pase decisive.\n\n• **Vladimir Screciu nu poate evolua nici el**, fiind încă suspendat de UEFA în urma eliminării din jocul pierdut cu 0–4 în fața lui Brighton. Mijlocașul a primit o sancțiune de două meciuri, iar confruntarea cu formația daneză reprezintă a doua partidă din suspendare.",
     "importance_score": 33.0,
-    "top_rank": 104,
+    "top_rank": 103,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7801,7 +7764,7 @@
     "lead_ro": "Consiliul UE și Parlamentul European au ajuns, la 10 decembrie, la un acord politic privind regulile euro digital. Lansarea nu este încă decisă: textele legislative trebuie aprobate formal, iar moneda este concepută pentru plăți și transferuri inclusiv fără conexiune la internet.",
     "content_ro": "• **La 10 decembrie, Consiliul UE și Parlamentul European au convenit politic asupra cadrului juridic** pentru euro digital. Înțelegerea marchează un pas în pregătirea proiectului, însă nu echivalează cu lansarea sa: documentele legislative trebuie să primească și aprobarea formală.\n\n• **Euro digital este gândit ca echivalent electronic al numerarului în euro.** Emiterea ar reveni Eurosistemului, format din Banca Centrală Europeană și băncile centrale naționale din zona euro. Astfel, natura sa ar fi diferită de cea a banilor dintr-un cont comercial, care reprezintă o creanță a titularului față de banca respectivă.\n\n• **Valoarea sa ar urma să fie egală cu cea a monedei unice:** un euro digital ar avea aceeași valoare ca o monedă de un euro, fără variații față de euro. Pentru utilizare, oamenii ar putea deschide un portofel electronic la o bancă sau la un furnizor autorizat de servicii de plată și l-ar putea alimenta din contul bancar obișnuit.\n\n• **Instrumentul ar putea fi folosit atât în magazine, cât și online și pentru transferuri între persoane.** Plata la comercianți s-ar face cu telefonul, iar unele operațiuni ar putea funcționa și când nu există acces la internet. Printre obiectivele proiectului se numără reducerea dependenței de infrastructura americană Visa și Mastercard și oferirea gratuită a serviciilor de bază.",
     "importance_score": 33.0,
-    "top_rank": 105,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7849,7 +7812,7 @@
     "lead_ro": "România și Bulgaria au demarat un proiect comun care urmărește reducerea riscurilor de inundații, secetă și poluări accidentale în bazinul Dunării. Programul, planificat pentru 33 de luni, include echipamente pentru serviciile de apă din șapte județe românești și amenajarea unei zone naturale de retenție de cel puțin 67 de hectare.",
     "content_ro": "• **România și Bulgaria au lansat o inițiativă transfrontalieră pentru gestionarea riscurilor din bazinul Dunării.** Proiectul Danube RISK Prevention vizează pregătirea pentru inundații și secetă, precum și prevenirea și gestionarea poluărilor accidentale. Administrația Națională „Apele Române” (ANAR) va coordona două dintre cele cinci activități prevăzute.\n\n• **Programul reunește șapte parteneri din cele două țări și este finanțat prin Interreg VI-A România–Bulgaria.** Coordonarea revine Ministerului Mediului, Apelor și Pădurilor din România. Implementarea a început în decembrie, este estimată să dureze 33 de luni și urmează să se încheie în septembrie 2029.\n\n• **Pe malul românesc al fluviului va fi amenajată o zonă-pilot de minimum 67 de hectare.** Lucrările prevăd refacerea legăturii naturale dintre Dunăre și lunca sa, astfel încât zona să poată prelua și stoca apă când debitele cresc. Inițiativa urmărește să diminueze efectele inundațiilor și ale perioadelor secetoase.\n\n• **Șapte județe vor primi dotări pentru măsurarea și monitorizarea resurselor de apă.** Mehedinți, Dolj, Olt, Teleorman, Giurgiu, Călărași și Constanța vor beneficia de laboratoare mobile, ambarcațiuni, instrumente pentru prelevarea probelor și măsurători, echipamente informatice și materiale de protecție. Acestea sunt destinate colectării unor date mai precise despre cantitatea și calitatea apei.\n\n• **Partenerii vor elabora o strategie comună de adaptare climatică și ghiduri pentru activitatea din domeniul apei.** Documentele vor include măsuri concrete și metode de urmărire a efectelor schimbărilor climatice asupra resurselor de apă. Dotările și schimbul de date sunt menite să sprijine reacții mai rapide și coordonate în situații de urgență.",
     "importance_score": 33.0,
-    "top_rank": 106,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7896,7 +7859,7 @@
     "lead_ro": "Ministrul Sănătății, Alexandru Rogobete, a anunțat suplimentarea cu 823 de locuri a numărului disponibil la concursul de Rezidențiat. Măsura vine după ce peste 800 de candidați au obținut punctajul minim, fără să mai poată alege un loc; a doua repartiție este estimată pentru 21 decembrie.",
     "content_ro": "• **Suplimentarea a fost decisă după ce numeroși candidați promovați au rămas fără loc.** La concursul din acest an, peste 800 de persoane au atins pragul de promovare, reprezentând 60% din punctajul maxim, însă nu au mai putut alege un loc sau un post în prima etapă. Rogobete a descris situația drept una neobișnuită în ultimii ani.\n\n• **Guvernul a aprobat 823 de locuri noi.** Numărul total al locurilor și posturilor disponibile crește astfel de la 5.600, stabilite în iunie, la 6.423. Potrivit ministrului, repartizarea a luat în calcul specialitățile deficitare și punctajele la care s-au făcut alegerile în prima rundă.\n\n• **Cele mai multe locuri noi sunt pentru două specialități.** Medicina de familie primește 401, iar medicina de urgență, 422. Se pot adăuga și nouă poziții neocupate anterior pentru chirurgie orală și maxilo-facială.\n\n• **A doua repartiție ar putea avea loc pe 21 decembrie.** Data urmează să fie confirmată, iar alegerea ar putea începe de la poziția 5.223 în clasamentul candidaților la medicină: de la persoana care a trecut pragul minim, dar nu a prins un loc în prima etapă.\n\n• **Transferul ar putea fi solicitat chiar din primul an de rezidențiat, în anumite condiții.** Anunțul nu a precizat care sunt cerințele aplicabile pentru această posibilitate.",
     "importance_score": 33.0,
-    "top_rank": 107,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7944,7 +7907,7 @@
     "lead_ro": "O investigație Reuters a identificat peste 260 de lucrări publicate din 2016, realizate cu sprijinul China General Technology Research Institute și al unor cercetători din peste 20 de țări. MI5 a semnalat în septembrie legături între institut și serviciile chineze de informații, acuzații respinse de Ministerul chinez de Externe.",
     "content_ro": "• **Reuters a identificat peste 260 de lucrări de cercetare publicate începând din 2016 cu sprijinul CGTRI**, cunoscut și ca China Academy of General Technology. La proiecte au contribuit cercetători din mai mult de 20 de țări, iar peste 90 dintre lucrări au inclus cadre universitare din Statele Unite.\n\n• **Proiectele au avut participanți din Europa și din alte regiuni.** Investigația menționează Suedia, Portugalia, Italia, Cehia, Țările de Jos, Grecia și Belgia, precum și Canada, Australia și Japonia. Datele prezentate de Reuters indică astfel o colaborare internațională extinsă.\n\n• **MI5 a avertizat în septembrie că institutul are legături cu Ministerul Securității Statului din China.** Serviciul britanic a apreciat că finanțarea oferită prin CGTRI ar putea susține dezvoltarea capacităților tehnice ale serviciilor chineze. Potrivit MI5, peste o sută de cercetători afiliați unor instituții britanice au participat la proiecte susținute prin intermediul institutului.\n\n• **Domeniile cercetate includ tehnologii cu posibile utilizări sensibile.** Printre acestea se numără calculul cuantic, criptografia, rețelele neuronale, biometria, gestionarea datelor și tehnicile de reducere a detectabilității. Reuters a menționat și un proiect din 2020 privind comunicarea ascunsă prin tranzacții cu bitcoin.\n\n• **Beijingul a respins acuzațiile, în timp ce experți citați de Reuters au semnalat riscuri asociate colaborării.** Aceștia au arătat că finanțarea poate facilita accesul nu doar la rezultatele publicate, ci și la detalii despre metodele experimentale și etapele intermediare ale cercetării.",
     "importance_score": 33.0,
-    "top_rank": 108,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7992,7 +7955,7 @@
     "lead_ro": "Secretarul general al ONU, Antonio Guterres, a anunțat că liderii comunităților cipriotă greacă și cipriotă turcă au convenit să deschidă patru noi puncte de trecere. Părțile au promis să continue dialogul și să stabilească pașii necesari aplicării acordului.",
     "content_ro": "• **Cele două părți din Cipru au convenit asupra deschiderii a patru noi puncte de trecere.** Secretarul general al ONU, Antonio Guterres, a făcut anunțul joi, după o întâlnire cu liderii comunităților cipriotă greacă și cipriotă turcă.\n\n• **La discuție au participat Tufan Erhurman și Nikos Christodoulides.** Erhurman conduce administrația cipriotă turcă din nordul insulei, iar Christodoulides este președintele Republicii Cipru. Întâlnirea a avut loc în cadrul demersurilor susținute de Organizația Națiunilor Unite.\n\n• **Aplicarea înțelegerii presupune stabilirea unor proceduri suplimentare.** Cei doi lideri au acceptat să definească etapele următoare și să mențină dialogul. Potrivit lui Guterres, ei urmează să prezinte peste trei luni o evaluare a progreselor înregistrate.\n\n• **Insula este divizată de peste jumătate de secol.** Nordul este controlat de Republica Turcă a Ciprului de Nord, recunoscută doar de Turcia, în timp ce Republica Cipru administrează cea mai mare parte a insulei și este membră a Uniunii Europene. Între cele două părți se află o zonă tampon supravegheată de ONU.\n\n• **Noile puncte de trecere fac parte din eforturile de consolidare a încrederii.** Guterres a prezentat acordul drept un pas în dialogul dintre cele două comunități. Înțelegerea anunțată privește deschiderea viitoare a punctelor; materialele disponibile nu indică faptul că acestea ar fi deja funcționale.",
     "importance_score": 33.0,
-    "top_rank": 109,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8039,7 +8002,7 @@
     "lead_ro": "Ministrul Sănătății, Alexandru Rogobete, a anunțat lansarea unei platforme digitale prin care spitalele publice vor transmite obligatoriu date despre activitate și resurse. Informațiile centralizate ar urma să susțină, într-o etapă ulterioară, evaluarea conducerilor și a șefilor de secție.",
     "content_ro": "• **Spitalele publice vor avea obligația de a raporta date printr-un sistem digital:** platforma Ministerului Sănătății va centraliza indicatori despre funcționarea unităților. Alexandru Rogobete a prezentat inițiativa vineri, fără să indice o dată concretă pentru începerea raportării.\n\n• **Indicatorii vor acoperi activitatea medicală și folosirea resurselor:** spitalele vor comunica gradul de ocupare a paturilor, numărul spitalizărilor și al internărilor în ambulatoriu, precum și prezentările la urgențe. Sistemul va colecta și informații despre serviciile oferite, utilizarea laboratoarelor și a imagisticii, alături de analizele efectuate.\n\n• **Raportarea va cuprinde infecțiile și situația financiară:** unitățile vor furniza date despre infecțiile asociate asistenței medicale, venituri, cheltuieli și rezultatul bugetar. O parte dintre informații va fi transmisă de conducerea spitalelor, iar alte date vor reveni șefilor de secție, astfel încât evidența să ajungă până la nivelul departamentelor.\n\n• **Meniul zilnic va fi însoțit de fotografii:** spitalele vor încărca în platformă lista preparatelor stabilite pentru fiecare zi, împreună cu imagini. Ministrul a prezentat această cerință ca parte a unei monitorizări mai ample a activității unităților sanitare.\n\n• **Datele ar putea deveni baza evaluării performanței manageriale:** într-o etapă viitoare, rezultatele raportate vor fi folosite la aprecierea managerilor, a comitetelor directoare și a șefilor de secție. Platforma urmărește totodată să înlocuiască transmiterea documentelor pe hârtie, printr-un canal unic de raportare către minister, și să reducă neconcordanțele dintre raportările existente.",
     "importance_score": 33.0,
-    "top_rank": 110,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8086,7 +8049,7 @@
     "lead_ro": "Poliția a verificat cazul după apariția unei postări online și a identificat două femei din Slatina cu ajutorul imaginilor de supraveghere. Fiecare a primit o amendă de 12.000 de lei, iar câinele a fost preluat de o organizație pentru protecția animalelor.",
     "content_ro": "• **Câinele a fost găsit într-un tomberon din Slatina.** Animalul avea botul și picioarele legate înainte de a ajunge în recipientul de gunoi. Ulterior, o organizație pentru protecția animalelor l-a preluat.\n\n• **Polițiștii din județul Olt au început verificările la 1 decembrie.** Biroul pentru Protecția Animalelor s-a autosesizat după ce pe internet a fost publicată o postare despre abandonarea câinelui.\n\n• **Imaginile camerelor de supraveghere au ajutat la identificarea suspectelor.** Poliția Locală Slatina a pus înregistrările la dispoziția anchetatorilor. Pe baza acestora au fost identificate două femei din oraș, în vârstă de 67 și, respectiv, 40 de ani.\n\n• **Fiecare dintre cele două femei a fost sancționată cu 12.000 de lei.** Poliția a aplicat amenzile pentru abandonarea animalului, iar valoarea lor cumulată este de 24.000 de lei.\n\n• **Câinele se află în grija unei organizații de protecție a animalelor.** Informațiile comunicate despre caz nu precizează starea ulterioară a acestuia și nici dacă a fost stabilită o soluție permanentă de îngrijire.",
     "importance_score": 33.0,
-    "top_rank": 111,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8133,7 +8096,7 @@
     "lead_ro": "Președintele Nicușor Dan a semnat vineri decretul prin care Cristian Bușoi preia conducerea Ministerului Energiei. Premierul Luca Niculescu a indicat drept priorități gestionarea sezonului rece, dezvoltarea capacităților de producție și stocare și reducerea costurilor pentru consumatori.",
     "content_ro": "• **Numirea lui Cristian Bușoi în funcția de ministru al Energiei a devenit oficială vineri**, după semnarea decretului de către președintele Nicușor Dan. Schimbarea a urmat plecării lui Dumitru Chisăliță, demisie care a intrat oficial în vigoare la 9 decembrie.\n\n• **Premierul Luca Niculescu a explicat alegerea prin experiența profesională acumulată de Bușoi.** Acesta a fost europarlamentar, a condus Comisia pentru Industrie și Energie a Parlamentului European și a ocupat anterior o funcție de secretar de stat în Ministerul Energiei.\n\n• **Printre obiectivele imediate se află măsurile necesare pentru traversarea sezonului rece.** Niculescu a menționat și continuarea investițiilor menite să consolideze capacitatea României de a produce și stoca energie, precum și gaze naturale.\n\n• **Reducerea cheltuielilor cu energia și sprijinirea consumatorilor vulnerabili au fost prezentate drept direcții importante.** Premierul a făcut referire atât la gospodării, cât și la firmele care întâmpină dificultăți în contextul costurilor actuale.\n\n• **Bușoi a anunțat că părăsește Partidul Național Liberal după 30 de ani de apartenență.** El a precizat că își va continua activitatea în cadrul Guvernului fără afiliere de partid.",
     "importance_score": 30.0,
-    "top_rank": 112,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8182,7 +8145,7 @@
     "lead_ro": "Universitatea Cluj a anunțat despărțirea de Dan Nistor, după aproape patru ani petrecuți la echipă. Mijlocașul de 38 de ani va juca ultimul său meci pentru clujeni în derby-ul cu CFR, programat pe 11 decembrie, iar următoarea sa destinație ar putea fi Poli Timișoara, din liga secundă.",
     "content_ro": "• **Perioada lui Dan Nistor la Universitatea Cluj se încheie:** clubul a anunțat că mijlocașul în vârstă de 38 de ani pleacă după aproape patru ani. Despărțirea se face de comun acord, iar una dintre relatări precizează că nu va exista o sumă de transfer.\n\n• **Derby-ul cu CFR va fi ultima apariție a lui Nistor în tricoul „U”:** partida este programată pe 11 decembrie, de la ora 20:00, pe Cluj Arena. Clubul le-a transmis suporterilor să fie alături de jucător la meciul de rămas-bun.\n\n• **Poli Timișoara este următoarea echipă cu care ar putea semna:** potrivit relatărilor, Nistor a ajuns la un acord cu formația din liga secundă, implicată în lupta pentru promovare. În cazul în care echipa bănățeană urcă în prima ligă, mijlocașul ar putea reveni acolo în sezonul următor.\n\n• **Nistor încheie aventura clujeană cu 151 de meciuri:** în tricoul Universității a înscris de 39 de ori și a contribuit la alte 30 de faze decisive, prin pase sau penalty-uri obținute. În prima ligă din România a strâns 523 de apariții, recordul menționat de publicațiile sportive.\n\n• **Plecarea are loc în timpul sezonului:** contractul lui Nistor ar fi urmat să expire în vara anului 2027. O relatare afirmă că mijlocașul a cerut să plece în această iarnă, după ce a primit puține minute de joc în perioada recentă.",
     "importance_score": 30.0,
-    "top_rank": 113,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8230,7 +8193,7 @@
     "lead_ro": "De vineri până duminică seara sunt posibile precipitații în toate regiunile țării, iar la munte sunt prognozate ninsori și vânt puternic. Bucureștiul și Satu Mare vor avea, de asemenea, perioade reci și precipitații.",
     "content_ro": "• **Vremea va fi schimbătoare în toate regiunile țării până duminică seara:** Administrația Națională de Meteorologie anticipează ploi, precipitații mixte, polei și ninsoare. În unele zone se poate forma ghețuș, iar la munte va predomina ninsoarea.\n\n• **În mai multe sectoare ale Carpaților sunt posibile ninsori consistente și rafale puternice:** în Carpații Occidentali, în nordul și centrul Carpaților Orientali, precum și în vestul Carpaților Meridionali, pot cădea local 15–20 de litri de precipitații pe metru pătrat, iar izolat 25–35 de litri. Stratul nou de zăpadă ar putea ajunge la 15–25 de centimetri.\n\n• **Vântul de la altitudini mari poate viscoli zăpada:** la peste 1.500 de metri, rafalele pot atinge 60–90 km/h, iar pe creste sunt posibile viteze de până la 100 km/h începând de sâmbătă seara. ANM a emis avertizări galbene și portocalii pentru zonele montane.\n\n• **Pentru București nu au fost anunțate avertizări meteo până duminică seara:** maximele estimate sunt de aproximativ 5 grade vineri, 3–4 grade sâmbătă și 5–6 grade duminică. Noaptea de sâmbătă spre duminică va fi cea mai rece, cu minime între minus 4 și minus 2 grade.\n\n• **La Satu Mare sunt prognozate ploi vineri și posibile fulguieli sâmbătă:** temperaturile maxime ar urma să fie de circa 4 grade vineri și 2 grade sâmbătă. Duminică, valorile sunt estimate între minus 1 și plus 1 grad; pentru săptămâna următoare sunt posibile noi episoade de frig și precipitații mixte.",
     "importance_score": 30.0,
-    "top_rank": 114,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8277,7 +8240,7 @@
     "lead_ro": "Grand Theft Auto VI a obținut opt distincții la gala The Game Awards din Los Angeles, inclusiv premiul pentru jocul anului. Potrivit relatărilor, titlul lansat la sfârșitul lunii noiembrie a generat 3,79 miliarde de dolari în primele 24 de ore.",
     "content_ro": "• **GTA VI a fost desemnat jocul anului** la gala The Game Awards, organizată joi la Los Angeles. Producția Rockstar Games a primit opt premii din nouă nominalizări, situându-se printre titlurile cu cele mai multe distincții ale serii.\n\n• **Jocul a câștigat și în mai multe categorii importante:** a fost recompensat pentru poveste, muzică și regie. Manni L. Perez a primit premiul pentru interpretare, pentru rolul Luciei.\n\n• **Premiul pentru regie artistică a revenit altui titlu.** Distincția a fost câștigată de remake-ul The Legend of Zelda: Ocarina of Time, nu de GTA VI.\n\n• **Povestea urmărește aventurile Luciei și ale lui Jason**, într-un cadru fictiv inspirat de Florida. În noiembrie, Rockstar anunțase că jocul ajunsese la 32,5 milioane de exemplare vândute înainte de lansare; HotNews a relatat că totalul de după apariție era de aproximativ 60 de milioane.\n\n• **În prima zi, jocul a adus încasări de 3,79 miliarde de dolari**, potrivit informațiilor publicate de surse. Rob Nelson, director de dezvoltare la Rockstar North, le-a mulțumit jucătorilor pentru răbdare și a susținut că echipele au nevoie de timp și resurse pentru a crea experiențe single-player de calitate.",
     "importance_score": 30.0,
-    "top_rank": 115,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8325,7 +8288,7 @@
     "lead_ro": "Sculptura din bronz realizată după concepția lui Auguste Rodin a fost adjudecată la licitația casei Piguet din Geneva pentru 7,2 milioane de euro. Tranzacția a stabilit un record pentru casa de licitații, iar cumpărătorul este un colecționar privat de pe coasta de est a Statelor Unite.",
     "content_ro": "• **„Gânditorul” a fost vândut la Geneva pentru 7,2 milioane de euro**, sumă care include comisioanele și corespunde valorii de 6,7 milioane de franci elvețieni. Pentru casa Piguet, rezultatul reprezintă cel mai mare preț obținut la o licitație proprie.\n\n• **Sculptura din bronz măsoară 71,6 centimetri și a rămas aproape un secol în aceeași familie.** Descoperită într-un apartament din Geneva, piesa provenea dintr-o colecție legată de descendenții familiilor lui Julius Reuter și James Gordon Bennett Jr. Lucrarea nu mai fusese oferită anterior la licitație.\n\n• **Turnarea prezentată la Geneva datează din 1919, la doi ani după moartea lui Rodin.** Execuția a fost realizată de atelierul parizian Alexis Rudier, care producea și alte sculpturi ale artistului. Rodin a murit în 1917.\n\n• **Figura a fost concepută inițial în jurul anului 1880 pentru compoziția monumentală „Poarta Iadului”.** Inspirată de opera lui Dante, aceasta a inclus personajul care a fost ulterior expus și ca sculptură independentă. „Gânditorul” a ajuns să fie una dintre creațiile cele mai cunoscute ale lui Rodin.\n\n• **Cumpărătorul este un colecționar privat din estul Statelor Unite.** Licitația a cuprins și alte obiecte din colecția familiei: un elefant Fabergé realizat în 1900 a fost adjudecat pentru 730.000 de euro, depășind estimarea inițială menționată de organizatori.",
     "importance_score": 30.0,
-    "top_rank": 116,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8372,7 +8335,7 @@
     "lead_ro": "Parlamentul austriac a adoptat o lege care stabilește noi obligații de integrare pentru refugiații și migranții din afara UE. Neparticiparea la cursurile obligatorii poate atrage amenzi de până la 5.000 de euro, iar accesul la ajutoare sociale va depinde și de progresul în program.",
     "content_ro": "• **Legea instituie participarea obligatorie la un program de integrare desfășurat pe trei ani.** Măsura îi vizează pe refugiații recunoscuți și pe solicitanții de azil ale căror cereri au șanse ridicate de aprobare. Noul program înlocuiește formula de un an și cuprinde lecții de germană, activități menite să faciliteze angajarea și cursuri despre valori sociale și civice. Participanții vor avea planuri individuale de integrare.\n\n• **Absența de la cursurile obligatorii poate fi sancționată cu o amendă de până la 5.000 de euro.** Prevederea se aplică migranților și refugiaților veniți din state din afara Uniunii Europene care nu urmează cursurile de germană sau cele de valori civice. Legea permite, de asemenea, reducerea prestațiilor sociale.\n\n• **Valoarea ajutorului social va putea crește în funcție de implicarea beneficiarilor.** Refugiații vor primi la început 861 de euro lunar, iar suma poate ajunge treptat la 1.230 de euro. Pentru majorare, beneficiarii trebuie să participe la instruirea lingvistică și civică și la inițiativele care îi sprijină să intre pe piața muncii.\n\n• **Toate cele trei formațiuni din coaliția de guvernare au votat legea, în timp ce FPÖ s-a opus.** Noile prevederi urmează să se aplice de anul viitor. Ministrul integrării, Claudia Bauer, a declarat în parlament că numeroși oameni sosiți în timpul crizei refugiaților din 2015 nu stăpânesc germana la un nivel adecvat și nu și-au găsit un loc de muncă. Deputații FPÖ au susținut expulzarea străinilor care refuză integrarea.",
     "importance_score": 30.0,
-    "top_rank": 117,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8420,7 +8383,7 @@
     "lead_ro": "Camera Reprezentanților din SUA a adoptat la limită o rezoluție care condiționează implicarea militară americană în conflictul cu Iranul de autorizarea Congresului. După vot, cotațiile petrolului au scăzut, iar investitorii au urmărit și schimbarea de la conducerea guvernului israelian.",
     "content_ro": "• **Camera Reprezentanților a votat pentru limitarea implicării militare:** Cu o majoritate strânsă, legislativul a aprobat o rezoluție în cadrul procedurii War Powers Resolution. Potrivit textului, forțele americane ar urma să fie retrase din ostilitățile cu Iranul dacă participarea lor nu primește autorizarea explicită a Congresului.\n\n• **Votul nu înseamnă încheierea automată a operațiunilor:** Rezoluția ar putea restrânge posibilitatea continuării angajamentului militar fără acordul legislativului, însă adoptarea ei în Camera Reprezentanților nu oprește, prin ea însăși, acțiunile americane din conflict.\n\n• **Ambele cotații de referință au înregistrat scăderi:** Petrolul Brent a pierdut peste 1%, ajungând la 89,02 dolari pe baril. Contractele futures pentru țițeiul american au coborât cu aproape 1,5%, până la 80,73 dolari, la ora 01:29 GMT.\n\n• **Piața indica și o scădere pentru întreaga săptămână:** Brent și petrolul american se îndreptau spre un declin săptămânal de aproximativ 3%. Investitorii au evaluat evoluțiile politice și militare din Orientul Mijlociu, precum și schimbarea conducerii guvernului israelian.\n\n• **Gadi Eisenkot a preluat funcția de prim-ministru al Israelului:** Fostul șef al armatei israeliene l-a înlocuit joi pe Benjamin Netanyahu. Schimbarea politică s-a adăugat celorlalte evoluții regionale urmărite de participanții la piața petrolului.",
     "importance_score": 30.0,
-    "top_rank": 118,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8468,7 +8431,7 @@
     "lead_ro": "Ford Otosan analizează dacă ar putea transfera o parte din producția sa către alte unități, inclusiv în România, în cazul în care Turcia nu va fi inclusă în viitoarele reguli europene „Made in Europe”. Compania nu a decis relocarea, iar directorul său general a atras atenția asupra costurilor și a posibilelor reacții comerciale.",
     "content_ro": "• **Unitățile din România sunt printre variantele analizate pentru producție:** Ford Otosan evaluează posibilitatea de a muta o parte din activitatea desfășurată în Turcia dacă aceasta va fi exclusă din regulile europene. Compania a precizat că scenariul este în analiză și nu reprezintă o hotărâre de relocare.\n\n• **Transferul ar presupune reorganizarea unei părți ample a ecosistemului industrial:** directorul general Güven Özyurt a explicat că mutarea liniilor de asamblare nu ar fi suficientă. Ar trebui adaptate sau transferate și rețeaua de furnizori, matrițele și infrastructura necesară producției, ceea ce ar genera costuri importante.\n\n• **Regulile propuse de UE ar putea stabili eligibilitatea pentru achiziții publice și sprijin financiar:** forma discutată include vehiculele produse în Uniune, în țările EFTA și în Regatul Unit. Pentru anumite componente, proiectul ar accepta și origini japoneze sau sud-coreene.\n\n• **Pragul propus pentru componentele europene ar urma să crească:** pentru piesele care nu sunt baterii, ponderea cerută ar ajunge la 75%, față de nivelul de 70% din varianta inițială. Turcia invocă uniunea vamală cu UE și integrarea lanțurilor sale de aprovizionare, însă această legătură nu garantează automat includerea vehiculelor fabricate pe teritoriul turc.\n\n• **Măsurile aplicate importurilor europene ar putea intra în discuție dacă exporturile turcești întâmpină obstacole:** Özyurt a spus că asemenea reacții pot fi luate în considerare, deși oficialii turci și industria auto nu le-au prezentat până acum drept instrumente de negociere. UE este cea mai mare piață externă pentru industria auto turcă, iar schimburile bilaterale de vehicule și componente au depășit 50 de miliarde de euro anul trecut.",
     "importance_score": 30.0,
-    "top_rank": 119,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8517,7 +8480,7 @@
     "lead_ro": "Dan Tăpălagă și Cristian Pantazi discută în podcastul G4Media Analiza Momentului despre rolul AUR în instituțiile statului și despre problemele bugetare. Emisiunea a fost anunțată pentru ora 13.30, în ziua publicării informării.",
     "content_ro": "• **Jurnaliștii G4Media Dan Tăpălagă și Cristian Pantazi** urmează să abordeze teme politice și bugetare în podcastul Analiza Momentului. Potrivit anunțului, ediția este programată pentru ora 13.30, în ziua publicării informării.\n\n• **Un subiect anunțat privește extinderea influenței AUR în instituțiile statului**, prezentată în legătură cu sprijinul PSD. Informarea descrie tema discuției, fără să indice funcțiile vizate sau decizii concrete.\n\n• **Jurnaliștii vor discuta și despre noi dezechilibre bugetare.** Anunțul le asociază cu noua majoritate parlamentară și cu guvernul PSD–Nicușor Dan, însă nu oferă cifre și nici detalii privind măsurile care ar fi generat aceste probleme.\n\n• **Podcastul poate fi urmărit pe platformele G4Media și pe conturile oficiale de Facebook și YouTube.** Ora indicată pentru transmisiune este 13.30; comunicatul nu precizează data calendaristică.",
     "importance_score": 30.0,
-    "top_rank": 120,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8564,7 +8527,7 @@
     "lead_ro": "Un panou de mari dimensiuni s-a desprins și a căzut peste participanți în timpul galei de afaceri organizate la Iași. Două persoane au fost rănite, iar poliția verifică împrejurările incidentului.",
     "content_ro": "• **Incidentul s-a produs în timpul galei de afaceri din Iași**, organizată la Grand Hotel Traian pentru premierea companiilor din județ. Un panou de mari dimensiuni, instalat pe scenă, s-a desprins și a lovit persoane aflate în apropiere.\n\n• **Poliția a consemnat două persoane rănite.** Printre acestea se numără Paul Butnariu, președintele Camerei de Comerț și Industrie Iași. Relatările din presă nu oferă aceeași informație despre identitatea celeilalte persoane: una menționează o profesoară universitară, iar alta o jurnalistă care modera evenimentul.\n\n• **La fața locului au intervenit echipaje medicale.** Informațiile publicate diferă în privința transportului la spital: unele indică faptul că au fost duse acolo ambele persoane, în timp ce comunicarea poliției precizează că o singură victimă a fost transportată pentru îngrijiri. Nu există date unitare despre gravitatea leziunilor.\n\n• **Polițiștii au deschis un dosar penal pentru vătămare corporală din culpă.** Ancheta urmărește să stabilească de ce s-a desprins panoul amplasat pe scenă și ce împrejurări au contribuit la căderea acestuia. Cercetările continuă pentru clarificarea tuturor aspectelor incidentului.\n\n• **Gala a continuat după plecarea ambulanțelor**, potrivit uneia dintre relatări. Programul serii cuprindea premierea firmelor și prezentarea catalogului dedicat acestora. Cauza prăbușirii panoului nu fusese stabilită la momentul publicării informațiilor.",
     "importance_score": 30.0,
-    "top_rank": 121,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8611,7 +8574,7 @@
     "lead_ro": "Evenimentul din Parcul Bazilescu începe vineri și va rămâne deschis până la 10 ianuarie 2027. Locuitorii Sectorului 1 vor putea patina gratuit la anumite ore, dacă dovedesc că au domiciliul sau reședința în sector.",
     "content_ro": "• **Târgul din Parcul Bazilescu își primește vizitatorii începând de vineri.** Programul include căsuțe de sezon, activități pentru copii, instalații luminoase și un patinoar. Organizarea este asigurată de Circul Espinol împreună cu Primăria Sectorului 1, iar evenimentul se desfășoară până la 10 ianuarie 2027.\n\n• **Accesul gratuit la patinoar este rezervat locuitorilor Sectorului 1 și se acordă în intervale stabilite.** De luni până vineri, patinajul fără plată este disponibil între orele 16:00 și 17:30, iar în weekend, între 09:00 și 11:00. Participanții trebuie să prezinte un act care confirmă domiciliul sau reședința în sector.\n\n• **Numărul de locuri este limitat, iar înscrierea anticipată este recomandată.** Rezervarea se poate face pe platforma sport.primariasector1.ro, printr-un cod QR individual, sau direct la casa de bilete a patinoarului. La prima verificare a codului, copiii care beneficiază de acces gratuit primesc un voucher pentru o singură atracție.\n\n• **Programul diferă în funcție de ziua săptămânii.** Târgul funcționează de luni până vineri, între 12:00 și 22:00, iar sâmbăta și duminica, de la 09:00 la 22:00. Cuponul destinat copiilor poate fi folosit la trenuleț, carusel, jumping sau darts, în condițiile de vârstă și siguranță stabilite pentru fiecare activitate.",
     "importance_score": 30.0,
-    "top_rank": 122,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8658,7 +8621,7 @@
     "lead_ro": "Prețul motorinei standard a trecut din nou sub pragul de 10 lei pe litru, după patru luni, iar în București cel mai mic tarif este de 9,90 lei. Față de nivelul din octombrie, un plin de 50 de litri costă cu aproximativ 55 de lei mai puțin.",
     "content_ro": "• **Motorina standard a ajuns din nou sub 10 lei pe litru după patru luni:** în București, cel mai mic preț este de 9,90 lei. Pragul fusese depășit ultima dată la 18 august, când minimul la nivel național era de 10,02 lei litrul.\n\n• **Alimentarea este mai ieftină decât în octombrie:** prețul motorinei a coborât cu aproximativ un leu pe litru. Un rezervor de 50 de litri costă acum circa 495 de lei, cu aproximativ 55 de lei mai puțin decât în octombrie.\n\n• **În ultimele zile au avut loc mai multe ieftiniri:** potrivit Mediafax, OMV Petrom a redus joi prețul motorinei standard cu 9 bani pe litru, iar pe cel al motorinei premium cu 6 bani. Miercuri se aplicase o altă reducere de 6 bani; la alte rețele, motorina nu a coborât peste tot sub 10 lei.\n\n• **În ultima lună s-au ieftinit atât benzina, cât și motorina:** prețul benzinei a scăzut cu 1,08 lei pe litru, iar cel al motorinei cu 96 de bani. În schimb, tariful benzinei nu s-a modificat în zilele imediat anterioare relatării.\n\n• **Evoluția cotațiilor internaționale ar putea aduce noi reduceri:** estimarea E-nergia.ro indică o apropiere a cotației motorinei de 1.000 de dolari pe tonă, după maximul estival de 1.500 de dolari. În România sunt încă aplicate măsuri pentru situații de criză pe piața carburanților, inclusiv restricții la export, limitarea marjei de distribuție și reducerea accizei.",
     "importance_score": 30.0,
-    "top_rank": 123,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8705,7 +8668,7 @@
     "lead_ro": "Noua aplicație Radio Târgu Mureș oferă transmisia în direct, știri și materiale audio publicate anterior. Platforma este disponibilă pentru telefoane Android și iPhone și reunește conținutul redacțiilor în limbile maghiară și română.",
     "content_ro": "• **Noua aplicație poate fi descărcată pe dispozitive Android și iPhone.** Lansarea a fost prezentată de Lavinia-Nicoleta Ghișa, managerul radioului, și de Szász Attila, redactorul-șef. Aplicația include materiale realizate de redacțiile în limba maghiară și română.\n\n• **Utilizatorii pot asculta emisia în direct și o varietate de materiale înregistrate.** Sunt disponibile știri, emisiuni, conversații, rubrici, cărți audio și povești. Potrivit publicației Vásárhely.ma, oferta cuprinde aproape 300 de povești pentru copii.\n\n• **În aplicație sunt preluate și materialele publicate pe site-ul radioului.** Cele mai recente știri și emisiuni apar primele, iar conținutul poate fi consultat și ascultat ulterior, nu doar în timpul transmisiei live.\n\n• **Redarea poate continua și când telefonul nu este folosit activ.** Înregistrările pot fi ascultate cu ecranul blocat, iar un material întrerupt poate fi reluat de la momentul opririi. Aplicația indică și ce materiale au fost deja ascultate.\n\n• **Realizarea aplicației a durat trei luni și a implicat folosirea inteligenței artificiale.** Dezvoltarea a fost făcută de un voluntar al asociației We care, we grow. Szász a precizat că aplicația poate oferi date despre audiența programelor, cu respectarea normelor privind protecția datelor.",
     "importance_score": 30.0,
-    "top_rank": 124,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8754,7 +8717,7 @@
     "lead_ro": "Camera Reprezentanților nu a susținut continuarea examinării proiectului NDAA pentru anul fiscal 2027, după ce un grup de republicani s-a alăturat democraților. Textul ar fi impus condiții pentru reducerea prezenței militare americane în Europa și menționa explicit România.",
     "content_ro": "• **Votul din Camera Reprezentanților a blocat proiectul de lege pentru apărare aferent anului fiscal 2027.** NDAA stabilește anual prioritățile și cadrul cheltuielilor de apărare; varianta discutată prevedea aproximativ 1.100 de miliarde de dolari pentru Pentagon. Soarta documentului rămâne neclară, iar Camera și Senatul ar putea reveni asupra lui în zilele următoare.\n\n• **O parte dintre republicani au votat alături de democrați împotriva continuării proiectului.** Nemulțumirile au vizat, între altele, războiul din Iran. Democrații au criticat și lipsa unei prevederi care să împiedice finanțarea unei operațiuni ofensive împotriva Iranului fără aprobarea Congresului.\n\n• **Proiectul ar fi condiționat reducerea efectivelor americane din Europa.** Înaintea anumitor diminuări ale prezenței militare, Pentagonul ar fi trebuit să analizeze relocarea personalului și a echipamentelor, inclusiv în România, stat aflat pe flancul estic al NATO. Textul fixa un prag de 76.000 de militari americani în Europa; coborârea sub acesta pentru mai mult de 45 de zile ar fi fost posibilă doar după îndeplinirea unor condiții prealabile.\n\n• **Documentul includea și măsuri legate de China și de competiția în domeniul inteligenței artificiale.** Dacă NDAA nu va fi adoptată până la sfârșitul anului, ar fi prima asemenea situație din 1961 și ar crea incertitudine pentru Pentagon. La începutul lunii ianuarie, democrații urmează să preia majoritatea în ambele camere ale Congresului.",
     "importance_score": 30.0,
-    "top_rank": 125,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8796,7 +8759,7 @@
     "lead_ro": "Un tată nu și-a putut lua fiica de șapte luni de la creșa Tillou Vulpian din Paris, după ce a găsit unitatea închisă joi seara. Polițiștii au intrat în clădire după mai bine de două ore și au găsit copilul nevătămat.",
     "content_ro": "• **Tatăl a ajuns în jurul orei 18:45 la creșa Tillou Vulpian din Paris, pentru a-și lua fiica.** Centrul urma să se închidă la ora 19:00, însă accesul era deja încuiat, iar bărbatul nu a reușit să contacteze personalul.\n\n• **Bărbatul a apelat serviciile de urgență.** Polițiștii trimiși la fața locului au încercat să afle ce se petrecuse și au luat legătura telefonic cu directoarea unității.\n\n• **Directoarea i-a pus pe polițiști în contact cu angajatul care închisese creșa în acea seară.** Acesta le-a explicat cum puteau intra în clădire cu ajutorul codului de acces.\n\n• **Bebelușul a fost găsit cu puțin timp înainte de ora 21:00.** Fetița de șapte luni se afla singură în pătuț, iar relatările au indicat că era într-o stare bună de sănătate. Descoperirea a avut loc la peste două ore după sosirea tatălui.\n\n• **Tatăl a depus o plângere la poliție.** Informațiile publicate descriu incidentul petrecut joi seara, fără să precizeze ce alte măsuri au fost luate ulterior în legătură cu cazul.",
     "importance_score": 28.0,
-    "top_rank": 126,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8838,7 +8801,7 @@
     "lead_ro": "În timpul unui control la Calafat, autoritățile au descoperit 8.200 de țigarete cu timbru fiscal bulgăresc într-un microbuz care circula din Bulgaria spre Franța. Marfa a fost confiscată, iar șoferul a primit o amendă de 20.000 de lei.",
     "content_ro": "• **Controlul desfășurat la Calafat a dus la găsirea a 8.200 de țigarete** într-un microbuz aflat pe ruta Bulgaria–Franța. Verificarea a avut loc pe 11 decembrie și a fost realizată de inspectorii Serviciului Echipe Mobile Calafat și polițiștii de frontieră, cu sprijinul lui Thor, câine antrenat pentru depistarea produselor din tutun, și al conductorului său.\n\n• **Produsele erau ascunse în roata de rezervă și într-un stâlp din partea dreaptă a autovehiculului.** Thor a indicat cele două locuri în care se aflau țigaretele, care purtau timbru fiscal bulgăresc. Potrivit informațiilor comunicate, câinele a participat la misiune împreună cu inspectorul vamal Florin Moțățăianu.\n\n• **Valoarea estimată a țigaretelor se ridica la 12.300 de lei.** Autoritățile au confiscat întreaga cantitate găsită, iar conducătorul microbuzului a fost sancționat cu o amendă de 20.000 de lei. Informațiile publicate nu precizează dacă șoferul a oferit o declarație în legătură cu situația.\n\n• **Descoperirea a fost făcută în cadrul unui control comun al vameșilor și polițiștilor de frontieră.** Datele prezentate despre caz arată că animalul a ajutat la identificarea ascunzătorilor în timpul verificării vehiculului. Microbuzul se deplasa pe o rută internațională, iar țigaretele găsite aveau timbru fiscal emis în Bulgaria.",
     "importance_score": 28.0,
-    "top_rank": 127,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8881,7 +8844,7 @@
     "lead_ro": "David Popovici a povestit că, după Campionatele Mondiale de la Fukuoka din 2023, o persoană l-a acuzat că a făcut România de rușine. Înotătorul a ocupat locul patru la 200 de metri liber și poziția a șasea la 100 de metri liber.",
     "content_ro": "• **Reproșul a venit după competiția de la Fukuoka:** David Popovici avea 18 ani când a participat la Campionatele Mondiale de natație din Japonia, în 2023. El a încheiat finala probei de 200 de metri liber pe locul al patrulea, iar cursa de 100 de metri liber pe poziția a șasea.\n\n• **Un trecător l-a criticat la întoarcerea în țară:** Potrivit relatării sportivului, o persoană i-a spus că rezultatele sale ar fi făcut România de râs. Popovici a rememorat întâmplarea într-o discuție cu Recorder și a precizat că astfel de reproșuri i-au fost adresate doar de câteva ori.\n\n• **Înotătorul nu a luat observația în serios:** După ce a auzit comentariul, s-a uitat către prietenii săi și a considerat situația amuzantă. O altă persoană din apropiere s-a înfuriat. Episodul l-a făcut să vorbească și despre felul în care este evaluat un sportiv care își reprezintă țara.\n\n• **A avut nevoie de timp pentru a se adapta la notorietate:** Popovici a spus că atenția publică dobândită la o vârstă fragedă i-a îngreunat, pentru o perioadă, ieșirile obișnuite în oraș. Ulterior, a ajuns la concluzia că majoritatea oamenilor îl privesc cu apreciere și a devenit atent la influența pe care o poate avea asupra tinerilor.\n\n• **Relatarea a fost însoțită de menționarea unor rezultate ulterioare:** Conform surselor, la Campionatele Europene de natație de la Paris, Popovici a câștigat medalii de aur la 100 și 200 de metri liber. Aceste performanțe au venit după participarea sa la Mondialele din Japonia.",
     "importance_score": 28.0,
-    "top_rank": 128,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8924,7 +8887,7 @@
     "lead_ro": "Andrew și Tristan Tate solicită ca procedurile penale din Marea Britanie să aștepte finalizarea dosarelor lor din România. Apărarea contestă și intenția autorităților britanice de a acorda prioritate propriului caz, în timp ce în SUA este analizată cererea de extrădare.",
     "content_ro": "• **Frații Tate cer ca procesul din Marea Britanie să fie amânat până la închiderea dosarelor din România.** Avocații lui Andrew și Tristan Tate au solicitat ca procedurile penale britanice să nu avanseze înainte de finalizarea cauzelor în care cei doi sunt vizați în România. Frații se află într-un centru federal de detenție din Miami.\n\n• **Apărarea vrea să conteste prioritatea acordată de autoritățile britanice propriului dosar.** Vanessa Marshall, avocata lui Andrew Tate, a anunțat în cadrul unei audieri la Londra că echipa juridică solicită permisiunea de a cere controlul legalității acestei decizii. Apărarea susține că dosarele din România ar trebui judecate mai întâi.\n\n• **Ordinea prevăzută inițial de acordul dintre autorități ar putea fi schimbată.** Înțelegerea dintre Marea Britanie și România prevedea ca dosarele românești să aibă întâietate. Autoritățile britanice au indicat însă că, dacă SUA îi extrădează pe frați, vor acorda prioritate procedurilor din Regatul Unit. Avocații contestă această abordare.\n\n• **În Regatul Unit, acuzațiile includ infracțiuni grave.** Andrew și Tristan Tate sunt acuzați de viol, agresiune sexuală și fapte legate de traficul de persoane în scopul exploatării sexuale. În România, cei doi sunt cercetați pentru presupuse fapte de viol și trafic de persoane, precum și pentru constituirea unui grup infracțional organizat.\n\n• **Audierea privind cererea britanică de extrădare este programată să înceapă pe 14 ianuarie.** Potrivit relatărilor, ancheta din România s-a confruntat cu probleme procedurale după arestarea fraților în 2022. Instanța din SUA urmează să decidă asupra extrădării, iar disputa privind ordinea proceselor britanice și românești este o chestiune separată.",
     "importance_score": 28.0,
-    "top_rank": 129,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8957,7 +8920,7 @@
     "lead_ro": "Alianţa \"A Patra Putere\", care reprezintă drepturile profesioniştilor care practică jurnalismul în interesul public, anunţă, vineri seară, că a solicitat de o lună de zile Administraţiei Prezidenţiale…",
     "content_ro": "Alianţa \"A Patra Putere\", care reprezintă drepturile profesioniştilor care practică jurnalismul în interesul public, anunţă, vineri seară, că a solicitat de o lună de zile Administraţiei Prezidenţiale temeiul legal pentru care jurnalistul Ovidiu Vanghele a fost interzis la conferinţele de presă de la Palatul Cotroceni, dar nu a primit niciun răspuns. Termenul legal a epirat, aşa că jurnaliştii reclamă încălcarea Legii 544. ”Mesajul transmis tuturor este că transparenţa e opţională”, afirmă organizaţia, care cere parlamentarilor să respingă proiectul de lege care modifică legea accesului la informaţii de interes public.",
     "importance_score": 28.0,
-    "top_rank": 130,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8990,7 +8953,7 @@
     "lead_ro": "Cozonac, tort sau turtă dulce sunt cuvinte care îşi găsesc, în luna decem­brie, mai mult ca niciodată, loc în vocabularul românilor. Oamenii aso­ciază sărbătorile de iarnă - în frunte cu Crăciunul – c…",
     "content_ro": "Cozonac, tort sau turtă dulce sunt cuvinte care îşi găsesc, în luna decem­brie, mai mult ca niciodată, loc în vocabularul românilor. Oamenii aso­ciază sărbătorile de iarnă - în frunte cu Crăciunul – cu celebrarea şi cu mesele în familie ori alături de prie­teni. Iar de pe aceste mese nu lipsesc deserturile.",
     "importance_score": 28.0,
-    "top_rank": 131,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9032,7 +8995,7 @@
     "lead_ro": "La ședința de la Cluj-Napoca a Consiliului Reprezentanților UDMR, Kelemen Hunor a recunoscut că formațiunea a promis mai mult decât a putut realiza și că nu a răspuns întotdeauna la timp nevoilor comunității maghiare din Transilvania. Pentru relansarea organizației, el a susținut dialogul direct, implicarea tinerilor și o abordare a reorganizării administrative bazată pe interesele locale.",
     "content_ro": "• **Kelemen Hunor a cerut reașezarea relației dintre UDMR și comunitatea maghiară din Transilvania.** La reuniunea de la Cluj-Napoca a Consiliului Reprezentanților, el a spus că încrederea în formațiune s-a diminuat, inclusiv fiindcă aceasta nu a identificat la timp schimbările din așteptările oamenilor. Deși mulți ar vota în continuare UDMR, sunt mai puțini cei care consideră că partidul îi reprezintă adecvat.\n\n• **Liderul UDMR a admis diferența dintre obiectivele asumate și rezultatele guvernării.** În opinia sa, partidul a evaluat prea optimist ce putea obține din participarea la guvernare și nu a apreciat corect gravitatea situației finanțelor publice. Guvernul din care a făcut parte UDMR a decis majorările de taxe de la începutul anului, iar cetățenii au dreptul să ceară explicații formațiunii.\n\n• **Reconstruirea încrederii presupune atât schimbări în organizație, cât și o altă implicare a oamenilor din interiorul ei.** Kelemen a pledat pentru discuții mai apropiate de comunitate și pentru participarea mai consistentă a tinerilor. El a prezentat alegerile drept o ocazie de a include mai clar opiniile alegătorilor în procesul decizional.\n\n• **Educația în limba maternă și perspectivele tinerilor au fost indicate drept direcții importante de acțiune.** Kelemen a subliniat că îmbunătățirea învățământului nu se reduce la menținerea școlilor sau construirea grădinițelor. Contează și ce învață elevii, precum și felul în care sunt pregătiți pentru provocările viitoare.\n\n• **Reorganizarea administrativă ar trebui să pornească de la comunitățile locale și de la planuri fundamentate, a susținut liderul UDMR.** El a criticat propunerile care, în opinia sa, nu sunt susținute de evaluări de impact și calcule bugetare adecvate. A cerut să fie luate în considerare interesele locale, identitatea comunităților și proporțiile etnice; poziția UDMR este ca Ținutul Secuiesc să rămână o unitate administrativă unitară.",
     "importance_score": 28.0,
-    "top_rank": 132,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9065,7 +9028,7 @@
     "lead_ro": "Autoritățile ucrainene au declarat zi de doliu în Zaporojie, sâmbătă, după o serie de atacuri care au ucis sau rănit zeci de persoane în regiunea din sudul țării. La Kiev, un general de brigadă a fost…",
     "content_ro": "Autoritățile ucrainene au declarat zi de doliu în Zaporojie, sâmbătă, după o serie de atacuri care au ucis sau rănit zeci de persoane în regiunea din sudul țării. La Kiev, un general de brigadă a fost ucis în explozia unei mașini-capcană. Vineri, Rusia a declanșat un val atacuri cu rachete și drone asupra sistemelor ucrainene …",
     "importance_score": 28.0,
-    "top_rank": 133,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9107,7 +9070,7 @@
     "lead_ro": "Cristian Bușoi a fost numit vineri ministru al Energiei, la o zi după ce a părăsit Partidul Național Liberal. Hubert Thuma, președintele Consiliului Județean Ilfov, a criticat conducerea formațiunii și a anticipat că ar putea urma și alte plecări.",
     "content_ro": "• **Cristian Bușoi a preluat vineri portofoliul Energiei.** Președintele Nicușor Dan a semnat decretul de numire, după ce Bușoi a ieșit din PNL cu o zi înainte, în urma a trei decenii de apartenență la partid. El fusese anterior secretar de stat în Ministerul Energiei, în guvernul condus de Ilie Bolojan.\n\n• **Hubert Thuma a pus plecarea lui Bușoi pe seama deciziilor conducerii liberale.** Președintele Consiliului Județean Ilfov a spus că formațiunea riscă să piardă membri cu experiență în loc să se implice în guvernare. I-a urat succes noului ministru și a susținut că, în opinia sa, problema nu este plecarea acestuia în sine.\n\n• **Thuma a contestat și modul de distribuire a funcțiilor în partid.** El a afirmat că, în ultimele luni, persoane intrate recent în PNL au primit poziții de conducere, în timp ce membri cu vechime au fost îndepărtați. Liderul din Ilfov a apreciat că, dacă direcția nu se schimbă, și alți liberali cu experiență ar putea părăsi formațiunea.\n\n• **Criticile sale l-au vizat și pe Ilie Bolojan.** Thuma i-a reproșat liderului PNL că ar fi susținut persoane asociate USR în locul unor politicieni cu experiență din propriul partid. Aceste afirmații reprezintă evaluarea lui Thuma; materialele citate nu includ un răspuns al lui Bolojan la acuzațiile respective.\n\n• **PNL nu a intrat în guvern, dar, potrivit relatărilor, a convenit să sprijine executivul.** Bușoi a acceptat funcția de ministru în calitate de independent, în cabinetul condus de Luca Niculescu. Declarațiile lui Thuma au readus în discuție atât strategia liberalilor față de guvernare, cât și modul în care partidul își selectează liderii.",
     "importance_score": 28.0,
-    "top_rank": 134,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9149,7 +9112,7 @@
     "lead_ro": "Kath Main a câștigat 12 milioane de lire sterline, însă a aflat abia ulterior că numerele sale erau câștigătoare, după ce mama ei aruncase biletul. Pentru a primi premiul, femeia a trebuit să-și dovedească dreptul asupra acestuia.",
     "content_ro": "• **Kath Main avea dreptul la un premiu de 12 milioane de lire sterline.** Femeia de 46 de ani, din Abercynon, Țara Galilor, a început să-și verifice numerele după ce a citit pe Facebook că un jackpot important nu fusese revendicat. Combinația de pe biletul cumpărat de ea era cea câștigătoare.\n\n• **Biletul fusese aruncat de mama sa, Fiona.** Cu aproximativ două săptămâni înainte, aceasta îl verificase într-un magazin Londis. Angajatul i-a spus în mod eronat că biletul nu era câștigător, apoi a întrebat-o dacă îl poate arunca; Fiona a fost de acord.\n\n• **Biletul nu a mai putut fi recuperat.** Kath a contactat imediat magazinul, dar recipientul de gunoi fusese deja golit. Prin urmare, familia nu mai putea prezenta documentul original pentru a solicita premiul.\n\n• **Stabilirea dreptului la câștig a necesitat o verificare de circa șase luni.** Kath a explicat că familia juca aceleași numere de aproximativ 20 de ani. În cadrul cercetărilor au fost analizate dovezi ale cumpărării, inclusiv bonuri și înregistrări ale camerelor de supraveghere din magazin.\n\n• **La finalul verificării, premiul i-a revenit lui Kath.** Reprezentanții loteriei au confirmat, pe baza probelor, că ea era câștigătoarea, iar femeia a primit suma de 12 milioane de lire sterline. În acest caz, problema principală a fost dovedirea proprietății asupra biletului după ce acesta fusese aruncat.",
     "importance_score": 28.0,
-    "top_rank": 135,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9192,7 +9155,7 @@
     "lead_ro": "Ciclonul Kaani a traversat Maldivele cu rafale violente și ploi abundente, iar autoritățile au declarat stare de dezastru național. Oameni de pe mai multe insule au fost duși în adăposturi, activitățile acvatice au fost restricționate și cel puțin 21 de zboruri au fost anulate.",
     "content_ro": "• **Ciclonul Kaani a ajuns vineri în Maldive**, la sud de capitala Malé. Potrivit relatărilor, vântul susținut a atins 105–121 km/h, iar rafalele s-au apropiat de 129 km/h sau au depășit acest prag. Autoritățile au instituit starea de dezastru național.\n\n• **Locuitorii și turiștii au fost îndemnați să se protejeze**, iar persoane de pe unele insule expuse au fost mutate în locuri mai sigure. Estimările privind numărul celor duși în adăposturi diferă: o relatare menționează peste 5.000 de oameni, iar alta aproximativ 4.000. Pentru 33 de insule a fost emisă alertă roșie.\n\n• **Inundațiile au afectat mai multe zone de coastă joase**, iar valurile au ajuns și în interiorul unor insule. Pe alocuri, acoperișurile unor locuințe, școli și centre medicale au fost avariate; apa a pătruns inclusiv într-o clădire în care se adăpostiseră turiști și localnici. Relatările descriu o traversare neobișnuit de directă a arhipelagului de către ciclon.\n\n• **Mai multe servicii turistice au fost suspendate:** transferurile cu hidroavionul au fost oprite, transportul cu barca a fost limitat, iar hotelurile au primit dispoziția de a întrerupe scufundările și snorkelingul. Cel puțin 21 de zboruri au fost anulate, iar perturbările au afectat și alte curse. Printre turiștii aflați în insule se numărau și cetățeni români.\n\n• **Autoritățile au avertizat că vântul puternic și ploile vor continua după trecerea ciclonului.** Sistemul urma să slăbească în intensitate în timp ce se deplasa spre vest, însă restricțiile privind activitățile pe apă și deplasarea în apropierea țărmului au rămas în vigoare. Turiștilor li s-a recomandat să respecte indicațiile locale.",
     "importance_score": 28.0,
-    "top_rank": 136,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9234,7 +9197,7 @@
     "lead_ro": "Participanții la programul EcoCrafting au explorat timp de patru săptămâni cum pot fi valorificate resturile vegetale, cioburile și scoicile. Lucrările și rezultatele experimentelor vor fi prezentate pe 12 decembrie, la The Youth din București.",
     "content_ro": "• **Programul EcoCrafting a reunit 36 de elevi de liceu cu vârste între 14 și 19 ani.** În patru ateliere de weekend, desfășurate la București sub îndrumarea unui doctorand în chimie, participanții au cercetat proprietățile unor materiale reziduale și posibilități de reutilizare a acestora. Inițiativa aparține Asociației Alacrity Education.\n\n• **Experimentele au produs piese ceramice, biochar și obiecte compozite de tip Terrazzo.** Resturile vegetale au fost supuse pirolizei pentru obținerea biocharului, iar cenușa a fost folosită la prepararea glazurilor ceramice. Acestea au fost aplicate pe lut, iar piesele au fost arse la 1.180 de grade Celsius.\n\n• **Cioburile de sticlă și ceramică, alături de scoici, au fost integrate în alte obiecte.** Materialele fragmentate au fost combinate cu un liant acrilic. În cadrul activităților, liceenii au analizat atât tipurile de resturi, cât și modalitățile prin care acestea pot deveni materie primă.\n\n• **Expoziția se deschide pe 12 decembrie, la ora 12:00, la The Youth**, situat pe strada G-ral Christian Tell nr. 22 din București. Accesul este gratuit, iar publicul poate lua parte la experimente și ateliere fără taxă, indiferent de vârstă. Programul expozițional include și nouă postere cu date și observații rezultate din lucrul în laborator.\n\n• **Proiectul îmbină educația practică în chimie cu tema reutilizării resurselor.** Conform datelor Eurostat citate de organizatori, România a reintrodus în circuitul economic 1,3% din materialele utilizate în 2024, față de media UE de 12,2%. Rețetele experimentate vor fi publicate gratuit, cu licență deschisă, pe wiki.alacrity.ro. Programul a primit finanțare prin StartONG, inițiat de Kaufland România și implementat de Asociația Act for Tomorrow.",
     "importance_score": 28.0,
-    "top_rank": 137,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9267,7 +9230,7 @@
     "lead_ro": "Colegiul Medicilor din România (CMR), a anunțat, vineri, că românii care au făcut, după BREXIT, pregătire medicală în Regatul Unit al Marii Britanii și Irlandei de Nord vor avea parte de o recunoașter…",
     "content_ro": "Colegiul Medicilor din România (CMR), a anunțat, vineri, că românii care au făcut, după BREXIT, pregătire medicală în Regatul Unit al Marii Britanii și Irlandei de Nord vor avea parte de o recunoaștere simplificată a pregătirii medicale în țara noastră, ca țară membră a Uniunii Europene.",
     "importance_score": 28.0,
-    "top_rank": 138,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9310,7 +9273,7 @@
     "lead_ro": "Japonia intenționează să aloce apărării 66,3 trilioane de yeni, aproximativ 410 miliarde de dolari, în următorii cinci ani. Planul este cu 54% mai mare decât cel anterior, dar rămâne sub nivelul de 3,5% din PIB cerut de Statele Unite aliaților.",
     "content_ro": "• **Japonia planifică cheltuieli de apărare de 66,3 trilioane de yeni pe o perioadă de cinci ani**, echivalentul a circa 410 miliarde de dolari. Suma anunțată vineri depășește cu 54% bugetul prevăzut în planul precedent.\n\n• **Valoarea planului rămâne sub ținta solicitată de Washington:** Statele Unite le cer aliaților să aloce apărării 3,5% din PIB. Japonia estimează o medie anuală de 13,3 trilioane de yeni, aproximativ 1,9% din PIB-ul prognozat pentru actualul an fiscal.\n\n• **Bugetul total pentru securitate ar urma să ajungă la aproximativ 90 de trilioane de yeni în cinci ani.** Calculul include, pe lângă cheltuielile militare, sprijinirea industriei de apărare și finanțarea infrastructurii civile.\n\n• **Discuțiile privind alocările au avut loc pe fondul preocupărilor legate de dezvoltarea capacităților militare ale Chinei.** Reprezentanții domeniului apărării au cerut fonduri suplimentare, în timp ce Ministerul Finanțelor a urmărit limitarea cheltuielilor, într-o economie avansată puternic îndatorată.\n\n• **Noul plan continuă procesul de consolidare militară început anterior.** În 2022, Japonia a anunțat cea mai amplă extindere a apărării de după al Doilea Război Mondial, invocând inclusiv riscurile asociate invaziei Rusiei în Ucraina și posibilitatea unui conflict în jurul Taiwanului.",
     "importance_score": 28.0,
-    "top_rank": 139,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9353,7 +9316,7 @@
     "lead_ro": "După un atac cibernetic detectat joi, Ministerul ceh de Interne a oprit preventiv mai multe sisteme conectate și lucra vineri la restabilirea lor. Incidentul a afectat servicii publice și site-uri ale unor instituții, iar autoritățile nu au stabilit deocamdată originea atacului.",
     "content_ro": "• **Atacul a început joi:** Ministrul de interne, Lubomír Metnar, a declarat vineri că ministerul a considerat incidentul informatic deosebit de grav. Autoritățile nu au informații concrete despre sursa acestuia, iar poliția desfășoară o anchetă.\n\n• **Mai multe sisteme au fost oprite preventiv:** Ministerul a suspendat funcționarea unor sisteme interconectate pentru a proteja infrastructura afectată. Până vineri, unele funcții fuseseră repornite, iar la altele se lucra în continuare; potrivit lui Metnar, statul păstrează controlul asupra sistemelor.\n\n• **Au fost întrerupte servicii administrative:** Perturbările au afectat eliberarea cărților de identitate, a pașapoartelor și a permiselor de conducere. Sistemul de parcare din Praga nu funcționa, iar alte instituții cehe au adoptat măsuri de precauție.\n\n• **Au fost afectate și site-uri instituționale:** Paginile web ale poliției și pompierilor erau inaccesibile vineri, însă serviciile de urgență continuau să funcționeze. Banca Națională a Cehiei a restricționat preventiv traficul din străinătate către site-ul său și anumite sisteme; acestea puteau fi accesate din Cehia și Slovacia.\n\n• **Posibila compromitere a datelor este verificată:** Metnar a spus că nu are informații despre furtul sau compromiterea datelor cetățenilor, precizând totodată că aspectul este investigat. Un oficial guvernamental responsabil de digitalizare a apreciat că atacul a avut o intensitate mai mare decât tentativele anterioare.",
     "importance_score": 28.0,
-    "top_rank": 140,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9396,7 +9359,7 @@
     "lead_ro": "Pe 10 decembrie, BIPA a lansat prima sa aplicație mobilă disponibilă în România, cu oferte săptămânale și cupoane digitale. Serviciul poate fi folosit fără cont și fără furnizarea datelor personale, iar în aceeași zi compania a deschis magazine în Slatina și Chitila.",
     "content_ro": "• **Prima aplicație mobilă BIPA din România a devenit disponibilă pe 10 decembrie**, pentru dispozitive iOS și Android. Utilizatorii pot consulta pliantul săptămânal, ofertele active și cupoanele digitale care pot fi folosite în magazinele rețelei.\n\n• **Accesul la aplicație nu presupune crearea unui cont sau introducerea datelor personale.** Aceasta poate fi instalată din App Store și Google Play, iar descărcarea este posibilă și prin scanarea codurilor QR afișate în magazinele BIPA.\n\n• **Aplicația include patru oferte speciale în fiecare săptămână.** În perioada lansării, reducerea a fost de 50% la fluidul hidratant matifiant Bioderma, de 40% la apa de toaletă Jimmy Choo și loțiunea hidratantă CeraVe, respectiv de 35% la hârtia igienică Zewa.\n\n• **Tot pe 10 decembrie, BIPA a inaugurat două noi magazine.** Unul se află în M Park din Slatina, pe Bulevardul Artileriei 2E, iar celălalt este în Chitila Plazza, pe Șoseaua Banatului 2.\n\n• **Rețeaua din România este estimată să ajungă la 18 magazine până la sfârșitul anului 2026.** Sortimentul BIPA cuprinde produse de parfumerie, îngrijire personală, machiaj și curățenie, precum și articole destinate copiilor.",
     "importance_score": 28.0,
-    "top_rank": 141,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9439,7 +9402,7 @@
     "lead_ro": "Președintele Senatului, Mircea Abrudean, a purtat discuții cu reprezentanții a trei companii indiene despre posibilități de investiții și extindere în România. Întâlnirile au vizat firme din industria auto, tehnologie și confecții, iar oficialul român a avut convorbiri și cu membri ai unui forum parlamentar indian.",
     "content_ro": "• **Planurile de investiții ale trei companii indiene în România au fost tema discuțiilor purtate de Mircea Abrudean.** Unele dintre firme sunt deja active pe piața românească și analizează o dezvoltare suplimentară, în timp ce altele iau în calcul intrarea în țară. Accesul la piața unică europeană și oportunitățile asociate acordului comercial dintre UE și India se numără printre motivele interesului.\n\n• **Samvardhana Motherson, furnizor pentru industria auto, are deja peste 2.000 de angajați în România.** Aceștia lucrează în unitățile din județele Mureș și Arad. Pentru anul financiar 2025–2026, grupul a raportat venituri de aproape 23 de miliarde de dolari; la nivel internațional, are peste 200.000 de angajați în 47 de țări.\n\n• **Larsen & Toubro activează în mai multe ramuri industriale și tehnologice.** Conglomeratul indian are operațiuni în energie, inclusiv în domeniul hidrogenului albastru, precum și în industria spațială, inteligența artificială și tehnologiile de apărare. Cifra sa de afaceri consolidată depășește 32 de miliarde de dolari, iar numărul angajaților la nivel mondial trece de 440.000.\n\n• **Shahi Exports produce anual peste 150 de milioane de articole vestimentare.** Compania este un producător și exportator important din India și livrează pentru mărci internaționale precum GAP, H&M, Ralph Lauren și Walmart.\n\n• **În paralel, Abrudean s-a întâlnit cu membri ai Forumului Parlamentarilor din India.** Inițiativa reunește reprezentanți ai ambelor camere ale parlamentului indian, alături de persoane din mediul de afaceri și factori de decizie.",
     "importance_score": 28.0,
-    "top_rank": 142,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9472,7 +9435,7 @@
     "lead_ro": "Marile reţele de magazine din comerţul alimentar descriu 2026 în cuvinte şi sintagme precum „tensionat“, „un an de recalibrare“ sau „un an de presiuni asupra consumului“, termeni care definesc foarte …",
     "content_ro": "Marile reţele de magazine din comerţul alimentar descriu 2026 în cuvinte şi sintagme precum „tensionat“, „un an de recalibrare“ sau „un an de presiuni asupra consumului“, termeni care definesc foarte bine o situaţie dintr-o piaţă unde inflaţia în continuare ridicată a pus presiune asupra puterii de cumpărare şi asupra clienţilor care au cumpărat mai puţin, mai rar sau mai ieftin.",
     "importance_score": 28.0,
-    "top_rank": 143,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9514,7 +9477,7 @@
     "lead_ro": "CS Dinamo și Cetatea Suceava au încheiat la egalitate, 2-2, partida disputată la Buftea în etapa a 17-a din Liga 2. Formația oaspete a înscris golul egalizator în timpul adițional.",
     "content_ro": "• **CS Dinamo și Cetatea Suceava au terminat partida cu scorul de 2-2**, în deschiderea etapei a 17-a din Liga 2, într-un meci disputat vineri la Buftea. Gazdele au condus de două ori, însă echipa pregătită de Petre Grigoraș a revenit de fiecare dată.\n\n• **Denis Rența a deschis scorul în minutul 57** pentru formația bucureșteană, după ce a primit mingea liber în apropierea porții. Cetatea Suceava a restabilit egalitatea în minutul 81, când Vlăduț Cimbru a înscris în urma unei faze pornite de la un corner.\n\n• **Alexandru Ciocan a readus CS Dinamo în avantaj în minutul 87.** Mijlocașul a ajuns în poziție de finalizare după o degajare a portarului echipei sale și a marcat golul care părea să decidă confruntarea.\n\n• **Fulop a stabilit scorul final în minutul 90+2**, încheind o revenire a oaspeților chiar în prelungiri. Reușita sa a împiedicat CS Dinamo să obțină victoria pe teren propriu.\n\n• **Cetatea Suceava se află pe locul al șaselea, cu 29 de puncte**, după acest rezultat. CS Dinamo ocupă poziția a 18-a, cu 13 puncte. Meciul de la Buftea a deschis programul rundei a 17-a a campionatului ligii secunde.",
     "importance_score": 28.0,
-    "top_rank": 144,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9555,6 +9518,48 @@
     "title_ro": "Comerțul generează cea mai mare parte a cifrei de afaceri din România",
     "lead_ro": "Datele Eurostat pentru 2025 arată că sectorul comerțului a reprezentat 37,6% din cifra de afaceri netă a economiei românești. Ponderea se numără printre cele mai ridicate din UE, unde serviciile au avut cea mai mare contribuție la nivelul întregii Uniuni.",
     "content_ro": "• **Comerțul a reprezentat 37,6% din cifra de afaceri netă a României.** Potrivit datelor Eurostat, aceasta a fost ponderea sectorului în totalul economiei locale în 2025. Prin această valoare, România s-a aflat printre statele membre în care comerțul a avut cea mai mare contribuție la cifra de afaceri.\n\n• **România face parte din grupul celor șapte state UE în care comerțul ocupă primul loc.** Letonia și Bulgaria se numără, de asemenea, printre aceste țări, ambele cu o pondere de 40,5%. Valoarea înregistrată în România a fost egală cu cea din Cipru.\n\n• **La nivelul Uniunii, serviciile au generat cea mai mare cifră de afaceri.** Sectorul a însumat 13.900 de miliarde de euro, echivalentul a 34,7% din total. Industria a ajuns la 12.300 de miliarde de euro, respectiv 30,8%, iar comerțul a totalizat 11.600 de miliarde de euro, cu o cotă de 29%.\n\n• **Structura României a fost diferită de cea a UE în ansamblu.** Serviciile au reprezentat aproximativ 26% din cifra de afaceri netă locală, iar industria, circa 28%. Construcțiile au avut o pondere estimată la 8%, peste nivelul de 5,6% calculat pentru Uniune.\n\n• **Indicatorii descriu distribuția cifrei de afaceri nete între sectoare.** Comparația arată că în România comerțul a avut o pondere mai mare decât în UE, în timp ce contribuția serviciilor a fost mai redusă decât media europeană. Datele se referă la structura veniturilor din vânzări ale companiilor, nu la toate dimensiunile activității economice.",
+    "importance_score": 28.0,
+    "top_rank": 144,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_b1af6ab2a7",
+    "slug": "felfuggesztettek-a-serteshus-forgalmazasi-rendeletet-a-miniszterium-modositast-i-b1af6a",
+    "tags": [
+      "carne-porc",
+      "florin-barbu",
+      "siguranta-alimentara",
+      "curtea-apel-bucuresti"
+    ],
+    "fingerprint": "357c069a8f0a35a77f9283c4551b835a",
+    "synth_links": [
+      "https://maszol.ro/belfold/Birosagi-indoklasra-var-a-miniszterium-a-serteshus-forgalmazasarol-szolo-rendelet-modositasahoz",
+      "https://www.mediafax.ro/economic/prima-reactie-a-minisitrului-agriculturii-dupa-suspendarea-ordinului-comun-privind-carnea-de-porc-florin-barbu-vom-veni-cu-o-reglementare-clara-care-sa-nu-mai-lase-loc-de-interpretari-23858306"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Prima reacție a minisitrului Agriculturii după suspendarea ordinului comun privind carnea de porc. Florin Barbu: „Vom veni cu o reglementare clară, care să nu mai lase loc de interpretări”",
+        "link": "https://www.mediafax.ro/economic/prima-reactie-a-minisitrului-agriculturii-dupa-suspendarea-ordinului-comun-privind-carnea-de-porc-florin-barbu-vom-veni-cu-o-reglementare-clara-care-sa-nu-mai-lase-loc-de-interpretari-23858306"
+      },
+      {
+        "source": "Maszol",
+        "title": "Bírósági indoklásra vár a minisztérium a sertéshús forgalmazásáról szóló rendelet módosításához",
+        "link": "https://maszol.ro/belfold/Birosagi-indoklasra-var-a-miniszterium-a-serteshus-forgalmazasarol-szolo-rendelet-modositasahoz"
+      }
+    ],
+    "published_at": 1797006300,
+    "title_hu": "Felfüggesztették a sertéshús-forgalmazási rendeletet, a minisztérium módosítást ígér",
+    "lead_hu": "A bukaresti ítélőtábla december 11-én felfüggesztette a friss sertéshús forgalmazását szabályozó közös rendelet végrehajtását. Florin Barbu mezőgazdasági miniszter közölte: a bírósági indoklás kézhezvétele után a tárca felülvizsgálja és pontosítja az előírásokat.",
+    "content_hu": "• **A bíróság leállította a rendelet alkalmazását:** a bukaresti ítélőtábla december 11-én helyt adott a Romániai Húsipari Szövetség és a Periş vágóhíd kérelmének. A mezőgazdasági minisztérium, az ANSVSA és az ANPC közös szabályozásának végrehajtása az ügy érdemi elbírálásáig szünetel.\n\n• **A döntés az egész rendeletre kiterjed:** az előírás többek között legfeljebb nyolc napot engedett volna a friss, hűtött sertéshús levágástól számított forgalmazására. A szabályozás december 19-én lépett volna hatályba, néhány nappal karácsony előtt.\n\n• **A végzés azonnal végrehajtható, de megtámadható:** a bírósági határozat nem jogerős, a közlésétől számított öt napon belül lehet fellebbezni. Az ügy érdemi lezárásáig a rendeletet nem lehet alkalmazni.\n\n• **Barbu a bírósági indoklásra vár:** a miniszter szerint a tárca jogászai annak kézhezvétele után mérlegelik a szükséges jogi lépéseket. A minisztérium az ANSVSA-val és az ANPC-vel együttműködve akarja átdolgozni a szabályokat, hogy azok egyértelműek legyenek.\n\n• **Az iparág korábban ellátási és gazdasági kockázatokra figyelmeztetett:** a feldolgozók és kereskedők szerint az új előírások logisztikai nehézségeket okozhattak volna, különösen az importhús esetében. A minisztérium célként jelölte meg a fogyasztók védelmét és a hazai termelés támogatását.",
+    "title_ro": "Curtea a suspendat ordinul privind carnea de porc; ministerul pregătește modificări",
+    "lead_ro": "Curtea de Apel București a suspendat, la 11 decembrie, aplicarea ordinului comun care reglementa comercializarea cărnii proaspete de porc. Ministrul Agriculturii, Florin Barbu, a anunțat că ministerul va analiza motivarea instanței și va revizui prevederile.",
+    "content_ro": "• **Instanța a oprit aplicarea ordinului:** la 11 decembrie, Curtea de Apel București a admis cererile formulate de Asociația Română a Cărnii și abatorul Periș. Executarea actului comun al ministerului Agriculturii, ANSVSA și ANPC rămâne suspendată până la judecarea pe fond a cauzei.\n\n• **Suspendarea vizează întregul act normativ:** acesta prevedea, între altele, o perioadă de cel mult opt zile de la sacrificare pentru comercializarea cărnii proaspete refrigerate de porc. Regulile urmau să se aplice din 19 decembrie, cu puțin timp înainte de Crăciun.\n\n• **Hotărârea produce efecte imediat, dar poate fi contestată:** decizia nu este definitivă, iar părțile o pot ataca în termen de cinci zile de la comunicare. Până la soluționarea cauzei pe fond, ordinul nu poate fi pus în aplicare.\n\n• **Florin Barbu așteaptă motivarea instanței:** ministrul a precizat că juriștii ministerului vor analiza demersurile legale după primirea documentului. MADR intenționează să lucreze cu ANSVSA și ANPC la modificarea regulilor, pentru ca prevederile să fie clare.\n\n• **Reprezentanții industriei semnalaseră riscuri economice și logistice:** procesatorii și comercianții avertizaseră că noile cerințe ar putea afecta aprovizionarea, mai ales în cazul cărnii importate. Ministerul a indicat protecția consumatorilor și sprijinirea producției autohtone drept obiective ale reglementării.",
     "importance_score": 28.0,
     "top_rank": 145,
     "is_top_hero": false,
@@ -10270,7 +10275,7 @@
     "title_ro": "Muzeul Guggenheim din Abu Dhabi și-a deschis porțile",
     "lead_ro": "Muzeul Guggenheim din Abu Dhabi a primit vineri primii vizitatori, la două decenii după prezentarea proiectului. Instituția din districtul cultural Saadiyat expune artă modernă și contemporană, cu accent pe artiști din Africa, Asia de Vest și Asia de Sud.",
     "content_ro": "• **Muzeul Guggenheim din Abu Dhabi s-a deschis vineri**, la 20 de ani după ce proiectul a fost anunțat, în 2006. Clădirea a fost concepută de arhitectul Frank Gehry, care a murit în 2025, la vârsta de 96 de ani. Etapele de realizare au fost întârziate mai mulți ani.\n\n• **Instituția se află în districtul cultural Saadiyat**, în capitala Emiratelor Arabe Unite. Cele zece volume conice, care ajung până la 88 de metri, sunt proiectate să ofere umbră și să favorizeze circulația aerului în climatul cald. Muzeul este aproape de Luvrul din Abu Dhabi, deschis în 2017.\n\n• **Expozițiile sunt dedicate artei moderne și contemporane.** Cele 28 de galerii, dispuse pe cinci niveluri, prezintă lucrări realizate de peste 500 de artiști din 80 de țări. Programul acordă o atenție specială creatorilor din Africa, Asia de Vest și Asia de Sud.\n\n• **Formarea colecției a început în 2009.** Departamentul pentru Cultură și Turism din Abu Dhabi a lucrat la aceasta împreună cu Fundația Guggenheim. Noul muzeu intră în rețeaua instituțiilor Guggenheim, cu sediul la New York, alături de muzeul din Bilbao.\n\n• **Proiectul a fost criticat și din cauza condițiilor de muncă ale migranților.** Observațiile au vizat angajații de pe șantier, majoritatea provenind din Asia de Sud. Deschiderea pentru public transformă într-un muzeu funcțional proiectul prezentat în urmă cu două decenii.",
-    "importance_score": 28.0,
+    "importance_score": 25.0,
     "top_rank": 162,
     "is_top_hero": false,
     "is_top_list": true
@@ -12401,7 +12406,7 @@
     "title_ro": "Don McLean a murit; Paris Dylan îl deplânge pe cântăreț",
     "lead_ro": "Moartea lui Don McLean a fost confirmată de Kirt Webster, managerul de brand al artistului. Paris Dylan, partenera cântărețului, a transmis un mesaj de doliu, iar cariera lui McLean s-a întins pe mai bine de șase decenii.",
     "content_ro": "• **Kirt Webster a confirmat decesul lui Don McLean.** Cântărețul a murit la Desert Regional Medical Center din Palm Springs, California. Relatările despre moartea sa indică un stop cardiac, provocat de complicațiile unei afecțiuni cardiace.\n\n• **Paris Dylan și-a exprimat public durerea după pierderea partenerului.** Modelul, în vârstă de 32 de ani, a scris pe rețelele sociale că vestea a afectat-o profund și l-a descris pe McLean drept o persoană centrală în viața sa.\n\n• **Cei doi au marcat în februarie zece ani de relație.** Cu acea ocazie, McLean i-a adresat lui Dylan un mesaj public. Relația lor a fost confirmată în 2018, iar diferența de vârstă de 48 de ani a atras atenția presei.\n\n• **McLean s-a născut în 1945, la New Rochelle, în statul New York.** Albumul „American Pie”, lansat în 1971, i-a adus notorietatea. Piesa care dă numele discului are aproximativ opt minute și jumătate și a devenit cea mai cunoscută înregistrare a sa.\n\n• **Activitatea muzicală a lui McLean a durat mai mult de șase decenii.** „American Pie” s-a numărat printre cântecele cunoscute ale muzicii populare americane, iar albumul omonim a reprezentat momentul decisiv pentru afirmarea artistului.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 214,
     "is_top_hero": false,
     "is_top_list": true
@@ -12444,7 +12449,7 @@
     "title_ro": "Importurile de motorină prin porturile României au crescut în 11 luni",
     "lead_ro": "În perioada ianuarie-noiembrie, porturile românești au primit 3,88 milioane de tone de motorină, cu 23% peste nivelul din intervalul similar anterior. Avansul s-a înregistrat în timp ce transportul comercial din Marea Neagră se confruntă cu riscuri sporite.",
     "content_ro": "• **Importurile de motorină prin porturile românești au ajuns la 3,88 milioane de tone în 11 luni.** Cantitatea este cu 23% mai mare decât în perioada corespunzătoare a anului precedent. În noiembrie au fost livrate 372.000 de tone, cu 2% peste volumul din octombrie și cu 22% peste cel din aceeași lună a anului anterior.\n\n• **Peste jumătate din livrările din noiembrie au provenit din zona Golfului Persic.** Emiratele Arabe Unite au expediat 109.000 de tone prin terminalul ADNOC de la Ruwais, iar Kuweitul a furnizat 108.000 de tone. Transporturile kuweitiene, provenite de la rafinăriile Mina Abdullah și Mina Al-Ahmadi, au fost reluate după o întrerupere de patru luni.\n\n• **Aprovizionarea din Egipt și Turcia a înregistrat, de asemenea, creșteri sau reluări.** Prin terminalul Sidi Kerir, din Alexandria, au sosit 27.000 de tone din Egipt. Volumele expediate din Turcia au urcat de la 33.000 la 72.000 de tone. Aproximativ 40.000 de tone au fost distilat petrolier trimis din Mersin la rafinăria Rompetrol pentru procesare, iar alte 31.000 de tone de motorină, de origine indiană, au intrat prin terminalul Opet din Marmara.\n\n• **Livrările directe din India s-au redus în noiembrie.** Acestea au coborât de la 169.000 la 47.000 de tone. Pentru întregul interval ianuarie-noiembrie, Arabia Saudită s-a aflat pe primul loc între sursele de aprovizionare, cu 1,23 milioane de tone.\n\n• **Creșterea importurilor a avut loc pe fondul unor dificultăți maritime.** Riscurile pentru navele comerciale din Marea Neagră s-au intensificat, iar accesul la porturile ucrainene de pe Dunăre a fost afectat de restricții de navigație și de aglomerarea rutelor.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 215,
     "is_top_hero": false,
     "is_top_list": true
@@ -12487,7 +12492,7 @@
     "title_ro": "Primarul din Ciobanu, arestat preventiv într-un dosar de corupție",
     "lead_ro": "DNA susține că Tudorel Gurgu ar fi folosit combustibil cumpărat de primărie pentru ferma familiei și că soția și fiica sa ar fi fost plătite pentru locuri de muncă la o firmă a instituției, fără să lucreze. Primarul a fost plasat în arest preventiv, iar cele două rude și un expert contabil sunt cercetați sub control judiciar.",
     "content_ro": "• **Instanța a dispus arestarea preventivă a lui Tudorel Gurgu**, primarul comunei Ciobanu din județul Constanța, într-un dosar instrumentat de DNA. Edilul, soția și fiica sa fuseseră reținuți inițial pentru 24 de ore, iar ulterior procurorii au cerut măsuri preventive pentru persoanele cercetate. Gurgu conduce comuna din 2012.\n\n• **Anchetatorii afirmă că, timp de aproape trei ani, combustibil cumpărat din bani publici ar fi ajuns la ferma familiei primarului.** Cantitatea indicată depășește 100.000 de litri de motorină, evaluată la aproape 900.000 de lei. În dosar este menționat și un prejudiciu total estimat la 5,5 milioane de lei pentru instituția locală.\n\n• **Soția și fiica primarului ar fi fost angajate în 2020 la o societate aflată în subordinea primăriei, fără să se prezinte la serviciu, potrivit procurorilor.** Acestea ar fi încasat salarii, iar ancheta le vizează pentru complicitate la abuz în serviciu. Ambele au fost plasate sub control judiciar.\n\n• **Și un expert contabil este cercetat în cauză și se află sub control judiciar.** DNA susține că acesta ar fi întocmit o expertiză care nu a constatat pagube la bugetul local, deși documentele analizate ar fi indicat nereguli. Lui Gurgu i se impută, în formă continuată, abuz în serviciu, fals intelectual și delapidare; acuzațiile nu reprezintă o constatare definitivă a vinovăției.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 216,
     "is_top_hero": false,
     "is_top_list": true
@@ -12520,7 +12525,7 @@
     "title_ro": "Administraţia Trump consideră că Războiul din Liban s-a diminuat şi revocă statul protecţiei temporare a 11.000 de libanezi, care pot fi expulzaţi",
     "lead_ro": "Administraţia lui Donald Trump anunţă revocarea statutului de protecţie temporară (TPS) al unui număr de 11.000 de libanezi, apreciind că situaţia în sudul Libanului s-a stabilizat suficient cât să le…",
     "content_ro": "Administraţia lui Donald Trump anunţă revocarea statutului de protecţie temporară (TPS) al unui număr de 11.000 de libanezi, apreciind că situaţia în sudul Libanului s-a stabilizat suficient cât să le permită repatrierea, relatează AFP.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 217,
     "is_top_hero": false,
     "is_top_list": true
@@ -12563,7 +12568,7 @@
     "title_ro": "RMIT a creat un font menit să îngreuneze colectarea textelor de către AI",
     "lead_ro": "Universitatea RMIT din Melbourne a lansat Sans AI, un font conceput pentru a face mai dificilă prelucrarea automată a textelor. Instrumentul este disponibil gratuit ca extensie Chrome și poate fi folosit pentru texte de pe platforme web sau din PDF-uri înainte de publicare.",
     "content_ro": "• **Noul font al Universității RMIT din Melbourne urmărește să limiteze extragerea automată a textelor.** Lansat în această lună, Sans AI este descris de instituție ca fiind ușor de citit de oameni, dar mai greu de interpretat de sistemele de inteligență artificială.\n\n• **Metoda se bazează pe coduri asociate fiecărui document.** Caracterele sunt înlocuite cu secvențe ascunse, generate aleatoriu, iar fontul specific documentului le afișează sub forma literelor corecte. Procedeul prezentat de universitate este destinat să complice prelucrarea textului de către programe automate.\n\n• **Sans AI poate fi descărcat gratuit ca extensie pentru browserul Chrome.** Utilizatorii pot transforma conținutul unei pagini web sau al unui PDF înainte ca acesta să fie publicat online. Astfel, instrumentul este utilizabil în etapa de pregătire a materialului.\n\n• **Inițiativa apare pe fondul disputelor privind folosirea textelor online pentru antrenarea AI.** Extinderea serviciilor conversaționale a generat întrebări juridice și profesionale despre condițiile în care companiile tehnologice pot prelua volume mari de conținut pentru dezvoltarea modelelor.\n\n• **Lisa Waller consideră că fontul le poate oferi autorilor o cale de a refuza reutilizarea fără acord.** Decana adjunctă a Facultății de Media și Comunicare de la RMIT a susținut și necesitatea unei discuții mai ample despre consimțământ, calitatea de autor și proprietate în contextul inteligenței artificiale.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 218,
     "is_top_hero": false,
     "is_top_list": true
