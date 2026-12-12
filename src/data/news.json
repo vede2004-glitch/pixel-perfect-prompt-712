@@ -364,7 +364,7 @@
     "title_ro": "Peiu critică numirea lui Bușoi și bilanțul său din domeniul energiei",
     "lead_ro": "Senatorul AUR Petrișor Peiu a criticat PSD și PNL după numirea lui Cristian-Silviu Bușoi în fruntea Ministerului Energiei. Invocând activitatea acestuia ca secretar de stat, Peiu a reclamat investiții nefinalizate și scumpiri, formulând acuzații politice.",
     "content_ro": "• **Critici politice:** Peiu susține că PSD și PNL păstrează controlul asupra Ministerului Energiei, deși Bușoi a renunțat formal la statutul de membru al liberalilor. Senatorul a contestat și alegerea unui politician cu pregătire medicală pentru conducerea instituției.\n\n• **Perioada invocată:** Peiu a evaluat activitatea lui Bușoi ca secretar de stat între martie 2025 și decembrie 2026 și a afirmat că situația sectorului energetic s-a deteriorat în acel interval.\n\n• **Investiții și tarife:** Senatorul a reclamat că nu au fost construite noile centrale de la Turceni și Ișalnița, că proiectul de la Iernut întârzie de șapte ani și că planul Tarnița–Lăpuștești a fost abandonat. Potrivit cifrelor prezentate de Peiu, energia s-a scumpit cu 97% pe piața pentru ziua următoare, iar tariful pentru populație a crescut cu 52% în prima jumătate a lui 2026; el a descris majorarea ca fiind excepțională în UE.\n\n• **Debitul Dunării:** Peiu a legat nivelul redus al apei de dificultățile producției hidroenergetice. El a estimat debitul Dunării la intrarea în țară la 2.800 de metri cubi pe secundă, în comparație cu un nivel considerat normal de peste 5.100.\n\n• **Schimbare de personal și apartenență politică:** Potrivit lui Peiu, Dumitru Chisăliță a fost înlăturat în cursul săptămânii, iar Bușoi i-a luat locul. Senatorul a mai susținut că plecarea lui Bușoi din PNL a fost doar o formalitate și că acesta continuă linia politică anterioară; el a asociat acelei direcții și prejudiciile aduse mineritului și producerii energiei pe bază de cărbune.",
-    "importance_score": 655.0,
+    "importance_score": 648.0,
     "top_rank": 1,
     "is_top_hero": true,
     "is_top_list": true
@@ -2528,105 +2528,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_99f087f9e5",
-    "slug": "havazas-es-hofuvas-hetfo-estig-helyenkent-30-centi-hoval-99f087",
-    "tags": [
-      "vreme",
-      "ninsori",
-      "polei",
-      "viscol",
-      "anm"
-    ],
-    "fingerprint": "28bf0e7632adf692130a57dc845a313b",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/meteo/ninsori-polei-si-viscol-pana-luni-seara-anm-a-2578492.html",
-      "https://hotnews.ro/noi-avertizari-meteo-de-ninsori-polei-si-viscol-pana-luni-seara-2430099",
-      "https://stirileprotv.ro/stiri/vremea/un-nou-val-de-ninsori-si-ger-temperaturile-vor-cobori-pana-la-12-grade-cand-se-mai-incalzeste.html",
-      "https://stirileprotv.ro/stiri/vremea/vremea-azi-12-decembrie-temperaturile-scad-in-toata-tara-ninsori-si-viscol-la-munte.html",
-      "https://stirileprotv.ro/stiri/vremea/vremea-se-inrautateste-in-romania-anm-anunta-ninsori-polei-si-rafale-de-vant-puternice.html",
-      "https://www.cancan.ro/anm-a-actualizat-avertizarile-meteo-cod-portocaliu-de-viscol-vant-puternic-ninsori-si-polei-pana-duminica-21563715",
-      "https://www.digi24.ro/meteo/avertizare-de-la-meteorologi-unde-va-ninge-in-acest-weekend-stratul-de-zapada-ar-putea-ajunge-la-30-de-centimetri-4076459",
-      "https://www.mediafax.ro/social/vremea-se-inrautateste-in-romania-anm-anunta-polei-ninsori-si-vant-de-pana-la-100-km-h-la-munte-23858644"
-    ],
-    "category": "Bulvár",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 12,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "ANM a actualizat avertizările meteo! Cod portocaliu de viscol, vânt puternic, ninsori și polei până duminică",
-        "link": "https://www.cancan.ro/anm-a-actualizat-avertizarile-meteo-cod-portocaliu-de-viscol-vant-puternic-ninsori-si-polei-pana-duminica-21563715"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Un nou val de ninsori și ger. Temperaturile vor coborî până la -12 grade. Când se mai încălzește",
-        "link": "https://stirileprotv.ro/stiri/vremea/un-nou-val-de-ninsori-si-ger-temperaturile-vor-cobori-pana-la-12-grade-cand-se-mai-incalzeste.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Vremea azi, 12 decembrie. Temperaturile scad în toată țara. Ninsori și viscol la munte",
-        "link": "https://stirileprotv.ro/stiri/vremea/vremea-azi-12-decembrie-temperaturile-scad-in-toata-tara-ninsori-si-viscol-la-munte.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Vremea se înrăutățește în România. ANM anunță polei, ninsori și vânt de până la 100 km/h la munte",
-        "link": "https://www.mediafax.ro/social/vremea-se-inrautateste-in-romania-anm-anunta-polei-ninsori-si-vant-de-pana-la-100-km-h-la-munte-23858644"
-      },
-      {
-        "source": "Digi24",
-        "title": "Avertizare de la meteorologi: Unde va ninge în acest weekend. Stratul de zăpadă ar putea ajunge la 30 de centimetri",
-        "link": "https://www.digi24.ro/meteo/avertizare-de-la-meteorologi-unde-va-ninge-in-acest-weekend-stratul-de-zapada-ar-putea-ajunge-la-30-de-centimetri-4076459"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Ninsori, polei și viscol până luni seară. ANM a emis noi avertizări meteo: unde se va depune un strat de zăpadă de până la 30 de centimetri",
-        "link": "https://adevarul.ro/stiri-interne/meteo/ninsori-polei-si-viscol-pana-luni-seara-anm-a-2578492.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Vremea se înrăutățește în România. ANM anunță ninsori, polei și rafale de vânt puternice",
-        "link": "https://stirileprotv.ro/stiri/vremea/vremea-se-inrautateste-in-romania-anm-anunta-ninsori-polei-si-rafale-de-vant-puternice.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Noi avertizări meteo de ninsori, polei și viscol, până luni seară",
-        "link": "https://hotnews.ro/noi-avertizari-meteo-de-ninsori-polei-si-viscol-pana-luni-seara-2430099"
-      },
-      {
-        "source": "News.ro",
-        "title": "ANM - Polei, ninsori, strat de zăpadă şi intensificări ale vântului în toate regiunile, de vineri până duminică seară",
-        "link": "https://www.news.ro/eveniment/anm-polei-ninsori-strat-de-zapada-si-intensificari-ale-vantului-in-toate-regiunile-de-vineri-pana-duminica-seara-1922403411542026121023047524"
-      },
-      {
-        "source": "Digi24",
-        "title": "Meteorologii anunță vreme schimbătoare. Ce se va întâmpla după codurile galben și portocaliu de ninsori și viscol",
-        "link": "https://www.digi24.ro/meteo/meteorologii-anunta-vreme-schimbatoare-ce-se-va-intampla-dupa-codurile-galben-si-portocaliu-de-ninsori-si-viscol-4075113"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Vremea se strică în toată țara. Polei, ninsori și cod portocaliu de viscol puternic, până duminică seară",
-        "link": "https://hotnews.ro/vremea-se-strica-in-toata-tara-polei-ninsori-si-cod-portocaliu-de-viscol-puternic-pana-duminica-seara-2429000"
-      },
-      {
-        "source": "Maszol",
-        "title": "Hóvihar és viharos erejű szél várható hétfőig",
-        "link": "https://maszol.ro/belfold/Hovihar-es-viharos-ereju-szel-varhato-hetfoig"
-      }
-    ],
-    "published_at": 1797067341,
-    "title_hu": "Havazás és hófúvás hétfő estig, helyenként 30 centi hóval",
-    "lead_hu": "Az ANM december 14-én 20 óráig vegyes csapadékot és jegesedést jelez az ország északi felén, délen és középen pedig erősödhet a szél. A hegyekben akár 30 centiméter friss hó hullhat, a gerinceken a széllökések elérhetik a 100 km/órát.",
-    "content_hu": "• **Szombat 10 órától hétfő 20 óráig** az ország északi felén eső, havas eső vagy hó, helyenként pedig jegesedés várható. Délen és középen időszakosan 45–50 km/órás széllökések fordulhatnak elő.\n\n• **Szombaton 10 és 20 óra között** a Déli-Kárpátok nagy részén és az Apuseni-hegységben, 1600 méter felett 70–90 km/órás szél sodorhatja a havat. A jelzés szerint 5–10 liter csapadék hullhat négyzetméterenként.\n\n• **Szombat estétől hétfő estig** a hegyvidéken 10–30 centiméteres új hóréteg alakulhat ki. A Nyugati-Kárpátokban, valamint a Keleti-Kárpátok északi és középső részén 20–40 liter vízegyenértékű csapadékot várnak négyzetméterenként; más hegyi térségekben 5–15 liter lehet a mennyiség.\n\n• **A magashegységben hófúvásra is számítani kell:** 1500 méter felett a szél 70–90 km/órára erősödhet, a gerinceken pedig megközelítheti a 100 km/órát. Máramaros és Beszterce-Naszód megye alacsonyabban fekvő részein is 10–15 centiméter hó hullhat.\n\n• **Bukarestben is fagypont alá süllyedhet a hőmérséklet éjszaka.** Szombat és vasárnap hajnalára mínusz 4 és mínusz 2, illetve mínusz 2 és mínusz 1 fokot jeleznek; a nappali maximum szombaton 4, vasárnap 5–6, hétfőn 8–9 fok körül alakulhat.",
-    "title_ro": "Ninsori și viscol până luni seară, cu strat de zăpadă de până la 30 de centimetri",
-    "lead_ro": "ANM anunță precipitații mixte și risc de polei în jumătatea de nord a țării până luni, 14 decembrie, la ora 20:00, iar în sud și centru vântul se poate intensifica. La munte, stratul nou de zăpadă poate ajunge la 30 de centimetri, iar rafalele de pe creste se pot apropia de 100 km/h.",
-    "content_ro": "• **De sâmbătă, ora 10:00, până luni, la ora 20:00,** jumătatea de nord a țării poate avea ploaie, lapoviță sau ninsoare, cu depuneri locale de polei. În sud și centru, vântul va atinge temporar 45–50 km/h.\n\n• **Sâmbătă, între orele 10:00 și 20:00,** cea mai mare parte a Carpaților Meridionali și Munții Apuseni intră sub atenționare. La peste 1.600 de metri, rafalele de 70–90 km/h pot viscoli ninsoarea, în condițiile unor precipitații de 5–10 l/mp.\n\n• **De sâmbătă seară până luni seară,** ninsorile de la munte pot forma un strat nou de 10–30 de centimetri. În Carpații Occidentali și în nordul și centrul Carpaților Orientali sunt estimate cantități de 20–40 l/mp, echivalent în apă; în alte zone montane, valorile pot fi de 5–15 l/mp.\n\n• **La altitudini mari sunt posibile episoade de viscol:** peste 1.500 de metri, vântul poate ajunge la 70–90 km/h, iar pe creste, în jur de 100 km/h. În zonele joase din județele Maramureș și Bistrița-Năsăud sunt prognozați 10–15 centimetri de zăpadă.\n\n• **În București, minimele nocturne pot coborî sub pragul înghețului.** Pentru nopțile de sâmbătă și duminică sunt estimate valori de -4…-2, respectiv -2…-1 grad. Maximele vor fi de aproximativ 4 grade sâmbătă, 5–6 duminică și 8–9 grade luni.",
-    "importance_score": 133.0,
-    "top_rank": 14,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_f19824c7c0",
     "slug": "az-aur-a-hazautalasokhoz-ktne-a-diaspora-investeste-acasa-keretet-f19824",
     "tags": [
@@ -2727,6 +2628,105 @@
     "lead_ro": "AUR propune ca bugetul programului Diaspora Investește Acasă să ajungă la aproximativ 10% din banii trimiși în România de cetățenii aflați în străinătate. Specialiștii partidului susțin și revizuirea unor criterii de eligibilitate, precum și pregătirea de modele de proiecte și analize de piață pentru solicitanți.",
     "content_ro": "• **AUR cere majorarea bugetului programului în raport cu remitențele.** Propunerea formațiunii este ca finanțarea Diaspora Investește Acasă să reprezinte aproximativ o zecime din sumele transferate în România de românii din străinătate. Potrivit datelor invocate de partid, aceste transferuri au depășit 60 de miliarde de euro în circa 13 ani.\n\n• **Reprezentanții AUR consideră că regulile existente pot restrânge numărul beneficiarilor.** Între cerințe se află locuirea în străinătate cel puțin 12 luni din ultimele 18 și încadrarea firmei într-o vechime de cel mult trei ani. Sunt menționate și condițiile privind experiența profesională, contribuția proprie și continuarea activității timp de minimum trei ani.\n\n• **Partidul propune instrumente de sprijin pentru cei care pregătesc investiții.** Viitorii antreprenori ar putea primi modele de proiecte și studii de piață, menite să îi ajute să identifice oportunități și să își planifice afacerea.\n\n• **Lista domeniilor avute în vedere cuprinde activități variate.** AUR menționează construcțiile, producția la scară mică, serviciile auto, bunurile locale și artizanale, comerțul, alimentația publică, mentenanța și consultanța.\n\n• **AUR leagă revenirea în țară și de condițiile economice generale.** Formațiunea solicită stabilitate fiscală, reducerea birocrației și acces mai ușor la finanțare, indicând totodată salariile și calitatea serviciilor publice printre factorii care influențează decizia de întoarcere. În opinia sa, investițiile ar putea genera locuri de muncă și valorifica experiența acumulată în străinătate.",
     "importance_score": 130.0,
+    "top_rank": 14,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_99f087f9e5",
+    "slug": "havazas-es-hofuvas-hetfo-estig-helyenkent-30-centi-hoval-99f087",
+    "tags": [
+      "vreme",
+      "ninsori",
+      "polei",
+      "viscol",
+      "anm"
+    ],
+    "fingerprint": "28bf0e7632adf692130a57dc845a313b",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/meteo/ninsori-polei-si-viscol-pana-luni-seara-anm-a-2578492.html",
+      "https://hotnews.ro/noi-avertizari-meteo-de-ninsori-polei-si-viscol-pana-luni-seara-2430099",
+      "https://stirileprotv.ro/stiri/vremea/un-nou-val-de-ninsori-si-ger-temperaturile-vor-cobori-pana-la-12-grade-cand-se-mai-incalzeste.html",
+      "https://stirileprotv.ro/stiri/vremea/vremea-azi-12-decembrie-temperaturile-scad-in-toata-tara-ninsori-si-viscol-la-munte.html",
+      "https://stirileprotv.ro/stiri/vremea/vremea-se-inrautateste-in-romania-anm-anunta-ninsori-polei-si-rafale-de-vant-puternice.html",
+      "https://www.cancan.ro/anm-a-actualizat-avertizarile-meteo-cod-portocaliu-de-viscol-vant-puternic-ninsori-si-polei-pana-duminica-21563715",
+      "https://www.digi24.ro/meteo/avertizare-de-la-meteorologi-unde-va-ninge-in-acest-weekend-stratul-de-zapada-ar-putea-ajunge-la-30-de-centimetri-4076459",
+      "https://www.mediafax.ro/social/vremea-se-inrautateste-in-romania-anm-anunta-polei-ninsori-si-vant-de-pana-la-100-km-h-la-munte-23858644"
+    ],
+    "category": "Bulvár",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 12,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "ANM a actualizat avertizările meteo! Cod portocaliu de viscol, vânt puternic, ninsori și polei până duminică",
+        "link": "https://www.cancan.ro/anm-a-actualizat-avertizarile-meteo-cod-portocaliu-de-viscol-vant-puternic-ninsori-si-polei-pana-duminica-21563715"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Un nou val de ninsori și ger. Temperaturile vor coborî până la -12 grade. Când se mai încălzește",
+        "link": "https://stirileprotv.ro/stiri/vremea/un-nou-val-de-ninsori-si-ger-temperaturile-vor-cobori-pana-la-12-grade-cand-se-mai-incalzeste.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Vremea azi, 12 decembrie. Temperaturile scad în toată țara. Ninsori și viscol la munte",
+        "link": "https://stirileprotv.ro/stiri/vremea/vremea-azi-12-decembrie-temperaturile-scad-in-toata-tara-ninsori-si-viscol-la-munte.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Vremea se înrăutățește în România. ANM anunță polei, ninsori și vânt de până la 100 km/h la munte",
+        "link": "https://www.mediafax.ro/social/vremea-se-inrautateste-in-romania-anm-anunta-polei-ninsori-si-vant-de-pana-la-100-km-h-la-munte-23858644"
+      },
+      {
+        "source": "Digi24",
+        "title": "Avertizare de la meteorologi: Unde va ninge în acest weekend. Stratul de zăpadă ar putea ajunge la 30 de centimetri",
+        "link": "https://www.digi24.ro/meteo/avertizare-de-la-meteorologi-unde-va-ninge-in-acest-weekend-stratul-de-zapada-ar-putea-ajunge-la-30-de-centimetri-4076459"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Ninsori, polei și viscol până luni seară. ANM a emis noi avertizări meteo: unde se va depune un strat de zăpadă de până la 30 de centimetri",
+        "link": "https://adevarul.ro/stiri-interne/meteo/ninsori-polei-si-viscol-pana-luni-seara-anm-a-2578492.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Vremea se înrăutățește în România. ANM anunță ninsori, polei și rafale de vânt puternice",
+        "link": "https://stirileprotv.ro/stiri/vremea/vremea-se-inrautateste-in-romania-anm-anunta-ninsori-polei-si-rafale-de-vant-puternice.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Noi avertizări meteo de ninsori, polei și viscol, până luni seară",
+        "link": "https://hotnews.ro/noi-avertizari-meteo-de-ninsori-polei-si-viscol-pana-luni-seara-2430099"
+      },
+      {
+        "source": "News.ro",
+        "title": "ANM - Polei, ninsori, strat de zăpadă şi intensificări ale vântului în toate regiunile, de vineri până duminică seară",
+        "link": "https://www.news.ro/eveniment/anm-polei-ninsori-strat-de-zapada-si-intensificari-ale-vantului-in-toate-regiunile-de-vineri-pana-duminica-seara-1922403411542026121023047524"
+      },
+      {
+        "source": "Digi24",
+        "title": "Meteorologii anunță vreme schimbătoare. Ce se va întâmpla după codurile galben și portocaliu de ninsori și viscol",
+        "link": "https://www.digi24.ro/meteo/meteorologii-anunta-vreme-schimbatoare-ce-se-va-intampla-dupa-codurile-galben-si-portocaliu-de-ninsori-si-viscol-4075113"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Vremea se strică în toată țara. Polei, ninsori și cod portocaliu de viscol puternic, până duminică seară",
+        "link": "https://hotnews.ro/vremea-se-strica-in-toata-tara-polei-ninsori-si-cod-portocaliu-de-viscol-puternic-pana-duminica-seara-2429000"
+      },
+      {
+        "source": "Maszol",
+        "title": "Hóvihar és viharos erejű szél várható hétfőig",
+        "link": "https://maszol.ro/belfold/Hovihar-es-viharos-ereju-szel-varhato-hetfoig"
+      }
+    ],
+    "published_at": 1797067341,
+    "title_hu": "Havazás és hófúvás hétfő estig, helyenként 30 centi hóval",
+    "lead_hu": "Az ANM december 14-én 20 óráig vegyes csapadékot és jegesedést jelez az ország északi felén, délen és középen pedig erősödhet a szél. A hegyekben akár 30 centiméter friss hó hullhat, a gerinceken a széllökések elérhetik a 100 km/órát.",
+    "content_hu": "• **Szombat 10 órától hétfő 20 óráig** az ország északi felén eső, havas eső vagy hó, helyenként pedig jegesedés várható. Délen és középen időszakosan 45–50 km/órás széllökések fordulhatnak elő.\n\n• **Szombaton 10 és 20 óra között** a Déli-Kárpátok nagy részén és az Apuseni-hegységben, 1600 méter felett 70–90 km/órás szél sodorhatja a havat. A jelzés szerint 5–10 liter csapadék hullhat négyzetméterenként.\n\n• **Szombat estétől hétfő estig** a hegyvidéken 10–30 centiméteres új hóréteg alakulhat ki. A Nyugati-Kárpátokban, valamint a Keleti-Kárpátok északi és középső részén 20–40 liter vízegyenértékű csapadékot várnak négyzetméterenként; más hegyi térségekben 5–15 liter lehet a mennyiség.\n\n• **A magashegységben hófúvásra is számítani kell:** 1500 méter felett a szél 70–90 km/órára erősödhet, a gerinceken pedig megközelítheti a 100 km/órát. Máramaros és Beszterce-Naszód megye alacsonyabban fekvő részein is 10–15 centiméter hó hullhat.\n\n• **Bukarestben is fagypont alá süllyedhet a hőmérséklet éjszaka.** Szombat és vasárnap hajnalára mínusz 4 és mínusz 2, illetve mínusz 2 és mínusz 1 fokot jeleznek; a nappali maximum szombaton 4, vasárnap 5–6, hétfőn 8–9 fok körül alakulhat.",
+    "title_ro": "Ninsori și viscol până luni seară, cu strat de zăpadă de până la 30 de centimetri",
+    "lead_ro": "ANM anunță precipitații mixte și risc de polei în jumătatea de nord a țării până luni, 14 decembrie, la ora 20:00, iar în sud și centru vântul se poate intensifica. La munte, stratul nou de zăpadă poate ajunge la 30 de centimetri, iar rafalele de pe creste se pot apropia de 100 km/h.",
+    "content_ro": "• **De sâmbătă, ora 10:00, până luni, la ora 20:00,** jumătatea de nord a țării poate avea ploaie, lapoviță sau ninsoare, cu depuneri locale de polei. În sud și centru, vântul va atinge temporar 45–50 km/h.\n\n• **Sâmbătă, între orele 10:00 și 20:00,** cea mai mare parte a Carpaților Meridionali și Munții Apuseni intră sub atenționare. La peste 1.600 de metri, rafalele de 70–90 km/h pot viscoli ninsoarea, în condițiile unor precipitații de 5–10 l/mp.\n\n• **De sâmbătă seară până luni seară,** ninsorile de la munte pot forma un strat nou de 10–30 de centimetri. În Carpații Occidentali și în nordul și centrul Carpaților Orientali sunt estimate cantități de 20–40 l/mp, echivalent în apă; în alte zone montane, valorile pot fi de 5–15 l/mp.\n\n• **La altitudini mari sunt posibile episoade de viscol:** peste 1.500 de metri, vântul poate ajunge la 70–90 km/h, iar pe creste, în jur de 100 km/h. În zonele joase din județele Maramureș și Bistrița-Năsăud sunt prognozați 10–15 centimetri de zăpadă.\n\n• **În București, minimele nocturne pot coborî sub pragul înghețului.** Pentru nopțile de sâmbătă și duminică sunt estimate valori de -4…-2, respectiv -2…-1 grad. Maximele vor fi de aproximativ 4 grade sâmbătă, 5–6 duminică și 8–9 grade luni.",
+    "importance_score": 128.0,
     "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
@@ -3018,7 +3018,7 @@
     "title_ro": "Disputa dintre USR și PSD continuă după avizul Comisiei de la Veneția",
     "lead_ro": "Comisia de la Veneția a recomandat în unanimitate revizuirea prevederii legislative care a dus la pierderea mandatului de primar al lui Dominic Fritz. USR a criticat reacția PSD față de instituția europeană, iar social-democrații au contestat atât sesizarea, cât și imparțialitatea raportului.",
     "content_ro": "• **Comisia de la Veneția a recomandat revizuirea prevederii contestate.** Avizul unanim vizează un amendament la Legea integrității, aplicat în cazul căruia Dominic Fritz și-a pierdut mandatul de primar al Timișoarei. Recomandarea a readus în prim-plan disputa politică privind această regulă.\n\n• **USR a acuzat PSD că pune sub semnul întrebării credibilitatea instituției.** Formațiunea a susținut că social-democrații contestă concluziile experților europeni deoarece nu sunt de acord cu evaluarea acestora. USR a afirmat că criticile formulate în România sunt în contradicție cu imaginea proeuropeană pe care PSD o promovează la nivel european.\n\n• **USR a cerut modificarea legii în Parlament și scuze publice.** Partidul le-a solicitat social-democraților să își recunoască greșeala, să sprijine schimbarea prevederii și să își ceară scuze locuitorilor din Timișoara și altor comunități afectate. Ministrul Justiției, Radu Marinescu, participase anterior la dezbaterea Comisiei.\n\n• **PSD a criticat sesizarea făcută de USR și PNL.** Social-democrații au susținut că demersul urmărea protejarea interesului politic al lui Fritz și putea pune în pericol fondurile europene destinate României. Totodată, PSD a contestat imparțialitatea raportului, invocând modul în care a fost desemnată reprezentanta României, Iuliana Scântei.\n\n• **Finanțarea prin PNRR și situația juridică a lui Fritz au alimentat schimbul de acuzații.** PSD a menționat riscul pierderii a 770 de milioane de euro și a afirmat că legea fusese validată anterior de Curtea Constituțională și de Comisia Europeană. Acestea sunt susținerile social-democraților; recomandarea Comisiei de la Veneția privește revizuirea prevederii legislative.",
-    "importance_score": 118.0,
+    "importance_score": 113.0,
     "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
@@ -4699,6 +4699,59 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_9f4da39fd0",
+    "slug": "ejszakai-alkoholarusitasi-korlatozas-lep-eletbe-lengyelorszagban-9f4da3",
+    "tags": [
+      "polonia",
+      "alcool",
+      "restrictii",
+      "sanatate-publica"
+    ],
+    "fingerprint": "0cd8ca3fb3b8200306cfdbb06ace2db6",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/international/polonia-interzice-vanzarea-de-alcool-noaptea-ce-prevede-noua-lege-promulgata-de-presedintele-nawrocki.html",
+      "https://www.mediafax.ro/externe/o-tara-din-ue-interzice-vanzarea-de-alcool-in-magazine-pe-timpul-noptii-la-nivel-national-nici-publicitatea-la-bauturile-alcoolice-nu-va-mai-fi-permisa-23858527",
+      "https://www.news.ro/externe/vanzarea-de-alcool-devine-interzisa-pe-timp-de-noapte-in-polonia-1922400712002026121423050374"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "O țară din UE interzice vânzarea de alcool în magazine pe timpul nopții, la nivel național. Nici publicitatea la băuturile alcoolice nu va mai fi permisă",
+        "link": "https://www.mediafax.ro/externe/o-tara-din-ue-interzice-vanzarea-de-alcool-in-magazine-pe-timpul-noptii-la-nivel-national-nici-publicitatea-la-bauturile-alcoolice-nu-va-mai-fi-permisa-23858527"
+      },
+      {
+        "source": "News.ro",
+        "title": "Vânzarea de alcool devine interzisă pe timp de noapte în Polonia",
+        "link": "https://www.news.ro/externe/vanzarea-de-alcool-devine-interzisa-pe-timp-de-noapte-in-polonia-1922400712002026121423050374"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Polonia interzice vânzarea de alcool noaptea. Ce prevede noua lege promulgată de președintele Nawrocki",
+        "link": "https://stirileprotv.ro/stiri/international/polonia-interzice-vanzarea-de-alcool-noaptea-ce-prevede-noua-lege-promulgata-de-presedintele-nawrocki.html"
+      },
+      {
+        "source": "RFI România",
+        "title": "Polonia interzice vânzarea de alcool în magazine pe timp de noapte",
+        "link": "https://www.rfi.fr/ro/europa/20261212-polonia-interzice-v%C3%A2nzarea-de-alcool-%C3%AEn-magazine-pe-timpul-nop%C8%9Bii"
+      }
+    ],
+    "published_at": 1797080428,
+    "title_hu": "Éjszakai alkoholárusítási korlátozás lép életbe Lengyelországban",
+    "lead_hu": "Karol Nawrocki lengyel elnök kihirdette azt a törvényt, amely országosan korlátozza az alkohol éjszakai értékesítését, és tiltja az alkoholreklámok, illetve bizonyos árakciók jelentős részét. A szabályozás 2027 júniusában lép hatályba.",
+    "content_hu": "• **Az üzletekben este 10 és reggel 6 között nem lehet majd alkoholt vásárolni** a 2027 júniusában életbe lépő országos rendelkezés alapján. A vendéglátóhelyeken történő kiszolgálásra és a repülőterekre nem terjed ki a korlátozás.\n\n• **A helyi önkormányzatok hosszabb tiltási időszakot is meghatározhatnak:** döntésükkel akár este 9-től reggel 9-ig korlátozhatják az üzletek alkoholértékesítését.\n\n• **A törvény az alkohol reklámozását és egyes promócióit is korlátozza.** A reklámtilalom alól kivételt kaphatnak a szaküzletek, a nagykereskedők és a kézműves sör előállítói; egyes borászati oktatási és kulturális turisztikai rendezvények szintén mentességet élvezhetnek. A mennyiséghez kötött árkedvezmények is tiltottá válnak.\n\n• **Lengyelország több nagyvárosában már működik éjszakai értékesítési tilalom.** Varsó, Krakkó, Wrocław és Gdańsk is bevezetett hasonló korlátozást; a közölt adatok szerint Krakkóban és Wrocławban ezt követően kevesebb, alkoholfogyasztással összefüggő rendőri intézkedésre volt szükség.\n\n• **Az elnök a közegészségügyi terhekkel indokolta az új szabályokat.** A hivatkozott becslések évente 15 ezer, közvetlenül az alkoholfogyasztáshoz kapcsolódó halálesetet és további 35 ezer közvetett halálesetet jeleznek. A 37 milliós országban mintegy 900 ezer ember lehet alkoholfüggő.",
+    "title_ro": "Polonia va limita vânzarea nocturnă de alcool la nivel național",
+    "lead_ro": "Președintele Karol Nawrocki a promulgat o lege care restricționează vânzarea de alcool în timpul nopții și limitează publicitatea și anumite promoții. Noile prevederi urmează să se aplice din iunie 2027.",
+    "content_ro": "• **Magazinele nu vor mai putea vinde alcool între orele 22:00 și 06:00**, potrivit legii care intră în vigoare în iunie 2027. Restricția nu se aplică servirii în restaurante și baruri, iar aeroporturile sunt exceptate.\n\n• **Autoritățile locale vor putea stabili un interval mai lung de interdicție.** Dacă decid astfel, vânzarea în magazine poate fi oprită de la ora 21:00 până la ora 09:00.\n\n• **Legea introduce și restricții privind promovarea băuturilor alcoolice.** Publicitatea va fi interzisă, cu excepții pentru anumite magazine specializate, angrosiști și producători artizanali de bere. Unele manifestări de educație enologică și turism cultural pot beneficia, de asemenea, de derogări. Vor fi oprite și anumite promoții bazate pe cantitatea cumpărată.\n\n• **Mai multe orașe poloneze aplică deja măsuri similare în timpul nopții.** Printre acestea se numără Varșovia, Cracovia, Wrocław și Gdańsk. Datele citate pentru Cracovia și Wrocław arată că după introducerea restricțiilor au scăzut intervențiile poliției legate de incidente asociate consumului de alcool.\n\n• **Președintele a invocat consecințele consumului de alcool asupra sănătății și societății.** Estimările prezentate indică anual 15.000 de decese atribuite direct alcoolului și alte 35.000 asociate indirect. Numărul persoanelor dependente este evaluat la aproximativ 900.000, într-o țară cu 37 de milioane de locuitori.",
+    "importance_score": 55.0,
+    "top_rank": 43,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_64ecb677e4",
     "slug": "a-roman-pnrr-forrasok-8688-szazaleka-erkezhet-meg-217-milliard-euro-kifizeteset--64ecb6",
     "tags": [
@@ -4753,7 +4806,7 @@
     "lead_ro": "Comisia Europeană a considerat că 29 de jaloane și ținte din cererile României pentru PNRR nu au fost îndeplinite satisfăcător și a suspendat termenul de plată pentru 2,17 miliarde de euro. Măsura nu este definitivă, iar autoritățile române au două luni pentru a transmite explicații și documente justificative.",
     "content_ro": "• **Comisia Europeană a suspendat termenul de plată pentru 2,17 miliarde de euro** după evaluarea cererilor de plată cu numerele 5 și 6 depuse de România. Suma reprezintă 24,93% din valoarea totală solicitată prin aceste două cereri.\n\n• **Evaluarea europeană a identificat 29 de jaloane și ținte considerate neîndeplinite satisfăcător.** România a transmis cererile la 15 august și 30 septembrie 2026. Suspendarea termenului de plată nu echivalează, deocamdată, cu retragerea definitivă a banilor.\n\n• **Autoritățile române au la dispoziție două luni pentru a răspunde constatărilor.** În acest interval, pot trimite observații și documente care să susțină îndeplinirea jaloanelor și să clarifice motivele invocate de Comisie pentru suma pusă în așteptare.\n\n• **Pentru celelalte sume este pregătită o propunere de plată de 6,53 miliarde de euro.** După scăderea prefinanțării de 2,27 miliarde de euro deja primite, plata netă estimată este de 4,26 miliarde. Proiectele de acte urmează să fie prezentate comitetului care asistă Comisia Europeană.\n\n• **Totalul încasărilor României din PNRR ar urma să ajungă la 17,47 miliarde de euro.** Valoarea include prefinanțarea și corespunde cu 86,88% din alocarea totală de 20,11 miliarde de euro. Plata celor 2,17 miliarde suspendate depinde de clarificările pe care le va analiza Comisia.",
     "importance_score": 55.0,
-    "top_rank": 43,
+    "top_rank": 44,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4813,7 +4866,7 @@
     "lead_ro": "Răzvan Brăzdău, primarul comunei Moravița din județul Timiș, a inițiat o colectă pentru sprijinirea locuitorilor din Barič, Serbia. Exploziile de la o fabrică de explozivi s-au produs în 12 decembrie, iar relatările inițiale indicau peste 700 de răniți.",
     "content_ro": "• **Explozii au avut loc în zorii zilei de 12 decembrie, în localitatea Barič.** Așezarea se află la sud-vest de Belgrad, iar deflagrațiile s-au produs la o unitate care fabrica explozivi. Relatările locale au menționat că detonării inițiale, de intensitate mare, i-au urmat altele mai mici.\n\n• **Bilanțul comunicat în primele relatări depășea 700 de persoane rănite.** Autoritățile au dispus evacuarea localității, invocând pericolul unor noi explozii. La acel moment, cauza deflagrației inițiale nu era cunoscută.\n\n• **Primarul din Moravița a pornit o acțiune de sprijin pentru comunitatea sârbă.** Răzvan Brăzdău i-a îndemnat pe cei care doresc să ajute să contribuie financiar. Colectarea este organizată cu implicarea parohiei ortodoxe din comuna timișeană.\n\n• **Părintele Pavel și Viorel Mangea au fost indicați drept persoane de contact.** Cei interesați de donații se pot adresa acestora pentru informații despre modalitățile de contribuție, potrivit anunțului primarului. Detaliile colectei au fost făcute publice în mesajul local.\n\n• **Efectele exploziilor au fost resimțite și în județul Timiș.** Relatările au menționat că zgomotul și undele de șoc au ajuns până la Timișoara și în alte localități din zonă. Oficialii sârbi au luat în calcul posibilitatea unor decese, însă informațiile disponibile atunci nu confirmau existența acestora.",
     "importance_score": 53.0,
-    "top_rank": 44,
+    "top_rank": 45,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4873,7 +4926,7 @@
     "lead_ro": "O persoană a murit, iar alta a fost rănită într-un atac armat produs vineri în fața Centrului Islamic Dawah din Milwaukee. Suspectul, în vârstă de 19 ani și încă neidentificat public, a decedat la spital după ce a fost împușcat de un martor înarmat.",
     "content_ro": "• **Atacul s-a soldat cu un mort și un rănit** în fața Centrului Islamic Dawah, aflat în nordul orașului Milwaukee. În acel moment se încheia rugăciunea de vineri după-amiază, iar în clădire se aflau numeroși credincioși.\n\n• **Suspectul a venit cu mașina și a deschis focul** asupra unor persoane aflate în exteriorul centrului. Potrivit succesiunii prezentate de poliție, a rănit mai întâi o persoană, apoi a împușcat mortal o a doua victimă. Persoana rănită primește îngrijiri la spital.\n\n• **Un martor înarmat l-a oprit pe suspect.** Acesta l-a împușcat pe tânărul de 19 ani, care a murit ulterior la spital din cauza rănilor. Poliția nu i-a făcut publică identitatea, iar șeful instituției a descris incidentul drept un atac îndreptat împotriva comunității musulmane.\n\n• **O înregistrare de 39 de secunde distribuită online** îl surprinde pe presupusul atacator trăgând asupra a două persoane și transmițând imaginile în direct. La fața locului au fost găsite mai multe arme, inclusiv puști și încărcătoare, precum și o vestă antiglonț cu un simbol nazist.\n\n• **O parte dintre cei aflați în clădire s-au adăpostit.** Un reprezentant al unei organizații islamice locale a relatat că unii credincioși s-au încuiat în toalete. Consiliul pentru Relații Americano-Islamice a legat caracterul previzibil al atacului de intensificarea amenințărilor la adresa instituțiilor musulmane; autoritățile continuă ancheta.",
     "importance_score": 53.0,
-    "top_rank": 45,
+    "top_rank": 46,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4922,7 +4975,7 @@
     "lead_ro": "Manifestații sunt anunțate în 40 de localități germane după alegerea unui politician AfD în funcția de premier al landului Saxonia-Anhalt. Campact estimează o participare de peste 100.000 de persoane, iar printre revendicări se află demararea procedurilor pentru interzicerea partidului.",
     "content_ro": "• **Alegerea unui politician AfD la conducerea landului a determinat organizarea protestelor.** Pentru sâmbătă sunt anunțate manifestații în mai multe orașe din Germania, după ce un reprezentant al partidului Alternativa pentru Germania a devenit primul premier regional al formațiunii. Campact estimează că peste 100.000 de oameni ar putea participa la acțiuni în 40 de locuri.\n\n• **O parte dintre organizatori cere inițierea demersurilor pentru interzicerea AfD.** La pregătirea manifestațiilor contribuie biserici, activiști pentru democrație și organizații care sprijină refugiații. Christoph Bautz, directorul executiv al Campact, a spus că revenirea extremei drepte în funcții guvernamentale, pentru prima dată după 1945, este un motiv de îngrijorare.\n\n• **Protestele sunt prevăzute atât în orașe mari, cât și în capitala landului.** Printre localitățile menționate se numără Berlin, Hamburg, München, Düsseldorf, Dortmund și Leipzig, alături de Magdeburg. În capitala federală, organizatorii așteaptă zeci de mii de persoane la Poarta Brandenburg, sâmbătă după-amiază.\n\n• **La manifestația din Berlin sunt anunțați vorbitori din politică și din societatea civilă.** Lista include liderul Verzilor Felix Banaszak, secretarul general al SPD Tim Klüssendorf, politiciana berlineză Die Linke Elif Eralp, activista pentru climă Luisa Neubauer și jurnalista Carolin Emcke. Sunt așteptați să ia cuvântul și reprezentanți ai bisericilor și ai CDU.\n\n• **Apelul organizatorilor vizează o opoziție politică și socială extinsă.** Aceștia îndeamnă partidele, mediul de afaceri și societatea să se opună guvernării AfD în Saxonia-Anhalt. Mesajul este legat de noua situație politică din land, în urma ocupării funcției de premier regional de către un reprezentant al formațiunii.",
     "importance_score": 50.0,
-    "top_rank": 46,
+    "top_rank": 47,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -4970,7 +5023,7 @@
     "lead_ro": "Natalie Ester a precizat că apartenența la conducerea Institutului Cultural Român nu este remunerată și nu îi schimbă locul de muncă. Concursul pentru conducerea Teatrului Evreiesc de Stat urmează să fie reluat după admiterea contestațiilor.",
     "content_ro": "• **Rolul lui Natalie Ester în conducerea ICR nu presupune plată sau schimbarea locului de muncă.** Actrița a explicat că atribuțiile includ participarea la discuții și votarea proiectelor culturale. Ea a subliniat că această numire este distinctă de concursul pentru conducerea Teatrului Evreiesc de Stat. Mandatul a fost stabilit să înceapă la 11 decembrie.\n\n• **Procedura de selecție pentru teatrul bucureștean va fi organizată din nou.** Primăria Capitalei a informat că organismul care a analizat contestațiile le-a admis, ceea ce a dus la reluarea concursului. Ester a solicitat o clarificare oficială privind motivele deciziei și data la care va avea loc noua selecție.\n\n• **Notele prezentate în presă o plasează pe Ester pe primul loc.** După cele două probe, actrița ar fi obținut 8,61 puncte. Andrei Munteanu, managerul interimar al teatrului, ar fi primit 7,98 puncte, iar dosarul candidatei Andreea Chindriș nu ar fi fost admis.\n\n• **Decizia de reluare a concursului a generat întrebări privind transparența.** Tudor Chirilă a cerut Primăriei Capitalei documente și explicații despre hotărâre. Primarul general Ciprian Ciucu a anunțat că, în săptămâna următoare, vor fi publicate înregistrările concursurilor pentru posturile de manager la teatrele din București.\n\n• **Calendarul noii selecții nu este încă precizat în informațiile publicate.** Ester a cerut detalii despre modul în care au fost soluționate contestațiile și despre următorii pași ai procedurii. Rămân de comunicat atât justificarea completă a reluării, cât și programul concursului.",
     "importance_score": 50.0,
-    "top_rank": 47,
+    "top_rank": 48,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5031,7 +5084,7 @@
     "lead_ro": "Raportul campaniei lui Dacian Cioloș arată că demersurile diplomatice desfășurate timp de opt luni au costat 898.313 lei din fonduri publice. România intenționează să continue candidatura pentru conducerea Francofoniei în 2027, iar documentul menționează și programe de burse pentru tineri din Africa și alte regiuni.",
     "content_ro": "• **Campania finanțată din bani publici a costat 898.313 lei.** Administrația Prezidențială a alocat 438.746,12 lei, iar Ministerul Afacerilor Externe 459.566,88 lei. Calculul pentru cele opt luni de activitate diplomatică exclude cheltuielile obișnuite ale statului pentru Francofonie, care ar fi existat și fără candidatură.\n\n• **Candidatura lui Cioloș a primit sprijinul explicit a cel puțin 30 dintre cei 53 de membri cu drept de vot.** Raportul prezintă patru direcții de rezultat: obținerea susținerii politice, promovarea propunerilor României, sporirea vizibilității și credibilității țării și relansarea legăturilor bilaterale cu state din Africa și Asia.\n\n• **România a susținut schimbări în modul de funcționare al Francofoniei.** Printre ideile promovate s-au aflat reforma conducerii organizației, dezvoltarea componentei economice și creșterea relevanței sale pentru tineri. Potrivit raportului, divergențele politice dintre membri au împiedicat stabilirea unui consens asupra viitorului secretar general.\n\n• **Până la 1.709 de tineri africani ar putea primi burse pentru studii în România.** Finanțarea este asigurată de universitățile românești, la inițiativa Consiliului Național al Rectorilor și în colaborare cu Uniunea Africană. Un alt program prevede 100 de burse pentru tineri din Asia de Sud-Est, Caraibe și Oceania.\n\n• **România va relua campania pentru funcția de secretar general în 2027.** Inițiativa a fost sprijinită și de sectorul privat, prin contribuții gratuite: OMA Vision a oferit servicii de strategie și comunicare, Arta Grafică a realizat materiale promoționale, Apidava a furnizat produse pentru protocol, iar Steluța Popescu a realizat fotografii.",
     "importance_score": 50.0,
-    "top_rank": 48,
+    "top_rank": 49,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5086,7 +5139,7 @@
     "lead_ro": "Un camion care transporta paleți a ars sâmbătă după-amiază în zona localității Cornu, județul Prahova, pe DN1. Focul a afectat cabina, însă încărcătura a fost salvată, iar circulația în zonă s-a desfășurat cu dificultate în timpul intervenției.",
     "content_ro": "• **Cabina camionului a fost cuprinsă de flăcări** sâmbătă după-amiază, pe DN1, în apropiere de Cornu, județul Prahova. Vehiculul transporta paleți pe ruta dintre Ploiești și Brașov.\n\n• **Încărcătura a fost salvată de pompieri.** Echipajele au stins incendiul înainte ca acesta să se extindă la paleți, reducând astfel pagubele. Nu au fost raportate persoane rănite în urma incidentului.\n\n• **Traficul pe DN1 a fost afectat pe durata intervenției.** Circulația a fost oprită inițial, iar ulterior șoferii au putut traversa zona cu dificultate. După stingerea incendiului, deplasarea a fost reluată, însă traficul a rămas îngreunat în apropierea locului evenimentului.\n\n• **O problemă termică în zona motorului este considerată cauza probabilă.** Potrivit informațiilor transmise de ISU Prahova, scurgerile de lichide combustibile ar fi putut contribui la izbucnirea focului. Detașamentul din Câmpina a trimis două autospeciale de stingere, un echipaj SMURD și un vehicul de primă intervenție și comandă.",
     "importance_score": 48.0,
-    "top_rank": 49,
+    "top_rank": 50,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5141,7 +5194,7 @@
     "lead_ro": "Naționala feminină a României joacă împotriva Ungariei sâmbătă, 12 decembrie, de la ora 18:30, la BT Arena din Cluj-Napoca, în grupa principală a Campionatului European. În aceeași seară, suporterii pot întâlni foste jucătoare ale reprezentativei și pot obține autografe în Fan Zone, începând cu ora 20:30.",
     "content_ro": "• **Meciul România–Ungaria se dispută sâmbătă, la Cluj-Napoca.** Partida începe la ora 18:30, în BT Arena, și contează pentru grupa principală. România vine după înfrângerea cu Danemarca, scor 29–35, iar Ungaria după victoria cu Spania, scor 32–24; înaintea duelului, maghiarele aveau două puncte, iar româncele niciunul.\n\n• **Un succes ar menține deschise mai multe obiective pentru România.** Primele două echipe din grupă avansează în semifinale, iar o victorie ar păstra și posibilitatea ca echipa română să lupte la Katowice pentru locurile 5–6.\n\n• **Foste și actuale jucătoare ale României se întâlnesc cu fanii.** Evenimentul din Fan Zone începe la 20:30 și include o sesiune de autografe. Sunt anunțate opt foste internaționale: Mariana Tîrcă, Oana Chirilă Ţiplea, Valentina Ardean-Elisei, Carmen Amariei, Narcisa Lecuşanu, Adriana Nechita, Florina Chintoan și Mihaela Tivadar; li se alătură sportive din lotul actual.\n\n• **Programul include imagini dintr-un documentar despre Narcisa Lecuşanu.** Materialul prezintă etape din parcursul său, de la primele antrenamente din Bacău până la medalia de argint obținută cu România la Mondialul din 2005.\n\n• **România mai are două partide în grupa principală.** Luni, 14 decembrie, de la 16:00, joacă împotriva Muntenegrului, apoi marți, 15 decembrie, de la 21:00, întâlnește Spania. Tot sâmbătă, la BT Arena, Muntenegru și Spania se înfruntă la 16:00, iar Danemarca și Norvegia la 21:00. România–Ungaria este transmis de Pro Arena și poate fi urmărit online pe VOYO.",
     "importance_score": 48.0,
-    "top_rank": 50,
+    "top_rank": 51,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5196,7 +5249,7 @@
     "lead_ro": "Deflagrațiile de la complexul industrial Prva Iskra din Barič s-au soldat cu victime și sute de răniți. Informațiile suplimentare precizează că Serbia are statut de țară candidată la aderarea la UE, iar Ursula von der Leyen a confirmat disponibilitatea Uniunii de a acorda sprijin.",
     "content_ro": "• **Exploziile au afectat complexul Prva Iskra** în zorii zilei de sâmbătă, în zona aflată la sud-vest de Belgrad. Detonarea inițială a fost urmată de altele, iar zgomotul s-a auzit la câțiva kilometri distanță.\n\n• **În prima etapă a intervenției, centrul de urgență din Belgrad a primit aproximativ 300 de pacienți.** Medicul Vladimir Arsenijević a spus că, în cei 30 de ani de activitate, nu s-a mai confruntat cu un număr comparabil de cazuri și a subliniat importanța stabilirii priorităților de tratament.\n\n• **Autoritățile au raportat decese și sute de persoane rănite.** Exploziile au avariat locuințe din apropiere, iar incendiul izbucnit ulterior s-a extins la o altă fabrică și la o parcare pentru camioane.\n\n• **Ursula von der Leyen a transmis compasiune celor afectați** și a anunțat că Europa este pregătită să ofere Serbiei ajutorul necesar. Serbia este stat candidat la aderarea la Uniunea Europeană.\n\n• **Locuitorii din zona expusă riscurilor au fost evacuați**, în timp ce autoritățile au avertizat asupra posibilității unor noi explozii. Detonațiile au fost auzite și în vestul României, iar primarul din Moravița a lansat o colectă pentru persoanele afectate din Barič.",
     "importance_score": 48.0,
-    "top_rank": 51,
+    "top_rank": 52,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5250,7 +5303,7 @@
     "lead_ro": "Parlamentul georgian a adoptat, în ultima lectură, interdicția totală a serviciilor de maternitate surogat. Legea prevede pedepse de până la șase ani de închisoare, iar susținătorii măsurii au invocat riscurile de trafic de persoane și exploatare.",
     "content_ro": "• **Interdicția a fost aprobată joi, în a treia și ultima lectură.** Măsura vizează eliminarea serviciilor de maternitate surogat pe întreg teritoriul Georgiei, iar legea poate sancționa încălcările cu până la șase ani de închisoare.\n\n• **Irakli Kirtskhalia, liderul majorității parlamentare a partidului de guvernământ Visul Georgian, a prezentat inițiativa.** Proiectul a fost lansat luna trecută, după consultări cu Biserica Ortodoxă Georgiană, instituție cu influență importantă în viața publică a țării.\n\n• **Susținătorii măsurii au invocat traficul de persoane și posibila exploatare a femeilor și copiilor.** În ultimele săptămâni, decizia a fost dezbătută de politicieni, specialiști în fertilitate și femei care au fost mame surogat.\n\n• **Maternitatea surogat era legală în Georgia din 1997.** Sectorul s-a extins după începutul războiului din Ucraina: Ucraina fusese anterior o destinație importantă, iar conflictul i-a determinat pe cei interesați să caute servicii în alte state.\n\n• **Georgia are aproximativ 3,8 milioane de locuitori și statut de țară candidată la UE, însă negocierile de aderare sunt practic blocate.** Bruxelles-ul leagă situația de regresul reformelor democratice din ultimii ani. Practica este interzisă în mai multe state membre și rămâne controversată, inclusiv în dezbaterile despre drepturile femeilor și ale persoanelor LGBT, respectiv valorile familiale tradiționale.",
     "importance_score": 48.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5298,7 +5351,7 @@
     "lead_ro": "Valeriu Gheorghiță a invocat o cercetare franceză atunci când a respins existența unei legături între vaccinarea anti-COVID și apariția cancerului. Studiul a evaluat însă mortalitatea, nu numărul noilor cazuri de cancer, astfel că rezultatele nu răspund direct la această din urmă întrebare.",
     "content_ro": "• **Valeriu Gheorghiță a respins afirmația că vaccinarea anti-COVID ar provoca apariția cancerului.** Fostul coordonator al campaniei naționale de imunizare a făcut referire, la Digi24, la o cercetare din Franța publicată în 2025.\n\n• **Analiza a cuprins aproximativ 28 de milioane de persoane cu vârste între 18 și 59 de ani.** Cercetătorii au comparat datele celor vaccinați cu seruri bazate pe ARN mesager cu cele ale persoanelor nevaccinate; perioada mediană de urmărire a fost de 45 de luni.\n\n• **Rezultatele nu au indicat o mortalitate din orice cauză mai ridicată în grupul vaccinat.** Dimpotrivă, nivelul raportat a fost mai mic decât în rândul celor nevaccinați. Gheorghiță a precizat că această constatare nu demonstrează că vaccinarea a avut efecte favorabile în toate privințele.\n\n• **Diferențele dintre grupuri ar putea avea și alte explicații decât vaccinarea.** Medicul a menționat că persoanele vaccinate ar putea acorda mai multă atenție prevenției, stilului de viață și controalelor medicale periodice, aspecte care pot influența comparația mortalității.\n\n• **Studiul a urmărit decesele, nu apariția unor diagnostice noi de cancer.** Prin urmare, rezultatul privind mortalitatea nu constituie, de unul singur, o măsurare directă a incidenței cancerului și nu trebuie interpretat ca și cum cercetarea ar fi avut acest obiectiv.",
     "importance_score": 45.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5346,7 +5399,7 @@
     "lead_ro": "Agenția pentru Energie Atomică din Regatul Unit (UKAEA) investighează un incident cibernetic care a dus la limitarea accesului la servicii Microsoft și la suspendarea temporară a unor activități. Autorii atacului nu au fost identificați.",
     "content_ro": "• **Incidentul cibernetic a început miercuri** și era încă în desfășurare vineri seara, potrivit relatărilor publicate. Angajații UKAEA au fost informați intern că unele activități productive sau considerate critice urmau să fie oprite temporar.\n\n• **Accesul personalului la servicii Microsoft 365 a fost restricționat.** Printre aplicațiile pe care angajații nu le-au putut folosi s-au numărat e-mailul Microsoft și Teams. Agenția a aplicat măsura în timp ce evalua incidentul și riscurile asociate sistemelor sale.\n\n• **Echipele de securitate cibernetică și de gestionare a crizelor investighează cazul**, cu sprijinul Centrului Național de Securitate Cibernetică din Regatul Unit. UKAEA a transmis că activitatea instituției rămâne în siguranță, însă nu a fost stabilită identitatea celor responsabili pentru atac.\n\n• **UKAEA coordonează cercetarea britanică în domeniul fuziunii nucleare.** Instituția nu se ocupă de armamentul nuclear și nici de rețeaua electrică actuală a țării. Informațiile disponibile indică efecte asupra accesului la instrumentele digitale și asupra unor operațiuni ale agenției, fără a preciza cine a orchestrat atacul.",
     "importance_score": 45.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5395,7 +5448,7 @@
     "lead_ro": "Kremlinul susține continuarea discuțiilor în formatul Rusia–Ucraina–Statele Unite. Moscova se opune participării Uniunii Europene și Regatului Unit și afirmă că inițiativele de includere a acestora întârzie stabilirea datei următoarei runde.",
     "content_ro": "• **Kremlinul susține păstrarea formatului trilateral al negocierilor:** În viziunea Moscovei, discuțiile privind pacea în Ucraina ar trebui să reunească Rusia, Ucraina și Statele Unite. Conducerea rusă respinge participarea reprezentanților Uniunii Europene și ai Regatului Unit la masa tratativelor.\n\n• **Moscova pune întârzierea următoarei runde pe seama încercărilor de a implica state europene:** Vineri, Kremlinul a afirmat că propunerile privind participarea aliaților europeni ai Kievului îngreunează fixarea unei date pentru următoarele discuții. Rusia pledează astfel pentru continuarea procedurii care limitează formatul la cele trei țări.\n\n• **Dmitri Peskov a spus că negociatorii americani promovează implicarea europenilor:** Purtătorul de cuvânt al președinției ruse a declarat, la o conferință de presă, că poziția Moscovei privind formatul nu s-a modificat. El a menționat că reprezentanții SUA au abordat cu partea rusă atât posibilitatea participării europene, cât și contribuția pe care aceasta ar putea-o aduce.\n\n• **Subiectul a fost discutat într-o convorbire telefonică desfășurată miercuri:** Iuri Ușakov, consilierul pentru politică externă al lui Vladimir Putin, a vorbit cu Jared Kushner și Steve Witkoff, emisari ai lui Donald Trump. Potrivit lui Peskov, discuția a inclus variante privind participarea europenilor și rolul lor în negocierile de pace.\n\n• **Rusia consideră statele europene implicate în conflict:** Kremlinul invocă sprijinul militar și economic oferit Ucrainei și critică propunerea ca trupe europene să fie desfășurate pe teritoriul ucrainean după un eventual acord de pace. Moscova califică această variantă drept inacceptabilă și o folosește pentru a-și justifica opoziția față de participarea europeană la tratative.",
     "importance_score": 45.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5442,7 +5495,7 @@
     "lead_ro": "Trei transporturi de porci fără documentele necesare au fost oprite sâmbătă în județele Arad și Bihor, potrivit autorității sanitar-veterinare. Cele 74 de animale au fost confiscate, în cadrul măsurilor de prevenire a răspândirii pestei porcine africane.",
     "content_ro": "• **Sâmbătă au fost depistate trei transporturi ilegale de porci** în județele Arad și Bihor, în timpul unor acțiuni de control. Polițiștii de frontieră au intervenit, iar verificările au urmărit prevenirea răspândirii pestei porcine africane și protejarea sănătății publice.\n\n• **Două transporturi au fost oprite în județul Arad, în zona frontierei de la Turnu.** Un vehicul transporta 24 de porci, iar celălalt 26. Animalele nu erau identificate, iar însoțitorii nu au prezentat documente care să ateste proveniența acestora.\n\n• **Al treilea caz a fost înregistrat în apropiere de Salonta, în județul Bihor.** În vehicul se aflau 24 de porci. O parte dintre animale erau identificate, însă altele nu, iar transportul nu avea documente sanitar-veterinare de însoțire.\n\n• **Autoritățile au confiscat toate cele 74 de animale.** Potrivit ANSVSA, au fost declanșate procedurile legale prevăzute de normele în vigoare. Direcțiile sanitar-veterinare și pentru siguranța alimentelor din Arad și Bihor au fost sesizate, iar la intervenții au participat și reprezentanți ai poliției județene.\n\n• **Transportul porcilor fără identificare și acte poate favoriza transmiterea pestei porcine africane.** În lipsa documentelor, starea de sănătate a animalelor nu poate fi verificată corespunzător. Încălcarea regulilor poate atrage amenzi și confiscarea animalelor, iar în anumite situații poate fi sesizată și urmărirea penală.",
     "importance_score": 45.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5490,54 +5543,6 @@
     "title_ro": "Explozii la fabrica din Barič: România oferă aeronave și locuri în spitale",
     "lead_ro": "Explozii produse pe 12 decembrie la o fabrică din Barič, la aproximativ 30 de kilometri de Belgrad, s-au soldat, potrivit bilanțului preliminar, cu un mort și peste 1.000 de răniți. România a anunțat că poate transporta și trata o parte dintre victime.",
     "content_ro": "• **Exploziile au avut loc în dimineața zilei de 12 decembrie la fabrica Prva Iskra.** Unitatea se află în localitatea Barič, la circa 30 de kilometri de Belgrad. Potrivit informațiilor preliminare, deflagrațiile au început în jurul orei 3:30 și au durat aproximativ 25 de minute. Locuitorii din zonă au relatat că au auzit patru sau cinci explozii puternice.\n\n• **Bilanțul provizoriu indică un deces și peste 1.000 de persoane rănite.** Printre victime se află 60 de copii; 24 dintre aceștia au fost internați, iar unul este în stare gravă. Au fost raportate pagube și la locuințele din Barič. Serviciul sârb de transfuzie a cerut donări de sânge pentru a face față necesarului medical.\n\n• **Cauza deflagrațiilor nu a fost încă stabilită.** Ministrul interimar al apărării din Serbia s-a deplasat la locul incidentului și a spus că nu exclude ipoteza unui sabotaj. Echipele de intervenție continuă verificarea clădirilor afectate și evaluarea pagubelor.\n\n• **România a pus la dispoziție două aeronave și 11 locuri de spital.** Premierul Luca Niculescu a precizat că una dintre aeronave este un aparat SMURD destinat transportului pacienților care necesită terapie intensivă, iar cealaltă aparține Ministerului Apărării. Ministrul sănătății, Alexandru Rogobete, a anunțat că șase locuri sunt pregătite la Timișoara și cinci la București, cu posibilitatea suplimentării lor. Oferta a fost comunicată și centrului european de coordonare a răspunsului la situații de urgență.",
-    "importance_score": 45.0,
-    "top_rank": 57,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_9f4da39fd0",
-    "slug": "ejszakai-alkoholarusitasi-korlatozas-lep-eletbe-lengyelorszagban-9f4da3",
-    "tags": [
-      "polonia",
-      "alcool",
-      "restrictii",
-      "sanatate-publica"
-    ],
-    "fingerprint": "0cd8ca3fb3b8200306cfdbb06ace2db6",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/international/polonia-interzice-vanzarea-de-alcool-noaptea-ce-prevede-noua-lege-promulgata-de-presedintele-nawrocki.html",
-      "https://www.mediafax.ro/externe/o-tara-din-ue-interzice-vanzarea-de-alcool-in-magazine-pe-timpul-noptii-la-nivel-national-nici-publicitatea-la-bauturile-alcoolice-nu-va-mai-fi-permisa-23858527",
-      "https://www.news.ro/externe/vanzarea-de-alcool-devine-interzisa-pe-timp-de-noapte-in-polonia-1922400712002026121423050374"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 3,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "O țară din UE interzice vânzarea de alcool în magazine pe timpul nopții, la nivel național. Nici publicitatea la băuturile alcoolice nu va mai fi permisă",
-        "link": "https://www.mediafax.ro/externe/o-tara-din-ue-interzice-vanzarea-de-alcool-in-magazine-pe-timpul-noptii-la-nivel-national-nici-publicitatea-la-bauturile-alcoolice-nu-va-mai-fi-permisa-23858527"
-      },
-      {
-        "source": "News.ro",
-        "title": "Vânzarea de alcool devine interzisă pe timp de noapte în Polonia",
-        "link": "https://www.news.ro/externe/vanzarea-de-alcool-devine-interzisa-pe-timp-de-noapte-in-polonia-1922400712002026121423050374"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Polonia interzice vânzarea de alcool noaptea. Ce prevede noua lege promulgată de președintele Nawrocki",
-        "link": "https://stirileprotv.ro/stiri/international/polonia-interzice-vanzarea-de-alcool-noaptea-ce-prevede-noua-lege-promulgata-de-presedintele-nawrocki.html"
-      }
-    ],
-    "published_at": 1797080428,
-    "title_hu": "Éjszakai alkoholárusítási korlátozás lép életbe Lengyelországban",
-    "lead_hu": "Karol Nawrocki lengyel elnök kihirdette azt a törvényt, amely országosan korlátozza az alkohol éjszakai értékesítését, és tiltja az alkoholreklámok, illetve bizonyos árakciók jelentős részét. A szabályozás 2027 júniusában lép hatályba.",
-    "content_hu": "• **Az üzletekben este 10 és reggel 6 között nem lehet majd alkoholt vásárolni** a 2027 júniusában életbe lépő országos rendelkezés alapján. A vendéglátóhelyeken történő kiszolgálásra és a repülőterekre nem terjed ki a korlátozás.\n\n• **A helyi önkormányzatok hosszabb tiltási időszakot is meghatározhatnak:** döntésükkel akár este 9-től reggel 9-ig korlátozhatják az üzletek alkoholértékesítését.\n\n• **A törvény az alkohol reklámozását és egyes promócióit is korlátozza.** A reklámtilalom alól kivételt kaphatnak a szaküzletek, a nagykereskedők és a kézműves sör előállítói; egyes borászati oktatási és kulturális turisztikai rendezvények szintén mentességet élvezhetnek. A mennyiséghez kötött árkedvezmények is tiltottá válnak.\n\n• **Lengyelország több nagyvárosában már működik éjszakai értékesítési tilalom.** Varsó, Krakkó, Wrocław és Gdańsk is bevezetett hasonló korlátozást; a közölt adatok szerint Krakkóban és Wrocławban ezt követően kevesebb, alkoholfogyasztással összefüggő rendőri intézkedésre volt szükség.\n\n• **Az elnök a közegészségügyi terhekkel indokolta az új szabályokat.** A hivatkozott becslések évente 15 ezer, közvetlenül az alkoholfogyasztáshoz kapcsolódó halálesetet és további 35 ezer közvetett halálesetet jeleznek. A 37 milliós országban mintegy 900 ezer ember lehet alkoholfüggő.",
-    "title_ro": "Polonia va limita vânzarea nocturnă de alcool la nivel național",
-    "lead_ro": "Președintele Karol Nawrocki a promulgat o lege care restricționează vânzarea de alcool în timpul nopții și limitează publicitatea și anumite promoții. Noile prevederi urmează să se aplice din iunie 2027.",
-    "content_ro": "• **Magazinele nu vor mai putea vinde alcool între orele 22:00 și 06:00**, potrivit legii care intră în vigoare în iunie 2027. Restricția nu se aplică servirii în restaurante și baruri, iar aeroporturile sunt exceptate.\n\n• **Autoritățile locale vor putea stabili un interval mai lung de interdicție.** Dacă decid astfel, vânzarea în magazine poate fi oprită de la ora 21:00 până la ora 09:00.\n\n• **Legea introduce și restricții privind promovarea băuturilor alcoolice.** Publicitatea va fi interzisă, cu excepții pentru anumite magazine specializate, angrosiști și producători artizanali de bere. Unele manifestări de educație enologică și turism cultural pot beneficia, de asemenea, de derogări. Vor fi oprite și anumite promoții bazate pe cantitatea cumpărată.\n\n• **Mai multe orașe poloneze aplică deja măsuri similare în timpul nopții.** Printre acestea se numără Varșovia, Cracovia, Wrocław și Gdańsk. Datele citate pentru Cracovia și Wrocław arată că după introducerea restricțiilor au scăzut intervențiile poliției legate de incidente asociate consumului de alcool.\n\n• **Președintele a invocat consecințele consumului de alcool asupra sănătății și societății.** Estimările prezentate indică anual 15.000 de decese atribuite direct alcoolului și alte 35.000 asociate indirect. Numărul persoanelor dependente este evaluat la aproximativ 900.000, într-o țară cu 37 de milioane de locuitori.",
     "importance_score": 45.0,
     "top_rank": 58,
     "is_top_hero": false,
@@ -7497,6 +7502,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_6873a9039e",
+    "slug": "la-roma-george-simion-aduce-pretuire-la-scena-desc-6873a9",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "La Roma, George Simion aduce prețuire la scenă deschisă românilor din Italia: „Sunt bine integrați, sunt creștini, nu creează probleme. Ar trebui să-i aplaudăm!”",
+        "link": "https://www.mediafax.ro/politic/la-roma-george-simion-aduce-pretuire-la-scena-deschisa-romanilor-din-italia-sunt-bine-integrati-sunt-crestini-nu-creeaza-probleme-ar-trebui-sa-i-aplaudam-23858494"
+      },
+      {
+        "source": "G4Media",
+        "title": "BREAKING George Simion și AUR vor mobiliza românii cu dublă cetățenie să voteze pentru partidul premierului Giorgia Meloni la alegerile parlamentare din Italia din 2027, scrie presa italiană",
+        "link": "https://www.g4media.ro/breaking-george-simion-si-aur-vor-mobiliza-romanii-cu-dubla-cetatenie-sa-voteze-pentru-partidul-premierului-giorgia-meloni-la-alegerile-parlamentare-din-italia-din-2027-scrie-presa-italiana.html"
+      }
+    ],
+    "published_at": 1797012902,
+    "title_hu": "La Roma, George Simion aduce prețuire la scenă deschisă românilor din Italia: „Sunt bine integrați, sunt creștini, nu creează probleme. Ar trebui să-i aplaudăm!”",
+    "lead_hu": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În …",
+    "content_hu": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În fața auditoriului, George Simion și-a exprimat aprecierea pentru felul în care românii din Peninsulă au reușit să se integreze și să-și pună amprenta asupra societății italiene.",
+    "title_ro": "La Roma, George Simion aduce prețuire la scenă deschisă românilor din Italia: „Sunt bine integrați, sunt creștini, nu creează probleme. Ar trebui să-i aplaudăm!”",
+    "lead_ro": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În …",
+    "content_ro": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În fața auditoriului, George Simion și-a exprimat aprecierea pentru felul în care românii din Peninsulă au reușit să se integreze și să-și pună amprenta asupra societății italiene.",
+    "importance_score": 25.0,
+    "top_rank": 103,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_1e0f51c8e0",
     "slug": "peste-37-de-milioane-de-lei-pentru-partide-in-dece-1e0f51",
     "tags": [
@@ -7525,7 +7563,7 @@
     "lead_ro": "Partidele politice primesc în luna decembrie subvenții de peste 37 de milioane de lei, cea mai mare sumă lunară din 2026. Aproximativ 21 de milioane de lei ar fi putut rămâne la bugetul de stat dacă G…",
     "content_ro": "Partidele politice primesc în luna decembrie subvenții de peste 37 de milioane de lei, cea mai mare sumă lunară din 2026. Aproximativ 21 de milioane de lei ar fi putut rămâne la bugetul de stat dacă Guvernul ar fi decis reducerea fondurilor destinate partidelor la rectificarea bugetară din octombrie. Întrebat, vineri, cine a inițiat măsura prin care aceste sume sunt acordate formațiunilor politice, purtătorul de cuvânt al Executivului, Dan Cărbunaru, a invocat legalitatea deciziei, fără să ofere un răspuns concret, și a susținut că Ministerul Finanțelor poate explica motivele care au stat la baza acesteia.",
     "importance_score": 25.0,
-    "top_rank": 103,
+    "top_rank": 104,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7567,7 +7605,7 @@
     "lead_ro": "Guvernul României a aprobat o ordonanță menită să sprijine autoritățile locale în derularea investițiilor finanțate prin PNRR. Cele 455 de proiecte aflate încă în implementare au o valoare cumulată de 5,4 miliarde de lei, iar până la sfârșitul lunii august au fost plătite 2 miliarde de lei.",
     "content_ro": "• **Guvernul a aprobat o ordonanță pentru sprijinirea proiectelor locale din PNRR.** Măsura vizează continuarea și finalizarea investițiilor aflate în diferite etape de implementare. Adoptarea actului a fost anunțată de purtătorul de cuvânt al Guvernului, Dan Cărbunaru.\n\n• **În lucru mai sunt 455 de proiecte, cu o valoare totală de 5,4 miliarde de lei.** Ordonanța urmărește ca aceste investiții să poată fi duse la bun sfârșit și oferă sprijin autorităților locale implicate în execuția lor prin Planul Național de Redresare și Reziliență.\n\n• **Până la 31 august au fost efectuate plăți de 2 miliarde de lei pentru proiectele respective.** Din total, 1,64 miliarde de lei au provenit din fondurile PNRR, potrivit datelor prezentate de Cărbunaru. Sumele se referă la plățile realizate pentru cele 455 de proiecte rămase în implementare.\n\n• **Protejarea investițiilor publice se numără printre obiectivele declarate ale Guvernului.** Executivul a indicat și finalizarea proiectelor cu un grad avansat de execuție, precum și folosirea cât mai eficientă a resurselor financiare disponibile.\n\n• **Pregătirea bugetului pentru 2027 și reducerea deficitului bugetar fac parte din contextul măsurii.** Potrivit comunicării Guvernului, continuarea proiectelor PNRR este urmărită în paralel cu aceste obiective, iar ordonanța este destinată să faciliteze activitatea autorităților locale.",
     "importance_score": 25.0,
-    "top_rank": 104,
+    "top_rank": 105,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7610,7 +7648,7 @@
     "lead_ro": "Președintele PSD, Sorin Grindeanu, a solicitat măsuri pentru diminuarea prețurilor la energie și sprijinirea gospodăriilor și firmelor aflate în dificultate. El a cerut și continuarea investițiilor care pot mări producția de energie și capacitatea de stocare a gazelor.",
     "content_ro": "• **Sorin Grindeanu a cerut vineri ministrului Energiei măsuri de reducere a prețurilor.** Liderul PSD a spus că acestea ar trebui să ajute persoanele și companiile care se confruntă cu probleme în perioada actuală.\n\n• **Facturile din sezonul rece și cheltuielile firmelor au fost indicate drept motive pentru intervenție.** Grindeanu a afirmat că gospodăriile vor să știe ce sume vor avea de achitat, iar companiile trebuie să își estimeze costurile pentru a-și menține producția și locurile de muncă.\n\n• **Grindeanu a cerut finalizarea proiectelor care susțin producția și stocarea energiei.** În opinia sa, investițiile respective ar trebui să contribuie la creșterea cantității de energie produse și a capacității de depozitare a gazelor.\n\n• **Liderul PSD l-a criticat pe Ilie Bolojan pentru perioada în care a condus interimar Ministerul Energiei.** Grindeanu a susținut că mandatul de șase luni al acestuia și deciziile guvernării precedente au legătură cu situația din această iarnă. El a acuzat fostul executiv de lipsă de viziune și predictibilitate.\n\n• **Grindeanu a prezentat asumarea guvernării ca pe o responsabilitate față de populație.** Potrivit liderului PSD, partidul și-a propus să ia decizii atunci când oamenii au nevoie de ele, iar măsurile din energie ar trebui să răspundă dificultăților cu care se confruntă gospodăriile și firmele.",
     "importance_score": 25.0,
-    "top_rank": 105,
+    "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7653,7 +7691,7 @@
     "lead_ro": "Sorin Grindeanu, liderul PSD, i-a cerut premierului Ilie Bolojan să își asume responsabilitatea pentru problemele energetice cu care România intră în sezonul rece. Grindeanu a susținut că unele decizii luate de Bolojan în perioada în care a condus Ministerul Energiei au contribuit la situația actuală.",
     "content_ro": "• **Grindeanu l-a criticat public pe Bolojan:** liderul PSD a publicat pe Facebook un mesaj în care a asociat dificultățile energetice din sezonul rece cu deciziile luate anterior de actualul premier.\n\n• **Reproșurile au vizat și perioada conducerii Ministerului Energiei:** Grindeanu a afirmat că hotărârile luate de Bolojan în cele șase luni petrecute la conducerea instituției au contribuit, în opinia sa, la problemele actuale. Aceasta este poziția exprimată de liderul PSD.\n\n• **Predictibilitatea facturilor a fost una dintre temele invocate:** Grindeanu a spus că populația are nevoie să cunoască nivelul cheltuielilor cu energia în lunile de iarnă. Pentru companii, a subliniat el, estimarea costurilor este relevantă pentru menținerea producției și a locurilor de muncă.\n\n• **Liderul PSD a cerut măsuri pentru diminuarea prețurilor:** mesajul său a solicitat soluții care să reducă povara asupra gospodăriilor și firmelor. Totodată, Grindeanu i-a reproșat premierului că, în aprecierea sa, nu își asumă suficient răspunderea pentru situația din domeniu.\n\n• **Criticile au fost formulate în contextul facturilor din decembrie și al cheltuielilor de iarnă:** Grindeanu a invocat incertitudinea cu care se confruntă consumatorii și mediul de afaceri și a cerut clarificări privind măsurile energetice ale guvernului.",
     "importance_score": 25.0,
-    "top_rank": 106,
+    "top_rank": 107,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7695,7 +7733,7 @@
     "lead_ro": "Compania clujeană din grupul QIAGEN a raportat în 2025 venituri de 49,4 milioane de lei și un profit net de aproape două milioane de lei. Ambele valori au crescut față de anul precedent, iar profitul a fost cel mai ridicat de la înființarea firmei, în 2012.",
     "content_ro": "• **Veniturile Ingenuity Systems au ajuns la 49,4 milioane de lei în 2025**, cu 10,6% peste nivelul din anul precedent. Suma reprezintă aproximativ 9,8 milioane de euro. Firma din Cluj-Napoca face parte din grupul olandez QIAGEN.\n\n• **Profitul net s-a apropiat de două milioane de lei**, după o creștere anuală de 18,5%. Rezultatul echivalează cu aproximativ 397.000 de euro și depășește orice profit raportat de companie de la înființarea sa, în 2012. Câștigul net a urcat pentru al cincilea an la rând.\n\n• **Cifra de afaceri a crescut în fiecare dintre cei 13 ani de activitate**, iar valoarea din 2025 a fost de peste cinci ori mai mare decât cea din 2015. Ritmul anual a fost de 0,9% în 2023 și de 15,9% în 2024. Marja netă a ajuns la 4%, comparativ cu 3,8% în anul anterior.\n\n• **Numărul mediu de angajați a urcat la 110**, față de 107 în 2024, iar venitul calculat pentru fiecare salariat a fost de 449.200 de lei. Capitalurile proprii au crescut cu 17,1%, până la 13,7 milioane de lei. În același timp, datoriile s-au redus cu 3,5%, la 1,96 milioane de lei.",
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7737,7 +7775,7 @@
     "lead_ro": "Noel Servigon, ambasadorul Filipinelor la București, vizează refacerea legăturilor diplomatice și economice dintre cele două țări. Printre obiectivele sale se numără redeschiderea reprezentanței filipineze închise în 2012 și dezvoltarea schimburilor comerciale.",
     "content_ro": "• **Noel Servigon urmărește consolidarea relațiilor bilaterale:** Ambasadorul Filipinelor în România are responsabilități diplomatice și în Bulgaria și Republica Moldova. Unul dintre obiectivele misiunii sale la București este redeschiderea reprezentanței filipineze, care și-a încetat activitatea în 2012.\n\n• **Schimburile comerciale ar putea crește în sectorul alimentar:** Servigon a identificat alimentele, fructele și produsele congelate drept categorii în care oferta românească și cea filipineză s-ar putea completa. El consideră importantă promovarea produselor ambelor state și apreciază că firmele din România ar putea găsi oportunități comerciale în Filipine.\n\n• **Diplomatul a remarcat și legături între cele două comunități:** În opinia sa, căsătoriile dintre cetățeni români și filipinezi reflectă apropierea dintre cele două popoare. Ambasadorul a asociat această compatibilitate cu optimismul și cu felul asemănător de a privi viitorul. El a menționat, de asemenea, utilizarea limbii engleze în Filipine și influențele spaniole păstrate în vocabularul filipinez.\n\n• **Gastronomia și personalitățile au fost alte teme ale discuției:** Servigon a amintit lechonul, preparat din porc fript întreg, și sisigul, realizat din obraz de porc. Despre România a vorbit și prin referirea la Nadia Comăneci, pe care ar dori să o invite la Manila.\n\n• **Manila oferă atracții dincolo de turismul de plajă:** Ambasadorul le-a recomandat românilor fortificația Intramuros, asociată perioadei spaniole. Capitala Filipinelor reunește restaurante cu influențe asiatice și europene și un peisaj urban divers, care poate completa imaginea obișnuită a destinației.",
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7780,7 +7818,7 @@
     "lead_ro": "Franța, Germania și Suedia au început cu victorii ziua de vineri din grupa principală II a Campionatului European feminin de handbal, la Katowice. Franțuzoaicele și nemțoaicele conduc clasamentul grupei, fiecare cu patru puncte.",
     "content_ro": "• **Toate cele trei partide disputate vineri s-au încheiat cu victorii clare.** Franța a învins Olanda cu 41–31, Germania s-a impus în fața Poloniei cu 36–24, iar Suedia a trecut de Croația cu 24–18, în grupa principală II de la Katowice.\n\n• **Lena Grandveau și Chloé Valentini au fost principalele marcatoare ale Franței.** Grandveau a înscris de șapte ori, iar Valentini a adăugat șase goluri în meciul cu Olanda. Pentru Germania, Antje Doll a marcat de nouă ori împotriva Poloniei.\n\n• **Tyra Axner a condus ofensiva Suediei în partida cu Croația.** Jucătoarea de la CSM București a înscris opt goluri, fiind cea mai productivă handbalistă a echipei sale. Croația a încheiat meciul cu 18 goluri marcate.\n\n• **Franța și Germania ocupau primele două poziții după jocurile zilei.** Ambele aveau câte patru puncte, în timp ce Olanda și Suedia acumulaseră câte două. Croația și Polonia nu aveau puncte în clasamentul prezentat.\n\n• **Primele două echipe din grupă se califică în semifinale.** Meciurile din această fază sunt programate pe 18 decembrie, iar partidele pentru medalii se vor disputa la Katowice, pe 20 decembrie.",
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7823,7 +7861,7 @@
     "lead_ro": "Anthony Joshua a câștigat prin decizie majoritară meciul cu Tyson Fury, disputat la Cardiff pentru centura WBA la categoria grea. Victoria l-a făcut triplu campion mondial la această categorie.",
     "content_ro": "• **Anthony Joshua a câștigat confruntarea de la Cardiff cu Tyson Fury:** arbitrii l-au desemnat învingător prin decizie majoritară. O fișă a indicat egalitate, iar celelalte două l-au creditat pe Joshua cu victoria.\n\n• **Scorul final a fost 114–114, 116–112 și 116–112.** Meciul a avut ca miză centura WBA la categoria grea și s-a încheiat după 12 reprize.\n\n• **Succesul i-a adus lui Joshua al treilea titlu mondial la categoria grea.** Centura WBA era vacantă după ce ucraineanul Oleksandr Usyk renunțase la centurile sale în luna iunie.\n\n• **Cei doi pugiliști britanici s-au întâlnit pentru prima dată în ring.** Confruntarea era așteptată de multă vreme de publicul boxului, iar printre spectatorii prezenți la Cardiff s-a numărat și Cristiano Ronaldo.\n\n• **După încheierea meciului, Joshua și-a manifestat satisfacția pentru rezultat, iar Fury a apreciat prestația adversarului.** Potrivit relatărilor, publicul l-a huiduit pe Fury, însă acesta nu a anunțat o nouă retragere din box.",
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7856,7 +7894,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7898,7 +7936,7 @@
     "lead_ro": "O femeie de 45 de ani din Marea Britanie a fost operată pentru îndepărtarea unei foarfeci de aproximativ opt centimetri, înghițite cu cinci ani înainte. Obiectul a rămas mult timp nemișcat, apoi s-a deplasat și a provocat o obstrucție parțială.",
     "content_ro": "• **Femeia, în vârstă de 45 de ani, a ajuns la spital după patru zile de simptome:** constipație, vărsături și dureri abdominale. La examinare, abdomenul era umflat și sensibil, iar pacienta avea antecedente de constipație.\n\n• **Medicii au identificat un obiect metalic înghițit cu cinci ani înainte, lung de aproximativ opt centimetri.** Foarfeca, cu margini tocite, rămăsese blocată în intestinul subțire. Radiografiile făcute periodic au indicat că, vreme îndelungată, aceasta nu și-a schimbat poziția.\n\n• **Cu puțin timp înainte de internare, foarfeca s-a deplasat și a produs un blocaj parțial.** Obiectul a ajuns în apropierea zonei de legătură dintre intestinul subțire și cel gros, iar modificarea a fost vizibilă la ultima radiografie. Sursele nu precizează de ce nu fusese extras mai devreme.\n\n• **Chirurgii au îndepărtat obiectul printr-o intervenție abdominală.** În timpul operației au extras două componente metalice, acoperite de materii fecale întărite. Pacienta s-a recuperat fără complicații postoperatorii.\n\n• **Marginile tocite ale foarfecii nu au perforat țesuturile intestinale.** Materiile fecale acumulate în jurul obiectului au contribuit, de asemenea, la izolarea acestuia. Specialiștii consideră cazul neobișnuit deoarece foarfeca a rămas în același loc timp de ani, înainte să se deplaseze.",
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7940,7 +7978,7 @@
     "lead_ro": "Președintele Nicușor Dan a semnat decretul de rechemare a Simonei-Mirela Miculescu din funcția de ambasador al României la UNESCO și l-a desemnat pe Ciprian Mihali pentru acest post. Miculescu a prezentat încheierea mandatului drept un moment important al carierei sale diplomatice.",
     "content_ro": "• **Mandatul Simonei-Mirela Miculescu la UNESCO se încheie:** Nicușor Dan a semnat miercuri decretul prin care diplomata este rechemată. Ea a condus Delegația Permanentă a României pe lângă organizație, cu sediul la Paris.\n\n• **Ciprian Mihali a fost numit în funcția rămasă vacantă:** Decretul prezidențial include atât rechemarea lui Miculescu, cât și desemnarea lui Mihali pentru conducerea reprezentanței române. Informația a fost prezentată alături de anunțul privind schimbarea de la UNESCO.\n\n• **Miculescu a descris plecarea ca pe încheierea unei etape profesionale:** În mesajul publicat după decizie, ea a susținut că și-a exercitat rolul cu implicare și loialitate față de România. Totodată, a afirmat că munca depusă își păstrează valoarea dincolo de schimbările de mandat.\n\n• **Diplomata le-a mulțumit celor care au sprijinit-o:** În mesajul său, Miculescu a apreciat contribuția persoanelor care au însoțit-o în activitatea diplomatică și i-a transmis urări de succes succesorului. Ea a separat încheierea unei funcții de continuarea atașamentului față de țară.\n\n• **Rechemarea face parte dintr-un grup de șapte schimbări diplomatice:** Pe lista anunțată de Administrația Prezidențială se mai află ambasadorii acreditați în Statele Unite, Norvegia, Cehia, Macedonia de Nord, Italia și Malta, precum și reprezentantul României la Consiliul Europei. Decretele au fost semnate de președinte.",
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7983,7 +8021,7 @@
     "lead_ro": "La 12 decembrie 2026, cele mai mici valori raportate la nivel național erau în Albești: 8,75 lei litrul de benzină și 9,69 lei cel de motorină. În București, benzina costa sub 9 lei, iar mediile lunare coborâseră pentru ambele tipuri de carburant.",
     "content_ro": "• **Albești, județul Mureș, avea cele mai mici valori indicate.** Datele din 12 decembrie arătau un preț de 8,75 lei pe litru pentru benzină și de 9,69 lei pentru motorină, cele mai reduse tarife menționate în raportare.\n\n• **În București, benzina se vindea sub pragul de 9 lei.** Cel mai mic preț indicat pentru acest carburant era de 8,92 lei litrul, iar motorina pornea de la 9,90 lei.\n\n• **Minimele diferă între marile orașe.** La Cluj-Napoca, benzina costa cel puțin 8,89 lei, iar motorina 9,89 lei pe litru. În Timișoara, valorile minime raportate erau de 8,92 lei pentru benzină și 9,87 lei pentru motorină.\n\n• **Iași și Constanța aveau aceleași tarife minime.** Benzina era 8,92 lei pe litru în ambele orașe, iar motorina ajungea la 9,90 lei. Pentru GPL, prețurile menționate erau de 4,49 lei la Cluj-Napoca, 4,86 lei în București și 4,90 lei la Timișoara și Iași.\n\n• **Mediile lunare au scăzut pentru ambele tipuri de carburant.** Benzina s-a ieftinit cu 9%, iar motorina cu 7,7% față de luna precedentă. La un plin de 50 de litri, diferența însemna economii de 44 de lei pentru benzină și 42 de lei pentru motorină.",
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8025,7 +8063,7 @@
     "lead_ro": "Autoritatea română de reglementare în energie urmează să decidă săptămâna viitoare valorile pentru anul viitor ale unor elemente incluse în prețul final al electricității. Acestea reprezintă împreună aproximativ 42% din facturile actuale, înainte de acciză și TVA.",
     "content_ro": "• **Deciziile vizează elemente ale prețului la electricitate pentru anul viitor.** ANRE, autoritatea română de reglementare în domeniul energiei, urmează să stabilească săptămâna viitoare valorile unor componente care intră în calculul prețului final al energiei electrice.\n\n• **Componentele vizate însumează circa 42% din facturile actuale.** Procentul este raportat la valoarea facturilor curente și nu include acciza sau taxa pe valoarea adăugată. Prin urmare, cifra nu descrie ponderea în totalul unei facturi care cuprinde și aceste taxe.\n\n• **Hotărârile vor fixa o parte importantă din structura tarifelor de anul viitor.** Ponderea cumulată a elementelor arată că valorile decise de autoritate privesc o parte considerabilă a prețului final. Informațiile publicate nu precizează însă nivelul care va fi stabilit pentru fiecare componentă.\n\n• **Datele disponibile nu indică suma totală pe care o vor plăti consumatorii.** Relatările descriu deciziile care urmează să fie luate și ponderea actuală a componentelor, fără să enumere elementele respective sau valorile lor viitoare. Nici impactul asupra unei facturi individuale nu este detaliat.",
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8067,7 +8105,7 @@
     "lead_ro": "Piața mondială a motorinei a înregistrat un surplus temporar în noiembrie și decembrie, însă Agenția Internațională pentru Energie anticipează perspective mai dificile pentru 2027. Cererea în creștere și procesarea mai redusă a țițeiului de către rafinării pot contribui la apariția unor deficite în mai multe trimestre.",
     "content_ro": "• **Surplusul recent nu a înlăturat presiunile de pe piața motorinei.** Raportul lunar al AIE arată că activitatea susținută a rafinăriilor europene a readus exporturile nete mondiale, în noiembrie, la nivelul din aceeași lună a anului precedent. După ce deficitul a atins un vârf în octombrie, piața a trecut temporar pe excedent în noiembrie și decembrie.\n\n• **Estimările pentru 2027 s-au înrăutățit în privința echilibrului dintre ofertă și cerere.** AIE prevede în continuare un excedent în primul trimestru, urmat de deficit în al doilea. Cele mai noi calcule indică un deficit și în trimestrul al patrulea, în locul surplusului anticipat anterior.\n\n• **Cererea mai mare și procesarea redusă la rafinării pot limita disponibilitatea motorinei.** După ce prețul motorinei a scăzut în noiembrie cu aproape 50 de dolari pe baril, agenția și-a majorat estimarea privind consumul din 2027. În același timp, a redus prognoza referitoare la cantitatea de țiței care va fi prelucrată de rafinării.\n\n• **Cotațiile europene ale motorinei au coborât față de maximul din septembrie.** Recordul de 1.568 de dolari pe tonă a fost consemnat la jumătatea lunii respective, iar ulterior prețurile au scăzut. Pentru combustibilul de aviație, livrările din primul trimestru al anului 2027 sunt cotate peste cele imediate.\n\n• **Structura prețurilor la combustibilul de aviație indică un surplus pe termen scurt.** Situația în care contractele cu livrare ulterioară sunt mai scumpe decât cele pentru livrare imediată poartă numele de contango. Semnalul sugerează disponibilitate mai mare în perioada apropiată, chiar dacă prognoza AIE indică o piață a motorinei mai tensionată în 2027.",
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8109,7 +8147,7 @@
     "lead_ro": "Din decembrie, parcarea în centrul Brașovului costă 5 lei pe oră în timpul săptămânii și 10 lei în weekend, față de tariful anterior de 3 lei. Și în Poiana Brașov au fost anunțate majorări, iar administrația locală le leagă de afluxul de turiști.",
     "content_ro": "• **Tarifele parcării din centrul Brașovului au crescut începând din decembrie.** O oră costă acum 5 lei de luni până vineri și 10 lei sâmbăta și duminica, în timp ce prețul anterior era de 3 lei. Modificarea a fost introdusă la începutul sezonului de iarnă.\n\n• **Și locurile de parcare din Poiana Brașov s-au scumpit.** Vizitatorii care merg în stațiune pentru schi trebuie să ia în calcul cheltuieli mai mari, însă informațiile publicate nu precizează valoarea noilor tarife din Poiană.\n\n• **Primăria atribuie schimbarea numărului ridicat de turiști.** Potrivit administrației locale, fluxul de vizitatori contribuie la aglomerarea centrului, iar traficul auto are legătură și cu nivelul poluării din oraș.\n\n• **Noile costuri au provocat nemulțumiri în rândul unor localnici.** Printre cei care au criticat scumpirea se numără și studenți care folosesc mașina pentru a ajunge la cursuri. Aceștia au spus că parcarea zilnică poate deveni o cheltuială importantă.\n\n• **Autoritățile recomandă parcarea în zonele din afara centrului.** Purtătorul de cuvânt al Primăriei a indicat că șoferii pot lăsa mașinile în parcările periferice și pot continua drumul cu transportul public sau pe jos. Măsura este prezentată și ca o modalitate de a reduce aglomerația din zona centrală.",
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8152,7 +8190,7 @@
     "lead_ro": "Met Office estimează că 2027 ar putea fi cel mai cald an de la începutul măsurătorilor. Specialiștii avertizează asupra unor perioade de caniculă mai lungi și a precipitațiilor intense, în timp ce agricultorii din România investesc în măsuri de adaptare.",
     "content_ro": "• **Temperatura medie globală ar putea atinge un nou record în 2027:** experții britanici estimează că aceasta s-ar putea situa cu aproximativ 1,7 grade Celsius peste nivelul preindustrial. Acumularea gazelor cu efect de seră contribuie la încălzire, iar fenomenul El Niño amplifică suplimentar temperaturile.\n\n• **România se poate confrunta cu episoade de căldură mai lungi și instalate mai devreme:** climatologul Monica Ioniță avertizează și asupra secetei și incendiilor de vegetație. În funcție de regiune, sunt posibile precipitații abundente, inundații, furtuni și chiar tornade; perioadele secetoase și ploile extreme pot apărea concomitent în zone diferite.\n\n• **În februarie ar putea fi înregistrate și temperaturi de peste 20 de grade Celsius:** Ioniță consideră posibil un asemenea episod în România după un El Niño puternic. Ea a indicat drept precedent luna februarie 2024, când la București s-au consemnat valori în jurul pragului de 20 de grade sau mai ridicate.\n\n• **Fermierii își adaptează deja activitatea la verile mai calde și mai uscate:** Jozsef Szocs, agricultor din Covasna, extinde instalația de irigații, care poate deservi circa 40–45 de hectare. Cele cinci spații în care depozitează cartofii au fost echipate cu răcire automată, iar producătorii iau în calcul și sere sau asigurări.\n\n• **Scăderea nivelului Dunării poate pune presiune pe producția de energie:** autoritățile caută modalități de a proteja acest sector când debitul fluviului se reduce. Climatologul ANM Roxana Bojariu a avertizat, de asemenea, că ploile mai intense pot agrava inundațiile urbane.",
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8195,7 +8233,7 @@
     "lead_ro": "Producătorul european de rachete MBDA a raportat o creștere de 40% a producției totale în 2026 și a dublat fabricarea rachetelor antiaeriene Aster. Conducerea companiei a pus evoluția pe seama cererii mai mari de armament în Europa și a obiectivului de consolidare a capacităților europene de apărare.",
     "content_ro": "• **În 2026, MBDA și-a crescut producția totală cu 40%, iar numărul rachetelor antiaeriene Aster fabricate s-a dublat.** Directorul general Jean-Brice Dumont a asociat această evoluție cu cererea europeană mai ridicată de armament. Informațiile publicate nu precizează volumele exacte de producție și nici câte unități suplimentare au fost realizate.\n\n• **Extinderea are loc în timp ce mai multe state europene încearcă să-și consolideze stocurile de rachete.** Relatarea leagă această tendință și de preocupările privind amenințările Rusiei. Dumont a prezentat accelerarea fabricației drept o provocare majoră, în contextul eforturilor Europei de a-și dezvolta propriile capacități de apărare și alternative competitive la echipamentele americane.\n\n• **Dumont a preluat conducerea MBDA luna trecută și a discutat la Paris despre prioritățile companiei.** El a afirmat că Europa are acum o pondere mai mare în comenzile și producția firmei decât în trecut.\n\n• **MBDA este deținută în comun de Airbus, BAE Systems și Leonardo.** Rachetele și sistemele sale antiaeriene sunt folosite atât de țările asociate acționarilor, cât și de alte state, între care Ucraina, Polonia și Danemarca. Compania colaborează, de asemenea, cu grupul suedez Saab.\n\n• **Directorul MBDA se opune reducerii propuse pentru bugetul european pe termen lung destinat apărării.** Negocierile dintre statele membre sunt încă în desfășurare, iar Dumont a susținut că diminuarea fondurilor nu se potrivește cu obiectivul autonomiei strategice europene. În calitate de vicepreședinte al Asociației Europene a Industriilor Aerospațiale și de Apărare, el a indicat opoziția fermă a sectorului față de această reducere.",
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8237,7 +8275,7 @@
     "lead_ro": "Cercetători de la Stanford au identificat origini embrionare diferite pentru zonele anterioară și posterioară ale creierului. Studiul, publicat pe 18 septembrie în Nature Neuroscience, ar putea sprijini producerea în laborator a unor neuroni din creierul posterior și cercetarea unor afecțiuni neurologice.",
     "content_ro": "• **Cele două regiuni cerebrale ar proveni din linii celulare embrionare diferite.** Echipa Universității Stanford a urmărit dezvoltarea embrionilor de șoarece și a identificat două grupuri de celule precursoare care urmează direcții distincte încă din etapele timpurii. Rezultatele cercetării au apărut pe 18 septembrie în revista Nature Neuroscience.\n\n• **Expresia genelor Otx2 și Gbx2 a fost asociată cu formarea unor zone diferite.** Celulele cu Otx2 au contribuit la dezvoltarea creierului anterior și a celui mijlociu, iar cele care exprimă Gbx2 au participat la formarea creierului posterior. Analiza cromatinei a indicat, de asemenea, diferențe între cele două populații; potrivit studiului, acestea nu se suprapun și nu se transformă una în cealaltă.\n\n• **Echipa a obținut neuroni motori ai creierului posterior din celule stem umane.** Celulele pluripotente au fost transformate în neuroni care au prezentat activitate electrică și au produs proteine asociate regiunilor ce controlează mușchii feței și ai înghițirii. Rezultatul răspunde unei dificultăți întâmpinate anterior în încercările de a crea în laborator neuroni funcționali din această zonă.\n\n• **Creierul posterior contribuie la reglarea unor funcții esențiale.** Această regiune include trunchiul cerebral și participă la controlul respirației, al ritmului cardiac și al somnului. Ea are și rol în coordonarea unor mușchi implicați în mișcările feței și în înghițire. Neuronii din zonă pot fi afectați de atrofia musculară spinală (SMA) și de scleroza laterală amiotrofică (SLA).\n\n• **Neuronii produși în laborator pot deveni instrumente pentru cercetarea bolilor.** Ei ar putea permite examinarea mecanismelor prin care apar leziunile neurologice și testarea unor posibile tratamente. Studiul deschide astfel o cale de investigare, fără să demonstreze că există deja o terapie nouă pentru aceste afecțiuni.",
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8279,7 +8317,7 @@
     "lead_ro": "Cel puțin zece palestinieni au fost uciși în lovituri israeliene în Fâșia Gaza, în ziua instalării în funcție a premierului israelian Gadi Eisenkot. Printre victime se află și Musa Khaled Musa, fost jucător al naționalei palestiniene de baschet.",
     "content_ro": "• **Cel puțin zece palestinieni au fost uciși** în atacuri desfășurate în mai multe zone din Fâșia Gaza. Surse locale și medicale au indicat orașul Gaza, taberele de refugiați Maghazi și Nuseirat, precum și Khan Younis printre locurile afectate.\n\n• **Musa Khaled Musa, fost baschetbalist al naționalei palestiniene, se numără printre victime.** El juca și pentru echipa Khadamat al-Maghazi și a murit în urma unui atac în tabăra Maghazi. Comitetul Olimpic Palestinian a anunțat că numărul persoanelor ucise din organizațiile sportive, de tineret și de cercetași a ajuns astfel la 1.023.\n\n• **Relatările au menționat și moartea unui cuplu și a doi frați.** În cartierul Zeitoun din orașul Gaza, o lovitură aeriană a atins un cort folosit ca adăpost de persoane strămutate, ucigând un bărbat și soția sa. Alte decese au fost raportate în nordul orașului Gaza, la Nuseirat și Khan Younis.\n\n• **Atacurile au avut loc în ziua învestirii lui Eisenkot.** Potrivit relatărilor palestiniene, lovituri au fost înregistrate în apropierea locuințelor și a adăposturilor, iar clădiri au fost demolate în estul orașului Gaza. Au fost semnalate și focuri asupra unor ambarcațiuni de pescuit. Armata israeliană a declarat că a vizat membri ai unor grupări armate din zonele respective.\n\n• **Operațiunile militare au continuat după intrarea în vigoare a armistițiului.** Potrivit bilanțului citat de Mediafax, de la încetarea focului din octombrie 2025 au murit cel puțin 1.600 de palestinieni și cinci militari israelieni. Ministerul Sănătății din Gaza a raportat peste 74.000 de morți de la începutul războiului, la 7 octombrie 2023.",
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8321,7 +8359,7 @@
     "lead_ro": "Statele membre ale UE au aprobat al 22-lea pachet de sancțiuni împotriva Rusiei. Măsurile privesc participarea sportivilor, instituții financiare, nave și produse energetice, iar intrarea lor în vigoare mai necesită aprobarea miniștrilor de externe.",
     "content_ro": "• **Sportivii ruși vizați nu vor putea folosi simbolurile oficiale ale țării la competițiile organizate în UE.** Participarea individuală va rămâne posibilă sub un drapel neutru. Restricțiile anunțate se referă și la evenimente culturale.\n\n• **Pachetul prevede aplicarea interdicției de viză pentru cetățenii ruși implicați în lupte.** Măsura îi include și pe cei care au participat anterior la acțiuni de luptă; interdicția fusese inclusă într-un set anterior de sancțiuni.\n\n• **Aproximativ 60 de bănci, instituții financiare și platforme de criptomonede ar urma să fie vizate de restricții privind transferurile.** În plus, alte nave rusești ar fi adăugate pe lista aferentă flotei-fantomă, folosită pentru transportul petrolului rusesc.\n\n• **Noile restricții energetice vizează produse provenite din Rusia, inclusiv atunci când tranzitează țări terțe.** Interdicția de import ar acoperi păcura și motorina de vid. Pachetul include și prelungirea sancțiunilor economice pentru o perioadă de 36 de luni.\n\n• **Aprobarea statelor membre trebuie urmată de decizia formală a miniștrilor de externe.** Potrivit relatărilor, măsurile nu intraseră încă în vigoare. Președinta Comisiei Europene a prezentat limitarea industriei militare ruse și reducerea căilor de evitare a sancțiunilor drept obiective ale pachetului.",
     "importance_score": 20.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8354,7 +8392,7 @@
     "lead_ro": "Sâmbătă, este o zi perfectă pentru odihnă, întâlniri cu prietenii, momente romantice cu persoana iubită ori activitățile casnice amânate peste săptămână. Unele se vor relaxa, în timp ce altele fac cum…",
     "content_ro": "Sâmbătă, este o zi perfectă pentru odihnă, întâlniri cu prietenii, momente romantice cu persoana iubită ori activitățile casnice amânate peste săptămână. Unele se vor relaxa, în timp ce altele fac cumpărături și mâncăruri gustoase. Iată cum va decurge ziua de sâmbătă pentru fiecare dintre zodii!",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8387,7 +8425,7 @@
     "lead_ro": "Yolanda Creţescu, psiholog, preşedintele Asociaţiei Happy Minds, a atras atenţia că efectele pe care substanţele sintetice le dau consumatorilor sunt dintre cele mai ciudate - de la halucinaţii, la se…",
     "content_ro": "Yolanda Creţescu, psiholog, preşedintele Asociaţiei Happy Minds, a atras atenţia că efectele pe care substanţele sintetice le dau consumatorilor sunt dintre cele mai ciudate - de la halucinaţii, la senzaţie de sufocare sau chiar probleme cu vederea ori paralizii.",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8429,7 +8467,7 @@
     "lead_ro": "Pe 14 noiembrie, Voyager 1 a încetat să mai transmită date științifice și tehnice, deși semnalul radio al sondei a rămas activ. Potrivit informării NASA din 10 decembrie, după resetarea sistemului de date de zbor, au început să ajungă din nou pe Pământ informații tehnice de la aparatul aflat în spațiul interstelar.",
     "content_ro": "• **Transmiterea datelor s-a întrerupt pe 14 noiembrie:** informațiile științifice și tehnice ale sondei nu au mai ajuns la centrul de control de pe Pământ. Semnalul radio purtător a continuat însă să fie recepționat, ceea ce le-a indicat responsabililor misiunii că aparatul funcționa în continuare și că defecțiunea putea fi investigată.\n\n• **Legătura pentru date a fost restabilită după aproape o lună:** conform anunțului NASA din 10 decembrie, echipa a resetat subsistemul de date de zbor, cunoscut ca FDS. Unitatea de la bord adună informațiile tehnice și științifice și le pregătește pentru transmiterea către Terra.\n\n• **Telemetria tehnică a început din nou să sosească:** aceste informații permit evaluarea stării sondei și a funcționării componentelor sale. NASA a confirmat revenirea datelor tehnice, fără ca informarea să stabilească și restabilirea completă a transmiterii măsurătorilor științifice.\n\n• **Cauza exactă a întreruperii este încă cercetată:** una dintre ipoteze vizează o eroare în parametrii care descriu starea subsistemului FDS. Aceștia reflectă configurația de moment a instrumentelor și sistemelor de la bord și contribuie la coordonarea funcționării computerelor sondei.\n\n• **Istoricul misiunii oferă posibile repere pentru analiză:** echipa de control a mai întâlnit situații în care Voyager 1 nu a transmis date, în 1981 și în 2023. Investigația privind incidentul actual continuă, iar NASA nu a prezentat deocamdată o explicație definitivă.",
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8471,7 +8509,7 @@
     "lead_ro": "Un tată nu și-a putut lua fiica de șapte luni de la creșa Tillou Vulpian din Paris, după ce a găsit unitatea închisă joi seara. Polițiștii au intrat în clădire după mai bine de două ore și au găsit copilul nevătămat.",
     "content_ro": "• **Tatăl a ajuns în jurul orei 18:45 la creșa Tillou Vulpian din Paris, pentru a-și lua fiica.** Centrul urma să se închidă la ora 19:00, însă accesul era deja încuiat, iar bărbatul nu a reușit să contacteze personalul.\n\n• **Bărbatul a apelat serviciile de urgență.** Polițiștii trimiși la fața locului au încercat să afle ce se petrecuse și au luat legătura telefonic cu directoarea unității.\n\n• **Directoarea i-a pus pe polițiști în contact cu angajatul care închisese creșa în acea seară.** Acesta le-a explicat cum puteau intra în clădire cu ajutorul codului de acces.\n\n• **Bebelușul a fost găsit cu puțin timp înainte de ora 21:00.** Fetița de șapte luni se afla singură în pătuț, iar relatările au indicat că era într-o stare bună de sănătate. Descoperirea a avut loc la peste două ore după sosirea tatălui.\n\n• **Tatăl a depus o plângere la poliție.** Informațiile publicate descriu incidentul petrecut joi seara, fără să precizeze ce alte măsuri au fost luate ulterior în legătură cu cazul.",
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8513,7 +8551,7 @@
     "lead_ro": "În timpul unui control la Calafat, autoritățile au descoperit 8.200 de țigarete cu timbru fiscal bulgăresc într-un microbuz care circula din Bulgaria spre Franța. Marfa a fost confiscată, iar șoferul a primit o amendă de 20.000 de lei.",
     "content_ro": "• **Controlul desfășurat la Calafat a dus la găsirea a 8.200 de țigarete** într-un microbuz aflat pe ruta Bulgaria–Franța. Verificarea a avut loc pe 11 decembrie și a fost realizată de inspectorii Serviciului Echipe Mobile Calafat și polițiștii de frontieră, cu sprijinul lui Thor, câine antrenat pentru depistarea produselor din tutun, și al conductorului său.\n\n• **Produsele erau ascunse în roata de rezervă și într-un stâlp din partea dreaptă a autovehiculului.** Thor a indicat cele două locuri în care se aflau țigaretele, care purtau timbru fiscal bulgăresc. Potrivit informațiilor comunicate, câinele a participat la misiune împreună cu inspectorul vamal Florin Moțățăianu.\n\n• **Valoarea estimată a țigaretelor se ridica la 12.300 de lei.** Autoritățile au confiscat întreaga cantitate găsită, iar conducătorul microbuzului a fost sancționat cu o amendă de 20.000 de lei. Informațiile publicate nu precizează dacă șoferul a oferit o declarație în legătură cu situația.\n\n• **Descoperirea a fost făcută în cadrul unui control comun al vameșilor și polițiștilor de frontieră.** Datele prezentate despre caz arată că animalul a ajutat la identificarea ascunzătorilor în timpul verificării vehiculului. Microbuzul se deplasa pe o rută internațională, iar țigaretele găsite aveau timbru fiscal emis în Bulgaria.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8556,7 +8594,7 @@
     "lead_ro": "David Popovici a povestit că, după Campionatele Mondiale de la Fukuoka din 2023, o persoană l-a acuzat că a făcut România de rușine. Înotătorul a ocupat locul patru la 200 de metri liber și poziția a șasea la 100 de metri liber.",
     "content_ro": "• **Reproșul a venit după competiția de la Fukuoka:** David Popovici avea 18 ani când a participat la Campionatele Mondiale de natație din Japonia, în 2023. El a încheiat finala probei de 200 de metri liber pe locul al patrulea, iar cursa de 100 de metri liber pe poziția a șasea.\n\n• **Un trecător l-a criticat la întoarcerea în țară:** Potrivit relatării sportivului, o persoană i-a spus că rezultatele sale ar fi făcut România de râs. Popovici a rememorat întâmplarea într-o discuție cu Recorder și a precizat că astfel de reproșuri i-au fost adresate doar de câteva ori.\n\n• **Înotătorul nu a luat observația în serios:** După ce a auzit comentariul, s-a uitat către prietenii săi și a considerat situația amuzantă. O altă persoană din apropiere s-a înfuriat. Episodul l-a făcut să vorbească și despre felul în care este evaluat un sportiv care își reprezintă țara.\n\n• **A avut nevoie de timp pentru a se adapta la notorietate:** Popovici a spus că atenția publică dobândită la o vârstă fragedă i-a îngreunat, pentru o perioadă, ieșirile obișnuite în oraș. Ulterior, a ajuns la concluzia că majoritatea oamenilor îl privesc cu apreciere și a devenit atent la influența pe care o poate avea asupra tinerilor.\n\n• **Relatarea a fost însoțită de menționarea unor rezultate ulterioare:** Conform surselor, la Campionatele Europene de natație de la Paris, Popovici a câștigat medalii de aur la 100 și 200 de metri liber. Aceste performanțe au venit după participarea sa la Mondialele din Japonia.",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8599,7 +8637,7 @@
     "lead_ro": "Andrew și Tristan Tate solicită ca procedurile penale din Marea Britanie să aștepte finalizarea dosarelor lor din România. Apărarea contestă și intenția autorităților britanice de a acorda prioritate propriului caz, în timp ce în SUA este analizată cererea de extrădare.",
     "content_ro": "• **Frații Tate cer ca procesul din Marea Britanie să fie amânat până la închiderea dosarelor din România.** Avocații lui Andrew și Tristan Tate au solicitat ca procedurile penale britanice să nu avanseze înainte de finalizarea cauzelor în care cei doi sunt vizați în România. Frații se află într-un centru federal de detenție din Miami.\n\n• **Apărarea vrea să conteste prioritatea acordată de autoritățile britanice propriului dosar.** Vanessa Marshall, avocata lui Andrew Tate, a anunțat în cadrul unei audieri la Londra că echipa juridică solicită permisiunea de a cere controlul legalității acestei decizii. Apărarea susține că dosarele din România ar trebui judecate mai întâi.\n\n• **Ordinea prevăzută inițial de acordul dintre autorități ar putea fi schimbată.** Înțelegerea dintre Marea Britanie și România prevedea ca dosarele românești să aibă întâietate. Autoritățile britanice au indicat însă că, dacă SUA îi extrădează pe frați, vor acorda prioritate procedurilor din Regatul Unit. Avocații contestă această abordare.\n\n• **În Regatul Unit, acuzațiile includ infracțiuni grave.** Andrew și Tristan Tate sunt acuzați de viol, agresiune sexuală și fapte legate de traficul de persoane în scopul exploatării sexuale. În România, cei doi sunt cercetați pentru presupuse fapte de viol și trafic de persoane, precum și pentru constituirea unui grup infracțional organizat.\n\n• **Audierea privind cererea britanică de extrădare este programată să înceapă pe 14 ianuarie.** Potrivit relatărilor, ancheta din România s-a confruntat cu probleme procedurale după arestarea fraților în 2022. Instanța din SUA urmează să decidă asupra extrădării, iar disputa privind ordinea proceselor britanice și românești este o chestiune separată.",
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8632,7 +8670,7 @@
     "lead_ro": "Alianţa \"A Patra Putere\", care reprezintă drepturile profesioniştilor care practică jurnalismul în interesul public, anunţă, vineri seară, că a solicitat de o lună de zile Administraţiei Prezidenţiale…",
     "content_ro": "Alianţa \"A Patra Putere\", care reprezintă drepturile profesioniştilor care practică jurnalismul în interesul public, anunţă, vineri seară, că a solicitat de o lună de zile Administraţiei Prezidenţiale temeiul legal pentru care jurnalistul Ovidiu Vanghele a fost interzis la conferinţele de presă de la Palatul Cotroceni, dar nu a primit niciun răspuns. Termenul legal a epirat, aşa că jurnaliştii reclamă încălcarea Legii 544. ”Mesajul transmis tuturor este că transparenţa e opţională”, afirmă organizaţia, care cere parlamentarilor să respingă proiectul de lege care modifică legea accesului la informaţii de interes public.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8674,7 +8712,7 @@
     "lead_ro": "Cristian Bușoi a fost numit vineri ministru al Energiei, la o zi după ce a părăsit Partidul Național Liberal. Hubert Thuma, președintele Consiliului Județean Ilfov, a criticat conducerea formațiunii și a anticipat că ar putea urma și alte plecări.",
     "content_ro": "• **Cristian Bușoi a preluat vineri portofoliul Energiei.** Președintele Nicușor Dan a semnat decretul de numire, după ce Bușoi a ieșit din PNL cu o zi înainte, în urma a trei decenii de apartenență la partid. El fusese anterior secretar de stat în Ministerul Energiei, în guvernul condus de Ilie Bolojan.\n\n• **Hubert Thuma a pus plecarea lui Bușoi pe seama deciziilor conducerii liberale.** Președintele Consiliului Județean Ilfov a spus că formațiunea riscă să piardă membri cu experiență în loc să se implice în guvernare. I-a urat succes noului ministru și a susținut că, în opinia sa, problema nu este plecarea acestuia în sine.\n\n• **Thuma a contestat și modul de distribuire a funcțiilor în partid.** El a afirmat că, în ultimele luni, persoane intrate recent în PNL au primit poziții de conducere, în timp ce membri cu vechime au fost îndepărtați. Liderul din Ilfov a apreciat că, dacă direcția nu se schimbă, și alți liberali cu experiență ar putea părăsi formațiunea.\n\n• **Criticile sale l-au vizat și pe Ilie Bolojan.** Thuma i-a reproșat liderului PNL că ar fi susținut persoane asociate USR în locul unor politicieni cu experiență din propriul partid. Aceste afirmații reprezintă evaluarea lui Thuma; materialele citate nu includ un răspuns al lui Bolojan la acuzațiile respective.\n\n• **PNL nu a intrat în guvern, dar, potrivit relatărilor, a convenit să sprijine executivul.** Bușoi a acceptat funcția de ministru în calitate de independent, în cabinetul condus de Luca Niculescu. Declarațiile lui Thuma au readus în discuție atât strategia liberalilor față de guvernare, cât și modul în care partidul își selectează liderii.",
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8707,7 +8745,7 @@
     "lead_ro": "Colegiul Medicilor din România (CMR), a anunțat, vineri, că românii care au făcut, după BREXIT, pregătire medicală în Regatul Unit al Marii Britanii și Irlandei de Nord vor avea parte de o recunoașter…",
     "content_ro": "Colegiul Medicilor din România (CMR), a anunțat, vineri, că românii care au făcut, după BREXIT, pregătire medicală în Regatul Unit al Marii Britanii și Irlandei de Nord vor avea parte de o recunoaștere simplificată a pregătirii medicale în țara noastră, ca țară membră a Uniunii Europene.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8750,7 +8788,7 @@
     "lead_ro": "Japonia intenționează să aloce apărării 66,3 trilioane de yeni, aproximativ 410 miliarde de dolari, în următorii cinci ani. Planul este cu 54% mai mare decât cel anterior, dar rămâne sub nivelul de 3,5% din PIB cerut de Statele Unite aliaților.",
     "content_ro": "• **Japonia planifică cheltuieli de apărare de 66,3 trilioane de yeni pe o perioadă de cinci ani**, echivalentul a circa 410 miliarde de dolari. Suma anunțată vineri depășește cu 54% bugetul prevăzut în planul precedent.\n\n• **Valoarea planului rămâne sub ținta solicitată de Washington:** Statele Unite le cer aliaților să aloce apărării 3,5% din PIB. Japonia estimează o medie anuală de 13,3 trilioane de yeni, aproximativ 1,9% din PIB-ul prognozat pentru actualul an fiscal.\n\n• **Bugetul total pentru securitate ar urma să ajungă la aproximativ 90 de trilioane de yeni în cinci ani.** Calculul include, pe lângă cheltuielile militare, sprijinirea industriei de apărare și finanțarea infrastructurii civile.\n\n• **Discuțiile privind alocările au avut loc pe fondul preocupărilor legate de dezvoltarea capacităților militare ale Chinei.** Reprezentanții domeniului apărării au cerut fonduri suplimentare, în timp ce Ministerul Finanțelor a urmărit limitarea cheltuielilor, într-o economie avansată puternic îndatorată.\n\n• **Noul plan continuă procesul de consolidare militară început anterior.** În 2022, Japonia a anunțat cea mai amplă extindere a apărării de după al Doilea Război Mondial, invocând inclusiv riscurile asociate invaziei Rusiei în Ucraina și posibilitatea unui conflict în jurul Taiwanului.",
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8793,7 +8831,7 @@
     "lead_ro": "După un atac cibernetic detectat joi, Ministerul ceh de Interne a oprit preventiv mai multe sisteme conectate și lucra vineri la restabilirea lor. Incidentul a afectat servicii publice și site-uri ale unor instituții, iar autoritățile nu au stabilit deocamdată originea atacului.",
     "content_ro": "• **Atacul a început joi:** Ministrul de interne, Lubomír Metnar, a declarat vineri că ministerul a considerat incidentul informatic deosebit de grav. Autoritățile nu au informații concrete despre sursa acestuia, iar poliția desfășoară o anchetă.\n\n• **Mai multe sisteme au fost oprite preventiv:** Ministerul a suspendat funcționarea unor sisteme interconectate pentru a proteja infrastructura afectată. Până vineri, unele funcții fuseseră repornite, iar la altele se lucra în continuare; potrivit lui Metnar, statul păstrează controlul asupra sistemelor.\n\n• **Au fost întrerupte servicii administrative:** Perturbările au afectat eliberarea cărților de identitate, a pașapoartelor și a permiselor de conducere. Sistemul de parcare din Praga nu funcționa, iar alte instituții cehe au adoptat măsuri de precauție.\n\n• **Au fost afectate și site-uri instituționale:** Paginile web ale poliției și pompierilor erau inaccesibile vineri, însă serviciile de urgență continuau să funcționeze. Banca Națională a Cehiei a restricționat preventiv traficul din străinătate către site-ul său și anumite sisteme; acestea puteau fi accesate din Cehia și Slovacia.\n\n• **Posibila compromitere a datelor este verificată:** Metnar a spus că nu are informații despre furtul sau compromiterea datelor cetățenilor, precizând totodată că aspectul este investigat. Un oficial guvernamental responsabil de digitalizare a apreciat că atacul a avut o intensitate mai mare decât tentativele anterioare.",
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8836,7 +8874,7 @@
     "lead_ro": "Pe 10 decembrie, BIPA a lansat prima sa aplicație mobilă disponibilă în România, cu oferte săptămânale și cupoane digitale. Serviciul poate fi folosit fără cont și fără furnizarea datelor personale, iar în aceeași zi compania a deschis magazine în Slatina și Chitila.",
     "content_ro": "• **Prima aplicație mobilă BIPA din România a devenit disponibilă pe 10 decembrie**, pentru dispozitive iOS și Android. Utilizatorii pot consulta pliantul săptămânal, ofertele active și cupoanele digitale care pot fi folosite în magazinele rețelei.\n\n• **Accesul la aplicație nu presupune crearea unui cont sau introducerea datelor personale.** Aceasta poate fi instalată din App Store și Google Play, iar descărcarea este posibilă și prin scanarea codurilor QR afișate în magazinele BIPA.\n\n• **Aplicația include patru oferte speciale în fiecare săptămână.** În perioada lansării, reducerea a fost de 50% la fluidul hidratant matifiant Bioderma, de 40% la apa de toaletă Jimmy Choo și loțiunea hidratantă CeraVe, respectiv de 35% la hârtia igienică Zewa.\n\n• **Tot pe 10 decembrie, BIPA a inaugurat două noi magazine.** Unul se află în M Park din Slatina, pe Bulevardul Artileriei 2E, iar celălalt este în Chitila Plazza, pe Șoseaua Banatului 2.\n\n• **Rețeaua din România este estimată să ajungă la 18 magazine până la sfârșitul anului 2026.** Sortimentul BIPA cuprinde produse de parfumerie, îngrijire personală, machiaj și curățenie, precum și articole destinate copiilor.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8879,7 +8917,7 @@
     "lead_ro": "Președintele Senatului, Mircea Abrudean, a purtat discuții cu reprezentanții a trei companii indiene despre posibilități de investiții și extindere în România. Întâlnirile au vizat firme din industria auto, tehnologie și confecții, iar oficialul român a avut convorbiri și cu membri ai unui forum parlamentar indian.",
     "content_ro": "• **Planurile de investiții ale trei companii indiene în România au fost tema discuțiilor purtate de Mircea Abrudean.** Unele dintre firme sunt deja active pe piața românească și analizează o dezvoltare suplimentară, în timp ce altele iau în calcul intrarea în țară. Accesul la piața unică europeană și oportunitățile asociate acordului comercial dintre UE și India se numără printre motivele interesului.\n\n• **Samvardhana Motherson, furnizor pentru industria auto, are deja peste 2.000 de angajați în România.** Aceștia lucrează în unitățile din județele Mureș și Arad. Pentru anul financiar 2025–2026, grupul a raportat venituri de aproape 23 de miliarde de dolari; la nivel internațional, are peste 200.000 de angajați în 47 de țări.\n\n• **Larsen & Toubro activează în mai multe ramuri industriale și tehnologice.** Conglomeratul indian are operațiuni în energie, inclusiv în domeniul hidrogenului albastru, precum și în industria spațială, inteligența artificială și tehnologiile de apărare. Cifra sa de afaceri consolidată depășește 32 de miliarde de dolari, iar numărul angajaților la nivel mondial trece de 440.000.\n\n• **Shahi Exports produce anual peste 150 de milioane de articole vestimentare.** Compania este un producător și exportator important din India și livrează pentru mărci internaționale precum GAP, H&M, Ralph Lauren și Walmart.\n\n• **În paralel, Abrudean s-a întâlnit cu membri ai Forumului Parlamentarilor din India.** Inițiativa reunește reprezentanți ai ambelor camere ale parlamentului indian, alături de persoane din mediul de afaceri și factori de decizie.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8921,7 +8959,7 @@
     "lead_ro": "CS Dinamo și Cetatea Suceava au încheiat la egalitate, 2-2, partida disputată la Buftea în etapa a 17-a din Liga 2. Formația oaspete a înscris golul egalizator în timpul adițional.",
     "content_ro": "• **CS Dinamo și Cetatea Suceava au terminat partida cu scorul de 2-2**, în deschiderea etapei a 17-a din Liga 2, într-un meci disputat vineri la Buftea. Gazdele au condus de două ori, însă echipa pregătită de Petre Grigoraș a revenit de fiecare dată.\n\n• **Denis Rența a deschis scorul în minutul 57** pentru formația bucureșteană, după ce a primit mingea liber în apropierea porții. Cetatea Suceava a restabilit egalitatea în minutul 81, când Vlăduț Cimbru a înscris în urma unei faze pornite de la un corner.\n\n• **Alexandru Ciocan a readus CS Dinamo în avantaj în minutul 87.** Mijlocașul a ajuns în poziție de finalizare după o degajare a portarului echipei sale și a marcat golul care părea să decidă confruntarea.\n\n• **Fulop a stabilit scorul final în minutul 90+2**, încheind o revenire a oaspeților chiar în prelungiri. Reușita sa a împiedicat CS Dinamo să obțină victoria pe teren propriu.\n\n• **Cetatea Suceava se află pe locul al șaselea, cu 29 de puncte**, după acest rezultat. CS Dinamo ocupă poziția a 18-a, cu 13 puncte. Meciul de la Buftea a deschis programul rundei a 17-a a campionatului ligii secunde.",
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8954,7 +8992,7 @@
     "lead_ro": "Ministerul Educaţiei a publicat, vineri, listele competiţiilor şcolare care se organizeză în actualul an şcolar şi parte din calendarul de derulare.",
     "content_ro": "Ministerul Educaţiei a publicat, vineri, listele competiţiilor şcolare care se organizeză în actualul an şcolar şi parte din calendarul de derulare.",
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8987,7 +9025,7 @@
     "lead_ro": "România are potențialul agricol necesar pentru a hrăni o populație de trei ori mai numeroasă decât cea actuală, dar nu știe să-l valorifice. Lipsa depozitelor și a sistemelor de irigații, accesul limi…",
     "content_ro": "România are potențialul agricol necesar pentru a hrăni o populație de trei ori mai numeroasă decât cea actuală, dar nu știe să-l valorifice. Lipsa depozitelor și a sistemelor de irigații, accesul limitat la finanțare și tehnologii moderne, dar și incapacitatea fermierilor de a se asocia sunt câteva dintre problemele semnalate vineri, la Universitatea din Nagyvárad, de profesorul Florin Stănică, președintele Academiei de Științe Agricole și Silvice „Gheorghe Ionescu - Șișești”.",
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9030,7 +9068,7 @@
     "lead_ro": "Hubert Thuma, președintele Consiliului Județean Ilfov, a criticat conducerea PNL și pe Ilie Bolojan după ce Cristian Bușoi a părăsit partidul și a devenit ministru al Energiei. Thuma susține că tensiunile interne au început în iunie și că liberalii cu experiență au fost dezavantajați în favoarea unor membri recent înscriși.",
     "content_ro": "• **Hubert Thuma a atribuit conducerii PNL responsabilitatea pentru tensiunile din partid.** Președintele CJ Ilfov afirmă că disputa s-a accentuat în iunie, când conducerea a decis excluderea unor membri care susțineau guvernul propus de Adrian Veștea.\n\n• **Cristian Bușoi a devenit ministru al Energiei după ce a ieșit din PNL.** Thuma a amintit că Bușoi a fost membru al formațiunii timp de aproximativ 30 de ani și a ocupat anterior funcția de secretar de stat în minister. Pentru a prelua portofoliul, acesta a demisionat din partid.\n\n• **Thuma susține că PNL a preferat să promoveze persoane nou-venite în detrimentul membrilor cu vechime.** Potrivit acestuia, în ultimele luni au primit funcții de conducere și persoane înscrise de puțin timp, în timp ce unii liberali cu decenii de activitate au fost îndepărtați.\n\n• **Liderul din Ilfov l-a criticat direct pe Ilie Bolojan.** Thuma l-a acuzat pe fostul premier că ar fi favorizat promovarea unor membri asociați cu USR, în locul liberalilor din propriul partid. Aceasta este poziția exprimată de Thuma, nu un fapt verificat independent în articole.\n\n• **PNL a prezentat plecarea lui Bușoi drept o schimbare a reprezentării politice.** Formațiunea a transmis că acesta reprezintă PSD în guvernul condus de Niculescu. Declarațiile au fost făcute în contextul disputelor politice provocate de numirea sa la Ministerul Energiei.",
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -9063,9 +9101,154 @@
     "lead_ro": "Erwin Şimşensohn a obţinut nota 9,38 la concursul de proiecte de management pentru Teatrul Municipal \"Lucia Sturdza Bulandra\" din Bucureşti, el fiind unicul candidat. Catinca Drăgănescu a câştigat con…",
     "content_ro": "Erwin Şimşensohn a obţinut nota 9,38 la concursul de proiecte de management pentru Teatrul Municipal \"Lucia Sturdza Bulandra\" din Bucureşti, el fiind unicul candidat. Catinca Drăgănescu a câştigat concursul de manager pentru Teatrul Masca, cu nota 9,05, a anunţat Primăria Capitalei.",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_b4eb541976",
+    "slug": "dan-tapalaga-romania-a-redevenit-raiul-infractorilor-b4eb54",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/12/foto-g-4-media.png",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Dan Tăpălagă: „România a redevenit raiul infractorilor”",
+        "link": "https://www.g4media.ro/dan-tapalaga-romania-a-redevenit-raiul-infractorilor.html"
+      }
+    ],
+    "published_at": 1797088901,
+    "title_hu": "Dan Tăpălagă: „România a redevenit raiul infractorilor”",
+    "lead_hu": "Jurnaliștii G4Media Dan Tăpălagă și Cristian Pantazi susțin că justiția din România a regresat la nivelul anilor ’90. În opinia lor, Comisia Europeană pune sprijinul pentru Ucraina mai presus de respe...",
+    "content_hu": "Jurnaliștii G4Media Dan Tăpălagă și Cristian Pantazi susțin că justiția din România a regresat la nivelul anilor ’90. În opinia lor, Comisia Europeană pune sprijinul pentru Ucraina mai presus de respectarea statului de drept. Urmărește aici, integral, emisiunea Cei doi jurnaliști susțin că magistrații se tem de sancțiunile Inspecției Judiciare. Aceștia au comentat și achitarea […] © G4Media.ro.",
+    "title_ro": "Dan Tăpălagă: „România a redevenit raiul infractorilor”",
+    "lead_ro": "Jurnaliștii G4Media Dan Tăpălagă și Cristian Pantazi susțin că justiția din România a regresat la nivelul anilor ’90. În opinia lor, Comisia Europeană pune sprijinul pentru Ucraina mai presus de respe...",
+    "content_ro": "Jurnaliștii G4Media Dan Tăpălagă și Cristian Pantazi susțin că justiția din România a regresat la nivelul anilor ’90. În opinia lor, Comisia Europeană pune sprijinul pentru Ucraina mai presus de respectarea statului de drept. Urmărește aici, integral, emisiunea Cei doi jurnaliști susțin că magistrații se tem de sancțiunile Inspecției Judiciare. Aceștia au comentat și achitarea […] © G4Media.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_136a519146",
+    "slug": "romania-in-schengenul-militar-cine-plateste-si-ce-castiga-romanii-specialistii-a-136a51",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/10/aur-sigla-ok-2048x1152-1-1024x576.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "România în „Schengenul militar”: cine plătește și ce câștigă românii? Specialiștii AUR propun garanții pentru protejarea interesului național",
+        "link": "https://www.mediafax.ro/comunicate/romania-in-schengenul-militar-cine-plateste-si-ce-castiga-romanii-specialistii-aur-propun-garantii-pentru-protejarea-interesului-national-23858796"
+      }
+    ],
+    "published_at": 1797088857,
+    "title_hu": "România în „Schengenul militar”: cine plătește și ce câștigă românii? Specialiștii AUR propun garanții pentru protejarea interesului național",
+    "lead_hu": "Proiectul european privind instituirea unui „Schengen militar\", prin care se urmărește facilitarea deplasării transfrontaliere a trupelor și echipamentelor militare, trebuie să aducă beneficii concret...",
+    "content_hu": "Proiectul european privind instituirea unui „Schengen militar\", prin care se urmărește facilitarea deplasării transfrontaliere a trupelor și echipamentelor militare, trebuie să aducă beneficii concrete României. AUR susține consolidarea securității europene și întărirea cooperării în cadrul NATO, însă atrage atenția asupra necesității unor garanții privind protejarea suveranității naționale, finanțarea infrastructurii și siguranța populației civile.",
+    "title_ro": "România în „Schengenul militar”: cine plătește și ce câștigă românii? Specialiștii AUR propun garanții pentru protejarea interesului național",
+    "lead_ro": "Proiectul european privind instituirea unui „Schengen militar\", prin care se urmărește facilitarea deplasării transfrontaliere a trupelor și echipamentelor militare, trebuie să aducă beneficii concret...",
+    "content_ro": "Proiectul european privind instituirea unui „Schengen militar\", prin care se urmărește facilitarea deplasării transfrontaliere a trupelor și echipamentelor militare, trebuie să aducă beneficii concrete României. AUR susține consolidarea securității europene și întărirea cooperării în cadrul NATO, însă atrage atenția asupra necesității unor garanții privind protejarea suveranității naționale, finanțarea infrastructurii și siguranța populației civile.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a504ecd3b5",
+    "slug": "cine-poate-fi-tratat-de-fapt-la-spitalul-sri-explicatiile-lui-valeriu-gheorghita-a504ec",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-8/8c9b1ca1-2d1b-46ee-9315-d3f41f7966eb/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.12%252C1%252C0.801%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Cine poate fi tratat, de fapt, la spitalul SRI? Explicațiile lui Valeriu Gheorghiță",
+        "link": "https://adevarul.ro/stiri-interne/sanatate/cine-poate-fi-tratat-de-fapt-la-spitalul-sri-2578573.html"
+      }
+    ],
+    "published_at": 1797088735,
+    "title_hu": "Cine poate fi tratat, de fapt, la spitalul SRI? Explicațiile lui Valeriu Gheorghiță",
+    "lead_hu": "Spitalul Clinic de Urgență „Agrippa Ionescu” este accesibil tuturor pacienților, afirmă medicul Valeriu Gheorghiță. Potrivit acestuia, peste 77% dintre cei tratați în 2025 erau civili fără legături cu...",
+    "content_hu": "Spitalul Clinic de Urgență „Agrippa Ionescu” este accesibil tuturor pacienților, afirmă medicul Valeriu Gheorghiță. Potrivit acestuia, peste 77% dintre cei tratați în 2025 erau civili fără legături cu angajații SRI sau cu familiile lor.",
+    "title_ro": "Cine poate fi tratat, de fapt, la spitalul SRI? Explicațiile lui Valeriu Gheorghiță",
+    "lead_ro": "Spitalul Clinic de Urgență „Agrippa Ionescu” este accesibil tuturor pacienților, afirmă medicul Valeriu Gheorghiță. Potrivit acestuia, peste 77% dintre cei tratați în 2025 erau civili fără legături cu...",
+    "content_ro": "Spitalul Clinic de Urgență „Agrippa Ionescu” este accesibil tuturor pacienților, afirmă medicul Valeriu Gheorghiță. Potrivit acestuia, peste 77% dintre cei tratați în 2025 erau civili fără legături cu angajații SRI sau cu familiile lor.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_20eeb66aaf",
+    "slug": "romania-pe-ultimul-loc-in-ue-la-utilizarea-materialelor-reciclate-aur-propune-un-20eeb6",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/aur-comisie-e1797003307101-1200x740.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "România, pe ultimul loc în UE la utilizarea materialelor reciclate. AUR propune un program național pentru recuperarea materiilor prime strategice",
+        "link": "https://www.mediafax.ro/comunicate/romania-pe-ultimul-loc-in-ue-la-utilizarea-materialelor-reciclate-aur-propune-un-program-national-pentru-recuperarea-materiilor-prime-strategice-23858794"
+      }
+    ],
+    "published_at": 1797088628,
+    "title_hu": "România, pe ultimul loc în UE la utilizarea materialelor reciclate. AUR propune un program național pentru recuperarea materiilor prime strategice",
+    "lead_hu": "Doar 1,4% din materialele utilizate în economia României în anul 2025 au provenit din reciclare, față de media europeană de 11,8%, potrivit datelor publicate de Eurostat pe 10 decembrie 2026. AUR prop...",
+    "content_hu": "Doar 1,4% din materialele utilizate în economia României în anul 2025 au provenit din reciclare, față de media europeană de 11,8%, potrivit datelor publicate de Eurostat pe 10 decembrie 2026. AUR propune lansarea unui program național de cercetare și industrializare prin care România să recupereze din deșeuri materiile prime pe care astăzi le importă.",
+    "title_ro": "România, pe ultimul loc în UE la utilizarea materialelor reciclate. AUR propune un program național pentru recuperarea materiilor prime strategice",
+    "lead_ro": "Doar 1,4% din materialele utilizate în economia României în anul 2025 au provenit din reciclare, față de media europeană de 11,8%, potrivit datelor publicate de Eurostat pe 10 decembrie 2026. AUR prop...",
+    "content_ro": "Doar 1,4% din materialele utilizate în economia României în anul 2025 au provenit din reciclare, față de media europeană de 11,8%, potrivit datelor publicate de Eurostat pe 10 decembrie 2026. AUR propune lansarea unui program național de cercetare și industrializare prin care România să recupereze din deșeuri materiile prime pe care astăzi le importă.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_8794379a4c",
+    "slug": "cati-lei-costa-sa-te-dai-6-minute-cu-roata-panoramica-la-targul-de-craciun-din-p-879437",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "image": "https://www.cancan.ro/wp-content/uploads/2026/12/6-main-1-1200x686.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Câți lei costă să te dai 6 minute cu roata panoramică la Târgul de Crăciun din Piața Constituției",
+        "link": "https://www.cancan.ro/cati-lei-costa-sa-te-dai-6-minute-cu-roata-panoramica-la-targul-de-craciun-din-piata-constitutiei-21564329"
+      }
+    ],
+    "published_at": 1797088541,
+    "title_hu": "Câți lei costă să te dai 6 minute cu roata panoramică la Târgul de Crăciun din Piața Constituției",
+    "lead_hu": "Cu ocazia sărbătorilor de iarnă, an de an, mii de oameni se adună în Piața Constituției pentru a se bucura de spectacole live, concerte, mâncare tradițională, dar și pentru a vedea Bucureștiul din roa...",
+    "content_hu": "Cu ocazia sărbătorilor de iarnă, an de an, mii de oameni se adună în Piața Constituției pentru a se bucura de spectacole live, concerte, mâncare tradițională, dar și pentru a vedea Bucureștiul din roata panoramică de la Târgul de Crăciun din fața Palatului Parlamentului. Câți lei costă o plimbare de 6 minute deasupra Capitalei? Odată […]",
+    "title_ro": "Câți lei costă să te dai 6 minute cu roata panoramică la Târgul de Crăciun din Piața Constituției",
+    "lead_ro": "Cu ocazia sărbătorilor de iarnă, an de an, mii de oameni se adună în Piața Constituției pentru a se bucura de spectacole live, concerte, mâncare tradițională, dar și pentru a vedea Bucureștiul din roa...",
+    "content_ro": "Cu ocazia sărbătorilor de iarnă, an de an, mii de oameni se adună în Piața Constituției pentru a se bucura de spectacole live, concerte, mâncare tradițională, dar și pentru a vedea Bucureștiul din roata panoramică de la Târgul de Crăciun din fața Palatului Parlamentului. Câți lei costă o plimbare de 6 minute deasupra Capitalei? Odată […]",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_40cec7c0c2",
@@ -19270,34 +19453,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_6873a9039e",
-    "slug": "la-roma-george-simion-aduce-pretuire-la-scena-desc-6873a9",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "La Roma, George Simion aduce prețuire la scenă deschisă românilor din Italia: „Sunt bine integrați, sunt creștini, nu creează probleme. Ar trebui să-i aplaudăm!”",
-        "link": "https://www.mediafax.ro/politic/la-roma-george-simion-aduce-pretuire-la-scena-deschisa-romanilor-din-italia-sunt-bine-integrati-sunt-crestini-nu-creeaza-probleme-ar-trebui-sa-i-aplaudam-23858494"
-      }
-    ],
-    "published_at": 1797012902,
-    "title_hu": "La Roma, George Simion aduce prețuire la scenă deschisă românilor din Italia: „Sunt bine integrați, sunt creștini, nu creează probleme. Ar trebui să-i aplaudăm!”",
-    "lead_hu": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În …",
-    "content_hu": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În fața auditoriului, George Simion și-a exprimat aprecierea pentru felul în care românii din Peninsulă au reușit să se integreze și să-și pună amprenta asupra societății italiene.",
-    "title_ro": "La Roma, George Simion aduce prețuire la scenă deschisă românilor din Italia: „Sunt bine integrați, sunt creștini, nu creează probleme. Ar trebui să-i aplaudăm!”",
-    "lead_ro": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În …",
-    "content_ro": "Președintele AUR, George Simion, a participat vineri la Roma la reuniunea politică Atreju 2026, organizată de partidul de guvernământ Fratelli d'Italia, condus de premierul italian Giorgia Meloni. În fața auditoriului, George Simion și-a exprimat aprecierea pentru felul în care românii din Peninsulă au reușit să se integreze și să-și pună amprenta asupra societății italiene.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_a2adcad257",
     "slug": "povestea-uitata-a-ruletei-de-la-saloanele-din-euro-a2adca",
     "tags": [
@@ -23134,174 +23289,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_3a4629233e",
-    "slug": "kerekparszervizpontokat-alakitottak-ki-3a4629",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Hargita Népe",
-        "title": "Kerékpárszervizpontokat alakítottak ki",
-        "link": "https://hargitanepe.ro/kerekparszervizpontokat-alakitottak-ki"
-      }
-    ],
-    "published_at": 1797002473,
-    "title_hu": "Kerékpárszervizpontokat alakítottak ki",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Kerékpárszervizpontokat alakítottak ki",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_1850a3b631",
-    "slug": "performanta-istorica-in-explorarea-spatiului-dupa--1850a3",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Performanţă istorică în explorarea spaţiului, după o călătorie de zece miliarde de kilometri. Ce poate dezvălui planeta Mercur despre originea Pământului",
-        "link": "https://www.news.ro/entertainment/insolit/performanta-istorica-in-explorarea-spatiului-dupa-o-calatorie-de-zece-miliarde-de-kilometri-ce-poate-dezvalui-planeta-mercur-despre-originea-pamantului-1924402011452026121723048546"
-      }
-    ],
-    "published_at": 1797002445,
-    "title_hu": "Performanţă istorică în explorarea spaţiului, după o călătorie de zece miliarde de kilometri. Ce poate dezvălui planeta Mercur despre originea Pământului",
-    "lead_hu": "După opt ani de călătorie prin Sistemul Solar, misiunea spaţială BepiColombo, dezvoltată în colaborare de Agenţia Spaţială Europeană (ESA) şi Agenţia Japoneză de Explorare Aerospaţială (JAXA), a înreg…",
-    "content_hu": "După opt ani de călătorie prin Sistemul Solar, misiunea spaţială BepiColombo, dezvoltată în colaborare de Agenţia Spaţială Europeană (ESA) şi Agenţia Japoneză de Explorare Aerospaţială (JAXA), a înregistrat o performanţă istorică. Pentru prima dată, două sonde spaţiale independente orbitează simultan planeta Mercur, oferindu-le cercetătorilor posibilitatea de a studia în detaliu atât suprafaţa şi structura internă a acesteia, cât şi fenomenele care se produc în jurul său. Descoperirile ar putea contribui inclusiv la înţelegerea modului în care s-a format şi a evoluat Pământul.",
-    "title_ro": "Performanţă istorică în explorarea spaţiului, după o călătorie de zece miliarde de kilometri. Ce poate dezvălui planeta Mercur despre originea Pământului",
-    "lead_ro": "După opt ani de călătorie prin Sistemul Solar, misiunea spaţială BepiColombo, dezvoltată în colaborare de Agenţia Spaţială Europeană (ESA) şi Agenţia Japoneză de Explorare Aerospaţială (JAXA), a înreg…",
-    "content_ro": "După opt ani de călătorie prin Sistemul Solar, misiunea spaţială BepiColombo, dezvoltată în colaborare de Agenţia Spaţială Europeană (ESA) şi Agenţia Japoneză de Explorare Aerospaţială (JAXA), a înregistrat o performanţă istorică. Pentru prima dată, două sonde spaţiale independente orbitează simultan planeta Mercur, oferindu-le cercetătorilor posibilitatea de a studia în detaliu atât suprafaţa şi structura internă a acesteia, cât şi fenomenele care se produc în jurul său. Descoperirile ar putea contribui inclusiv la înţelegerea modului în care s-a format şi a evoluat Pământul.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_33c456516f",
-    "slug": "ce-poti-face-weekendul-acesta-in-bucuresti-cinci-i-33c456",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Ce poţi face weekendul acesta în Bucureşti? Cinci idei de activităţi, de la târguri de Crăciun la ateliere de pictură",
-        "link": "https://www.zf.ro/zf-gen-z/ce-poti-face-weekendul-acesta-in-bucuresti-cinci-idei-de-activitati-de-la-targuri-de-craciun-la-ateliere-de-pictura-23301976"
-      }
-    ],
-    "published_at": 1797002443,
-    "title_hu": "Ce poţi face weekendul acesta în Bucureşti? Cinci idei de activităţi, de la târguri de Crăciun la ateliere de pictură",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Ce poţi face weekendul acesta în Bucureşti? Cinci idei de activităţi, de la târguri de Crăciun la ateliere de pictură",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_8663133b1f",
-    "slug": "video-foto-a-inceput-montarea-hobanelor-la-pasajul-866313",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "VIDEO, FOTO | A început montarea hobanelor la Pasajul Apărătorii Patriei din București / Întârzierile în livrarea cablurilor au amânat deschiderea circulației până în primăvara anului 2027",
-        "link": "https://www.g4media.ro/montare-hobane-pasaj-aparatorii-patriei-bucuresti.html"
-      }
-    ],
-    "published_at": 1797002354,
-    "title_hu": "VIDEO, FOTO | A început montarea hobanelor la Pasajul Apărătorii Patriei din București / Întârzierile în livrarea cablurilor au amânat deschiderea circulației până în primăvara anului 2027",
-    "lead_hu": "Constructorul a început montarea hobanelor, cablurile de oțel care susțin structura Pasajului Apărătorii Patriei, construit peste Șoseaua Berceni, în Sectorul 4 al Bucureștiului, potrivit imaginilor p…",
-    "content_hu": "Constructorul a început montarea hobanelor, cablurile de oțel care susțin structura Pasajului Apărătorii Patriei, construit peste Șoseaua Berceni, în Sectorul 4 al Bucureștiului, potrivit imaginilor primite vineri, 11 decembrie, de G4Media. Tocmai întârzierile în aprovizionarea cu aceste cabluri au determinat amânarea deschiderii circulației pe pasaj cu aproximativ trei luni, până în primăvara anului 2027, potrivit […] © G4Media.ro.",
-    "title_ro": "VIDEO, FOTO | A început montarea hobanelor la Pasajul Apărătorii Patriei din București / Întârzierile în livrarea cablurilor au amânat deschiderea circulației până în primăvara anului 2027",
-    "lead_ro": "Constructorul a început montarea hobanelor, cablurile de oțel care susțin structura Pasajului Apărătorii Patriei, construit peste Șoseaua Berceni, în Sectorul 4 al Bucureștiului, potrivit imaginilor p…",
-    "content_ro": "Constructorul a început montarea hobanelor, cablurile de oțel care susțin structura Pasajului Apărătorii Patriei, construit peste Șoseaua Berceni, în Sectorul 4 al Bucureștiului, potrivit imaginilor primite vineri, 11 decembrie, de G4Media. Tocmai întârzierile în aprovizionarea cu aceste cabluri au determinat amânarea deschiderii circulației pe pasaj cu aproximativ trei luni, până în primăvara anului 2027, potrivit […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_0bf712b5e0",
-    "slug": "fotovideo-marea-lichidare-a-colectiei-de-craciun-l-0bf712",
-    "tags": [
-      "erdely"
-    ],
-    "category": "Erdély",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "PresaSM (Szatmár)",
-        "title": "FOTO/VIDEO. Marea lichidare a colecției de Crăciun la TASI Home Studio din Satu Mare – reduceri de până la 80%!",
-        "link": "https://www.presasm.ro/foto-video-marea-lichidare-a-colectiei-de-craciun-la-tasi-home-studio-din-satu-mare-reduceri-de/54746"
-      }
-    ],
-    "published_at": 1797002220,
-    "title_hu": "FOTO/VIDEO. Marea lichidare a colecției de Crăciun la TASI Home Studio din Szatmárnémeti – reduceri de până la 80%!",
-    "lead_hu": "Decorațiuni premium, branduri internaționale și reduceri spectaculoase, chiar înainte de sărbători! TASI Home Studio, magazinul de amenajări interioare și decorațiuni premium din Szatmárnémeti, lansea…",
-    "content_hu": "Decorațiuni premium, branduri internaționale și reduceri spectaculoase, chiar înainte de sărbători! TASI Home Studio, magazinul de amenajări interioare și decorațiuni premium din Szatmárnémeti, lansează o amplă campanie de lichidare a stocurilor de Crăciun, cu red…",
-    "title_ro": "FOTO/VIDEO. Marea lichidare a colecției de Crăciun la TASI Home Studio din Satu Mare – reduceri de până la 80%!",
-    "lead_ro": "Decorațiuni premium, branduri internaționale și reduceri spectaculoase, chiar înainte de sărbători! TASI Home Studio, magazinul de amenajări interioare și decorațiuni premium din Szatmárnémeti, lansea…",
-    "content_ro": "Decorațiuni premium, branduri internaționale și reduceri spectaculoase, chiar înainte de sărbători! TASI Home Studio, magazinul de amenajări interioare și decorațiuni premium din Szatmárnémeti, lansează o amplă campanie de lichidare a stocurilor de Crăciun, cu red…",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_353efa09bb",
-    "slug": "test-iq-exclusiv-pentru-genii-mutati-un-singur-chi-353efa",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Test IQ exclusiv pentru genii | Mutați un singur chibrit, pentru a corecta 9 + 9 = 13",
-        "link": "https://www.cancan.ro/test-iq-exclusiv-pentru-genii-mutati-un-singur-chibrit-pentru-a-corecta-9-9-13-21563845"
-      }
-    ],
-    "published_at": 1797002209,
-    "title_hu": "Test IQ exclusiv pentru genii | Mutați un singur chibrit, pentru a corecta 9 + 9 = 13",
-    "lead_hu": "CANCAN.RO vă provoacă și astăzi la un nou test de inteligență, menit să vă pună mintea la contribuție și să vă verifice atenția la detalii. De mâine începe weekendul, însă acest lucru nu înseamnă că t…",
-    "content_hu": "CANCAN.RO vă provoacă și astăzi la un nou test de inteligență, menit să vă pună mintea la contribuție și să vă verifice atenția la detalii. De mâine începe weekendul, însă acest lucru nu înseamnă că trebuie să renunțăm la exercițiile care ne mențin mintea ageră. Dimpotrivă, este momentul perfect pentru o provocare scurtă și distractivă, […]",
-    "title_ro": "Test IQ exclusiv pentru genii | Mutați un singur chibrit, pentru a corecta 9 + 9 = 13",
-    "lead_ro": "CANCAN.RO vă provoacă și astăzi la un nou test de inteligență, menit să vă pună mintea la contribuție și să vă verifice atenția la detalii. De mâine începe weekendul, însă acest lucru nu înseamnă că t…",
-    "content_ro": "CANCAN.RO vă provoacă și astăzi la un nou test de inteligență, menit să vă pună mintea la contribuție și să vă verifice atenția la detalii. De mâine începe weekendul, însă acest lucru nu înseamnă că trebuie să renunțăm la exercițiile care ne mențin mintea ageră. Dimpotrivă, este momentul perfect pentru o provocare scurtă și distractivă, […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_611bf0220a",
     "slug": "harminc-napra-letartoztattak-a-rahovai-bantalmazas-harom-gyanusitottjat-611bf0",
     "tags": [
@@ -23363,7 +23350,7 @@
     "lead_ro": "Trei deținuți cu vârste între 19 și 20 de ani sunt suspectați că au agresat și constrâns la acte sexuale un coleg de celulă de 18 ani, în noaptea de 17 spre 18 ianuarie 2026, la Penitenciarul Rahova din București. Potrivit procurorilor, abuzurile s-ar fi întins pe aproximativ opt ore, iar cei trei au fost arestați preventiv pentru 30 de zile.",
     "content_ro": "• **Incidentul a avut loc în noaptea de 17 spre 18 ianuarie**, într-o cameră de deținere a Penitenciarului Rahova din București. Cei trei suspecți, cu vârste de 19 și 20 de ani, ar fi acționat împotriva unui coleg de celulă de 18 ani, aflat pentru prima dată în detenție.\n\n• **Potrivit anchetatorilor, tânărul a fost lovit cu pumnii, picioarele și o bâtă din lemn**, apoi imobilizat și constrâns să suporte acte sexuale orale și anale. Victima a suferit mai multe răni și a avut nevoie de îngrijiri medicale.\n\n• **Procurorii afirmă că agresiunile au durat circa opt ore.** Pe lângă violențele fizice și sexuale, victima ar fi fost supusă în mod repetat unor umilințe și tratamente degradante. Anchetatorii susțin că suspecții au acționat împreună și s-ar fi amuzat în timpul faptelor.\n\n• **Conform informațiilor comunicate, atacul nu ar fi avut un motiv aparent.** Procurorii includ violențele și tratamentele degradante în cauza instrumentată pentru viol, precizând că acestea pot agrava situația juridică a inculpaților.\n\n• **Cei trei au fost arestați preventiv pentru 30 de zile** și riscă pedepse de până la 15 ani de închisoare dacă vor fi găsiți vinovați. Parchetul a dispus începerea acțiunii penale la 9 decembrie 2026; vinovăția poate fi stabilită numai printr-o hotărâre definitivă.",
     "importance_score": 60.0,
-    "top_rank": 142,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23417,7 +23404,7 @@
     "lead_ro": "O sabie despre care Sotheby’s afirmă că Napoleon a purtat-o la Marengo a fost cumpărată cu 3,155 milioane de euro la o licitație din Paris. Protecția de patrimoniu din Franța limitează scoaterea definitivă a obiectului din țară, iar autenticitatea sa a fost contestată de experți.",
     "content_ro": "• **Sabia a fost adjudecată pentru 3,155 milioane de euro** la licitația Sotheby’s din Paris. Prețul este sub cel obținut în 2007, când obiectul a fost cumpărat cu 4,8 milioane de euro de contesa Viviane de Witt, membră a familiei Bonaparte.\n\n• **Obiectul este asociat cu bătălia de la Marengo:** potrivit Sotheby’s, Napoleon l-ar fi purtat în iunie 1800, în confruntarea în care armata franceză a învins trupele austriece în Italia. Victoria a venit la câteva luni după ce Napoleon preluase conducerea Franței și a contribuit la consolidarea poziției sale.\n\n• **Arma măsoară 97 de centimetri și ar fi fost fabricată în 1800.** Casa de licitații îl identifică drept creator pe Nicolas Noël Boutet, armurier din Versailles. Sabia are ornamente din aur, un mâner din abanos și o reprezentare aurită a lui Jupiter. În 1805, Napoleon i-a oferit-o fratelui său mai mic, Jérôme, la un an după încoronarea sa ca împărat.\n\n• **Din 1978, sabia este protejată ca monument istoric francez.** Clasificarea limitează exportul permanent; transportarea în străinătate este posibilă doar temporar și cu aprobarea autorităților. Sotheby’s a anunțat că va comunica instituțiilor franceze identitatea cumpărătorului.\n\n• **Autenticitatea obiectului a fost pusă sub semnul întrebării.** Potrivit unei relatări din Le Figaro, mai mulți specialiști care nu au fost identificați public au contestat atribuirea sabiei lui Napoleon. Informațiile disponibile nu precizează motivele invocate de aceștia.",
     "importance_score": 43.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -23459,7 +23446,7 @@
     "lead_ro": "O curte federală de apel din SUA a împiedicat administrația Trump să îl sancționeze pe senatorul democrat Mark Kelly. Acesta le-a transmis militarilor că trebuie să refuze ordinele ilegale.",
     "content_ro": "• **Instanța a suspendat deocamdată măsurile împotriva lui Kelly:** vineri, curtea federală de apel a menținut o hotărâre anterioară care oprește Departamentul Apărării să îl sancționeze ori să îl retrogradeze pe senator. Completul de trei judecători a decis cu două voturi la unu.\n\n• **Cazul a pornit de la mesajele publice ale lui Kelly:** senator democrat, fost astronaut și ofițer în rezervă al Marinei, acesta a apărut într-un videoclip în care le-a reamintit militarilor că pot refuza ordine contrare legii. Pentagonul a inițiat proceduri împotriva sa în urma declarațiilor.\n\n• **Kelly a invocat dreptul la exprimare în acțiunea depusă în instanță:** în ianuarie, el l-a dat în judecată pe secretarul apărării, Pete Hegseth, la o instanță federală din Washington. Senatorul a susținut că demersurile Pentagonului contravin garanțiilor prevăzute de Primul Amendament al Constituției SUA.\n\n• **Judecătorii majoritari au apreciat că sancționarea ar putea încălca protecția constituțională:** hotărârea menține blocarea măsurilor contestate, fără a încheia definitiv disputa. Astfel, administrația nu îl poate sancționa pe Kelly în baza procedurilor aflate în litigiu.\n\n• **Opinia instanței a fost împărțită, iar Departamentul Justiției a criticat rezultatul:** judecătoarea care a formulat opinia separată a susținut că autoritățile pot sancționa militarii care încurajează nesupunerea subordonaților. Ministerul a avertizat că hotărârea poate afecta ordinea și disciplina în armată.",
     "importance_score": 40.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
