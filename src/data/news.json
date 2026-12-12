@@ -1829,7 +1829,7 @@
     "category": "Sport",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 15,
+    "sources_count": 16,
     "sources": [
       {
         "source": "GSP - Gazeta Sporturilor",
@@ -1905,6 +1905,11 @@
         "source": "Digi24",
         "title": "Naționala de handbal feminin a României a fost umilită de Ungaria, la Cluj-Napoca, și ratează orice șansă la semifinalele CE 2026",
         "link": "https://www.digi24.ro/stiri/sport/handbal/nationala-de-handbal-feminin-a-romaniei-a-fost-umilita-de-ungaria-la-cluj-napoca-si-rateaza-orice-sansa-la-semifinalele-ce-2026-4076979"
+      },
+      {
+        "source": "News.ro",
+        "title": "UPDATE - Handbal feminin: România, umilită de Ungaria la Cluj-Napoca şi ratează orice şansă la semifinalele CE2026/ Antrenorul Ovidiu Mihăilă: Regret şi îmi cer scuze fanilor care au venit de peste tot să ne sprijine",
+        "link": "https://www.news.ro/sport/update-handbal-feminin-romania-umilita-ungaria-cluj-napoca-rateaza-sansa-semifinalele-ce2026-antrenorul-ovidiu-mihaila-regret-imi-cer-scuze-fanilor-au-venit-peste-tot-ne-sprijine-1922400012002026122023050915"
       }
     ],
     "published_at": 1797091243,
@@ -1914,7 +1919,7 @@
     "title_ro": "România a pierdut cu 34–19 în fața Ungariei, la Cluj",
     "lead_ro": "Naționala feminină de handbal a Ungariei a învins România cu 34–19, în grupa principală a Campionatului European, la Cluj. Maghiarele aveau un avantaj de șapte goluri la pauză, iar echipa României nu a reușit să echilibreze jocul în repriza secundă.",
     "content_ro": "• **Victorie maghiară, 34–19.** Partida din 12 decembrie, începută la ora 18.30, s-a disputat la BT Arena din Cluj. Ungaria și-a mărit treptat avantajul, inclusiv după pauză; în ultima parte a jocului tabela indica 30–18, iar la ora 20 scorul era 34–19.\n\n• **Ungaria a intrat la pauză cu șapte goluri în plus.** Scorul după prima repriză era 17–10. La începutul părții secunde, diferența a ajuns la 18–12, iar una dintre jucătoarele maghiare a primit cartonaș roșu.\n\n• **România a avut două eliminări temporare.** La scorul de 13–8 pentru Ungaria, Burlachenko a fost sancționată cu două minute, iar apoi Mihaela Mihai a primit aceeași pedeapsă. Antrenorul României a cerut time-out în prima repriză și a întrerupt din nou jocul când Ungaria conducea cu 30–18.\n\n• **Echipele veneau după rezultate diferite.** România pierduse cu 35–29 în fața Danemarcei, în timp ce Ungaria trecuse de Spania cu 32–24. În meciul disputat mai devreme în acea zi, Muntenegru a învins Spania cu 29–15; rezultatul era cunoscut înaintea duelului româno-maghiar.\n\n• **România mai are două partide în grupa principală.** Pe 14 decembrie, de la ora 16, întâlnește Muntenegru, iar pe 15 decembrie, de la ora 21, joacă împotriva Spaniei. Programul anunțat anterior includea o întâlnire cu foste și actuale jucătoare ale naționalei, în Fan Zone, de la 20.30; meciurile sunt transmise de Pro Arena și VOYO.",
-    "importance_score": 158.0,
+    "importance_score": 168.0,
     "top_rank": 9,
     "is_top_hero": false,
     "is_top_list": true
@@ -2417,6 +2422,84 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_516bdc3da4",
+    "slug": "uj-reszletek-a-bukaresti-zagazului-utcai-tuzrol-516bdc",
+    "tags": [
+      "bucuresti",
+      "incendiu",
+      "sectorul1",
+      "pompieri",
+      "evacuare"
+    ],
+    "fingerprint": "077a0a6f22ca3565d13b6d60f7b2890b",
+    "synth_links": [
+      "https://adevarul.ro/stiri-locale/bucuresti/incendiu-puternic-in-sectorul-1-al-capitalei-zece-2578596.html",
+      "https://www.cancan.ro/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-de-urgenta-iar-doua-masini-au-fost-mistuite-de-flacari-21564395",
+      "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-dintr-un-bloc-invecinat-doua-masini-au-ars-4076971",
+      "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-23858877",
+      "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-isu-b-ifnu-mai-exista-risc-de-propagare-23858877",
+      "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312002026121923050924",
+      "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312492026121923050924"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate, iar două mașini au fost cuprinse de flăcări",
+        "link": "https://adevarul.ro/stiri-locale/bucuresti/incendiu-puternic-in-sectorul-1-al-capitalei-zece-2578596.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate",
+        "link": "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-23858877"
+      },
+      {
+        "source": "News.ro",
+        "title": "Bucureşti: Zece persoane, evacuate dintr-un imobil după ce o construcţie şi două autoturisme au luat foc în apropierea clădirii, arzând cu flacără mare şi degajări de fum",
+        "link": "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312492026121923050924"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate. ISU B-IF:Nu mai există risc de propagare",
+        "link": "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-isu-b-ifnu-mai-exista-risc-de-propagare-23858877"
+      },
+      {
+        "source": "Digi24",
+        "title": "Incendiu violent în Sectorul 1 al Capitalei. Zece persoane au fost evacuate dintr-un bloc învecinat. Două mașini au ars",
+        "link": "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-dintr-un-bloc-invecinat-doua-masini-au-ars-4076971"
+      },
+      {
+        "source": "News.ro",
+        "title": "Bucureşti: Zece persoane, evacuate dintr-un imobil după ce o construcţie şi două autoturisme au luat foc în apropierea clădirii, arzând cu flacără mare şi degajări de fum",
+        "link": "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312002026121923050924"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Incendiu violent în Sectorul 1 al Capitalei! Zece persoane au fost evacuate de urgență, iar două mașini au fost mistuite de flăcări",
+        "link": "https://www.cancan.ro/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-de-urgenta-iar-doua-masini-au-fost-mistuite-de-flacari-21564395"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate",
+        "link": "https://www.zf.ro/eveniment/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-23302654"
+      }
+    ],
+    "published_at": 1797101699,
+    "title_hu": "Új részletek a bukaresti Zăgazului utcai tűzről",
+    "lead_hu": "Szombat este tűz ütött ki Bukarest 1. kerületében, a Zăgazului utcában: egy mintegy 200 négyzetméteres építmény és két autó is érintett volt. Tíz embert kimenekítettek a közeli lakóházból; a tűz terjedését megállították, de a füst és az oltási munkák miatt a lakók visszatérésére csak később kerülhetett sor.",
+    "content_hu": "• **Szombat este a Zăgazului utcában, Bukarest 1. kerületében csaptak fel a lángok.** A tűz egy hozzávetőleg 200 négyzetméteres, rögtönzött építményt érintett, amelyben hulladékot és faanyagokat tároltak. A helyszínre érkező egységek nagy füstöt és erős lángokat észleltek.\n\n• **A közelben parkoló két autó is megrongálódott a tűzben.** A járművek az építmény mellett álltak, a lángok pedig a környező épületeket is veszélyeztették, ezért a beavatkozók a továbbterjedés megakadályozására összpontosítottak.\n\n• **A szomszédos lakóépületből tíz embert kimenekítettek.** Az evakuálás elővigyázatosságból történt; a hatóságok közlése szerint az esetnek nem volt sérültje. A lakók csak akkor térhettek vissza otthonaikba, amikor a körülmények ezt biztonságossá tették.\n\n• **A tűz terjedését megfékezték, az oltás azonban még folytatódott.** Nyílt láng már nem volt, de jelentős füst maradt, és a tűzoltók a rejtett gócokat keresték, illetve számolták fel. A bevetésben tíz tűzoltóautó, magasból mentő és műszaki mentő jármű, különleges mentőegység, valamint két SMURD-egység vett részt.\n\n• **A tűz keletkezési okát a közlések nem nevezték meg.** A lakóépületekre való átterjedés veszélye a tűz körülhatárolása után megszűnt, a beavatkozás célja ezt követően a teljes eloltás és az újbóli fellángolás kockázatának csökkentése volt.",
+    "title_ro": "Noi detalii despre incendiul de pe strada Zăgazului din București",
+    "lead_ro": "Un incendiu izbucnit sâmbătă seară pe strada Zăgazului, în Sectorul 1 al Bucureștiului, a afectat o construcție de aproximativ 200 de metri pătrați și două autoturisme. Zece persoane au fost evacuate dintr-un bloc din apropiere; flăcările au fost ținute sub control, însă fumul și operațiunile de stingere au amânat revenirea locatarilor.",
+    "content_ro": "• **Incendiul a izbucnit sâmbătă seară pe strada Zăgazului, în Sectorul 1.** A fost cuprinsă o construcție improvizată de circa 200 de metri pătrați, în care se aflau deșeuri și materiale din lemn. La sosirea echipajelor, focul producea flăcări puternice și fum abundent.\n\n• **Două autoturisme parcate lângă construcție au fost afectate.** Poziția focului crea pericol pentru clădirile din vecinătate, astfel că pompierii au urmărit să împiedice extinderea acestuia.\n\n• **Zece persoane au fost evacuate din imobilul de locuințe aflat în apropiere.** Măsura a fost luată preventiv, iar autoritățile nu au raportat victime. Locatarii urmau să poată reveni în apartamente după ce condițiile de siguranță permiteau acest lucru.\n\n• **Incendiul a fost oprit din a se extinde, dar intervenția nu se încheiase.** Nu mai erau flăcări deschise, însă fumul continua să se degaje, iar echipele căutau și stingeau focarele rămase. La acțiune au participat zece autospeciale de stingere, o autospecială de intervenție de la înălțime, una de descarcerare, salvatori specializați și două echipaje SMURD.\n\n• **Cauza izbucnirii incendiului nu a fost precizată în informările disponibile.** După localizarea focului, riscul ca acesta să ajungă la clădirile învecinate a fost înlăturat, iar pompierii au continuat lucrul pentru stingerea completă și prevenirea reaprinderii.",
+    "importance_score": 100.0,
+    "top_rank": 15,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_f2269de119",
     "slug": "cristian-mungiu-december-11-en-kapta-meg-a-moldovai-allampolgarsagot-f2269d",
     "tags": [
@@ -2489,7 +2572,7 @@
     "lead_ro": "Maia Sandu a semnat pe 11 decembrie decretul de acordare a cetățeniei Republicii Moldova regizorului Cristian Mungiu și i-a înmânat documentele aferente. La întâlnirea de la Președinție, cineastul a primit și acte de arhivă despre străbunica sa, Elena Cepalo.",
     "content_ro": "• **Decretul de acordare a cetățeniei a fost semnat pe 11 decembrie.** Maia Sandu l-a primit pe Cristian Mungiu la Președinția de la Chișinău și i-a înmânat actele care confirmă dobândirea cetățeniei. Potrivit șefei statului, decizia recunoaște atât originile familiei sale din Cahul, cât și legătura păstrată cu Republica Moldova.\n\n• **Regizorul a primit și documentele de arhivă ale Elenei Cepalo.** Străbunica sa a rămas la Cahul după ocupația sovietică din iunie 1940, a fost reținută și interogată de NKVD, apoi deportată în Siberia. Dosarul este păstrat de Agenția Națională a Arhivelor.\n\n• **Mungiu a descris acceptarea cetățeniei ca pe o îndatorire față de familie.** El a spus că dorește să sprijine, în măsura posibilităților sale, parcursul european al Republicii Moldova și apropierea românilor într-o Europă comună, liberă, democratică și prosperă.\n\n• **Bunica regizorului, Tania Ionașcu, s-a născut la Cahul în 1916.** La câteva luni după deportarea mamei sale, aceasta s-a refugiat în România. Mungiu a relatat povestea familiei în volumul publicat de Humanitas în 2023; lansarea de la Cahul a avut loc în martie 2024, când Sandu i-a acordat Ordinul de Onoare.\n\n• **Mungiu a câștigat de două ori trofeul Palme d’Or la Cannes.** Prima distincție a venit în 2007, pentru „4 luni, 3 săptămâni și 2 zile”, iar a doua în 2026, pentru filmul „Fjord”.",
     "importance_score": 95.0,
-    "top_rank": 15,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2567,7 +2650,7 @@
     "lead_ro": "Sâmbătă, 12 decembrie, o porțiune de tavan a căzut peste o fată de 14 ani la Casa de Cultură din Drăgășani, județul Vâlcea. Potrivit poliției, adolescenta venise din județul Harghita pentru festivalul „Miracol de Crăciun”; cauzele incidentului sunt încă cercetate.",
     "content_ro": "• **Incidentul s-a petrecut pe 12 decembrie, în timpul festivalului „Miracol de Crăciun”.** Conform poliției, fata de 14 ani, venită din județul Harghita, intrase să se schimbe într-o încăpere aflată lângă toalete, când o parte a tavanului a căzut peste ea.\n\n• **Primele verificări au indicat desprinderea unui element de tavan fals.** Acesta era alcătuit din polistiren montat pe o structură de aluminiu. Anchetatorii iau în calcul, ca posibilă explicație, cedarea unei piese din instalația de ventilație, însă cauza nu este stabilită definitiv.\n\n• **Informarea inițială a pompierilor a descris și o altă împrejurare:** încăperea era folosită pentru repetiții de colinde de patru copii și un profesor, iar prăbușirea a afectat aproximativ șapte metri pătrați de tavan. Poliția a precizat că fata se schimba în acel moment, astfel că relatările nu lămuresc pe deplin succesiunea evenimentelor.\n\n• **Adolescenta a fost scoasă de sub dărâmături înainte de sosirea pompierilor.** După examinarea medicală de la fața locului, a fost dusă la unitatea de primiri urgențe a spitalului din Drăgășani. Profesorul și ceilalți trei copii nu au fost răniți.\n\n• **Polițiștii continuă cercetările pentru a stabili împrejurările incidentului.** Pompierii au intervenit și pentru securizarea elementelor de construcție desprinse. Informațiile publicate până acum nu oferă o concluzie finală privind responsabilitatea sau cauza exactă a prăbușirii.",
     "importance_score": 95.0,
-    "top_rank": 16,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2650,7 +2733,7 @@
     "lead_ro": "Evaluarea Comisiei Europene indică faptul că România ar putea primi 86,88% din alocarea finală de 20,11 miliarde de euro prin PNRR. Pentru clarificarea plăților suspendate, în valoare de 2,17 miliarde de euro, autoritățile au la dispoziție două luni; pierderea a 257 de milioane legate de legea salarizării este considerată sigură.",
     "content_ro": "• **România ar putea încasa 86,88% din alocarea finală.** Potrivit evaluării comunicate de Comisia Europeană, suma totală aferentă PNRR ar urma să fie de 17,47 miliarde de euro, dintr-un buget final de 20,11 miliarde. Plata de 4,26 miliarde de euro, estimată pentru decembrie, ar contribui la atingerea acestui total.\n\n• **Din cele 179 de jaloane și ținte, 150 au fost evaluate pozitiv.** Alte 29 nu au primit o confirmare completă, iar plata a 2,17 miliarde de euro a fost suspendată până la clarificarea situației. Suspendarea nu echivalează, în acest stadiu, cu o reducere definitivă a finanțării.\n\n• **Autoritățile române au două luni pentru a transmite explicații și documente.** Acestea pot răspunde constatărilor Comisiei și pot solicita deblocarea sumelor reținute. Îndeplinirea parțială a unor angajamente nu garantează, prin ea însăși, plata integrală.\n\n• **Pierderea a 257 de milioane de euro privind legea salarizării este considerată certă.** Jalonul vizat privește reforma salarizării personalului din sectorul public. Pentru alte angajamente neîndeplinite, inclusiv unele referitoare la conducerea companiilor de stat, continuă demersurile de clarificare.\n\n• **Alocarea finală a fost stabilită după mai multe revizuiri ale planului.** România avea inițial, în 2021, aproximativ 29,2 miliarde de euro, iar PNRR a fost renegociat în 2023, 2025 și 2026. Din actualul buget de 20,11 miliarde, circa 13,57 miliarde reprezintă granturi nerambursabile, iar aproximativ 6,54 miliarde sunt împrumuturi.",
     "importance_score": 93.0,
-    "top_rank": 17,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2735,79 +2818,6 @@
     "lead_ro": "Datele clienților Ryanair, Wizz Air și Jet2 au fost accesate în incidente informatice distincte. Relatările publicate vineri indică peste 575.000 de pasageri afectați; în cazurile Ryanair și Jet2 este implicată și platforma externă de plăți APEXX.",
     "content_ro": "• **Incidentele raportate la trei companii aeriene vizează datele a peste 575.000 de pasageri.** În cazurile Ryanair și Jet2, problema a fost asociată platformei londoneze APEXX, care oferă servicii de procesare a plăților. Wizz Air a semnalat separat intrări neautorizate în conturile unor clienți.\n\n• **La Ryanair sunt afectate aproximativ 500.000 de persoane.** Din sistemul APEXX au devenit accesibile nume, date de contact și coduri de rezervare. Compania a precizat că informațiile de plată nu au fost expuse și că propriile sisteme informatice nu au fost compromise.\n\n• **Jet2 a indicat circa 75.000 de clienți afectați**, iar în 23 de cazuri ar fi fost accesate și date de plată. La momentul publicării relatărilor, reprezentanții Jet2 și APEXX nu oferiseră un răspuns, iar autorul atacului nu fusese identificat.\n\n• **Ryanair a informat clienții vizați și autoritățile pentru protecția datelor.** Compania urmărește rezervările afectate, iar APEXX nu îi mai procesează plățile pe durata verificărilor. Accesarea unor date de plată raportată la Jet2 este o informație distinctă de precizările Ryanair.\n\n• **Alte incidente legate de sistemul de rezervări Amadeus au fost semnalate în octombrie.** Acestea au vizat 53.000 de clienți Cathay Pacific și 92.000 de clienți Japan Airlines. Asiana Airlines din Coreea de Sud a fost, de asemenea, afectată, fără să comunice numărul pasagerilor. Wizz Air a detectat joi acces neautorizat în mai multe conturi: adresele de e-mail au fost expuse, însă parolele și datele cardurilor nu.",
     "importance_score": 93.0,
-    "top_rank": 18,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_516bdc3da4",
-    "slug": "uj-reszletek-a-bukaresti-zagazului-utcai-tuzrol-516bdc",
-    "tags": [
-      "bucuresti",
-      "incendiu",
-      "sectorul1",
-      "pompieri",
-      "evacuare"
-    ],
-    "fingerprint": "077a0a6f22ca3565d13b6d60f7b2890b",
-    "synth_links": [
-      "https://adevarul.ro/stiri-locale/bucuresti/incendiu-puternic-in-sectorul-1-al-capitalei-zece-2578596.html",
-      "https://www.cancan.ro/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-de-urgenta-iar-doua-masini-au-fost-mistuite-de-flacari-21564395",
-      "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-dintr-un-bloc-invecinat-doua-masini-au-ars-4076971",
-      "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-23858877",
-      "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-isu-b-ifnu-mai-exista-risc-de-propagare-23858877",
-      "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312002026121923050924",
-      "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312492026121923050924"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate, iar două mașini au fost cuprinse de flăcări",
-        "link": "https://adevarul.ro/stiri-locale/bucuresti/incendiu-puternic-in-sectorul-1-al-capitalei-zece-2578596.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate",
-        "link": "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-23858877"
-      },
-      {
-        "source": "News.ro",
-        "title": "Bucureşti: Zece persoane, evacuate dintr-un imobil după ce o construcţie şi două autoturisme au luat foc în apropierea clădirii, arzând cu flacără mare şi degajări de fum",
-        "link": "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312492026121923050924"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Incendiu puternic în Sectorul 1 al Capitalei. Zece persoane au fost evacuate. ISU B-IF:Nu mai există risc de propagare",
-        "link": "https://www.mediafax.ro/social/incendiu-puternic-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-isu-b-ifnu-mai-exista-risc-de-propagare-23858877"
-      },
-      {
-        "source": "Digi24",
-        "title": "Incendiu violent în Sectorul 1 al Capitalei. Zece persoane au fost evacuate dintr-un bloc învecinat. Două mașini au ars",
-        "link": "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-dintr-un-bloc-invecinat-doua-masini-au-ars-4076971"
-      },
-      {
-        "source": "News.ro",
-        "title": "Bucureşti: Zece persoane, evacuate dintr-un imobil după ce o construcţie şi două autoturisme au luat foc în apropierea clădirii, arzând cu flacără mare şi degajări de fum",
-        "link": "https://www.news.ro/eveniment/bucuresti-zece-persoane-evacuate-dintr-un-imobil-dupa-ce-o-constructie-si-doua-autoturisme-au-luat-foc-in-apropierea-cladirii-arzand-cu-flacara-mare-si-degajari-de-fum-1922405312002026121923050924"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Incendiu violent în Sectorul 1 al Capitalei! Zece persoane au fost evacuate de urgență, iar două mașini au fost mistuite de flăcări",
-        "link": "https://www.cancan.ro/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-de-urgenta-iar-doua-masini-au-fost-mistuite-de-flacari-21564395"
-      }
-    ],
-    "published_at": 1797101699,
-    "title_hu": "Új részletek a bukaresti Zăgazului utcai tűzről",
-    "lead_hu": "Szombat este tűz ütött ki Bukarest 1. kerületében, a Zăgazului utcában: egy mintegy 200 négyzetméteres építmény és két autó is érintett volt. Tíz embert kimenekítettek a közeli lakóházból; a tűz terjedését megállították, de a füst és az oltási munkák miatt a lakók visszatérésére csak később kerülhetett sor.",
-    "content_hu": "• **Szombat este a Zăgazului utcában, Bukarest 1. kerületében csaptak fel a lángok.** A tűz egy hozzávetőleg 200 négyzetméteres, rögtönzött építményt érintett, amelyben hulladékot és faanyagokat tároltak. A helyszínre érkező egységek nagy füstöt és erős lángokat észleltek.\n\n• **A közelben parkoló két autó is megrongálódott a tűzben.** A járművek az építmény mellett álltak, a lángok pedig a környező épületeket is veszélyeztették, ezért a beavatkozók a továbbterjedés megakadályozására összpontosítottak.\n\n• **A szomszédos lakóépületből tíz embert kimenekítettek.** Az evakuálás elővigyázatosságból történt; a hatóságok közlése szerint az esetnek nem volt sérültje. A lakók csak akkor térhettek vissza otthonaikba, amikor a körülmények ezt biztonságossá tették.\n\n• **A tűz terjedését megfékezték, az oltás azonban még folytatódott.** Nyílt láng már nem volt, de jelentős füst maradt, és a tűzoltók a rejtett gócokat keresték, illetve számolták fel. A bevetésben tíz tűzoltóautó, magasból mentő és műszaki mentő jármű, különleges mentőegység, valamint két SMURD-egység vett részt.\n\n• **A tűz keletkezési okát a közlések nem nevezték meg.** A lakóépületekre való átterjedés veszélye a tűz körülhatárolása után megszűnt, a beavatkozás célja ezt követően a teljes eloltás és az újbóli fellángolás kockázatának csökkentése volt.",
-    "title_ro": "Noi detalii despre incendiul de pe strada Zăgazului din București",
-    "lead_ro": "Un incendiu izbucnit sâmbătă seară pe strada Zăgazului, în Sectorul 1 al Bucureștiului, a afectat o construcție de aproximativ 200 de metri pătrați și două autoturisme. Zece persoane au fost evacuate dintr-un bloc din apropiere; flăcările au fost ținute sub control, însă fumul și operațiunile de stingere au amânat revenirea locatarilor.",
-    "content_ro": "• **Incendiul a izbucnit sâmbătă seară pe strada Zăgazului, în Sectorul 1.** A fost cuprinsă o construcție improvizată de circa 200 de metri pătrați, în care se aflau deșeuri și materiale din lemn. La sosirea echipajelor, focul producea flăcări puternice și fum abundent.\n\n• **Două autoturisme parcate lângă construcție au fost afectate.** Poziția focului crea pericol pentru clădirile din vecinătate, astfel că pompierii au urmărit să împiedice extinderea acestuia.\n\n• **Zece persoane au fost evacuate din imobilul de locuințe aflat în apropiere.** Măsura a fost luată preventiv, iar autoritățile nu au raportat victime. Locatarii urmau să poată reveni în apartamente după ce condițiile de siguranță permiteau acest lucru.\n\n• **Incendiul a fost oprit din a se extinde, dar intervenția nu se încheiase.** Nu mai erau flăcări deschise, însă fumul continua să se degaje, iar echipele căutau și stingeau focarele rămase. La acțiune au participat zece autospeciale de stingere, o autospecială de intervenție de la înălțime, una de descarcerare, salvatori specializați și două echipaje SMURD.\n\n• **Cauza izbucnirii incendiului nu a fost precizată în informările disponibile.** După localizarea focului, riscul ca acesta să ajungă la clădirile învecinate a fost înlăturat, iar pompierii au continuat lucrul pentru stingerea completă și prevenirea reaprinderii.",
-    "importance_score": 90.0,
     "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
@@ -3034,7 +3044,7 @@
     "title_ro": "Ethel Caterham, cea mai vârstnică persoană din lume, a murit la 117 ani",
     "lead_ro": "Ethel Caterham a murit la 117 ani și 111 zile, într-un cămin de bătrâni din Lightwater. Britanica era considerată cea mai vârstnică persoană în viață din lume din 2025, iar anul trecut a fost vizitată de regele Charles al III-lea.",
     "content_ro": "• **A murit la 117 ani și 111 zile.** Caterham locuia într-un cămin din Lightwater, în comitatul Surrey, și s-a stins joi, în somn. Anunțul decesului a fost făcut de LongeviQuest, organizație care urmărește longevitatea extremă.\n\n• **Din 2025 era cea mai vârstnică persoană în viață.** Britanica a devenit deținătoarea acestui statut după moartea braziliencei Inah Canabarro Lucas. Caterham a fost prima femeie din Marea Britanie care a ajuns la vârsta de 117 ani.\n\n• **S-a născut în Hampshire, în 1909.** A venit pe lume în perioada edwardiană și a fost ultima persoană în viață care fusese contemporană cu domnia lui Edward al VII-lea. A trecut prin cele două războaie mondiale, iar la 110 ani s-a vindecat de Covid-19.\n\n• **Charles al III-lea a vizitat-o în 2024.** Întâlnirea de la cămin a avut loc la câteva săptămâni după ce Caterham împlinise 116 ani. Cu acea ocazie, ea și-a amintit de momentul din 1969 în care Charles a devenit prinț de Wales și a menționat interesul pe care îl stârnea atunci în rândul fetelor.\n\n• **A călătorit în numeroase locuri.** Într-un interviu acordat BBC în 2020, Caterham a spus că a primit cu aceeași atitudine atât perioadele plăcute, cât și pe cele dificile și că s-a bucurat să vadă lumea. Liderul Consiliului comitatului Surrey a remarcat că ea a fost martora unor transformări de amploare, greu de imaginat pentru mulți.",
-    "importance_score": 83.0,
+    "importance_score": 80.0,
     "top_rank": 22,
     "is_top_hero": false,
     "is_top_list": true
@@ -6789,42 +6799,33 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_bec0a647ac",
-    "slug": "robbanasok-egy-belgrad-kzeli-uzemben-romania-segitseget-ajanl-szerbianak-bec0a6",
+    "group_id": "group_281d2cb25b",
+    "slug": "incendiu-intr-un-campus-al-universitatii-din-sucea-281d2c",
     "tags": [
-      "serbia",
-      "belgrad",
-      "explozii",
-      "solidaritate"
+      "altalanos"
     ],
-    "fingerprint": "3e9a3af78002ad5e0b52b095584673c3",
-    "synth_links": [
-      "https://www.digi24.ro/stiri/actualitate/sorin-grindeanu-mesaj-de-solidaritate-cu-serbia-durerea-lor-o-simtim-si-noi-ca-pe-a-noastra-romania-e-pregatita-sa-ajute-4076737",
-      "https://www.news.ro/politic-extern/explozii-serbia-grindeanu-banatul-sarbesc-traiesc-romani-iar-banatul-nostru-traiesc-sarbi-ne-cunoastem-ne-vizitam-ne-ajutam-aceea-durerea-simtim-noastra-romania-pregatita-ajute-1922405612502026121423050464"
-    ],
-    "category": "Politika",
-    "is_synthesized": true,
-    "rejected": false,
+    "category": "Általános",
+    "is_synthesized": false,
     "sources_count": 2,
     "sources": [
       {
         "source": "News.ro",
-        "title": "EXPLOZII ÎN SERBIA - Grindeanu: În Banatul sârbesc trăiesc români, iar în Banatul nostru trăiesc sârbi. Ne cunoaştem, ne vizităm, ne ajutăm. De aceea durerea lor o simţim şi noi ca pe a noastră/ România, pregătită să ajute",
-        "link": "https://www.news.ro/politic-extern/explozii-serbia-grindeanu-banatul-sarbesc-traiesc-romani-iar-banatul-nostru-traiesc-sarbi-ne-cunoastem-ne-vizitam-ne-ajutam-aceea-durerea-simtim-noastra-romania-pregatita-ajute-1922405612502026121423050464"
+        "title": "Incendiu într-un campus al Universităţii din Suceava - FOTO",
+        "link": "https://www.news.ro/eveniment/incendiu-intr-un-campus-al-universitatii-din-suceava-foto-1922402212442026121323050348"
       },
       {
-        "source": "Digi24",
-        "title": "Sorin Grindeanu, mesaj de solidaritate cu Serbia: Durerea lor o simțim și noi ca pe a noastră. România e pregătită să ajute",
-        "link": "https://www.digi24.ro/stiri/actualitate/sorin-grindeanu-mesaj-de-solidaritate-cu-serbia-durerea-lor-o-simtim-si-noi-ca-pe-a-noastra-romania-e-pregatita-sa-ajute-4076737"
+        "source": "News.ro",
+        "title": "UPDATE - Incendiu într-un campus al Universităţii din Suceava - FOTO",
+        "link": "https://www.news.ro/eveniment/update-incendiu-intr-un-campus-al-universitatii-din-suceava-foto-1922402212002026121323050348"
       }
     ],
-    "published_at": 1797081884,
-    "title_hu": "Robbanások egy Belgrád közeli üzemben: Románia segítséget ajánl Szerbiának",
-    "lead_hu": "A Barič településen működő Prva Iskra robbanóanyaggyárban történt detonációk legalább 11 ember életét követelték, és több mint ezren kértek egészségügyi ellátást. Sorin Grindeanu, a román képviselőház elnöke részvétét fejezte ki, és jelezte, hogy Románia kész támogatást nyújtani.",
-    "content_hu": "• **A robbanások a Belgrád közelében fekvő Baričban történtek.** A Prva Iskra robbanóanyaggyárban szombat reggel bekövetkezett detonációk után legalább 11 halálos áldozatot jelentettek; a meghaltak között egy, a helyszínre riasztott tűzoltó is volt.\n\n• **A detonációk után sokan szorultak orvosi segítségre.** Mintegy 1300 ember jelentkezett ellátásért, közülük 122-t kórházban helyeztek el Belgrádban. A fekvőbetegként kezelt sérültek között 41 gyermek volt.\n\n• **Sorin Grindeanu román támogatást helyezett kilátásba.** A Szociáldemokrata Párt vezetője, egyben a képviselőház elnöke részvétét nyilvánította az áldozatok hozzátartozóinak, és mielőbbi felépülést kívánt a sérülteknek. Közölte, hogy Románia kész segítséget adni Szerbiának.\n\n• **Grindeanu a két ország határ menti közösségeinek kapcsolataira is utalt.** A szerbiai Bánságban románok, a romániai Bánságban pedig szerbek élnek; a térség lakói között régóta vannak családi és személyes kapcsolatok. A politikus ezért a tragédiát a román közösség számára is közelinek nevezte.\n\n• **A robbanások okát még vizsgálják.** A hatóságok nem zárták ki a szabotázs lehetőségét, az ügyészség pedig nyomozást folytat a detonációk körülményeinek tisztázására. Grindeanu elismerését fejezte ki a mentésben részt vevő tűzoltóknak és más beavatkozóknak.",
-    "title_ro": "Explozii la o fabrică din apropierea Belgradului: România oferă sprijin Serbiei",
-    "lead_ro": "Deflagrațiile de la fabrica de explozibili Prva Iskra, din localitatea Barič, s-au soldat cu cel puțin 11 morți și peste o mie de solicitări de asistență medicală. Sorin Grindeanu a transmis condoleanțe și a anunțat că România este pregătită să sprijine Serbia.",
-    "content_ro": "• **Exploziile au avut loc la Barič, în apropiere de Belgrad.** Deflagrațiile s-au produs sâmbătă dimineață la fabrica de explozibili Prva Iskra. Bilanțul comunicat de autorități indică cel puțin 11 persoane decedate; printre acestea se află și un pompier venit să intervină la fața locului.\n\n• **Peste o mie de persoane au solicitat îngrijiri medicale după incident.** Aproximativ 1.300 de oameni au cerut asistență, iar 122 au fost internați în spitalele din Belgrad. Dintre pacienții spitalizați, 41 sunt copii.\n\n• **Sorin Grindeanu a transmis că România poate acorda ajutor Serbiei.** Liderul Partidului Social Democrat și președintele Camerei Deputaților a adresat condoleanțe familiilor îndoliate și le-a urat însănătoșire celor răniți. El a exprimat disponibilitatea României de a sprijini țara vecină.\n\n• **Grindeanu a invocat legăturile dintre comunitățile din Banat.** În Banatul sârbesc trăiesc români, iar în partea românească a regiunii există o comunitate sârbă. Relațiile dintre locuitorii celor două zone includ legături de familie și contacte păstrate de-a lungul timpului, a arătat oficialul român.\n\n• **Cauzele deflagrațiilor sunt în curs de stabilire.** Autoritățile sârbe nu au exclus posibilitatea unui act de sabotaj, iar procurorii investighează circumstanțele producerii exploziilor. Grindeanu a mulțumit pompierilor și echipelor de salvare implicate în intervenție.",
+    "published_at": 1797074564,
+    "title_hu": "Incendiu într-un campus al Universităţii din Suceava - FOTO",
+    "lead_hu": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma eveniment…",
+    "content_hu": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma evenimentului.",
+    "title_ro": "Incendiu într-un campus al Universităţii din Suceava - FOTO",
+    "lead_ro": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma eveniment…",
+    "content_ro": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma evenimentului.",
     "importance_score": 28.0,
     "top_rank": 101,
     "is_top_hero": false,
@@ -7025,6 +7026,48 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_bec0a647ac",
+    "slug": "robbanasok-egy-belgrad-kzeli-uzemben-romania-segitseget-ajanl-szerbianak-bec0a6",
+    "tags": [
+      "serbia",
+      "belgrad",
+      "explozii",
+      "solidaritate"
+    ],
+    "fingerprint": "3e9a3af78002ad5e0b52b095584673c3",
+    "synth_links": [
+      "https://www.digi24.ro/stiri/actualitate/sorin-grindeanu-mesaj-de-solidaritate-cu-serbia-durerea-lor-o-simtim-si-noi-ca-pe-a-noastra-romania-e-pregatita-sa-ajute-4076737",
+      "https://www.news.ro/politic-extern/explozii-serbia-grindeanu-banatul-sarbesc-traiesc-romani-iar-banatul-nostru-traiesc-sarbi-ne-cunoastem-ne-vizitam-ne-ajutam-aceea-durerea-simtim-noastra-romania-pregatita-ajute-1922405612502026121423050464"
+    ],
+    "category": "Politika",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "EXPLOZII ÎN SERBIA - Grindeanu: În Banatul sârbesc trăiesc români, iar în Banatul nostru trăiesc sârbi. Ne cunoaştem, ne vizităm, ne ajutăm. De aceea durerea lor o simţim şi noi ca pe a noastră/ România, pregătită să ajute",
+        "link": "https://www.news.ro/politic-extern/explozii-serbia-grindeanu-banatul-sarbesc-traiesc-romani-iar-banatul-nostru-traiesc-sarbi-ne-cunoastem-ne-vizitam-ne-ajutam-aceea-durerea-simtim-noastra-romania-pregatita-ajute-1922405612502026121423050464"
+      },
+      {
+        "source": "Digi24",
+        "title": "Sorin Grindeanu, mesaj de solidaritate cu Serbia: Durerea lor o simțim și noi ca pe a noastră. România e pregătită să ajute",
+        "link": "https://www.digi24.ro/stiri/actualitate/sorin-grindeanu-mesaj-de-solidaritate-cu-serbia-durerea-lor-o-simtim-si-noi-ca-pe-a-noastra-romania-e-pregatita-sa-ajute-4076737"
+      }
+    ],
+    "published_at": 1797081884,
+    "title_hu": "Robbanások egy Belgrád közeli üzemben: Románia segítséget ajánl Szerbiának",
+    "lead_hu": "A Barič településen működő Prva Iskra robbanóanyaggyárban történt detonációk legalább 11 ember életét követelték, és több mint ezren kértek egészségügyi ellátást. Sorin Grindeanu, a román képviselőház elnöke részvétét fejezte ki, és jelezte, hogy Románia kész támogatást nyújtani.",
+    "content_hu": "• **A robbanások a Belgrád közelében fekvő Baričban történtek.** A Prva Iskra robbanóanyaggyárban szombat reggel bekövetkezett detonációk után legalább 11 halálos áldozatot jelentettek; a meghaltak között egy, a helyszínre riasztott tűzoltó is volt.\n\n• **A detonációk után sokan szorultak orvosi segítségre.** Mintegy 1300 ember jelentkezett ellátásért, közülük 122-t kórházban helyeztek el Belgrádban. A fekvőbetegként kezelt sérültek között 41 gyermek volt.\n\n• **Sorin Grindeanu román támogatást helyezett kilátásba.** A Szociáldemokrata Párt vezetője, egyben a képviselőház elnöke részvétét nyilvánította az áldozatok hozzátartozóinak, és mielőbbi felépülést kívánt a sérülteknek. Közölte, hogy Románia kész segítséget adni Szerbiának.\n\n• **Grindeanu a két ország határ menti közösségeinek kapcsolataira is utalt.** A szerbiai Bánságban románok, a romániai Bánságban pedig szerbek élnek; a térség lakói között régóta vannak családi és személyes kapcsolatok. A politikus ezért a tragédiát a román közösség számára is közelinek nevezte.\n\n• **A robbanások okát még vizsgálják.** A hatóságok nem zárták ki a szabotázs lehetőségét, az ügyészség pedig nyomozást folytat a detonációk körülményeinek tisztázására. Grindeanu elismerését fejezte ki a mentésben részt vevő tűzoltóknak és más beavatkozóknak.",
+    "title_ro": "Explozii la o fabrică din apropierea Belgradului: România oferă sprijin Serbiei",
+    "lead_ro": "Deflagrațiile de la fabrica de explozibili Prva Iskra, din localitatea Barič, s-au soldat cu cel puțin 11 morți și peste o mie de solicitări de asistență medicală. Sorin Grindeanu a transmis condoleanțe și a anunțat că România este pregătită să sprijine Serbia.",
+    "content_ro": "• **Exploziile au avut loc la Barič, în apropiere de Belgrad.** Deflagrațiile s-au produs sâmbătă dimineață la fabrica de explozibili Prva Iskra. Bilanțul comunicat de autorități indică cel puțin 11 persoane decedate; printre acestea se află și un pompier venit să intervină la fața locului.\n\n• **Peste o mie de persoane au solicitat îngrijiri medicale după incident.** Aproximativ 1.300 de oameni au cerut asistență, iar 122 au fost internați în spitalele din Belgrad. Dintre pacienții spitalizați, 41 sunt copii.\n\n• **Sorin Grindeanu a transmis că România poate acorda ajutor Serbiei.** Liderul Partidului Social Democrat și președintele Camerei Deputaților a adresat condoleanțe familiilor îndoliate și le-a urat însănătoșire celor răniți. El a exprimat disponibilitatea României de a sprijini țara vecină.\n\n• **Grindeanu a invocat legăturile dintre comunitățile din Banat.** În Banatul sârbesc trăiesc români, iar în partea românească a regiunii există o comunitate sârbă. Relațiile dintre locuitorii celor două zone includ legături de familie și contacte păstrate de-a lungul timpului, a arătat oficialul român.\n\n• **Cauzele deflagrațiilor sunt în curs de stabilire.** Autoritățile sârbe nu au exclus posibilitatea unui act de sabotaj, iar procurorii investighează circumstanțele producerii exploziilor. Grindeanu a mulțumit pompierilor și echipelor de salvare implicate în intervenție.",
+    "importance_score": 23.0,
+    "top_rank": 107,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_fcf3aa11ff",
     "slug": "robbanas-egy-szerbiai-fegyvergyarban-a-szabotazs-csak-vizsgalt-lehetoseg-fcf3aa",
     "tags": [
@@ -7063,7 +7106,7 @@
     "lead_ro": "Pe 12 decembrie, o explozie s-a produs la o fabrică de explozibili din Barič, în apropiere de Belgrad; potrivit relatărilor, au fost rănite sute de persoane. Un analist militar a spus că sabotajul nu poate fi exclus, însă cauza incidentului trebuie stabilită prin anchetă.",
     "content_ro": "• **Explozia a avut loc sâmbătă, 12 decembrie, la Barič**, într-o unitate producătoare de explozibili aflată lângă capitala Serbiei. Informațiile publicate indică sute de răniți.\n\n• **O posibilă acțiune de sabotaj este luată în calcul, fără să existe o confirmare publică.** Analistul militar Sandu-Valentin Mateiu a declarat că implicarea Rusiei nu poate fi exclusă, dar a avertizat că ipotezele nu stabilesc cine se află în spatele exploziei.\n\n• **Contextul include disputa privind muniția sârbească ajunsă indirect în Ucraina.** În iunie, Rusia a criticat Belgradul pentru aceste exporturi prin intermediari. Autoritățile sârbe au promis atunci oprirea livrărilor, iar ulterior au fost menționate și obligațiile contractuale față de parteneri europeni.\n\n• **Legăturile dintre Serbia și Rusia nu constituie, prin ele însele, dovezi despre incident.** Analistul a invocat schimbările de conducere de la Belgrad și intenția exprimată de a păstra cooperarea cu Moscova. El a menționat și centrul ruso-sârb de la Niš, precizând că existența acestuia nu demonstrează o implicare în explozie.\n\n• **Rămân deschise și explicațiile accidentale sau cele legate de neglijență.** La fabrica respectivă s-a mai produs anterior un incident de amploare mai redusă. Ancheta trebuie să clarifice cauza deflagrației și eventualele responsabilități, fără a exclude dinainte niciuna dintre piste.",
     "importance_score": 23.0,
-    "top_rank": 107,
+    "top_rank": 108,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7105,7 +7148,7 @@
     "lead_ro": "Patru femei din Canada au rezervat pe Airbnb un apartament cu trei camere în București, însă la adresa indicată au găsit o clădire părăsită. Au ajuns să se cazeze la un hotel de lux, unde au plătit 4.249 de dolari canadieni pentru cinci nopți.",
     "content_ro": "• **Cele patru turiste nu au găsit locuința rezervată când au ajuns la adresă.** Dina Jugurnauth și trei prietene aleseseră pe Airbnb un apartament cu trei camere, prezentat ca renovat și situat central. Anunțul menționa balcoane cu vedere spre Bulevardul Magheru și zona Pieței Romane.\n\n• **La locul indicat se afla o clădire abandonată.** Ferestrele erau acoperite, iar coridoarele întunecate; femeile nu au putut intra în spațiul descris în anunț.\n\n• **Gazda nu a răspuns mesajelor despre întârzierea sosirii.** Zborul grupului, plecat din Toronto, fusese redirecționat, iar pasagerele au încercat să anunțe că vor ajunge mai târziu. În timpul escalei din Atena au contactat Airbnb. Li s-a recomandat să verifice adresa, iar dacă nu găsesc cazarea să își caute singure o alternativă.\n\n• **Au ajuns cu taxiul în jurul orei 21 și au căutat rapid un alt loc de dormit.** Fără cartele SIM locale, au folosit conexiunea Wi-Fi din recepțiile hotelurilor pentru a găsi camere disponibile.\n\n• **În cele din urmă, au închiriat două camere la hotelul Marmorosch Bucharest pentru cinci nopți.** Costul total a fost de 4.249 de dolari canadieni, aproape de patru ori mai mare decât prețul cazării rezervate inițial, potrivit relatării.",
     "importance_score": 23.0,
-    "top_rank": 108,
+    "top_rank": 109,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7147,7 +7190,7 @@
     "lead_ro": "Anchetatorii DIICOT au prins un bărbat de 40 de ani la Arad, după ce acesta a preluat un colet expediat din Spania. În dosar au fost reținute alte trei persoane și au avut loc 19 percheziții.",
     "content_ro": "• **Un bărbat de 40 de ani a fost prins la Arad după preluarea unui colet.** Pachetul fusese trimis din Spania printr-o firmă de curierat, iar în interior se aflau aproape 60 de kilograme de cannabis și hașiș. Potrivit anchetatorilor, substanțele erau destinate vânzării.\n\n• **Cercetările îi vizează și pe alți trei suspecți.** Doi bărbați, ambii în vârstă de 32 de ani, sunt suspectați că ar fi procurat și deținut droguri pentru comercializare. O femeie de 37 de ani este anchetată pentru că a pus la dispoziție imobilul în care a avut loc prinderea în flagrant.\n\n• **Polițiștii au efectuat 19 percheziții în mai multe zone ale țării.** Acțiunile au avut loc în Arad, Caransebeș, Sibiu și București, precum și în alte localități din județele Arad și Caraș-Severin. Au fost descoperite aproximativ 3.000 de comprimate de ecstasy și cantități diferite de cocaină.\n\n• **În urma descinderilor au fost ridicate și obiecte care ar putea constitui probe.** Printre acestea se numără cântare de precizie și dispozitive pentru stocarea datelor, alături de substanțele interzise găsite de anchetatori.\n\n• **Cei trei bărbați și femeia au fost reținuți.** La 12 decembrie, procurorii DIICOT au solicitat Tribunalului Mureș arestarea preventivă a celor patru pentru 30 de zile. Măsura urmează să fie decisă de judecător.",
     "importance_score": 23.0,
-    "top_rank": 109,
+    "top_rank": 110,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7189,7 +7232,7 @@
     "lead_ro": "Ministrul Investițiilor și Proiectelor Europene, Alexandru-Mihai Ghigiu, a declarat că viitoarea finanțare europeană ar putea favoriza investițiile cu efect în mai multe localități. Agențiile pentru Dezvoltare Regională își vor păstra rolul, iar ministerul s-ar concentra pe coordonare și proiecte de importanță națională.",
     "content_ro": "• **Investițiile care se extind dincolo de o singură localitate ar putea fi avantaja­te** în alocarea viitoarelor fonduri europene, a declarat sâmbătă Alexandru-Mihai Ghigiu, ministrul Investițiilor și Proiectelor Europene. Direcția anunțată pune accent pe inițiative de anvergură, cu efect la nivelul unei regiuni.\n\n• **Agențiile pentru Dezvoltare Regională vor continua să conteze în pregătirea noului cadru bugetar european.** Potrivit ministrului, acestea pot identifica nevoile specifice ale regiunilor și pot contribui la susținerea proiectelor care răspund acestor priorități.\n\n• **Accesul la finanțare nu ar urma să depindă de regionalizarea administrativă.** Ghigiu a precizat că proiectele care implică mai multe unități administrativ-teritoriale ar putea ocupa poziții mai bune în ierarhia finanțării. Autoritățile locale mai mici vor putea depune în continuare proiecte, însă șansele lor vor depinde de ordinea priorităților stabilite.\n\n• **Ministerul ar urma să se ocupe mai ales de coordonare și de investițiile strategice pentru România.** În această împărțire a responsabilităților, agențiilor regionale le-ar reveni un rol central în gestionarea inițiativelor legate de necesitățile locale și regionale.\n\n• **Amploarea efectelor unui proiect va fi un criteriu important de selecție.** Declarațiile ministrului indică faptul că proiectele comune mai multor localități ar putea fi plasate înaintea celor cu beneficii restrânse la o singură unitate. Posibilitatea depunerii unor candidaturi locale nu este însă eliminată.",
     "importance_score": 23.0,
-    "top_rank": 110,
+    "top_rank": 111,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7231,7 +7274,7 @@
     "lead_ro": "Polițiștii de frontieră din Giurgiu au găsit 2.369 de produse cu însemne de marcă în vehicule care circulau din Turcia spre România, în timpul unor controale desfășurate între 7 și 12 decembrie. Valoarea estimată a mărfurilor, raportată la prețul unor produse de marcă, este de 561.550 de lei, iar în cauză au fost întocmite acte penale.",
     "content_ro": "• **Verificările au avut loc pe DN5, între 7 și 12 decembrie.** Acțiunea a fost desfășurată de polițiștii de frontieră din cadrul structurii teritoriale Giurgiu, cu obiective legate de combaterea migrației ilegale și a faptelor infracționale transfrontaliere.\n\n• **Au fost controlate și vehicule care circulau din Turcia spre România.** În compartimentele acestora și în spații amenajate pentru ascundere, agenții au găsit 2.369 de articole: îmbrăcăminte, încălțăminte, produse din piele, cosmetice și parfumuri.\n\n• **Produsele aveau însemne ale unor mărci protejate, existând suspiciunea că sunt contrafăcute.** Bunurile aparțineau unor șoferi cetățeni turci și bulgari, cu vârste între 19 și 68 de ani. Aceștia nu au prezentat documente care să ateste proveniența sau autenticitatea articolelor.\n\n• **Valoarea estimată a lotului este de 561.550 de lei, calculată ca pentru produse de marcă.** Mărfurile au fost ridicate și depozitate de autorități ca probe. Evaluarea menționată nu reprezintă neapărat prețul efectiv al articolelor găsite.\n\n• **Polițiștii au întocmit acte în cadrul unei cercetări penale privind folosirea neautorizată a unei mărci înregistrate.** Ancheta urmează să fie finalizată, iar măsurile legale vor fi stabilite ulterior, în funcție de concluziile cercetărilor.",
     "importance_score": 23.0,
-    "top_rank": 111,
+    "top_rank": 112,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7264,7 +7307,7 @@
     "lead_ro": "Mircea Baniciu şi Nicu Alifantis deplâng moartea lui Ducu Bertzi, unul dintre reprezentanţii de vârf ai folkului românesc.",
     "content_ro": "Mircea Baniciu şi Nicu Alifantis deplâng moartea lui Ducu Bertzi, unul dintre reprezentanţii de vârf ai folkului românesc.",
     "importance_score": 23.0,
-    "top_rank": 112,
+    "top_rank": 113,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7307,7 +7350,7 @@
     "lead_ro": "Valeriu Gheorghiță, managerul Spitalului Clinic de Urgență Agrippa Ionescu, spune că unitatea este un spital public accesibil și pacienților civili, nu doar angajaților SRI. În 2025, peste trei sferturi dintre pacienți au fost civili fără legături cu sistemul de apărare.",
     "content_ro": "• **Spitalul Agrippa Ionescu nu este rezervat personalului SRI:** Valeriu Gheorghiță a explicat, în emisiunea „În fața ta” de la Digi24, că unitatea funcționează ca spital public clinic de urgență și poate primi pacienți din întreaga comunitate. Gheorghiță, care a coordonat intervenția din timpul pandemiei de Covid, conduce în prezent spitalul.\n\n• **Peste 77% dintre pacienții din 2025 au fost civili:** Potrivit datelor prezentate de manager, acești oameni nu aveau legături nici cu angajații Serviciului Român de Informații, nici cu familiile acestora. Astfel, majoritatea pacienților menționați proveneau din afara sistemului de apărare.\n\n• **Planurile pentru o nouă clădire existau de cel puțin zece ani:** Proiectul urmărea reunirea serviciilor medicale într-un singur sediu. A început efectiv în vara lui 2022, iar Compania Națională de Investiții a organizat procedurile de atribuire și a selectat constructorul.\n\n• **Lucrările au demarat în vara anului 2023, iar finanțarea prin PNRR a fost aprobată în decembrie:** Accesul la această linie de granturi europene a susținut derularea proiectului. Gheorghiță a afirmat că edificarea spitalului a fost încheiată în decurs de trei ani.\n\n• **Cea mai mare parte a investiției a fost acoperită din fonduri europene nerambursabile:** Managerul a precizat că finanțarea construcției a provenit aproape integral din astfel de resurse.",
     "importance_score": 23.0,
-    "top_rank": 113,
+    "top_rank": 114,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7349,7 +7392,7 @@
     "lead_ro": "Ambasadorii statelor UE au ajuns la un acord privind al 22-lea pachet de sancțiuni împotriva Rusiei. Maria Zaharova, purtătoarea de cuvânt a diplomației ruse, a criticat-o dur pe Ursula von der Leyen, în timp ce măsurile propuse vizează sportul, sectorul financiar și durata sancțiunilor economice.",
     "content_ro": "• **Ambasadorii statelor membre au convenit asupra celui de-al 22-lea pachet de sancțiuni al UE împotriva Rusiei.** Una dintre măsurile propuse ar împiedica sportivii și echipele ruse să participe sub drapel național la competiții organizate pe teritoriul Uniunii. Pentru adoptare este necesară aprobarea oficială a miniștrilor de Externe ai statelor membre, programată pentru 14 decembrie.\n\n• **Maria Zaharova a criticat-o pe președinta Comisiei Europene, Ursula von der Leyen, după anunțarea acordului.** Într-o declarație pentru agenția rusă TASS, reprezentanta Ministerului rus de Externe a susținut că politicile acesteia ar putea avea efecte grave asupra Uniunii și că europenii le-ar resimți și în viitor. Zaharova a folosit calificări radicale la adresa restricțiilor propuse.\n\n• **Von der Leyen a legat interdicția din sport de războiul Rusiei împotriva Ucrainei.** Potrivit poziției sale, simbolurile naționale ruse nu ar trebui afișate la competiții desfășurate în UE în timp ce Moscova continuă operațiunile militare pe continent. Declarațiile purtătoarei de cuvânt ruse au vizat și această justificare.\n\n• **Pachetul ar modifica și măsurile economice și financiare aplicate Rusiei.** Proiectul prevede prelungirea cu 36 de luni a sancțiunilor economice și introducerea unor restricții suplimentare pentru sectorul financiar rus. Acordul ambasadorilor reprezintă o etapă a procesului, nu aprobarea finală a noilor reguli.",
     "importance_score": 23.0,
-    "top_rank": 114,
+    "top_rank": 115,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7391,7 +7434,7 @@
     "lead_ro": "Sobele și centralele pe lemne trebuie alimentate numai cu combustibili potriviți pentru caracteristicile lor tehnice. Arderea deșeurilor este interzisă în România, iar încălcarea regulii poate atrage amenzi de până la 45.000 de lei.",
     "content_ro": "• **Combustibilul folosit trebuie să fie compatibil cu soba sau centrala.** Printre variantele adecvate se numără lemnul uscat, nevopsit și netratat chimic, brichetele realizate din rumeguș natural și peleții, dacă instalația este concepută pentru acest tip de combustibil.\n\n• **Este recomandat ca lemnul de foc să aibă o umiditate de cel mult 20%.** Arderea lemnului umed poate produce mai mult fum și încălzire mai puțin eficientă. În plus, favorizează depunerile în coșul de evacuare, ceea ce poate spori pericolul unui incendiu de coș.\n\n• **OUG nr. 92/2021 interzice incendierea deșeurilor la articolul 20, alineatul 5.** Regula se aplică și atunci când arderea are loc pe proprietatea celui care deține deșeurile; folosirea unei sobe sau a unei centrale pe lemne nu transformă materialele aruncate în combustibil permis.\n\n• **Mobilierul vechi și resturile provenite din renovări nu trebuie folosite pentru încălzire.** Exemplele menționate includ obiecte din PAL sau MDF, parchet laminat, lemn vopsit ori tratat chimic, ambalaje din plastic, anvelope, haine uzate și resturi de polistiren. Potrivit informațiilor publicate, arderea unor astfel de deșeuri se poate sancționa cu amenzi de până la 45.000 de lei.",
     "importance_score": 23.0,
-    "top_rank": 115,
+    "top_rank": 116,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7434,7 +7477,7 @@
     "lead_ro": "Arabia Saudită a deschis stadionul Aramco din Al Khobar, prima arenă nouă finalizată pentru Campionatul Mondial de fotbal din 2034. Stadionul are 47.000 de locuri și a găzduit deja primul său meci oficial.",
     "content_ro": "• **Aramco Stadium este primul stadion nou terminat pentru turneul din 2034.** Arena se află în orașul saudit Al Khobar, iar Arabia Saudită va găzdui competiția peste opt ani. Stadionul face parte dintre locațiile prevăzute pentru meciurile Cupei Mondiale.\n\n• **Capacitatea arenei este de 47.000 de spectatori.** Pentru concerte, complexul poate primi până la 55.000 de persoane. Stadionul va fi folosit și de clubul local Al-Qadsiah.\n\n• **Prima partidă oficială s-a disputat în seara inaugurării.** Al-Qadsiah a întâlnit echipa Al-Fateh și s-a impus cu scorul de 2–1.\n\n• **Valoarea estimată a investiției este de un miliard de dolari.** Lucrările au durat puțin peste doi ani și jumătate. Proiectul a fost realizat de firma internațională Populous, iar forma exterioară evocă mișcarea apei de-a lungul coastei.\n\n• **Stadionul a fost proiectat cu sisteme de răcire adaptate temperaturilor ridicate.** Arena face parte dintr-un proiect mai amplu, care include facilități sportive și de divertisment, spații comerciale și zone pentru comunitate. Aici sunt programate și meciuri din Cupa Asiei din 2027.",
     "importance_score": 23.0,
-    "top_rank": 116,
+    "top_rank": 117,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7467,7 +7510,7 @@
     "lead_ro": "Ducu Bertzi a murit sâmbătă, 12 decembrie, pe patul de spital. Artistul în vârstă de 71 de ani era internat la spitalul Floreasca din Capitală, iar organismul său a cedat, având mai multe afecțiuni me…",
     "content_ro": "Ducu Bertzi a murit sâmbătă, 12 decembrie, pe patul de spital. Artistul în vârstă de 71 de ani era internat la spitalul Floreasca din Capitală, iar organismul său a cedat, având mai multe afecțiuni medicale. El a lăsat în urmă o carieră impresionantă și doi copii. Ducu Bertzi a murit la spitalul Floreasca, în cursul […]",
     "importance_score": 23.0,
-    "top_rank": 117,
+    "top_rank": 118,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7509,7 +7552,7 @@
     "lead_ro": "Noel Servigon, ambasadorul Filipinelor la București, vizează refacerea legăturilor diplomatice și economice dintre cele două țări. Printre obiectivele sale se numără redeschiderea reprezentanței filipineze închise în 2012 și dezvoltarea schimburilor comerciale.",
     "content_ro": "• **Noel Servigon urmărește consolidarea relațiilor bilaterale:** Ambasadorul Filipinelor în România are responsabilități diplomatice și în Bulgaria și Republica Moldova. Unul dintre obiectivele misiunii sale la București este redeschiderea reprezentanței filipineze, care și-a încetat activitatea în 2012.\n\n• **Schimburile comerciale ar putea crește în sectorul alimentar:** Servigon a identificat alimentele, fructele și produsele congelate drept categorii în care oferta românească și cea filipineză s-ar putea completa. El consideră importantă promovarea produselor ambelor state și apreciază că firmele din România ar putea găsi oportunități comerciale în Filipine.\n\n• **Diplomatul a remarcat și legături între cele două comunități:** În opinia sa, căsătoriile dintre cetățeni români și filipinezi reflectă apropierea dintre cele două popoare. Ambasadorul a asociat această compatibilitate cu optimismul și cu felul asemănător de a privi viitorul. El a menționat, de asemenea, utilizarea limbii engleze în Filipine și influențele spaniole păstrate în vocabularul filipinez.\n\n• **Gastronomia și personalitățile au fost alte teme ale discuției:** Servigon a amintit lechonul, preparat din porc fript întreg, și sisigul, realizat din obraz de porc. Despre România a vorbit și prin referirea la Nadia Comăneci, pe care ar dori să o invite la Manila.\n\n• **Manila oferă atracții dincolo de turismul de plajă:** Ambasadorul le-a recomandat românilor fortificația Intramuros, asociată perioadei spaniole. Capitala Filipinelor reunește restaurante cu influențe asiatice și europene și un peisaj urban divers, care poate completa imaginea obișnuită a destinației.",
     "importance_score": 23.0,
-    "top_rank": 118,
+    "top_rank": 119,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7552,7 +7595,7 @@
     "lead_ro": "Franța, Germania și Suedia au început cu victorii ziua de vineri din grupa principală II a Campionatului European feminin de handbal, la Katowice. Franțuzoaicele și nemțoaicele conduc clasamentul grupei, fiecare cu patru puncte.",
     "content_ro": "• **Toate cele trei partide disputate vineri s-au încheiat cu victorii clare.** Franța a învins Olanda cu 41–31, Germania s-a impus în fața Poloniei cu 36–24, iar Suedia a trecut de Croația cu 24–18, în grupa principală II de la Katowice.\n\n• **Lena Grandveau și Chloé Valentini au fost principalele marcatoare ale Franței.** Grandveau a înscris de șapte ori, iar Valentini a adăugat șase goluri în meciul cu Olanda. Pentru Germania, Antje Doll a marcat de nouă ori împotriva Poloniei.\n\n• **Tyra Axner a condus ofensiva Suediei în partida cu Croația.** Jucătoarea de la CSM București a înscris opt goluri, fiind cea mai productivă handbalistă a echipei sale. Croația a încheiat meciul cu 18 goluri marcate.\n\n• **Franța și Germania ocupau primele două poziții după jocurile zilei.** Ambele aveau câte patru puncte, în timp ce Olanda și Suedia acumulaseră câte două. Croația și Polonia nu aveau puncte în clasamentul prezentat.\n\n• **Primele două echipe din grupă se califică în semifinale.** Meciurile din această fază sunt programate pe 18 decembrie, iar partidele pentru medalii se vor disputa la Katowice, pe 20 decembrie.",
     "importance_score": 23.0,
-    "top_rank": 119,
+    "top_rank": 120,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7595,7 +7638,7 @@
     "lead_ro": "Anthony Joshua a câștigat prin decizie majoritară meciul cu Tyson Fury, disputat la Cardiff pentru centura WBA la categoria grea. Victoria l-a făcut triplu campion mondial la această categorie.",
     "content_ro": "• **Anthony Joshua a câștigat confruntarea de la Cardiff cu Tyson Fury:** arbitrii l-au desemnat învingător prin decizie majoritară. O fișă a indicat egalitate, iar celelalte două l-au creditat pe Joshua cu victoria.\n\n• **Scorul final a fost 114–114, 116–112 și 116–112.** Meciul a avut ca miză centura WBA la categoria grea și s-a încheiat după 12 reprize.\n\n• **Succesul i-a adus lui Joshua al treilea titlu mondial la categoria grea.** Centura WBA era vacantă după ce ucraineanul Oleksandr Usyk renunțase la centurile sale în luna iunie.\n\n• **Cei doi pugiliști britanici s-au întâlnit pentru prima dată în ring.** Confruntarea era așteptată de multă vreme de publicul boxului, iar printre spectatorii prezenți la Cardiff s-a numărat și Cristiano Ronaldo.\n\n• **După încheierea meciului, Joshua și-a manifestat satisfacția pentru rezultat, iar Fury a apreciat prestația adversarului.** Potrivit relatărilor, publicul l-a huiduit pe Fury, însă acesta nu a anunțat o nouă retragere din box.",
     "importance_score": 23.0,
-    "top_rank": 120,
+    "top_rank": 121,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7628,7 +7671,7 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 23.0,
-    "top_rank": 121,
+    "top_rank": 122,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7670,7 +7713,7 @@
     "lead_ro": "O femeie de 45 de ani din Marea Britanie a fost operată pentru îndepărtarea unei foarfeci de aproximativ opt centimetri, înghițite cu cinci ani înainte. Obiectul a rămas mult timp nemișcat, apoi s-a deplasat și a provocat o obstrucție parțială.",
     "content_ro": "• **Femeia, în vârstă de 45 de ani, a ajuns la spital după patru zile de simptome:** constipație, vărsături și dureri abdominale. La examinare, abdomenul era umflat și sensibil, iar pacienta avea antecedente de constipație.\n\n• **Medicii au identificat un obiect metalic înghițit cu cinci ani înainte, lung de aproximativ opt centimetri.** Foarfeca, cu margini tocite, rămăsese blocată în intestinul subțire. Radiografiile făcute periodic au indicat că, vreme îndelungată, aceasta nu și-a schimbat poziția.\n\n• **Cu puțin timp înainte de internare, foarfeca s-a deplasat și a produs un blocaj parțial.** Obiectul a ajuns în apropierea zonei de legătură dintre intestinul subțire și cel gros, iar modificarea a fost vizibilă la ultima radiografie. Sursele nu precizează de ce nu fusese extras mai devreme.\n\n• **Chirurgii au îndepărtat obiectul printr-o intervenție abdominală.** În timpul operației au extras două componente metalice, acoperite de materii fecale întărite. Pacienta s-a recuperat fără complicații postoperatorii.\n\n• **Marginile tocite ale foarfecii nu au perforat țesuturile intestinale.** Materiile fecale acumulate în jurul obiectului au contribuit, de asemenea, la izolarea acestuia. Specialiștii consideră cazul neobișnuit deoarece foarfeca a rămas în același loc timp de ani, înainte să se deplaseze.",
     "importance_score": 23.0,
-    "top_rank": 122,
+    "top_rank": 123,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7712,7 +7755,7 @@
     "lead_ro": "Președintele Nicușor Dan a semnat decretul de rechemare a Simonei-Mirela Miculescu din funcția de ambasador al României la UNESCO și l-a desemnat pe Ciprian Mihali pentru acest post. Miculescu a prezentat încheierea mandatului drept un moment important al carierei sale diplomatice.",
     "content_ro": "• **Mandatul Simonei-Mirela Miculescu la UNESCO se încheie:** Nicușor Dan a semnat miercuri decretul prin care diplomata este rechemată. Ea a condus Delegația Permanentă a României pe lângă organizație, cu sediul la Paris.\n\n• **Ciprian Mihali a fost numit în funcția rămasă vacantă:** Decretul prezidențial include atât rechemarea lui Miculescu, cât și desemnarea lui Mihali pentru conducerea reprezentanței române. Informația a fost prezentată alături de anunțul privind schimbarea de la UNESCO.\n\n• **Miculescu a descris plecarea ca pe încheierea unei etape profesionale:** În mesajul publicat după decizie, ea a susținut că și-a exercitat rolul cu implicare și loialitate față de România. Totodată, a afirmat că munca depusă își păstrează valoarea dincolo de schimbările de mandat.\n\n• **Diplomata le-a mulțumit celor care au sprijinit-o:** În mesajul său, Miculescu a apreciat contribuția persoanelor care au însoțit-o în activitatea diplomatică și i-a transmis urări de succes succesorului. Ea a separat încheierea unei funcții de continuarea atașamentului față de țară.\n\n• **Rechemarea face parte dintr-un grup de șapte schimbări diplomatice:** Pe lista anunțată de Administrația Prezidențială se mai află ambasadorii acreditați în Statele Unite, Norvegia, Cehia, Macedonia de Nord, Italia și Malta, precum și reprezentantul României la Consiliul Europei. Decretele au fost semnate de președinte.",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7755,7 +7798,7 @@
     "lead_ro": "La 12 decembrie 2026, cele mai mici valori raportate la nivel național erau în Albești: 8,75 lei litrul de benzină și 9,69 lei cel de motorină. În București, benzina costa sub 9 lei, iar mediile lunare coborâseră pentru ambele tipuri de carburant.",
     "content_ro": "• **Albești, județul Mureș, avea cele mai mici valori indicate.** Datele din 12 decembrie arătau un preț de 8,75 lei pe litru pentru benzină și de 9,69 lei pentru motorină, cele mai reduse tarife menționate în raportare.\n\n• **În București, benzina se vindea sub pragul de 9 lei.** Cel mai mic preț indicat pentru acest carburant era de 8,92 lei litrul, iar motorina pornea de la 9,90 lei.\n\n• **Minimele diferă între marile orașe.** La Cluj-Napoca, benzina costa cel puțin 8,89 lei, iar motorina 9,89 lei pe litru. În Timișoara, valorile minime raportate erau de 8,92 lei pentru benzină și 9,87 lei pentru motorină.\n\n• **Iași și Constanța aveau aceleași tarife minime.** Benzina era 8,92 lei pe litru în ambele orașe, iar motorina ajungea la 9,90 lei. Pentru GPL, prețurile menționate erau de 4,49 lei la Cluj-Napoca, 4,86 lei în București și 4,90 lei la Timișoara și Iași.\n\n• **Mediile lunare au scăzut pentru ambele tipuri de carburant.** Benzina s-a ieftinit cu 9%, iar motorina cu 7,7% față de luna precedentă. La un plin de 50 de litri, diferența însemna economii de 44 de lei pentru benzină și 42 de lei pentru motorină.",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7797,7 +7840,7 @@
     "lead_ro": "Autoritatea română de reglementare în energie urmează să decidă săptămâna viitoare valorile pentru anul viitor ale unor elemente incluse în prețul final al electricității. Acestea reprezintă împreună aproximativ 42% din facturile actuale, înainte de acciză și TVA.",
     "content_ro": "• **Deciziile vizează elemente ale prețului la electricitate pentru anul viitor.** ANRE, autoritatea română de reglementare în domeniul energiei, urmează să stabilească săptămâna viitoare valorile unor componente care intră în calculul prețului final al energiei electrice.\n\n• **Componentele vizate însumează circa 42% din facturile actuale.** Procentul este raportat la valoarea facturilor curente și nu include acciza sau taxa pe valoarea adăugată. Prin urmare, cifra nu descrie ponderea în totalul unei facturi care cuprinde și aceste taxe.\n\n• **Hotărârile vor fixa o parte importantă din structura tarifelor de anul viitor.** Ponderea cumulată a elementelor arată că valorile decise de autoritate privesc o parte considerabilă a prețului final. Informațiile publicate nu precizează însă nivelul care va fi stabilit pentru fiecare componentă.\n\n• **Datele disponibile nu indică suma totală pe care o vor plăti consumatorii.** Relatările descriu deciziile care urmează să fie luate și ponderea actuală a componentelor, fără să enumere elementele respective sau valorile lor viitoare. Nici impactul asupra unei facturi individuale nu este detaliat.",
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7839,7 +7882,7 @@
     "lead_ro": "Piața mondială a motorinei a înregistrat un surplus temporar în noiembrie și decembrie, însă Agenția Internațională pentru Energie anticipează perspective mai dificile pentru 2027. Cererea în creștere și procesarea mai redusă a țițeiului de către rafinării pot contribui la apariția unor deficite în mai multe trimestre.",
     "content_ro": "• **Surplusul recent nu a înlăturat presiunile de pe piața motorinei.** Raportul lunar al AIE arată că activitatea susținută a rafinăriilor europene a readus exporturile nete mondiale, în noiembrie, la nivelul din aceeași lună a anului precedent. După ce deficitul a atins un vârf în octombrie, piața a trecut temporar pe excedent în noiembrie și decembrie.\n\n• **Estimările pentru 2027 s-au înrăutățit în privința echilibrului dintre ofertă și cerere.** AIE prevede în continuare un excedent în primul trimestru, urmat de deficit în al doilea. Cele mai noi calcule indică un deficit și în trimestrul al patrulea, în locul surplusului anticipat anterior.\n\n• **Cererea mai mare și procesarea redusă la rafinării pot limita disponibilitatea motorinei.** După ce prețul motorinei a scăzut în noiembrie cu aproape 50 de dolari pe baril, agenția și-a majorat estimarea privind consumul din 2027. În același timp, a redus prognoza referitoare la cantitatea de țiței care va fi prelucrată de rafinării.\n\n• **Cotațiile europene ale motorinei au coborât față de maximul din septembrie.** Recordul de 1.568 de dolari pe tonă a fost consemnat la jumătatea lunii respective, iar ulterior prețurile au scăzut. Pentru combustibilul de aviație, livrările din primul trimestru al anului 2027 sunt cotate peste cele imediate.\n\n• **Structura prețurilor la combustibilul de aviație indică un surplus pe termen scurt.** Situația în care contractele cu livrare ulterioară sunt mai scumpe decât cele pentru livrare imediată poartă numele de contango. Semnalul sugerează disponibilitate mai mare în perioada apropiată, chiar dacă prognoza AIE indică o piață a motorinei mai tensionată în 2027.",
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7881,7 +7924,7 @@
     "lead_ro": "Din decembrie, parcarea în centrul Brașovului costă 5 lei pe oră în timpul săptămânii și 10 lei în weekend, față de tariful anterior de 3 lei. Și în Poiana Brașov au fost anunțate majorări, iar administrația locală le leagă de afluxul de turiști.",
     "content_ro": "• **Tarifele parcării din centrul Brașovului au crescut începând din decembrie.** O oră costă acum 5 lei de luni până vineri și 10 lei sâmbăta și duminica, în timp ce prețul anterior era de 3 lei. Modificarea a fost introdusă la începutul sezonului de iarnă.\n\n• **Și locurile de parcare din Poiana Brașov s-au scumpit.** Vizitatorii care merg în stațiune pentru schi trebuie să ia în calcul cheltuieli mai mari, însă informațiile publicate nu precizează valoarea noilor tarife din Poiană.\n\n• **Primăria atribuie schimbarea numărului ridicat de turiști.** Potrivit administrației locale, fluxul de vizitatori contribuie la aglomerarea centrului, iar traficul auto are legătură și cu nivelul poluării din oraș.\n\n• **Noile costuri au provocat nemulțumiri în rândul unor localnici.** Printre cei care au criticat scumpirea se numără și studenți care folosesc mașina pentru a ajunge la cursuri. Aceștia au spus că parcarea zilnică poate deveni o cheltuială importantă.\n\n• **Autoritățile recomandă parcarea în zonele din afara centrului.** Purtătorul de cuvânt al Primăriei a indicat că șoferii pot lăsa mașinile în parcările periferice și pot continua drumul cu transportul public sau pe jos. Măsura este prezentată și ca o modalitate de a reduce aglomerația din zona centrală.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7924,7 +7967,7 @@
     "lead_ro": "Met Office estimează că 2027 ar putea fi cel mai cald an de la începutul măsurătorilor. Specialiștii avertizează asupra unor perioade de caniculă mai lungi și a precipitațiilor intense, în timp ce agricultorii din România investesc în măsuri de adaptare.",
     "content_ro": "• **Temperatura medie globală ar putea atinge un nou record în 2027:** experții britanici estimează că aceasta s-ar putea situa cu aproximativ 1,7 grade Celsius peste nivelul preindustrial. Acumularea gazelor cu efect de seră contribuie la încălzire, iar fenomenul El Niño amplifică suplimentar temperaturile.\n\n• **România se poate confrunta cu episoade de căldură mai lungi și instalate mai devreme:** climatologul Monica Ioniță avertizează și asupra secetei și incendiilor de vegetație. În funcție de regiune, sunt posibile precipitații abundente, inundații, furtuni și chiar tornade; perioadele secetoase și ploile extreme pot apărea concomitent în zone diferite.\n\n• **În februarie ar putea fi înregistrate și temperaturi de peste 20 de grade Celsius:** Ioniță consideră posibil un asemenea episod în România după un El Niño puternic. Ea a indicat drept precedent luna februarie 2024, când la București s-au consemnat valori în jurul pragului de 20 de grade sau mai ridicate.\n\n• **Fermierii își adaptează deja activitatea la verile mai calde și mai uscate:** Jozsef Szocs, agricultor din Covasna, extinde instalația de irigații, care poate deservi circa 40–45 de hectare. Cele cinci spații în care depozitează cartofii au fost echipate cu răcire automată, iar producătorii iau în calcul și sere sau asigurări.\n\n• **Scăderea nivelului Dunării poate pune presiune pe producția de energie:** autoritățile caută modalități de a proteja acest sector când debitul fluviului se reduce. Climatologul ANM Roxana Bojariu a avertizat, de asemenea, că ploile mai intense pot agrava inundațiile urbane.",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7967,7 +8010,7 @@
     "lead_ro": "Producătorul european de rachete MBDA a raportat o creștere de 40% a producției totale în 2026 și a dublat fabricarea rachetelor antiaeriene Aster. Conducerea companiei a pus evoluția pe seama cererii mai mari de armament în Europa și a obiectivului de consolidare a capacităților europene de apărare.",
     "content_ro": "• **În 2026, MBDA și-a crescut producția totală cu 40%, iar numărul rachetelor antiaeriene Aster fabricate s-a dublat.** Directorul general Jean-Brice Dumont a asociat această evoluție cu cererea europeană mai ridicată de armament. Informațiile publicate nu precizează volumele exacte de producție și nici câte unități suplimentare au fost realizate.\n\n• **Extinderea are loc în timp ce mai multe state europene încearcă să-și consolideze stocurile de rachete.** Relatarea leagă această tendință și de preocupările privind amenințările Rusiei. Dumont a prezentat accelerarea fabricației drept o provocare majoră, în contextul eforturilor Europei de a-și dezvolta propriile capacități de apărare și alternative competitive la echipamentele americane.\n\n• **Dumont a preluat conducerea MBDA luna trecută și a discutat la Paris despre prioritățile companiei.** El a afirmat că Europa are acum o pondere mai mare în comenzile și producția firmei decât în trecut.\n\n• **MBDA este deținută în comun de Airbus, BAE Systems și Leonardo.** Rachetele și sistemele sale antiaeriene sunt folosite atât de țările asociate acționarilor, cât și de alte state, între care Ucraina, Polonia și Danemarca. Compania colaborează, de asemenea, cu grupul suedez Saab.\n\n• **Directorul MBDA se opune reducerii propuse pentru bugetul european pe termen lung destinat apărării.** Negocierile dintre statele membre sunt încă în desfășurare, iar Dumont a susținut că diminuarea fondurilor nu se potrivește cu obiectivul autonomiei strategice europene. În calitate de vicepreședinte al Asociației Europene a Industriilor Aerospațiale și de Apărare, el a indicat opoziția fermă a sectorului față de această reducere.",
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8009,7 +8052,7 @@
     "lead_ro": "Cercetători de la Stanford au identificat origini embrionare diferite pentru zonele anterioară și posterioară ale creierului. Studiul, publicat pe 18 septembrie în Nature Neuroscience, ar putea sprijini producerea în laborator a unor neuroni din creierul posterior și cercetarea unor afecțiuni neurologice.",
     "content_ro": "• **Cele două regiuni cerebrale ar proveni din linii celulare embrionare diferite.** Echipa Universității Stanford a urmărit dezvoltarea embrionilor de șoarece și a identificat două grupuri de celule precursoare care urmează direcții distincte încă din etapele timpurii. Rezultatele cercetării au apărut pe 18 septembrie în revista Nature Neuroscience.\n\n• **Expresia genelor Otx2 și Gbx2 a fost asociată cu formarea unor zone diferite.** Celulele cu Otx2 au contribuit la dezvoltarea creierului anterior și a celui mijlociu, iar cele care exprimă Gbx2 au participat la formarea creierului posterior. Analiza cromatinei a indicat, de asemenea, diferențe între cele două populații; potrivit studiului, acestea nu se suprapun și nu se transformă una în cealaltă.\n\n• **Echipa a obținut neuroni motori ai creierului posterior din celule stem umane.** Celulele pluripotente au fost transformate în neuroni care au prezentat activitate electrică și au produs proteine asociate regiunilor ce controlează mușchii feței și ai înghițirii. Rezultatul răspunde unei dificultăți întâmpinate anterior în încercările de a crea în laborator neuroni funcționali din această zonă.\n\n• **Creierul posterior contribuie la reglarea unor funcții esențiale.** Această regiune include trunchiul cerebral și participă la controlul respirației, al ritmului cardiac și al somnului. Ea are și rol în coordonarea unor mușchi implicați în mișcările feței și în înghițire. Neuronii din zonă pot fi afectați de atrofia musculară spinală (SMA) și de scleroza laterală amiotrofică (SLA).\n\n• **Neuronii produși în laborator pot deveni instrumente pentru cercetarea bolilor.** Ei ar putea permite examinarea mecanismelor prin care apar leziunile neurologice și testarea unor posibile tratamente. Studiul deschide astfel o cale de investigare, fără să demonstreze că există deja o terapie nouă pentru aceste afecțiuni.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8051,7 +8094,7 @@
     "lead_ro": "Cel puțin zece palestinieni au fost uciși în lovituri israeliene în Fâșia Gaza, în ziua instalării în funcție a premierului israelian Gadi Eisenkot. Printre victime se află și Musa Khaled Musa, fost jucător al naționalei palestiniene de baschet.",
     "content_ro": "• **Cel puțin zece palestinieni au fost uciși** în atacuri desfășurate în mai multe zone din Fâșia Gaza. Surse locale și medicale au indicat orașul Gaza, taberele de refugiați Maghazi și Nuseirat, precum și Khan Younis printre locurile afectate.\n\n• **Musa Khaled Musa, fost baschetbalist al naționalei palestiniene, se numără printre victime.** El juca și pentru echipa Khadamat al-Maghazi și a murit în urma unui atac în tabăra Maghazi. Comitetul Olimpic Palestinian a anunțat că numărul persoanelor ucise din organizațiile sportive, de tineret și de cercetași a ajuns astfel la 1.023.\n\n• **Relatările au menționat și moartea unui cuplu și a doi frați.** În cartierul Zeitoun din orașul Gaza, o lovitură aeriană a atins un cort folosit ca adăpost de persoane strămutate, ucigând un bărbat și soția sa. Alte decese au fost raportate în nordul orașului Gaza, la Nuseirat și Khan Younis.\n\n• **Atacurile au avut loc în ziua învestirii lui Eisenkot.** Potrivit relatărilor palestiniene, lovituri au fost înregistrate în apropierea locuințelor și a adăposturilor, iar clădiri au fost demolate în estul orașului Gaza. Au fost semnalate și focuri asupra unor ambarcațiuni de pescuit. Armata israeliană a declarat că a vizat membri ai unor grupări armate din zonele respective.\n\n• **Operațiunile militare au continuat după intrarea în vigoare a armistițiului.** Potrivit bilanțului citat de Mediafax, de la încetarea focului din octombrie 2025 au murit cel puțin 1.600 de palestinieni și cinci militari israelieni. Ministerul Sănătății din Gaza a raportat peste 74.000 de morți de la începutul războiului, la 7 octombrie 2023.",
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8084,7 +8127,7 @@
     "lead_ro": "Un tânăr de 18 ani a fost suspus unui ”calvar prelungit”, timp de 8 ore, în Penitenciarul Rahova. A fost bătut, violat şi supus la tratamente degranante de către trei colegi de celulă, care ”au dat do…",
     "content_ro": "Un tânăr de 18 ani a fost suspus unui ”calvar prelungit”, timp de 8 ore, în Penitenciarul Rahova. A fost bătut, violat şi supus la tratamente degranante de către trei colegi de celulă, care ”au dat dovadă de un sadism ieşit din comun”. Cei trei au fost arestaţi pentru 30 de zile şi riscă 15 ani de închisoare.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8117,7 +8160,7 @@
     "lead_ro": "Sâmbătă, este o zi perfectă pentru odihnă, întâlniri cu prietenii, momente romantice cu persoana iubită ori activitățile casnice amânate peste săptămână. Unele se vor relaxa, în timp ce altele fac cum…",
     "content_ro": "Sâmbătă, este o zi perfectă pentru odihnă, întâlniri cu prietenii, momente romantice cu persoana iubită ori activitățile casnice amânate peste săptămână. Unele se vor relaxa, în timp ce altele fac cumpărături și mâncăruri gustoase. Iată cum va decurge ziua de sâmbătă pentru fiecare dintre zodii!",
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8150,7 +8193,7 @@
     "lead_ro": "Yolanda Creţescu, psiholog, preşedintele Asociaţiei Happy Minds, a atras atenţia că efectele pe care substanţele sintetice le dau consumatorilor sunt dintre cele mai ciudate - de la halucinaţii, la se…",
     "content_ro": "Yolanda Creţescu, psiholog, preşedintele Asociaţiei Happy Minds, a atras atenţia că efectele pe care substanţele sintetice le dau consumatorilor sunt dintre cele mai ciudate - de la halucinaţii, la senzaţie de sufocare sau chiar probleme cu vederea ori paralizii.",
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8192,9 +8235,96 @@
     "lead_ro": "Pe 14 noiembrie, Voyager 1 a încetat să mai transmită date științifice și tehnice, deși semnalul radio al sondei a rămas activ. Potrivit informării NASA din 10 decembrie, după resetarea sistemului de date de zbor, au început să ajungă din nou pe Pământ informații tehnice de la aparatul aflat în spațiul interstelar.",
     "content_ro": "• **Transmiterea datelor s-a întrerupt pe 14 noiembrie:** informațiile științifice și tehnice ale sondei nu au mai ajuns la centrul de control de pe Pământ. Semnalul radio purtător a continuat însă să fie recepționat, ceea ce le-a indicat responsabililor misiunii că aparatul funcționa în continuare și că defecțiunea putea fi investigată.\n\n• **Legătura pentru date a fost restabilită după aproape o lună:** conform anunțului NASA din 10 decembrie, echipa a resetat subsistemul de date de zbor, cunoscut ca FDS. Unitatea de la bord adună informațiile tehnice și științifice și le pregătește pentru transmiterea către Terra.\n\n• **Telemetria tehnică a început din nou să sosească:** aceste informații permit evaluarea stării sondei și a funcționării componentelor sale. NASA a confirmat revenirea datelor tehnice, fără ca informarea să stabilească și restabilirea completă a transmiterii măsurătorilor științifice.\n\n• **Cauza exactă a întreruperii este încă cercetată:** una dintre ipoteze vizează o eroare în parametrii care descriu starea subsistemului FDS. Aceștia reflectă configurația de moment a instrumentelor și sistemelor de la bord și contribuie la coordonarea funcționării computerelor sondei.\n\n• **Istoricul misiunii oferă posibile repere pentru analiză:** echipa de control a mai întâlnit situații în care Voyager 1 nu a transmis date, în 1981 și în 2023. Investigația privind incidentul actual continuă, iar NASA nu a prezentat deocamdată o explicație definitivă.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_7b4b9b0c97",
+    "slug": "protest-pro-calin-georgescu-la-piata-universitatii-din-bucuresti-7b4b9b",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-26-at-10.54.28.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Protest pro-Călin Georgescu la Piața Universității din București",
+        "link": "https://www.g4media.ro/protest-pro-calin-georgescu-la-piata-universitatii-din-bucuresti.html"
+      }
+    ],
+    "published_at": 1797103383,
+    "title_hu": "Protest pro-Călin Georgescu la Piața Universității din București",
+    "lead_hu": "Câteva zeci de susținători ai fostului candidat cu discurs pro-rus și pro-legionar Călin Georgescu s-au strâns sâmbătă seară în Piața Universității din București, lângă Teatrul Național, și strigă slo...",
+    "content_hu": "Câteva zeci de susținători ai fostului candidat cu discurs pro-rus și pro-legionar Călin Georgescu s-au strâns sâmbătă seară în Piața Universității din București, lângă Teatrul Național, și strigă sloganuri de susținere pentru acesta, potrivit reporterului G4Media. Ei afișează pancarte cu mesaje pro-Georgescu și steaguri tricolore. Reamintim că Georgescu e în arest la domiciliu în mai […] © G4Media.ro.",
+    "title_ro": "Protest pro-Călin Georgescu la Piața Universității din București",
+    "lead_ro": "Câteva zeci de susținători ai fostului candidat cu discurs pro-rus și pro-legionar Călin Georgescu s-au strâns sâmbătă seară în Piața Universității din București, lângă Teatrul Național, și strigă slo...",
+    "content_ro": "Câteva zeci de susținători ai fostului candidat cu discurs pro-rus și pro-legionar Călin Georgescu s-au strâns sâmbătă seară în Piața Universității din București, lângă Teatrul Național, și strigă sloganuri de susținere pentru acesta, potrivit reporterului G4Media. Ei afișează pancarte cu mesaje pro-Georgescu și steaguri tricolore. Reamintim că Georgescu e în arest la domiciliu în mai […] © G4Media.ro.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_b48a2aea4b",
+    "slug": "arabia-saudita-cristiano-ronaldo-a-mai-facut-un-pas-spre-golul-1000-a-marcat-in--b48a2a",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "http://i0.1616.ro/media/2/2701/33670/23051068/1/cristiano-ronaldo-al-nassr-foto-x-actucr7.jpg?width=800",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Arabia Saudită: Cristiano Ronaldo a mai făcut un pas spre golul 1.000 – a marcat în Al-Nassr – Al-Shabab 2-1 golul cu numărul 989",
+        "link": "https://www.news.ro/sport/arabia-saudita-cristiano-ronaldo-a-mai-facut-un-pas-spre-golul-1-000-a-marcat-in-al-nassr-al-shabab-2-1-golul-cu-numarul-989-1922402212092026122123051068"
+      }
+    ],
+    "published_at": 1797103329,
+    "title_hu": "Arabia Saudită: Cristiano Ronaldo a mai făcut un pas spre golul 1.000 – a marcat în Al-Nassr – Al-Shabab 2-1 golul cu numărul 989",
+    "lead_hu": "Atacantul portughez Cristiano Ronaldo a marcat sâmbătă seara în meciul câştigat de echipa sa, Al-Nassr, acasă, 2-1 cu Al-Shabab, în etapa a 15-a din Saudi Pro League, şi a ajuns la 989 goluri în carie...",
+    "content_hu": "Atacantul portughez Cristiano Ronaldo a marcat sâmbătă seara în meciul câştigat de echipa sa, Al-Nassr, acasă, 2-1 cu Al-Shabab, în etapa a 15-a din Saudi Pro League, şi a ajuns la 989 goluri în carieră.",
+    "title_ro": "Arabia Saudită: Cristiano Ronaldo a mai făcut un pas spre golul 1.000 – a marcat în Al-Nassr – Al-Shabab 2-1 golul cu numărul 989",
+    "lead_ro": "Atacantul portughez Cristiano Ronaldo a marcat sâmbătă seara în meciul câştigat de echipa sa, Al-Nassr, acasă, 2-1 cu Al-Shabab, în etapa a 15-a din Saudi Pro League, şi a ajuns la 989 goluri în carie...",
+    "content_ro": "Atacantul portughez Cristiano Ronaldo a marcat sâmbătă seara în meciul câştigat de echipa sa, Al-Nassr, acasă, 2-1 cu Al-Shabab, în etapa a 15-a din Saudi Pro League, şi a ajuns la 989 goluri în carieră.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_d02eae2bc1",
+    "slug": "fara-precedent-laszlo-dioszegi-n-a-mai-suportat-umilinta-de-pe-arena-stiu-ca-nu--d02eae",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/12122026/b2be5043-6b3f-404e-9d86-477e4c7bcbd6.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "Fără precedent! Laszlo Dioszegi n-a mai suportat umilința de pe Arenă: „Știu că nu ar trebui să scriu așa ceva”",
+        "link": "https://www.gsp.ro/fotbal/liga-1/laszlo-dioszegi-postare-facebook-fcsb-sepsi-1008615.html"
+      }
+    ],
+    "published_at": 1797103291,
+    "title_hu": "Fără precedent! Laszlo Dioszegi n-a mai suportat umilința de pe Arenă: „Știu că nu ar trebui să scriu așa ceva”",
+    "lead_hu": "Laszlo Dioszegi, patronul celor de la Sepsi, a scris un mesaj dur la adresa jucătorilor în timp ce covăsnenii erau umiliți de FCSB în prima repriză a meciului de pe Arena Națională. Laszlo Dioszegi a ...",
+    "content_hu": "Laszlo Dioszegi, patronul celor de la Sepsi, a scris un mesaj dur la adresa jucătorilor în timp ce covăsnenii erau umiliți de FCSB în prima repriză a meciului de pe Arena Națională. Laszlo Dioszegi a fost prezent pe Arena Națională la meciul cu FCSB. La pauză, echipa gazdă conducea cu scorul de 3-0, după golurile semnate de Risto Radunovic din penalty, Arnold Garita și Andre Duarte. ...",
+    "title_ro": "Fără precedent! Laszlo Dioszegi n-a mai suportat umilința de pe Arenă: „Știu că nu ar trebui să scriu așa ceva”",
+    "lead_ro": "Laszlo Dioszegi, patronul celor de la Sepsi, a scris un mesaj dur la adresa jucătorilor în timp ce covăsnenii erau umiliți de FCSB în prima repriză a meciului de pe Arena Națională. Laszlo Dioszegi a ...",
+    "content_ro": "Laszlo Dioszegi, patronul celor de la Sepsi, a scris un mesaj dur la adresa jucătorilor în timp ce covăsnenii erau umiliți de FCSB în prima repriză a meciului de pe Arena Națională. Laszlo Dioszegi a fost prezent pe Arena Națională la meciul cu FCSB. La pauză, echipa gazdă conducea cu scorul de 3-0, după golurile semnate de Risto Radunovic din penalty, Arnold Garita și Andre Duarte. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_02755fbe82",
@@ -8307,6 +8437,64 @@
     "title_ro": "Trump, Putin și papa: cum îi fascinează „prințesa-moștenitoare” a Uzbekistanului pe liderii mondiali",
     "lead_ro": "O nouă descendentă își face apariția în Asia Centrală, unde fiica liderului autoritar al Uzbekistanului avansează rapid în rândul elitelor și se întâlnește cu lideri mondiali precum liderul rus Vladim...",
     "content_ro": "O nouă descendentă își face apariția în Asia Centrală, unde fiica liderului autoritar al Uzbekistanului avansează rapid în rândul elitelor și se întâlnește cu lideri mondiali precum liderul rus Vladimir Putin și președintele american Donald Trump. Saida Mirziyoyeva, al cărei tată, Shavkat Mirziyoyev, este președinte, a fost aleasă pe 4 decembrie lider al partidului de guvernământ al țării, scrie The Times.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f0d9a1a73b",
+    "slug": "un-posibil-nou-imperiu-austro-ungar-economic-si-de-business-incepe-cu-concesii-f-f0d9a1",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21333/23297304/1/foto-mijloc.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Un posibil nou „imperiu” austro-ungar economic şi de business începe cu concesii făcute la Budapesta",
+        "link": "https://www.zf.ro/business-international/un-posibil-nou-imperiu-austro-ungar-economic-si-de-business-incepe-cu-concesii-facute-la-budapesta-23297304"
+      }
+    ],
+    "published_at": 1797102000,
+    "title_hu": "Un posibil nou „imperiu” austro-ungar economic şi de business începe cu concesii făcute la Budapesta",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Un posibil nou „imperiu” austro-ungar economic şi de business începe cu concesii făcute la Budapesta",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_e94199fc38",
+    "slug": "bursa-vanzarile-vinurilor-purcari-in-polonia-au-urcat-cu-860-dupa-venirea-maspex-e94199",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23297334/1/purcari.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Bursă. Vânzările vinurilor Purcari în Polonia au urcat cu 860% după venirea Maspex, dar scăderea Bostavan a anulat câştigul. Vânzările totale ale grupului în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei",
+        "link": "https://www.zf.ro/burse-fonduri-mutuale/bursa-vanzarile-vinurilor-purcari-polonia-au-urcat-860-dupa-venirea-maspex-scaderea-bostavan-anulat-castigul-vanzarile-totale-grupului-polonia-cehia-slovacia-au-ramas-19-mil-lei-23297334"
+      }
+    ],
+    "published_at": 1797102000,
+    "title_hu": "Bursă. Vânzările vinurilor Purcari în Polonia au urcat cu 860% după venirea Maspex, dar scăderea Bostavan a anulat câştigul. Vânzările totale ale grupului în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei",
+    "lead_hu": "Vânzările vinurilor cu marca Purcari în Polonia au urcat cu 860% în primele nouă luni din 2026 după ce grupul polonez Maspex a preluat controlul Purcari Wineries. Scăderea vinurilor Bostavan a anulat ...",
+    "content_hu": "Vânzările vinurilor cu marca Purcari în Polonia au urcat cu 860% în primele nouă luni din 2026 după ce grupul polonez Maspex a preluat controlul Purcari Wineries. Scăderea vinurilor Bostavan a anulat însă câştigul, aşa că vânzările totale în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei (4 mil. euro).",
+    "title_ro": "Bursă. Vânzările vinurilor Purcari în Polonia au urcat cu 860% după venirea Maspex, dar scăderea Bostavan a anulat câştigul. Vânzările totale ale grupului în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei",
+    "lead_ro": "Vânzările vinurilor cu marca Purcari în Polonia au urcat cu 860% în primele nouă luni din 2026 după ce grupul polonez Maspex a preluat controlul Purcari Wineries. Scăderea vinurilor Bostavan a anulat ...",
+    "content_ro": "Vânzările vinurilor cu marca Purcari în Polonia au urcat cu 860% în primele nouă luni din 2026 după ce grupul polonez Maspex a preluat controlul Purcari Wineries. Scăderea vinurilor Bostavan a anulat însă câştigul, aşa că vânzările totale în Polonia, Cehia şi Slovacia au rămas la 19 mil. lei (4 mil. euro).",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -20601,62 +20789,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_13a78d5226",
-    "slug": "o-publicatie-online-din-romania-fondata-de-doi-jur-13a78d",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "O publicație online din România fondată de doi jurnaliști cunoscuți se închide după șapte ani",
-        "link": "https://hotnews.ro/o-publicatie-online-din-romania-fondata-de-doi-jurnalisti-cunoscuti-se-inchide-dupa-sapte-ani-2429747"
-      }
-    ],
-    "published_at": 1797017321,
-    "title_hu": "O publicație online din România fondată de doi jurnaliști cunoscuți se închide după șapte ani",
-    "lead_hu": "Publicația online Universul.net, fondată de Dan Cristian Turturică și jurnalista Alison Mutler, își încheie activitatea după șapte ani, din motive financiare, potrivit informațiilor publicate de Pagin…",
-    "content_hu": "Publicația online Universul.net, fondată de Dan Cristian Turturică și jurnalista Alison Mutler, își încheie activitatea după șapte ani, din motive financiare, potrivit informațiilor publicate de Pagina de Media. Redactorul-șef al site-ului, Laurențiu Mihu, a confirmat închiderea proiectului și a spus că echipa a fost anunțată în a doua jumătate a lunii noiembrie că ultima zi …",
-    "title_ro": "O publicație online din România fondată de doi jurnaliști cunoscuți se închide după șapte ani",
-    "lead_ro": "Publicația online Universul.net, fondată de Dan Cristian Turturică și jurnalista Alison Mutler, își încheie activitatea după șapte ani, din motive financiare, potrivit informațiilor publicate de Pagin…",
-    "content_ro": "Publicația online Universul.net, fondată de Dan Cristian Turturică și jurnalista Alison Mutler, își încheie activitatea după șapte ani, din motive financiare, potrivit informațiilor publicate de Pagina de Media. Redactorul-șef al site-ului, Laurențiu Mihu, a confirmat închiderea proiectului și a spus că echipa a fost anunțată în a doua jumătate a lunii noiembrie că ultima zi …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2f83b46f20",
-    "slug": "macron-vrea-ca-liderii-europeni-sa-ajunga-la-un-ac-2f83b4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Mediafax",
-        "title": "Macron vrea ca liderii europeni să ajungă la un acord privind bugetul UE înainte de summitul din martie",
-        "link": "https://www.mediafax.ro/externe/macron-vrea-ca-liderii-europeni-sa-ajunga-la-un-acord-privind-bugetul-ue-inainte-de-summitul-din-martie-23858515"
-      }
-    ],
-    "published_at": 1797017094,
-    "title_hu": "Macron vrea ca liderii europeni să ajungă la un acord privind bugetul UE înainte de summitul din martie",
-    "lead_hu": "Președintele francez Emmanuel Macron a declarat vineri că dorește ca statele membre ale Uniunii Europene să ajungă la un acord privind bugetul multianual pentru perioada 2028-2034 înaintea summitului …",
-    "content_hu": "Președintele francez Emmanuel Macron a declarat vineri că dorește ca statele membre ale Uniunii Europene să ajungă la un acord privind bugetul multianual pentru perioada 2028-2034 înaintea summitului european din luna martie.",
-    "title_ro": "Macron vrea ca liderii europeni să ajungă la un acord privind bugetul UE înainte de summitul din martie",
-    "lead_ro": "Președintele francez Emmanuel Macron a declarat vineri că dorește ca statele membre ale Uniunii Europene să ajungă la un acord privind bugetul multianual pentru perioada 2028-2034 înaintea summitului …",
-    "content_ro": "Președintele francez Emmanuel Macron a declarat vineri că dorește ca statele membre ale Uniunii Europene să ajungă la un acord privind bugetul multianual pentru perioada 2028-2034 înaintea summitului european din luna martie.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_b4f22fef6a",
     "slug": "busoi-kinevezese-ujabb-pnl-biralatokat-valtott-ki-b4f22f",
     "tags": [
@@ -20718,7 +20850,7 @@
     "lead_ro": "Numirea lui Cristian-Silviu Bușoi la conducerea Ministerului Energiei a fost criticată atât de Raluca Turcan, cât și de Siegfried Mureșan. Politicienii PNL susțin că decizia contrazice înțelegerea politică încheiată cu premierul, în timp ce Bușoi, după plecarea din partid, afirmă că va activa ca independent în Guvern.",
     "content_ro": "• **Bușoi a preluat conducerea Energiei:** Președintele Nicușor Dan a semnat vineri decretul de numire. Bușoi a anunțat că părăsește PNL după trei decenii și că va lucra în Executiv ca independent; anterior, a fost secretar de stat la ministerul de resort.\n\n• **Turcan reclamă nerespectarea înțelegerii politice:** Vicepreședinta PNL spune că premierul s-a angajat să țină cont de rolul liberalilor în opoziție. În opinia sa, succesiunea dintre demisia lui Bușoi și numirea acestuia indică faptul că oferta pentru funcția guvernamentală a venit când el era încă membru al partidului.\n\n• **Mureșan afirmă că PNL nu a fost anunțat din timp:** Eurodeputatul a spus că decizia lui Bușoi l-a surprins și a apreciat că numirea nu respectă înțelegerea dintre PNL și premierul Luca Niculescu. El susține că PSD ar putea atrage politicieni din opoziție în Guvern fără să-și asume întreaga răspundere politică pentru deciziile Executivului; nu exclude ca și alți liberali să accepte funcții, dar estimează că vor fi puțini.\n\n• **Eurodeputatul a comentat și mecanismul decizional al Guvernului:** Mureșan a precizat că nu cunoaște traseul propunerii lui Bușoi. În evaluarea sa, Sorin Grindeanu și Marian Neacșu au un rol important în deciziile principale ale Executivului. El a adăugat că PNL urmărește să îndrepte greșelile asociate apropierii anterioare de PSD.\n\n• **Turcan consideră numirea un nou gest ostil față de liberali:** Ea a calificat-o drept a doua situație de acest fel legată de Nicușor Dan, după desemnarea lui Adrian Veștea pentru funcția de premier, și a pus în discuție constituționalitatea. Turcan a mai susținut că PSD ar putea beneficia de numire, evitând astfel o parte din răspunderea pentru administrarea Energiei în sezonul rece.",
     "importance_score": 65.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -20751,39 +20883,6 @@
     "lead_ro": "Un bărbat din judeţul Galaţi a fost grav rănit, sâmbătă după amiază, într-un incendiu care a cuprins o locuinţă din localitatea Bereşti Meria. Pompierii care au stins focul au stabilit că, cel mai pro…",
     "content_ro": "Un bărbat din judeţul Galaţi a fost grav rănit, sâmbătă după amiază, într-un incendiu care a cuprins o locuinţă din localitatea Bereşti Meria. Pompierii care au stins focul au stabilit că, cel mai probabil, acesta a fost provocat de o ţigară uitată aprinsă.",
     "importance_score": 40.0,
-    "top_rank": 137,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_281d2cb25b",
-    "slug": "incendiu-intr-un-campus-al-universitatii-din-sucea-281d2c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Incendiu într-un campus al Universităţii din Suceava - FOTO",
-        "link": "https://www.news.ro/eveniment/incendiu-intr-un-campus-al-universitatii-din-suceava-foto-1922402212442026121323050348"
-      },
-      {
-        "source": "News.ro",
-        "title": "UPDATE - Incendiu într-un campus al Universităţii din Suceava - FOTO",
-        "link": "https://www.news.ro/eveniment/update-incendiu-intr-un-campus-al-universitatii-din-suceava-foto-1922402212002026121323050348"
-      }
-    ],
-    "published_at": 1797074564,
-    "title_hu": "Incendiu într-un campus al Universităţii din Suceava - FOTO",
-    "lead_hu": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma eveniment…",
-    "content_hu": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma evenimentului.",
-    "title_ro": "Incendiu într-un campus al Universităţii din Suceava - FOTO",
-    "lead_ro": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma eveniment…",
-    "content_ro": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma evenimentului.",
-    "importance_score": 28.0,
     "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
