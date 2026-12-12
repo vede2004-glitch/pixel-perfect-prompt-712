@@ -2400,101 +2400,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_aac874fb1c",
-    "slug": "tovabbra-sem-tudni-mikor-indul-ujra-a-seap-aac874",
-    "tags": [
-      "seap",
-      "achizitii-publice",
-      "digitalizare",
-      "securitate-cibernetica"
-    ],
-    "fingerprint": "d298ad805f4cbdbf85468306742a0a5b",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-inca-indisponibila-licitatiile-publice-sunt-afectate.html",
-      "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605",
-      "https://www.ebihoreanul.ro/stiri/achizitii-publice-blocate-in-toata-romania-platforma-seap-a-fost-oprita-din-motive-de-securitate-informatica-207297.html",
-      "https://www.mediafax.ro/economic/adr-despre-reluarea-accesului-la-seap-nu-poate-fi-estimata-cu-certitudine-data-23858428",
-      "https://www.news.ro/economic/platforma-sistemului-electronic-de-achizitii-publice-in-continuare-indisponibila-specialistii-nu-pot-estima-momentul-in-care-va-redeveni-functionala-procedurile-afectate-amanate-1922402011002026121923048827"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 12,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Sistemul Electronic de Achiziţii Publice, temporar indisponibil, în urma alertei DNSC privind vulnerabilități critice de securitate",
-        "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605"
-      },
-      {
-        "source": "Ebihoreanul (Nagyvárad/Bihar)",
-        "title": "Achiziții publice blocate în toată România: Platforma SEAP a fost oprită din motive de securitate informatică",
-        "link": "https://www.ebihoreanul.ro/stiri/achizitii-publice-blocate-in-toata-romania-platforma-seap-a-fost-oprita-din-motive-de-securitate-informatica-207297.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "ADR, despre reluarea accesului la SEAP: Nu poate fi estimată cu certitudine data",
-        "link": "https://www.mediafax.ro/economic/adr-despre-reluarea-accesului-la-seap-nu-poate-fi-estimata-cu-certitudine-data-23858428"
-      },
-      {
-        "source": "News.ro",
-        "title": "Platforma Sistemului Electronic de Achiziţii Publice, în continuare indisponibilă / Specialiştii nu pot estima momentul în care va redeveni funcţională / Procedurile afectate, amânate",
-        "link": "https://www.news.ro/economic/platforma-sistemului-electronic-de-achizitii-publice-in-continuare-indisponibila-specialistii-nu-pot-estima-momentul-in-care-va-redeveni-functionala-procedurile-afectate-amanate-1922402011002026121923048827"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Platforma SEAP este încă indisponibilă. Licitațiile publice sunt afectate",
-        "link": "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-inca-indisponibila-licitatiile-publice-sunt-afectate.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "SEAP, platforma prin care statul român face toate achizițiile publice, a fost oprită. Motivul anunțat de autorități",
-        "link": "https://hotnews.ro/seap-platforma-prin-care-statul-roman-face-toate-achizitiile-publice-a-fost-oprita-motivul-anuntat-de-autoritati-2428158"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Platforma SEAP este temporar indisponibilă. Specialiștii verifică securitatea sistemului",
-        "link": "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-temporar-indisponibila-specialistii-verifica-securitatea-sistemului.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Sistemul electronic de achiziții publice (SEAP) este momentan indisponibil / Directoratul Național de Securitate Cibernetică a decis suspendarea accesului pe platformă din cauza unor vulnerabilități critice raportate de Microsoft",
-        "link": "https://www.g4media.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Platforma SEAP, indisponibilă temporar. Vulnerabilități critice de securitate identificate de Microsoft",
-        "link": "https://www.mediafax.ro/economic/platforma-seap-indisponibila-temporar-vulnerabilitati-critice-de-securitate-identificate-de-microsoft-23857790"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
-        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310172026121823046271"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
-        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Platforma SEAP rămâne blocată. Specialiştii nu pot estima momentul în care va redeveni funcţională",
-        "link": "https://hotnews.ro/platforma-seap-ramane-blocata-specialistii-nu-pot-estima-momentul-in-care-va-redeveni-functionala-2429789"
-      }
-    ],
-    "published_at": 1797013003,
-    "title_hu": "Továbbra sem tudni, mikor indul újra a SEAP",
-    "lead_hu": "Péntek este is elérhetetlen volt a közbeszerzési platform, és az üzemeltetők továbbra sem tudtak időpontot mondani a helyreállításra. Az ADR bejelentette: az érintett eljárások határidőit elhalasztják, az új dátumokat később közlik.",
-    "content_hu": "• **Péntek este sem volt elérhető a SEAP.** A Romániai Digitalizációs Hatóság és a kiberbiztonsági igazgatóság szakemberei tovább dolgoztak az informatikai környezet biztosításán és a hozzáférés visszaállításán, de a működés újraindulásának időpontját nem tudták megbecsülni.\n\n• **Az érintett eljárások határidőit elhalasztják.** Az ADR közlése szerint a 2026. december 10-től esedékes ajánlattételi, illetve részvételi jelentkezési határidővel rendelkező online közbeszerzési eljárások új időpontot kapnak; ennek dátumát később teszik közzé.\n\n• **Az elektronikus árverések záró szakaszai is érintettek.** A halasztás az elektronikus licitek végső szakaszaira, valamint a verseny újraindítására vonatkozó fordulókra is kiterjed.\n\n• **A kiesés a közbeszerzési munka több elemét akadályozza.** Az intézmények nem tudnak új eljárásokat indítani, eredményeket közzétenni vagy az elektronikus katalógusból közvetlenül vásárolni; Nagyvárad önkormányzata szintén jelezte a fennakadás hatását.\n\n• **A biztonságos helyreállítást és az adatok védelmét helyezik előtérbe.** A DNSC által jelzett sérülékenységek távoli kódfuttatást vagy a memóriában tárolt érzékeny adatok kiszivárgását tehetik lehetővé. Az ADR a frissítéseket hivatalos csatornáin ígérte, kibertámadást nem jelentett be.",
-    "title_ro": "SEAP rămâne indisponibil, iar data reluării nu este cunoscută",
-    "lead_ro": "Platforma de achiziții publice nu era funcțională nici vineri seară, iar autoritățile nu au putut estima când va fi restabilit accesul. ADR a anunțat amânarea termenelor pentru procedurile afectate, urmând ca noile date să fie comunicate ulterior.",
-    "content_ro": "• **SEAP era în continuare inaccesibil vineri seară.** Specialiștii Autorității pentru Digitalizarea României și cei ai Directoratului Național de Securitate Cibernetică lucrau la securizarea infrastructurii și la restabilirea accesului, însă nu au putut indica o dată pentru reluarea funcționării.\n\n• **Termenele procedurilor afectate vor fi reprogramate.** Potrivit ADR, procedurile online de achiziție cu termene pentru depunerea ofertelor sau a solicitărilor de participare începând din 10 decembrie 2026 vor primi date noi, care urmează să fie anunțate.\n\n• **Amânarea vizează și etapele finale ale licitațiilor electronice.** Măsura se aplică inclusiv rundelor de reluare a competiției, potrivit informațiilor transmise de autoritate.\n\n• **Întreruperea afectează mai multe activități de achiziție.** Instituțiile nu pot iniția proceduri noi, publica rezultatele celor aflate în desfășurare sau cumpăra direct din catalogul electronic. Primăria Oradea a semnalat, de asemenea, efectele blocajului asupra activității sale.\n\n• **Securitatea sistemului și protecția datelor rămân prioritare.** Vulnerabilitățile semnalate de DNSC pot permite rularea de cod de la distanță ori expunerea unor date sensibile păstrate în memoria sistemului. ADR a promis actualizări prin canalele oficiale, fără să anunțe un atac cibernetic.",
-    "importance_score": 128.0,
-    "top_rank": 15,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_c2647ebe15",
     "slug": "jogeros-dntes-az-aep-nek-vissza-kell-fizetnie-nicusor-dan-kampanypenzet-c2647e",
     "tags": [
@@ -2593,6 +2498,101 @@
     "lead_ro": "Înalta Curte a respins contestația Autorității Electorale Permanente, menținând obligația de rambursare a sumei de 930.283,10 lei. Hotărârea definitivă confirmă și anularea parțială a raportului de control al AEP, dispusă anterior de Curtea de Apel București.",
     "content_ro": "• **Soluția definitivă a fost pronunțată la 10 decembrie:** Înalta Curte a considerat neîntemeiat recursul AEP împotriva hotărârii din 5 mai a Curții de Apel București. Biroul de presă al instanței a făcut publică soluția a doua zi; cauza nu mai poate fi atacată printr-o cale ordinară de atac.\n\n• **AEP trebuie să îi restituie lui Nicușor Dan 930.283,10 lei:** Curtea de Apel a desființat refuzul de rambursare și a anulat parțial raportul de verificare, în partea referitoare la suma declarată neeligibilă. În noiembrie 2025, autoritatea invocase nereguli în justificarea cheltuielilor; una dintre relatări menționează și obiecții privind identificarea donatorilor.\n\n• **Litigiul privește decontarea campaniei prezidențiale din 2025:** Dan a spus că a cheltuit 61 de milioane de lei în cele două tururi, dintre care 58,5 milioane proveneau din împrumuturi și 2,5 milioane din donații. Potrivit declarației sale, AEP îi rambursase aproximativ 60 de milioane de lei, iar diferența a ajuns în instanță.\n\n• **Dosarul a ajuns la Înalta Curte pe 26 iunie 2026:** judecarea recursului s-a încheiat în mai puțin de șase luni. Dan nu a cerut cheltuieli de judecată în acest proces și a menționat că le-ar putea solicita separat.\n\n• **Folosirea ulterioară a banilor nu a fost stabilită de instanță:** Dan a afirmat anterior că, după achitarea împrumuturilor, i-ar putea rămâne circa 1,5 milioane de lei. El a spus că dorește să direcționeze suma către organizații civice, nu sociale, iar beneficiarii ar urma să fie desemnați printr-o competiție; motivul invocat a fost finanțarea mai redusă a sectorului civic.",
     "importance_score": 125.0,
+    "top_rank": 15,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_aac874fb1c",
+    "slug": "tovabbra-sem-tudni-mikor-indul-ujra-a-seap-aac874",
+    "tags": [
+      "seap",
+      "achizitii-publice",
+      "digitalizare",
+      "securitate-cibernetica"
+    ],
+    "fingerprint": "d298ad805f4cbdbf85468306742a0a5b",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-inca-indisponibila-licitatiile-publice-sunt-afectate.html",
+      "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605",
+      "https://www.ebihoreanul.ro/stiri/achizitii-publice-blocate-in-toata-romania-platforma-seap-a-fost-oprita-din-motive-de-securitate-informatica-207297.html",
+      "https://www.mediafax.ro/economic/adr-despre-reluarea-accesului-la-seap-nu-poate-fi-estimata-cu-certitudine-data-23858428",
+      "https://www.news.ro/economic/platforma-sistemului-electronic-de-achizitii-publice-in-continuare-indisponibila-specialistii-nu-pot-estima-momentul-in-care-va-redeveni-functionala-procedurile-afectate-amanate-1922402011002026121923048827"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 12,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Sistemul Electronic de Achiziţii Publice, temporar indisponibil, în urma alertei DNSC privind vulnerabilități critice de securitate",
+        "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/sistemul-electronic-de-achizitii-publice-temporar-indisponibil-in-urma-alertei-dnsc-privind-vulnerabilitati-critice-de-securitate-4074605"
+      },
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Achiziții publice blocate în toată România: Platforma SEAP a fost oprită din motive de securitate informatică",
+        "link": "https://www.ebihoreanul.ro/stiri/achizitii-publice-blocate-in-toata-romania-platforma-seap-a-fost-oprita-din-motive-de-securitate-informatica-207297.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "ADR, despre reluarea accesului la SEAP: Nu poate fi estimată cu certitudine data",
+        "link": "https://www.mediafax.ro/economic/adr-despre-reluarea-accesului-la-seap-nu-poate-fi-estimata-cu-certitudine-data-23858428"
+      },
+      {
+        "source": "News.ro",
+        "title": "Platforma Sistemului Electronic de Achiziţii Publice, în continuare indisponibilă / Specialiştii nu pot estima momentul în care va redeveni funcţională / Procedurile afectate, amânate",
+        "link": "https://www.news.ro/economic/platforma-sistemului-electronic-de-achizitii-publice-in-continuare-indisponibila-specialistii-nu-pot-estima-momentul-in-care-va-redeveni-functionala-procedurile-afectate-amanate-1922402011002026121923048827"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Platforma SEAP este încă indisponibilă. Licitațiile publice sunt afectate",
+        "link": "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-inca-indisponibila-licitatiile-publice-sunt-afectate.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "SEAP, platforma prin care statul român face toate achizițiile publice, a fost oprită. Motivul anunțat de autorități",
+        "link": "https://hotnews.ro/seap-platforma-prin-care-statul-roman-face-toate-achizitiile-publice-a-fost-oprita-motivul-anuntat-de-autoritati-2428158"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Platforma SEAP este temporar indisponibilă. Specialiștii verifică securitatea sistemului",
+        "link": "https://stirileprotv.ro/stiri/actualitate/platforma-seap-este-temporar-indisponibila-specialistii-verifica-securitatea-sistemului.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Sistemul electronic de achiziții publice (SEAP) este momentan indisponibil / Directoratul Național de Securitate Cibernetică a decis suspendarea accesului pe platformă din cauza unor vulnerabilități critice raportate de Microsoft",
+        "link": "https://www.g4media.ro/sistemul-electronic-de-achizitii-publice-seap-este-momentan-indisponibil-directoratul-national-de-securitate-cibernetica-a-decis-suspendarea-accesului-pe-platforma-din-cauza-unor-vulnerabilitati-c.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Platforma SEAP, indisponibilă temporar. Vulnerabilități critice de securitate identificate de Microsoft",
+        "link": "https://www.mediafax.ro/economic/platforma-seap-indisponibila-temporar-vulnerabilitati-critice-de-securitate-identificate-de-microsoft-23857790"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
+        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310172026121823046271"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accesul utilizatorilor la platforma Sistemului Electronic de Achiziţii Publice, temporar indisponibil",
+        "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Platforma SEAP rămâne blocată. Specialiştii nu pot estima momentul în care va redeveni funcţională",
+        "link": "https://hotnews.ro/platforma-seap-ramane-blocata-specialistii-nu-pot-estima-momentul-in-care-va-redeveni-functionala-2429789"
+      }
+    ],
+    "published_at": 1797013003,
+    "title_hu": "Továbbra sem tudni, mikor indul újra a SEAP",
+    "lead_hu": "Péntek este is elérhetetlen volt a közbeszerzési platform, és az üzemeltetők továbbra sem tudtak időpontot mondani a helyreállításra. Az ADR bejelentette: az érintett eljárások határidőit elhalasztják, az új dátumokat később közlik.",
+    "content_hu": "• **Péntek este sem volt elérhető a SEAP.** A Romániai Digitalizációs Hatóság és a kiberbiztonsági igazgatóság szakemberei tovább dolgoztak az informatikai környezet biztosításán és a hozzáférés visszaállításán, de a működés újraindulásának időpontját nem tudták megbecsülni.\n\n• **Az érintett eljárások határidőit elhalasztják.** Az ADR közlése szerint a 2026. december 10-től esedékes ajánlattételi, illetve részvételi jelentkezési határidővel rendelkező online közbeszerzési eljárások új időpontot kapnak; ennek dátumát később teszik közzé.\n\n• **Az elektronikus árverések záró szakaszai is érintettek.** A halasztás az elektronikus licitek végső szakaszaira, valamint a verseny újraindítására vonatkozó fordulókra is kiterjed.\n\n• **A kiesés a közbeszerzési munka több elemét akadályozza.** Az intézmények nem tudnak új eljárásokat indítani, eredményeket közzétenni vagy az elektronikus katalógusból közvetlenül vásárolni; Nagyvárad önkormányzata szintén jelezte a fennakadás hatását.\n\n• **A biztonságos helyreállítást és az adatok védelmét helyezik előtérbe.** A DNSC által jelzett sérülékenységek távoli kódfuttatást vagy a memóriában tárolt érzékeny adatok kiszivárgását tehetik lehetővé. Az ADR a frissítéseket hivatalos csatornáin ígérte, kibertámadást nem jelentett be.",
+    "title_ro": "SEAP rămâne indisponibil, iar data reluării nu este cunoscută",
+    "lead_ro": "Platforma de achiziții publice nu era funcțională nici vineri seară, iar autoritățile nu au putut estima când va fi restabilit accesul. ADR a anunțat amânarea termenelor pentru procedurile afectate, urmând ca noile date să fie comunicate ulterior.",
+    "content_ro": "• **SEAP era în continuare inaccesibil vineri seară.** Specialiștii Autorității pentru Digitalizarea României și cei ai Directoratului Național de Securitate Cibernetică lucrau la securizarea infrastructurii și la restabilirea accesului, însă nu au putut indica o dată pentru reluarea funcționării.\n\n• **Termenele procedurilor afectate vor fi reprogramate.** Potrivit ADR, procedurile online de achiziție cu termene pentru depunerea ofertelor sau a solicitărilor de participare începând din 10 decembrie 2026 vor primi date noi, care urmează să fie anunțate.\n\n• **Amânarea vizează și etapele finale ale licitațiilor electronice.** Măsura se aplică inclusiv rundelor de reluare a competiției, potrivit informațiilor transmise de autoritate.\n\n• **Întreruperea afectează mai multe activități de achiziție.** Instituțiile nu pot iniția proceduri noi, publica rezultatele celor aflate în desfășurare sau cumpăra direct din catalogul electronic. Primăria Oradea a semnalat, de asemenea, efectele blocajului asupra activității sale.\n\n• **Securitatea sistemului și protecția datelor rămân prioritare.** Vulnerabilitățile semnalate de DNSC pot permite rularea de cod de la distanță ori expunerea unor date sensibile păstrate în memoria sistemului. ADR a promis actualizări prin canalele oficiale, fără să anunțe un atac cibernetic.",
+    "importance_score": 123.0,
     "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
@@ -3049,7 +3049,7 @@
     "title_ro": "Von der Leyen nu va cere un nou mandat la conducerea Comisiei după 2029",
     "lead_ro": "Ursula von der Leyen a anunțat la evenimentul POLITICO 28 de la Bruxelles că nu va candida pentru un al treilea mandat la președinția Comisiei Europene, după încheierea celui actual, în 2029. Ea vrea să acorde mai mult timp familiei, fără să clarifice dacă va renunța și la viața politică.",
     "content_ro": "• **Nu va candida pentru un nou mandat** – La gala de la Bruxelles din 10 decembrie, von der Leyen a confirmat că nu urmărește un al treilea mandat. După zece ani în fruntea Comisiei, intenționează să se îndrepte spre o altă etapă, însă nu a precizat dacă se va retrage din politică.\n\n• **Familia este un motiv al deciziei** – Von der Leyen are șapte copii și șase nepoți. Ea a spus că își dorește să petreacă mai mult timp alături de ei în viitor, prezentând acest lucru drept unul dintre motivele pentru care nu va continua la conducerea instituției.\n\n• **Mandatul actual se încheie în 2029** – Consiliul European a propus-o pentru funcție la 2 iulie 2019, Parlamentul European a ales-o pe 16 iulie, iar mandatul a început la 1 decembrie. Realeasă în 2024 pentru încă cinci ani, ea va rămâne în post până la încheierea perioadei actuale; succesorul va fi desemnat după alegerile europene din 2029.\n\n• **Metsola nu a comentat posibilitatea succesiunii** – Președinta Parlamentului European a apreciat activitatea lui von der Leyen și colaborarea dintre ele, dar nu a răspuns dacă ar putea candida la șefia Comisiei. Numele său a fost menționat printre posibilii succesori.\n\n• **Mandatul a fost marcat de crize și inițiative europene** – Pe lângă pandemia de COVID-19, războiul din Ucraina și Pactul verde european, agenda a fost influențată și de amenințările SUA privind Groenlanda. În 2022, Comisia a anunțat că va pregăti înființarea unei instanțe penale internaționale care să urmărească tragerea la răspundere a Federației Ruse.",
-    "importance_score": 103.0,
+    "importance_score": 100.0,
     "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
@@ -3224,85 +3224,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_cc769cff14",
-    "slug": "vanatori-neamt-lett-2026-legjobb-turisztikai-faluja-cc769c",
-    "tags": [
-      "vanatori-neamt",
-      "turizmus",
-      "neamt",
-      "termeszetvedelem",
-      "romania"
-    ],
-    "fingerprint": "3ffb681c3330b9ac1afc122397f53c9c",
-    "synth_links": [
-      "https://stirileprotv.ro/divers/ce-poti-vedea-in-comuna-din-neamt-desemnata-cel-mai-bun-sat-turistic-in-2026-lista-atractiilor-care-i-au-adus-premiul.html",
-      "https://stirileprotv.ro/divers/un-sat-din-neamt-desemnat-cel-mai-bun-sat-turistic-2026-un-loc-care-isi-respecta-trecutul-si-isi-construieste-viitorul.html",
-      "https://stirileprotv.ro/stiri/travel/coltul-de-rai-din-romania-desemnat-cel-mai-bun-sat-turistic-din-lume-in-2026-un-tinut-binecuvantat-galerie-foto.html",
-      "https://www.digi24.ro/stiri/performanta-istorica-pentru-turismul-romanesc-localitatea-vanatori-neamt-a-fost-desemnata-cel-mai-bun-sat-turistic-din-lume-in-2026-4075313",
-      "https://www.g4media.ro/vanatori-neamt-a-castigat-titlul-mondial-de-cel-mai-bun-sat-turistic-2026-premiul-a-fost-acordat-de-organizatia-mondiala-a-turismului-in-cadrul-unei-gale-desfasurate-la-buenos-aire.html",
-      "https://www.mediafax.ro/stirile-zilei/recunoastere-internationala-pentru-vanatori-neamt-comuna-a-castigat-titlul-best-tourism-village-2026-in-cadrul-competitiei-mondiale-organizate-de-un-tourism-23858153",
-      "https://www.news.ro/economic/ministerul-economiei-comuna-vanatori-neamt-castigat-titlul-best-tourism-village-2026-recunoastere-internationala-turismul-rural-romanesc-260-candidaturi-65-state-au-depuse-cadrul-competitiei-1922400611542026121123047684",
-      "https://www.zf.ro/companii/lucian-grecu-proprietarul-hotelului-unirea-cel-mare-iasi-a7-ar-putea-deveni-motorul-cresterii-turismului-iasi-2027-orasul-destinatie-multi-turisti-bucuresti-fondul-reducerii-duratei-calatorie-23300975"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Vânători-Neamţ a câştigat titlul mondial de ”Cel mai bun sat turistic” 2026 / Premiul a fost acordat de Organizaţia Mondială a Turismului în cadrul unei gale desfăşurate la Buenos Aires",
-        "link": "https://www.g4media.ro/vanatori-neamt-a-castigat-titlul-mondial-de-cel-mai-bun-sat-turistic-2026-premiul-a-fost-acordat-de-organizatia-mondiala-a-turismului-in-cadrul-unei-gale-desfasurate-la-buenos-aire.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Colțul de rai din România desemnat „Cel mai bun sat turistic” din lume în 2026. „Un ținut binecuvântat” | GALERIE FOTO",
-        "link": "https://stirileprotv.ro/stiri/travel/coltul-de-rai-din-romania-desemnat-cel-mai-bun-sat-turistic-din-lume-in-2026-un-tinut-binecuvantat-galerie-foto.html"
-      },
-      {
-        "source": "News.ro",
-        "title": "Ministerul Economiei: Comuna Vânători-Neamţ a câştigat titlul „Best Tourism Village” 2026, o nouă recunoaştere internaţională pentru turismul rural românesc / 260 de candidaturi din 65 de state au fost depuse în cadrul competiţiei",
-        "link": "https://www.news.ro/economic/ministerul-economiei-comuna-vanatori-neamt-castigat-titlul-best-tourism-village-2026-recunoastere-internationala-turismul-rural-romanesc-260-candidaturi-65-state-au-depuse-cadrul-competitiei-1922400611542026121123047684"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Recunoaștere internațională pentru Vânători-Neamț. Comuna a câștigat titlul „Best Tourism Village” 2026, în cadrul competiției mondiale organizate de UN Tourism",
-        "link": "https://www.mediafax.ro/stirile-zilei/recunoastere-internationala-pentru-vanatori-neamt-comuna-a-castigat-titlul-best-tourism-village-2026-in-cadrul-competitiei-mondiale-organizate-de-un-tourism-23858153"
-      },
-      {
-        "source": "Digi24",
-        "title": "Performanță istorică pentru turismul românesc: Localitatea Vânători-Neamț a fost desemnată „Cel mai bun sat turistic” din lume în 2026",
-        "link": "https://www.digi24.ro/stiri/performanta-istorica-pentru-turismul-romanesc-localitatea-vanatori-neamt-a-fost-desemnata-cel-mai-bun-sat-turistic-din-lume-in-2026-4075313"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Un sat din Neamț, desemnat „Cel mai bun sat turistic 2026”. „Un loc care își respectă trecutul și își construiește viitorul”",
-        "link": "https://stirileprotv.ro/divers/un-sat-din-neamt-desemnat-cel-mai-bun-sat-turistic-2026-un-loc-care-isi-respecta-trecutul-si-isi-construieste-viitorul.html"
-      },
-      {
-        "source": "Ziarul Financiar",
-        "title": "Lucian Grecu, proprietarul hotelului Unirea, cel mai mare din Iaşi: A7 ar putea deveni motorul creşterii turismului din Iaşi în 2027. Oraşul poate fi o destinaţie pentru mai mulţi turişti din Bucureşti, pe fondul reducerii duratei de călătorie",
-        "link": "https://www.zf.ro/companii/lucian-grecu-proprietarul-hotelului-unirea-cel-mare-iasi-a7-ar-putea-deveni-motorul-cresterii-turismului-iasi-2027-orasul-destinatie-multi-turisti-bucuresti-fondul-reducerii-duratei-calatorie-23300975"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Ce poți vedea în comuna din Neamț desemnată „Cel mai bun sat turistic în 2026”. Lista atracțiilor care i-au adus premiul",
-        "link": "https://stirileprotv.ro/divers/ce-poti-vedea-in-comuna-din-neamt-desemnata-cel-mai-bun-sat-turistic-in-2026-lista-atractiilor-care-i-au-adus-premiul.html"
-      }
-    ],
-    "published_at": 1797013035,
-    "title_hu": "Vânători-Neamț lett 2026 legjobb turisztikai faluja",
-    "lead_hu": "A Neamț megyei Vânători-Neamț kapta a Best Tourism Village 2026 díjat, és idén ez volt az egyetlen romániai település a kitüntetettek között. A nemzetközi mezőnyben 65 ország 268 pályázója versenyzett.",
-    "content_hu": "• **Vânători-Neamț az egyetlen román díjazott:** a település elnyerte az ENSZ Turisztikai Világszervezetének Best Tourism Village 2026 elismerését. A díjat december 10-én, Buenos Airesben adták át; a falu ezzel bekerült a nemzetközi turisztikai hálózatba.\n\n• **Kiterjedt nemzetközi mezőnyből választottak:** a zsűri 65 országból érkezett 268 pályázatot értékelt. Vânători-Neamț 48 másik faluval együtt kapott elismerést; a díjazott települések 26 országot képviselnek.\n\n• **Kilenc szempont szerint bíráltak:** a szakértők többek között a természeti és kulturális örökség megőrzését, a fenntarthatóságot, az infrastruktúrát és a látogatók biztonságát vizsgálták. Az értékelésben a helyi hagyományok és a közösségi szerepvállalás is szerepet kapott.\n\n• **A bölényrezervátum a település fő vonzereje:** a Neamț-vár lábánál fekvő község természeti parkjában rezervátumban élő bölényeket is meg lehet figyelni, egyes állatok pedig a környező erdőkben szabadon járnak. A park és a helyi természeti értékek külföldről, Új-Zélandról is vonzottak látogatókat.\n\n• **A kolostorok szintén fontos látványosságok:** a környék régi vallási épületei a turisták körében is népszerűek, a több mint hatszáz éves Neamț-kolostor pedig a térség történelmi örökségének része. A település turisztikai kínálatát így a természeti értékek és a kulturális látnivalók együtt alakítják.",
-    "title_ro": "Vânători-Neamț, desemnat cel mai bun sat turistic în 2026",
-    "lead_ro": "Comuna Vânători-Neamț din județul Neamț a obținut distincția Best Tourism Village 2026 și a fost singura localitate din România premiată anul acesta. În competiție au intrat 268 de candidaturi din 65 de țări.",
-    "content_ro": "• **Vânători-Neamț este singura localitate românească premiată:** comuna a primit distincția Best Tourism Village 2026, acordată de Organizația Mondială a Turismului. Premiul a fost înmânat la Buenos Aires, pe 10 decembrie, iar localitatea a intrat în rețeaua internațională de sate turistice.\n\n• **Competiția a reunit sute de candidaturi:** juriul a analizat 268 de propuneri din 65 de state. Vânători-Neamț s-a numărat printre cele 49 de sate premiate, provenite din 26 de țări.\n\n• **Evaluarea a acoperit nouă criterii:** experții au luat în calcul, între altele, protejarea patrimoniului natural și cultural, sustenabilitatea, infrastructura și siguranța vizitatorilor. Au fost urmărite și păstrarea tradițiilor, precum și implicarea comunității locale.\n\n• **Rezervația de zimbri este un punct de atracție major:** comuna se află la poalele Cetății Neamțului, iar în parcul natural din zonă pot fi observați zimbri. Unele animale se deplasează liber prin pădurile din apropiere; zona a atras inclusiv vizitatori veniți din Noua Zeelandă.\n\n• **Mănăstirile completează oferta turistică:** lăcașurile vechi din regiune atrag numeroși vizitatori, iar Mănăstirea Neamț, veche de peste șase secole, face parte din patrimoniul istoric local. Împreună, natura și obiectivele culturale definesc principalele atracții ale comunei.",
-    "importance_score": 88.0,
-    "top_rank": 24,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_93e4ca74cc",
     "slug": "t-lejjel-nott-az-atlagnyugdij-a-2027-es-emeles-bizonytalan-93e4ca",
     "tags": [
@@ -3377,7 +3298,7 @@
     "lead_ro": "În trimestrul al treilea din 2026, pensia medie lunară a ajuns la 2.947 de lei, în timp ce puterea sa de cumpărare s-a diminuat. Guvernul avertizează că economia ar putea stagna în acest an, ceea ce limitează resursele pentru bugetul din 2027; nu există deocamdată o promisiune privind indexarea pensiilor.",
     "content_ro": "• **Numărul pensionarilor a scăzut, iar media pensiei a urcat ușor.** INS a înregistrat în trimestrul al treilea din 2026 o medie de 4,911 milioane de pensionari, cu aproximativ 2.000 mai puțini față de trimestrul anterior. Pensia medie lunară a crescut cu cinci lei, până la 2.947 de lei; 4,573 milioane de persoane primeau pensie din sistemul public.\n\n• **Scumpirile au erodat valoarea reală a pensiilor.** Indicele prețurilor de consum a fost de 101,2%, în timp ce indicatorul nominal net al pensiei a ajuns la 100,1%. Indicele pensiei reale a coborât la 98,9%, ceea ce echivalează cu o reducere trimestrială de 1,1% a puterii de cumpărare.\n\n• **Diferențele dintre județe și dintre femei și bărbați persistă.** Pensia publică medie a fost de 3.582 de lei în București și 3.494 în Hunedoara, comparativ cu 2.228 de lei în Botoșani. La nivel național reveneau opt pensionari din sistemul public la zece salariați, iar pensia pentru limită de vârstă a femeilor reprezenta 63,1% din cea a bărbaților.\n\n• **Executivul anticipează constrângeri pentru bugetul din 2027.** Dan Cărbunaru a spus că România ar putea încheia 2026 fără avans economic, ceea ce înseamnă că veniturile disponibile anul viitor nu sunt așteptate să crească. Guvernul urmărește o diminuare suplimentară cu un punct procentual a deficitului, iar proiectul de buget ar urma să fie făcut public în câteva zile.\n\n• **Indexarea pensiilor și alocarea pentru educație nu sunt confirmate.** Guvernul nu a oferit garanții pentru majorarea pensiilor în funcție de inflație și nici pentru direcționarea a 15% din buget către educație. Încheierea PNRR reduce fondurile europene disponibile, iar finanțarea de coeziune ar putea acoperi doar o parte din diferență. O retrogradare a ratingului țării ar putea afecta investițiile străine și locurile de muncă.",
     "importance_score": 88.0,
-    "top_rank": 25,
+    "top_rank": 24,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3453,7 +3374,7 @@
     "lead_ro": "Nuclearelectrica vrea să continue pregătirea centralei SMR de 462 MW de la Doicești alături de un alt furnizor american. Directorul general spune că, înaintea angajării capitalului, vor fi evaluate garanțiile de performanță, implicarea industriei românești și folosirea regională a experienței acumulate.",
     "content_ro": "• **Proiectul ar urma să continue cu tehnologie americană:** Nuclearelectrica caută un nou partener pentru centrala cu reactoare modulare mici, de 462 MW, planificată la Doicești, după renunțarea la formula stabilită inițial cu NuScale.\n\n• **Selecția va ține cont de mai multe criterii:** Mihai Laurențiu Gioară, directorul general al Nuclearelectrica, a indicat garanțiile de performanță, implicarea companiilor românești și posibilitatea ca experiența proiectului să fie valorificată ulterior în regiune. Compania nu intenționează să angajeze capital înainte de evaluarea acestor elemente.\n\n• **Acordul-cadru obligatoriu a rămas o condiție neîndeplinită:** pe 9 decembrie, Nuclearelectrica a informat că proiectul nu mai poate continua în configurația aprobată inițial. Acționarii susținuseră condiționat investiția în februarie, iar stabilirea printr-un acord a împărțirii riscurilor și beneficiilor era discutată încă din 2024.\n\n• **Companiile contestă reciproc responsabilitatea pentru blocaj:** Nuclearelectrica afirmă că NuScale nu a îndeplinit cerințele necesare continuării. Compania americană susține că a finalizat etapa de proiectare FEED ca subcontractant și că poate reveni dacă proiectul oferă condiții comerciale viabile.\n\n• **Riscurile comerciale rămân în centrul disputei:** NuScale spune că partenerii români nu au îndeplinit unele condiții pentru Decizia Finală de Investiție și că propunerile lor i-ar crea expuneri importante. Nuclearelectrica a precizat anterior că nu s-a ajuns la un acord obligatoriu pentru cumpărarea celor șase module, iar NuScale consideră că trebuie clarificată și siguranța amplasamentului.",
     "importance_score": 88.0,
-    "top_rank": 26,
+    "top_rank": 25,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3530,7 +3451,7 @@
     "lead_ro": "Guvernul a adoptat vineri o hotărâre prin care bugetul Ministerului Dezvoltării este majorat cu 1,4 miliarde de lei, bani alocați din Fondul de rezervă bugetară. Suma este destinată achitării solicitărilor din Programul Anghel Saligny înregistrate până la 11 septembrie 2026.",
     "content_ro": "• **Guvernul a aprobat vineri alocarea fondurilor.** Bugetul Ministerului Dezvoltării, Lucrărilor Publice și Administrației a fost suplimentat cu 1,4 miliarde de lei, sumă provenită din Fondul de rezervă bugetară. Decizia urmează avizului dat anterior de ministrul Finanțelor, Alexandru Nazare.\n\n• **Plățile vizează cererile înregistrate până la 11 septembrie 2026.** Potrivit lui Nazare, solicitările restante însumau aproximativ 2,31 miliarde de lei, iar 913 milioane fuseseră acoperite anterior prin redistribuirea unor resurse bugetare. Noua alocare este menită să acopere diferența rămasă.\n\n• **În noiembrie au fost efectuate achitări parțiale.** Atunci au fost procesate parțial 1.621 de solicitări de transfer, fiecare în proporție de 39,5%. Ministerul a precizat că fondurile nou-alocate permit plata integrală a cererilor încărcate în platforma digitală până la acel moment.\n\n• **Sunt vizate facturi pentru lucrări de infrastructură deja executate.** Lista cuprinde modernizarea drumurilor și a rețelelor de apă, canalizare și gaze, precum și stații de epurare și sisteme de colectare și evacuare a apelor pluviale.\n\n• **Potrivit ministrului, plata nu va majora deficitul bugetar.** Cheltuielile urmează să fie acoperite din resurse deja prevăzute în bugetul de stat. Achitarea facturilor poate susține lichiditățile autorităților locale și ale firmelor de construcții, precum și plata furnizorilor, subcontractorilor și angajaților acestora.",
     "importance_score": 88.0,
-    "top_rank": 27,
+    "top_rank": 26,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3608,7 +3529,7 @@
     "lead_ro": "Gadi Eisenkot a preluat conducerea guvernului israelian după ce a obținut votul de încredere al Knessetului, punând capăt mandatului lui Benjamin Netanyahu. Președintele României, Nicușor Dan, l-a felicitat vineri, iar Luca Niculescu, potrivit G4Media, i-a transmis un mesaj joi noaptea.",
     "content_ro": "• **Eisenkot a obținut susținerea Knessetului.** Parlamentul israelian l-a desemnat joi să conducă al 38-lea guvern, cu 58 de voturi pentru și 50 împotrivă. Votul a încheiat guvernarea lui Benjamin Netanyahu, care a durat aproape 17 ani, cu întreruperi limitate.\n\n• **Formarea majorității a presupus negocieri prelungite.** La scrutinul din 27 octombrie, alianța politică a lui Netanyahu a câștigat 53 de mandate, iar fosta opoziție condusă de Eisenkot a obținut 48. Niciuna dintre tabere nu a atins pragul de 61 de locuri necesar pentru majoritate.\n\n• **Nicușor Dan l-a felicitat vineri pe noul premier.** Într-un mesaj publicat pe X, președintele României a susținut aprofundarea relației de prietenie dintre cele două țări și continuarea colaborării. El a menționat și obiectivul comun de a sprijini pacea, securitatea și stabilitatea în Orientul Mijlociu.\n\n• **Luca Niculescu a transmis, la rândul său, felicitări.** G4Media relatează că premierul român a publicat mesajul joi noaptea, pe X. Acesta a indicat intenția de a dezvolta cooperarea bilaterală și de a consolida legăturile dintre cele două popoare, alături de prietenia de lungă durată.\n\n• **Parteneriatul româno-israelian are o istorie îndelungată.** O informare anterioară a Guvernului României menționa 78 de ani de parteneriat și relații diplomatice neîntrerupte. Mesajele celor doi oficiali români indică intenția de a păstra și dezvolta legăturile cu Israelul.",
     "importance_score": 88.0,
-    "top_rank": 28,
+    "top_rank": 27,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -3686,6 +3607,85 @@
     "lead_ro": "Revista Time l-a ales pe Dario Amodei, conducătorul Anthropic, drept Personalitatea anului 2026. Alegerea scoate în evidență atât influența dezvoltării rapide a inteligenței artificiale, cât și dezbaterile privind siguranța și efectele sale sociale.",
     "content_ro": "• **Time a anunțat alegerea pe 10 decembrie.** Revista acordă distincția din 1927, iar criteriul său este influența persoanei, nu popularitatea sau susținerea de care se bucură. Printre destinatarii din trecut se numără Adolf Hitler și Taylor Swift.\n\n• **Amodei este una dintre figurile importante ale industriei AI.** Înainte de Anthropic, a fost vicepreședinte pentru cercetare la OpenAI și a coordonat activități legate de dezvoltarea GPT-2 și GPT-3. A înființat Anthropic în 2021 alături de sora sa, Daniela, și alți foști cercetători OpenAI. Asistentul Claude concurează cu produsul OpenAI, iar acțiunile companiei au fost listate la Nasdaq în noiembrie 2026.\n\n• **Extinderea AI amplifică preocupările privind securitatea și societatea.** Printre riscurile discutate se află compromiterea criptării datelor online, atacuri cibernetice grave, schimbări pe piața muncii și efecte asupra mediului, precum și posibilitatea unor amenințări existențiale. Microsoft a cerut măsuri internaționale urgente pentru reducerea pericolelor.\n\n• **Anthropic și-a revizuit evaluarea unor scenarii catastrofale.** Compania a trecut de la nivelul „scăzut” la „incert” în aprecierea consecințelor cercetării automatizate în domeniul AI. Față de analiza din august, consideră mai ridicat și riscul ca sisteme care acționează împotriva intențiilor umane să provoace urmări catastrofale, deși îl menține la nivel scăzut.\n\n• **Amodei pune în balanță beneficiile și pericolele tehnologiei.** În septembrie 2026, el a susținut temperarea ritmului de dezvoltare, dar a indicat și potențialul AI de a sprijini medicina, inclusiv tratamentul cancerului. Cu un an înainte, Time desemnase colectiv „arhitecții” inteligenței artificiale; alegerea actuală readuce în prim-plan rolul unui singur lider.",
     "importance_score": 85.0,
+    "top_rank": 28,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_cc769cff14",
+    "slug": "vanatori-neamt-lett-2026-legjobb-turisztikai-faluja-cc769c",
+    "tags": [
+      "vanatori-neamt",
+      "turizmus",
+      "neamt",
+      "termeszetvedelem",
+      "romania"
+    ],
+    "fingerprint": "3ffb681c3330b9ac1afc122397f53c9c",
+    "synth_links": [
+      "https://stirileprotv.ro/divers/ce-poti-vedea-in-comuna-din-neamt-desemnata-cel-mai-bun-sat-turistic-in-2026-lista-atractiilor-care-i-au-adus-premiul.html",
+      "https://stirileprotv.ro/divers/un-sat-din-neamt-desemnat-cel-mai-bun-sat-turistic-2026-un-loc-care-isi-respecta-trecutul-si-isi-construieste-viitorul.html",
+      "https://stirileprotv.ro/stiri/travel/coltul-de-rai-din-romania-desemnat-cel-mai-bun-sat-turistic-din-lume-in-2026-un-tinut-binecuvantat-galerie-foto.html",
+      "https://www.digi24.ro/stiri/performanta-istorica-pentru-turismul-romanesc-localitatea-vanatori-neamt-a-fost-desemnata-cel-mai-bun-sat-turistic-din-lume-in-2026-4075313",
+      "https://www.g4media.ro/vanatori-neamt-a-castigat-titlul-mondial-de-cel-mai-bun-sat-turistic-2026-premiul-a-fost-acordat-de-organizatia-mondiala-a-turismului-in-cadrul-unei-gale-desfasurate-la-buenos-aire.html",
+      "https://www.mediafax.ro/stirile-zilei/recunoastere-internationala-pentru-vanatori-neamt-comuna-a-castigat-titlul-best-tourism-village-2026-in-cadrul-competitiei-mondiale-organizate-de-un-tourism-23858153",
+      "https://www.news.ro/economic/ministerul-economiei-comuna-vanatori-neamt-castigat-titlul-best-tourism-village-2026-recunoastere-internationala-turismul-rural-romanesc-260-candidaturi-65-state-au-depuse-cadrul-competitiei-1922400611542026121123047684",
+      "https://www.zf.ro/companii/lucian-grecu-proprietarul-hotelului-unirea-cel-mare-iasi-a7-ar-putea-deveni-motorul-cresterii-turismului-iasi-2027-orasul-destinatie-multi-turisti-bucuresti-fondul-reducerii-duratei-calatorie-23300975"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "G4Media",
+        "title": "Vânători-Neamţ a câştigat titlul mondial de ”Cel mai bun sat turistic” 2026 / Premiul a fost acordat de Organizaţia Mondială a Turismului în cadrul unei gale desfăşurate la Buenos Aires",
+        "link": "https://www.g4media.ro/vanatori-neamt-a-castigat-titlul-mondial-de-cel-mai-bun-sat-turistic-2026-premiul-a-fost-acordat-de-organizatia-mondiala-a-turismului-in-cadrul-unei-gale-desfasurate-la-buenos-aire.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Colțul de rai din România desemnat „Cel mai bun sat turistic” din lume în 2026. „Un ținut binecuvântat” | GALERIE FOTO",
+        "link": "https://stirileprotv.ro/stiri/travel/coltul-de-rai-din-romania-desemnat-cel-mai-bun-sat-turistic-din-lume-in-2026-un-tinut-binecuvantat-galerie-foto.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Ministerul Economiei: Comuna Vânători-Neamţ a câştigat titlul „Best Tourism Village” 2026, o nouă recunoaştere internaţională pentru turismul rural românesc / 260 de candidaturi din 65 de state au fost depuse în cadrul competiţiei",
+        "link": "https://www.news.ro/economic/ministerul-economiei-comuna-vanatori-neamt-castigat-titlul-best-tourism-village-2026-recunoastere-internationala-turismul-rural-romanesc-260-candidaturi-65-state-au-depuse-cadrul-competitiei-1922400611542026121123047684"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Recunoaștere internațională pentru Vânători-Neamț. Comuna a câștigat titlul „Best Tourism Village” 2026, în cadrul competiției mondiale organizate de UN Tourism",
+        "link": "https://www.mediafax.ro/stirile-zilei/recunoastere-internationala-pentru-vanatori-neamt-comuna-a-castigat-titlul-best-tourism-village-2026-in-cadrul-competitiei-mondiale-organizate-de-un-tourism-23858153"
+      },
+      {
+        "source": "Digi24",
+        "title": "Performanță istorică pentru turismul românesc: Localitatea Vânători-Neamț a fost desemnată „Cel mai bun sat turistic” din lume în 2026",
+        "link": "https://www.digi24.ro/stiri/performanta-istorica-pentru-turismul-romanesc-localitatea-vanatori-neamt-a-fost-desemnata-cel-mai-bun-sat-turistic-din-lume-in-2026-4075313"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Un sat din Neamț, desemnat „Cel mai bun sat turistic 2026”. „Un loc care își respectă trecutul și își construiește viitorul”",
+        "link": "https://stirileprotv.ro/divers/un-sat-din-neamt-desemnat-cel-mai-bun-sat-turistic-2026-un-loc-care-isi-respecta-trecutul-si-isi-construieste-viitorul.html"
+      },
+      {
+        "source": "Ziarul Financiar",
+        "title": "Lucian Grecu, proprietarul hotelului Unirea, cel mai mare din Iaşi: A7 ar putea deveni motorul creşterii turismului din Iaşi în 2027. Oraşul poate fi o destinaţie pentru mai mulţi turişti din Bucureşti, pe fondul reducerii duratei de călătorie",
+        "link": "https://www.zf.ro/companii/lucian-grecu-proprietarul-hotelului-unirea-cel-mare-iasi-a7-ar-putea-deveni-motorul-cresterii-turismului-iasi-2027-orasul-destinatie-multi-turisti-bucuresti-fondul-reducerii-duratei-calatorie-23300975"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Ce poți vedea în comuna din Neamț desemnată „Cel mai bun sat turistic în 2026”. Lista atracțiilor care i-au adus premiul",
+        "link": "https://stirileprotv.ro/divers/ce-poti-vedea-in-comuna-din-neamt-desemnata-cel-mai-bun-sat-turistic-in-2026-lista-atractiilor-care-i-au-adus-premiul.html"
+      }
+    ],
+    "published_at": 1797013035,
+    "title_hu": "Vânători-Neamț lett 2026 legjobb turisztikai faluja",
+    "lead_hu": "A Neamț megyei Vânători-Neamț kapta a Best Tourism Village 2026 díjat, és idén ez volt az egyetlen romániai település a kitüntetettek között. A nemzetközi mezőnyben 65 ország 268 pályázója versenyzett.",
+    "content_hu": "• **Vânători-Neamț az egyetlen román díjazott:** a település elnyerte az ENSZ Turisztikai Világszervezetének Best Tourism Village 2026 elismerését. A díjat december 10-én, Buenos Airesben adták át; a falu ezzel bekerült a nemzetközi turisztikai hálózatba.\n\n• **Kiterjedt nemzetközi mezőnyből választottak:** a zsűri 65 országból érkezett 268 pályázatot értékelt. Vânători-Neamț 48 másik faluval együtt kapott elismerést; a díjazott települések 26 országot képviselnek.\n\n• **Kilenc szempont szerint bíráltak:** a szakértők többek között a természeti és kulturális örökség megőrzését, a fenntarthatóságot, az infrastruktúrát és a látogatók biztonságát vizsgálták. Az értékelésben a helyi hagyományok és a közösségi szerepvállalás is szerepet kapott.\n\n• **A bölényrezervátum a település fő vonzereje:** a Neamț-vár lábánál fekvő község természeti parkjában rezervátumban élő bölényeket is meg lehet figyelni, egyes állatok pedig a környező erdőkben szabadon járnak. A park és a helyi természeti értékek külföldről, Új-Zélandról is vonzottak látogatókat.\n\n• **A kolostorok szintén fontos látványosságok:** a környék régi vallási épületei a turisták körében is népszerűek, a több mint hatszáz éves Neamț-kolostor pedig a térség történelmi örökségének része. A település turisztikai kínálatát így a természeti értékek és a kulturális látnivalók együtt alakítják.",
+    "title_ro": "Vânători-Neamț, desemnat cel mai bun sat turistic în 2026",
+    "lead_ro": "Comuna Vânători-Neamț din județul Neamț a obținut distincția Best Tourism Village 2026 și a fost singura localitate din România premiată anul acesta. În competiție au intrat 268 de candidaturi din 65 de țări.",
+    "content_ro": "• **Vânători-Neamț este singura localitate românească premiată:** comuna a primit distincția Best Tourism Village 2026, acordată de Organizația Mondială a Turismului. Premiul a fost înmânat la Buenos Aires, pe 10 decembrie, iar localitatea a intrat în rețeaua internațională de sate turistice.\n\n• **Competiția a reunit sute de candidaturi:** juriul a analizat 268 de propuneri din 65 de state. Vânători-Neamț s-a numărat printre cele 49 de sate premiate, provenite din 26 de țări.\n\n• **Evaluarea a acoperit nouă criterii:** experții au luat în calcul, între altele, protejarea patrimoniului natural și cultural, sustenabilitatea, infrastructura și siguranța vizitatorilor. Au fost urmărite și păstrarea tradițiilor, precum și implicarea comunității locale.\n\n• **Rezervația de zimbri este un punct de atracție major:** comuna se află la poalele Cetății Neamțului, iar în parcul natural din zonă pot fi observați zimbri. Unele animale se deplasează liber prin pădurile din apropiere; zona a atras inclusiv vizitatori veniți din Noua Zeelandă.\n\n• **Mănăstirile completează oferta turistică:** lăcașurile vechi din regiune atrag numeroși vizitatori, iar Mănăstirea Neamț, veche de peste șase secole, face parte din patrimoniul istoric local. Împreună, natura și obiectivele culturale definesc principalele atracții ale comunei.",
+    "importance_score": 83.0,
     "top_rank": 29,
     "is_top_hero": false,
     "is_top_list": true
@@ -7196,7 +7196,7 @@
     "title_ro": "România și Bulgaria pregătesc măsuri comune pentru riscurile de pe Dunăre",
     "lead_ro": "România și Bulgaria au demarat un proiect comun care urmărește reducerea riscurilor de inundații, secetă și poluări accidentale în bazinul Dunării. Programul, planificat pentru 33 de luni, include echipamente pentru serviciile de apă din șapte județe românești și amenajarea unei zone naturale de retenție de cel puțin 67 de hectare.",
     "content_ro": "• **România și Bulgaria au lansat o inițiativă transfrontalieră pentru gestionarea riscurilor din bazinul Dunării.** Proiectul Danube RISK Prevention vizează pregătirea pentru inundații și secetă, precum și prevenirea și gestionarea poluărilor accidentale. Administrația Națională „Apele Române” (ANAR) va coordona două dintre cele cinci activități prevăzute.\n\n• **Programul reunește șapte parteneri din cele două țări și este finanțat prin Interreg VI-A România–Bulgaria.** Coordonarea revine Ministerului Mediului, Apelor și Pădurilor din România. Implementarea a început în decembrie, este estimată să dureze 33 de luni și urmează să se încheie în septembrie 2029.\n\n• **Pe malul românesc al fluviului va fi amenajată o zonă-pilot de minimum 67 de hectare.** Lucrările prevăd refacerea legăturii naturale dintre Dunăre și lunca sa, astfel încât zona să poată prelua și stoca apă când debitele cresc. Inițiativa urmărește să diminueze efectele inundațiilor și ale perioadelor secetoase.\n\n• **Șapte județe vor primi dotări pentru măsurarea și monitorizarea resurselor de apă.** Mehedinți, Dolj, Olt, Teleorman, Giurgiu, Călărași și Constanța vor beneficia de laboratoare mobile, ambarcațiuni, instrumente pentru prelevarea probelor și măsurători, echipamente informatice și materiale de protecție. Acestea sunt destinate colectării unor date mai precise despre cantitatea și calitatea apei.\n\n• **Partenerii vor elabora o strategie comună de adaptare climatică și ghiduri pentru activitatea din domeniul apei.** Documentele vor include măsuri concrete și metode de urmărire a efectelor schimbărilor climatice asupra resurselor de apă. Dotările și schimbul de date sunt menite să sprijine reacții mai rapide și coordonate în situații de urgență.",
-    "importance_score": 33.0,
+    "importance_score": 30.0,
     "top_rank": 92,
     "is_top_hero": false,
     "is_top_list": true
@@ -11312,7 +11312,7 @@
     "title_ro": "Pauliuc îl critică pe Fritz pentru planul listelor comune PNL–USR",
     "lead_ro": "Senatoarea PNL Nicoleta Pauliuc a contestat declarația liderului USR, Dominic Fritz, despre o posibilă participare pe liste comune la alegerile din 2028. Ea a afirmat că liberalii și reprezentanții locali ai partidului nu au fost consultați înainte ca planul să fie prezentat public.",
     "content_ro": "• **Dominic Fritz a prezentat listele comune drept plan pentru scrutinul din 2028.** Liderul USR a făcut afirmația într-un interviu acordat joi seară postului Digi24, când a fost întrebat dacă formațiunea sa și PNL ar putea candida împreună. Ulterior, senatoarea liberală Nicoleta Pauliuc a criticat public această perspectivă.\n\n• **Pauliuc a cerut explicații despre modul în care a fost stabilită strategia.** Ea a întrebat cine a decis asupra unei eventuale înțelegeri și dacă membrii PNL au fost consultați. În mesajul său a menționat primarii, organizațiile locale și reprezentanții partidului din comune și orașe.\n\n• **Senatoarea a susținut că liberalii au aflat despre plan din intervenția unui lider al altui partid.** Pauliuc a ridicat și problema păstrării identității politice a PNL în cazul unei alianțe electorale cu USR. Reacția sa a evidențiat dezacorduri interne privind direcția partidului și pregătirea pentru următoarele alegeri.\n\n• **Pauliuc a invocat evoluțiile din sondaje pentru a-și susține obiecțiile.** Potrivit afirmațiilor sale, două cercetări consecutive au indicat o diminuare a sprijinului pentru PNL și o creștere pentru USR, reducând distanța electorală dintre formațiuni. Ea a legat acest context de discuția despre o eventuală candidatură comună.\n\n• **În opinia senatoarei, hotărârile privind alianțele trebuie precedate de consultări în partid.** Mesajul său a pus accent pe implicarea membrilor și a reprezentanților locali în deciziile electorale. Tema a devenit publică după ce Fritz a vorbit despre planul pentru 2028 în interviul de la Digi24.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 190,
     "is_top_hero": false,
     "is_top_list": true
@@ -34483,34 +34483,6 @@
     "title_ro": "Banii din Pilonul 2 și Pilonul 3: ce se întâmplă după 5 ianuarie 2027 și până când intră în vigoare noile reguli de plată",
     "lead_ro": "Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce …",
     "content_ro": "Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce ASF va autoriza cel puțin un fond de plată a pensiilor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_b4601d1806",
-    "slug": "hamas-transmite-dupa-investirea-noului-guvern-isra-b4601d",
-    "tags": [
-      "politika"
-    ],
-    "category": "Politika",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Hamas transmite, după învestirea noului guvern israelian, că „rezistenţa” va continua",
-        "link": "https://www.news.ro/externe/hamas-transmite-dupa-investirea-noului-guvern-israelian-ca-rezistenta-va-continua-1922401611132026120223047143"
-      }
-    ],
-    "published_at": 1796948173,
-    "title_hu": "Hamas transmite, după învestirea noului guvern israelian, că „rezistenţa” va continua",
-    "lead_hu": "Mişcarea islamistă palestiniană Hamas a afirmat joi că poporul palestinian îşi va continua „rezistenţa”, reacţionând astfel la scurt timp după instalarea în Israel a unui nou guvern care îi succede ce…",
-    "content_hu": "Mişcarea islamistă palestiniană Hamas a afirmat joi că poporul palestinian îşi va continua „rezistenţa”, reacţionând astfel la scurt timp după instalarea în Israel a unui nou guvern care îi succede celui condus de Benjamin Netanyahu, a cărui ofensivă militară lansată ca represalii la evenimentele din 7 octombrie 2023 a devastat Fâşia Gaza, relatează AFP şi Reuters.",
-    "title_ro": "Hamas transmite, după învestirea noului guvern israelian, că „rezistenţa” va continua",
-    "lead_ro": "Mişcarea islamistă palestiniană Hamas a afirmat joi că poporul palestinian îşi va continua „rezistenţa”, reacţionând astfel la scurt timp după instalarea în Israel a unui nou guvern care îi succede ce…",
-    "content_ro": "Mişcarea islamistă palestiniană Hamas a afirmat joi că poporul palestinian îşi va continua „rezistenţa”, reacţionând astfel la scurt timp după instalarea în Israel a unui nou guvern care îi succede celui condus de Benjamin Netanyahu, a cărui ofensivă militară lansată ca represalii la evenimentele din 7 octombrie 2023 a devastat Fâşia Gaza, relatează AFP şi Reuters.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,

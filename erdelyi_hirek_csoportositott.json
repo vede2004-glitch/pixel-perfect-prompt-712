@@ -57,56 +57,6 @@
     ]
   },
   {
-    "group_id": "group_e2ffba2d46",
-    "category": "Általános",
-    "articles_count": 3,
-    "articles": [
-      {
-        "source": "HotNews.ro",
-        "title": "Demisie de la conducerea unei instituții-cheie din Ucraina, în urma unui conflict cu Zelenski: Lipsă de „încredere reciprocă”",
-        "link": "https://hotnews.ro/guvernatorul-bancii-nationale-a-ucrainei-andrii-pisnii-si-a-dat-demisia-in-urma-unui-conflict-cu-volodimir-zelenski-2428677",
-        "image": "",
-        "summary": "Guvernatorul băncii centrale a Ucrainei, Andrii Pișnîi, a anunțat că și-a înaintat joi demisia din funcție din cauza unor divergențe cu președintele Volodimir Zelenski. În scrisoarea de demisie, el a invocat lipsa de încredere între instituțiile statului și necesitatea de a proteja independența băncii. Pișnîi conducea Banca Națională a Ucrainei din octombrie 2022, primul an …",
-        "category": "Általános",
-        "published_at": 1796948369
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Guvernatorul Băncii Naționale a Ucrainei și-a anunțat demisia, pe fondul divergențelor cu președintele Volodimir Zelenski",
-        "link": "https://stirileprotv.ro/stiri/international/guvernatorul-bancii-nationale-a-ucrainei-si-a-anuntat-demisia-pe-fondul-divergentelor-cu-presedintele-volodimir-zelenski.html",
-        "image": "https://stirileprotv.ro/img/2026/12/11/051818/imago0170757845h.jpg?fm=jpg&q=80&fit=crop&crop=5000%2C3335%2C0%2C0&w=1280",
-        "summary": "Guvernatorul băncii centrale ucrainene, Andrii Pîşnîi, şi-a anunţat joi demisia din cauza divergenţelor cu preşedintele Volodimir Zelenski.",
-        "category": "Általános",
-        "published_at": 1796966326
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Andrii Pişnîi demisionează de la conducerea Băncii Naționale a Ucrainei pentru a-i proteja independența",
-        "link": "https://www.sfin.ro/guvernator-banca-nationala-ucraina/",
-        "image": "https://www.sfin.ro/wp-content/uploads/2026/12/ucraina-banca-centrala-546-150x150.webp",
-        "summary": "Andrii Pişnîi a demisionat din funcția de guvernator al Băncii Naționale a Ucrainei, invocând protejarea independenței instituției.",
-        "category": "Általános",
-        "published_at": 1796972627
-      }
-    ]
-  },
-  {
-    "group_id": "group_b4601d1806",
-    "category": "Politika",
-    "articles_count": 1,
-    "articles": [
-      {
-        "source": "News.ro",
-        "title": "Hamas transmite, după învestirea noului guvern israelian, că „rezistenţa” va continua",
-        "link": "https://www.news.ro/externe/hamas-transmite-dupa-investirea-noului-guvern-israelian-ca-rezistenta-va-continua-1922401611132026120223047143",
-        "image": "http://i0.1616.ro/media/2/2701/33639/23047143/1/hamas-tw.jpg?width=800",
-        "summary": "Mişcarea islamistă palestiniană Hamas a afirmat joi că poporul palestinian îşi va continua „rezistenţa”, reacţionând astfel la scurt timp după instalarea în Israel a unui nou guvern care îi succede celui condus de Benjamin Netanyahu, a cărui ofensivă militară lansată ca represalii la evenimentele din 7 octombrie 2023 a devastat Fâşia Gaza, relatează AFP şi Reuters.",
-        "category": "Politika",
-        "published_at": 1796948173
-      }
-    ]
-  },
-  {
     "group_id": "group_65d3144842",
     "category": "Politika",
     "articles_count": 3,
@@ -2052,6 +2002,31 @@
         "summary": "Meteorologii au emis vineri dimineață mai multe avertizări de vreme severă pentru 15 județe din țară. La munte, vântul suflă cu rafale de până la 120 km/h, iar în zonele cu ceață densă vizibilitatea scade pe alocuri sub 50 de metri.",
         "category": "Általános",
         "published_at": 1796968200
+      }
+    ]
+  },
+  {
+    "group_id": "group_e2ffba2d46",
+    "category": "Általános",
+    "articles_count": 2,
+    "articles": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Guvernatorul Băncii Naționale a Ucrainei și-a anunțat demisia, pe fondul divergențelor cu președintele Volodimir Zelenski",
+        "link": "https://stirileprotv.ro/stiri/international/guvernatorul-bancii-nationale-a-ucrainei-si-a-anuntat-demisia-pe-fondul-divergentelor-cu-presedintele-volodimir-zelenski.html",
+        "image": "https://stirileprotv.ro/img/2026/12/11/051818/imago0170757845h.jpg?fm=jpg&q=80&fit=crop&crop=5000%2C3335%2C0%2C0&w=1280",
+        "summary": "Guvernatorul băncii centrale ucrainene, Andrii Pîşnîi, şi-a anunţat joi demisia din cauza divergenţelor cu preşedintele Volodimir Zelenski.",
+        "category": "Általános",
+        "published_at": 1796966326
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Andrii Pişnîi demisionează de la conducerea Băncii Naționale a Ucrainei pentru a-i proteja independența",
+        "link": "https://www.sfin.ro/guvernator-banca-nationala-ucraina/",
+        "image": "https://www.sfin.ro/wp-content/uploads/2026/12/ucraina-banca-centrala-546-150x150.webp",
+        "summary": "Andrii Pişnîi a demisionat din funcția de guvernator al Băncii Naționale a Ucrainei, invocând protejarea independenței instituției.",
+        "category": "Általános",
+        "published_at": 1796972627
       }
     ]
   },
