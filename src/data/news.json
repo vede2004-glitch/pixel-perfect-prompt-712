@@ -4196,66 +4196,52 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_611bf0220a",
-    "slug": "harminc-napra-letartoztattak-a-rahovai-bantalmazas-harom-gyanusitottjat-611bf0",
+    "group_id": "group_45fa065701",
+    "slug": "bart-de-wever-a-belga-kiralynak-keszul-benyujtani-kormanya-lemondasat-45fa06",
     "tags": [
-      "rahova",
-      "bucuresti",
-      "abuz-sexual",
-      "violenta-in-detentie"
+      "belgia",
+      "bart-de-wever",
+      "buget",
+      "coalitie"
     ],
-    "fingerprint": "7d4d05a60a0dde45d1a6d7b2d87f4859",
+    "fingerprint": "abb454e413f6661f0c65dd3c43d73644",
     "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/violenta-din-penitenciarele-romanesti-un-tanar-de-2578395.html",
-      "https://www.digi24.ro/stiri/tanar-de-18-ani-detinut-la-penitenciarul-rahova-a-fost-batut-violat-si-schingiuit-cu-sadism-iesit-din-comun-de-colegii-de-celula-4075405",
-      "https://www.g4media.ro/detinut-de-18-ani-batut-violat-si-schingiuit-de-colegii-de-celula-la-penitenciarul-rahova-agresorii-au-intre-19-si-20-de-ani-si-risca-15-ani-de-inchisoare-pentru-viol.html",
-      "https://www.news.ro/eveniment/tanar-18-ani-batut-bata-violat-trei-colegi-celula-penitenciarul-rahova-procurorii-vorbesc-calvar-prelungit-durata-8-ore-timp-victima-injosita-sistematic-numeroase-tratamente-degradante-1922402411452026121323048067",
-      "https://www.news.ro/justitie/tanar-18-ani-supus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346",
-      "https://www.news.ro/justitie/tanar-18-ani-suspus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346"
+      "https://adevarul.ro/stiri-externe/europa/criza-politica-in-belgia-premierul-bart-de-wever-2578543.html",
+      "https://www.g4media.ro/criza-bugetara-in-belgia-prim-ministrul-bart-de-wever-isi-prezinta-demisia-sursa-guvernamentala.html"
     ],
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 6,
+    "sources_count": 4,
     "sources": [
       {
         "source": "G4Media",
-        "title": "Deţinut de 18 ani, bătut, violat şi schingiuit de colegii de celulă la Penitenciarul Rahova / Agresorii au între 19 și 20 de ani și riscă 15 ani de închisoare pentru viol",
-        "link": "https://www.g4media.ro/detinut-de-18-ani-batut-violat-si-schingiuit-de-colegii-de-celula-la-penitenciarul-rahova-agresorii-au-intre-19-si-20-de-ani-si-risca-15-ani-de-inchisoare-pentru-viol.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Tânăr de 18 ani, deținut la Penitenciarul Rahova, a fost bătut, violat şi schingiuit cu „sadism ieşit din comun” de colegii de celulă",
-        "link": "https://www.digi24.ro/stiri/tanar-de-18-ani-detinut-la-penitenciarul-rahova-a-fost-batut-violat-si-schingiuit-cu-sadism-iesit-din-comun-de-colegii-de-celula-4075405"
-      },
-      {
-        "source": "News.ro",
-        "title": "Tânăr de 18 ani, bătut cu bâta şi violat de trei colegi de celulă, în Penitenciarul Rahova/ Procurorii vorbesc despre „calvar prelungit” pe durata a 8 ore, timp în care victima a fost „înjosită sistematic”, prin „numeroase tratamente degradante”",
-        "link": "https://www.news.ro/eveniment/tanar-18-ani-batut-bata-violat-trei-colegi-celula-penitenciarul-rahova-procurorii-vorbesc-calvar-prelungit-durata-8-ore-timp-victima-injosita-sistematic-numeroase-tratamente-degradante-1922402411452026121323048067"
+        "title": "Criză bugetară în Belgia: Prim-ministrul Bart De Wever îşi prezintă demisia (sursă guvernamentală)",
+        "link": "https://www.g4media.ro/criza-bugetara-in-belgia-prim-ministrul-bart-de-wever-isi-prezinta-demisia-sursa-guvernamentala.html"
       },
       {
         "source": "Adevărul",
-        "title": "Violența din penitenciarele românești. Un tânăr de numai 18 ani a fost supus unor abuzuri sexuale și torturat timp de opt ore de colegii de celulă",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/violenta-din-penitenciarele-romanesti-un-tanar-de-2578395.html"
+        "title": "Criză politică în Belgia. Premierul Bart De Wever se pregătește să demisioneze, pe fondul blocajului bugetar",
+        "link": "https://adevarul.ro/stiri-externe/europa/criza-politica-in-belgia-premierul-bart-de-wever-2578543.html"
       },
       {
         "source": "News.ro",
-        "title": "Tânăr de 18 ani, suspus unui ”calvar prelungit”, timp de 8 ore, în Penitenciarul Rahova / A fost bătut, violat şi supus la tratamente degranante de către trei colegi de celulă / Agresorii ”au dat dovadă de un sadism ieşit din comun”",
-        "link": "https://www.news.ro/justitie/tanar-18-ani-suspus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346"
+        "title": "Belgia, din nou în criză guvernamentală. Regele Philipp acceptă demisia guvernului condus de Bart De Wever, din cauza lipsei unui acord pe tema bugetului",
+        "link": "https://www.news.ro/externe/belgia-din-nou-in-criza-guvernamentala-regele-philipp-accepta-demisia-guvernului-condus-de-bart-de-wever-din-cauza-lipsei-unui-acord-pe-tema-bugetului-1922404612212026121623050643"
       },
       {
-        "source": "News.ro",
-        "title": "Tânăr de 18 ani, supus unui ”calvar prelungit”, timp de 8 ore, în Penitenciarul Rahova / A fost bătut, violat şi supus la tratamente degranante de către trei colegi de celulă / Agresorii ”au dat dovadă de un sadism ieşit din comun”",
-        "link": "https://www.news.ro/justitie/tanar-18-ani-supus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346"
+        "source": "HotNews.ro",
+        "title": "Criză politică în Belgia. Premierul Bart De Wever a demisionat după luni de blocaje în negocierile pentru buget",
+        "link": "https://hotnews.ro/criza-politica-in-belgia-premierul-bart-de-wever-a-demisionat-dupa-luni-de-blocaje-in-negocierile-pentru-buget-2430333"
       }
     ],
-    "published_at": 1797022860,
-    "title_hu": "Harminc napra letartóztatták a rahovai bántalmazás három gyanúsítottját",
-    "lead_hu": "A bukaresti Rahova börtönben három, 19–20 éves fogvatartottat gyanúsítanak azzal, hogy 2026. január 17-ről 18-ra virradó éjjel bántalmaztak és szexuális cselekményekre kényszerítettek egy 18 éves rabot. Az ügyészség szerint a történtek mintegy nyolc órán át tartottak; a gyanúsítottakat 30 napra előzetes letartóztatásba helyezték.",
-    "content_hu": "• **Az eset január 17-ről 18-ra virradó éjjel történt** a bukaresti Rahova börtön egyik cellájában. A három, 19 és 20 év közötti gyanúsított cellatársa 18 éves volt, és először került börtönbe.\n\n• **A gyanú szerint a fiatal rabot ököllel, lábbal és egy fa bottal ütötték**, majd lefogták, és orális, illetve anális szexuális cselekmények elviselésére kényszerítették. A sértett több sérülést szenvedett, ezért orvosi ellátást kapott.\n\n• **Az ügyészség beszámolója szerint a bántalmazás körülbelül nyolc órán át tartott.** A fizikai és szexuális erőszak mellett a sértettet ismételten megalázó bánásmódnak tették ki; a hatóságok szerint a három gyanúsított együtt cselekedett, és közben szórakoztatónak találta a történteket.\n\n• **A közölt adatok szerint a támadásnak nem volt nyilvánvaló előzménye vagy indoka.** Az ügyészek a fizikai erőszakot és a megalázó bánásmódot a nemi erőszak gyanújával indult eljárás részeként értékelik, és ezek súlyosbíthatják a gyanúsítottak helyzetét.\n\n• **A három gyanúsítottat 30 napra előzetes letartóztatásba helyezték**, és bűnösségük megállapítása esetén akár 15 év szabadságvesztést is kaphatnak. Az ügyészség 2026. december 9-én indította meg ellenük a büntetőeljárást; a bűnösségről jogerős ítélet dönthet.",
-    "title_ro": "Cei trei suspecți din cazul de la Rahova, arestați preventiv pentru 30 de zile",
-    "lead_ro": "Trei deținuți cu vârste între 19 și 20 de ani sunt suspectați că au agresat și constrâns la acte sexuale un coleg de celulă de 18 ani, în noaptea de 17 spre 18 ianuarie 2026, la Penitenciarul Rahova din București. Potrivit procurorilor, abuzurile s-ar fi întins pe aproximativ opt ore, iar cei trei au fost arestați preventiv pentru 30 de zile.",
-    "content_ro": "• **Incidentul a avut loc în noaptea de 17 spre 18 ianuarie**, într-o cameră de deținere a Penitenciarului Rahova din București. Cei trei suspecți, cu vârste de 19 și 20 de ani, ar fi acționat împotriva unui coleg de celulă de 18 ani, aflat pentru prima dată în detenție.\n\n• **Potrivit anchetatorilor, tânărul a fost lovit cu pumnii, picioarele și o bâtă din lemn**, apoi imobilizat și constrâns să suporte acte sexuale orale și anale. Victima a suferit mai multe răni și a avut nevoie de îngrijiri medicale.\n\n• **Procurorii afirmă că agresiunile au durat circa opt ore.** Pe lângă violențele fizice și sexuale, victima ar fi fost supusă în mod repetat unor umilințe și tratamente degradante. Anchetatorii susțin că suspecții au acționat împreună și s-ar fi amuzat în timpul faptelor.\n\n• **Conform informațiilor comunicate, atacul nu ar fi avut un motiv aparent.** Procurorii includ violențele și tratamentele degradante în cauza instrumentată pentru viol, precizând că acestea pot agrava situația juridică a inculpaților.\n\n• **Cei trei au fost arestați preventiv pentru 30 de zile** și riscă pedepse de până la 15 ani de închisoare dacă vor fi găsiți vinovați. Parchetul a dispus începerea acțiunii penale la 9 decembrie 2026; vinovăția poate fi stabilită numai printr-o hotărâre definitivă.",
+    "published_at": 1797080645,
+    "title_hu": "Bart De Wever a belga királynak készül benyújtani kormánya lemondását",
+    "lead_hu": "A belga miniszterelnök a kormány távozását tervezi, miután nem sikerült közös álláspontra jutni a költségvetési irányról. De Wever 2029-ig tízmilliárd eurós kiigazítást sürgetett az államháztartás helyzetének javítására.",
+    "content_hu": "• **Bart De Wever a tervek szerint szombaton felkeresi Philippe királyt**, hogy benyújtsa kormánya lemondását. A belga miniszterelnök arra jutott, hogy a koalíciós partnerek között nem alakítható ki megállapodás a költségvetés kívánatos irányáról.\n\n• **A távozás szándékáról kormányzati forrás is beszámolt.** A döntést több héten át tartó, eredménytelen egyeztetések előzték meg; a belga sajtó értesüléseit az AFP-nek megerősítették.\n\n• **De Wever 2029-ig tízmilliárd eurós költségvetési korrekciót javasolt.** Ennek célja az állami pénzügyek rendezése lenne, a koalíció tagjai azonban nem tudtak megegyezni a szükséges lépésekről.\n\n• **A király egy hónappal korábban még nem fogadta el a miniszterelnök lemondását.** Akkor az öt kormánypárt vezetői vállalták, hogy engedményeket tesznek a kompromisszum érdekében.\n\n• **A kabinetre egyszerre nehezednek pénzügyi és társadalmi nyomások.** Belgiumnak az uniós hiány- és adósságszabályok miatt jelentős megtakarításokra van szüksége, miközben a NATO-tervekhez igazodva növelné védelmi kiadásait. A tervezett megszorítások ellen lakossági és szakszervezeti tiltakozások is voltak.",
+    "title_ro": "Bart De Wever intenționează să îi prezinte regelui demisia guvernului belgian",
+    "lead_ro": "Premierul belgian intenționează să renunțe la mandat după ce coaliția nu a ajuns la o înțelegere privind orientarea bugetară. De Wever a susținut o ajustare de zece miliarde de euro până în 2029, pentru redresarea finanțelor publice.",
+    "content_ro": "• **Bart De Wever urma să se întâlnească sâmbătă cu regele Philippe**, căruia intenționa să îi prezinte demisia guvernului. Premierul a concluzionat că partenerii de coaliție nu pot conveni asupra direcției bugetare.\n\n• **O sursă guvernamentală a confirmat informația privind intenția premierului.** Demersul vine după săptămâni de negocieri dificile, iar relatarea a fost transmisă de AFP pe baza informațiilor din presa belgiană.\n\n• **De Wever a propus o corecție bugetară de zece miliarde de euro până în 2029.** Măsura ar urma să contribuie la redresarea finanțelor publice, însă partidele din coaliție nu au ajuns la un acord asupra pașilor necesari.\n\n• **Cu o lună înainte, regele nu acceptase demisia premierului.** Decizia de atunci a venit după ce conducătorii celor cinci formațiuni guvernamentale s-au angajat să facă concesii pentru a găsi o soluție comună.\n\n• **Guvernul se confruntă cu cerințe economice și sociale concurente.** Belgia trebuie să economisească pentru a respecta regulile Uniunii Europene privind deficitul și datoria, dar și să majoreze cheltuielile de apărare în acord cu planurile NATO. Măsurile de austeritate avute în vedere au provocat proteste ale populației și sindicatelor.",
     "importance_score": 60.0,
     "top_rank": 35,
     "is_top_hero": false,
@@ -4837,47 +4823,61 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_45fa065701",
-    "slug": "bart-de-wever-a-belga-kiralynak-keszul-benyujtani-kormanya-lemondasat-45fa06",
+    "group_id": "group_a49fbc7a04",
+    "slug": "898-ezer-lejbe-kerult-ciolos-frankofoniai-kampanya-sztndijprogramok-is-indultak-a49fbc",
     "tags": [
-      "belgia",
-      "bart-de-wever",
-      "buget",
-      "coalitie"
+      "frankofonia",
+      "diplomacia",
+      "dacian-ciolos",
+      "afrika",
+      "oktatas"
     ],
-    "fingerprint": "abb454e413f6661f0c65dd3c43d73644",
+    "fingerprint": "6bf5b855b5436c9bae4281511a294864",
     "synth_links": [
-      "https://adevarul.ro/stiri-externe/europa/criza-politica-in-belgia-premierul-bart-de-wever-2578543.html",
-      "https://www.g4media.ro/criza-bugetara-in-belgia-prim-ministrul-bart-de-wever-isi-prezinta-demisia-sursa-guvernamentala.html"
+      "https://hotnews.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-dacian-ciolos-candideaza-si-in-anul-2027-2429725",
+      "https://www.digi24.ro/stiri/actualitate/cat-a-costat-campania-lui-dacian-ciolos-pentru-sefia-francofoniei-si-ce-a-obtinut-romania-din-aceasta-investitie-4076151",
+      "https://www.g4media.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-aproximativ-170-000-de-euro.html",
+      "https://www.mediafax.ro/politic/cat-a-cheltuit-romania-pentru-candidatura-lui-dacian-ciolos-la-conducerea-francofoniei-fostul-premier-a-publicat-raportul-de-campanie-23858456",
+      "https://www.news.ro/politic-intern/dacian-ciolos-publicat-raportul-campanie-obtinerea-functiei-secretar-general-francofoniei-patru-rezultate-strategice-898-313-lei-fonduri-publice-alocate-obiectivul-obtine-postul-agenda-2027-1922405011002026122023049027"
     ],
     "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 3,
+    "sources_count": 5,
     "sources": [
       {
         "source": "G4Media",
-        "title": "Criză bugetară în Belgia: Prim-ministrul Bart De Wever îşi prezintă demisia (sursă guvernamentală)",
-        "link": "https://www.g4media.ro/criza-bugetara-in-belgia-prim-ministrul-bart-de-wever-isi-prezinta-demisia-sursa-guvernamentala.html"
+        "title": "Cheltuielile publice pentru campania României pentru funcţia de Secretar general al Francofoniei – aproximativ 170.000 de euro",
+        "link": "https://www.g4media.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-aproximativ-170-000-de-euro.html"
       },
       {
-        "source": "Adevărul",
-        "title": "Criză politică în Belgia. Premierul Bart De Wever se pregătește să demisioneze, pe fondul blocajului bugetar",
-        "link": "https://adevarul.ro/stiri-externe/europa/criza-politica-in-belgia-premierul-bart-de-wever-2578543.html"
+        "source": "Mediafax",
+        "title": "Cât a cheltuit România pentru candidatura lui Dacian Cioloș la conducerea Francofoniei. Fostul premier a publicat raportul de campanie",
+        "link": "https://www.mediafax.ro/politic/cat-a-cheltuit-romania-pentru-candidatura-lui-dacian-ciolos-la-conducerea-francofoniei-fostul-premier-a-publicat-raportul-de-campanie-23858456"
       },
       {
         "source": "News.ro",
-        "title": "Belgia, din nou în criză guvernamentală. Regele Philipp acceptă demisia guvernului condus de Bart De Wever, din cauza lipsei unui acord pe tema bugetului",
-        "link": "https://www.news.ro/externe/belgia-din-nou-in-criza-guvernamentala-regele-philipp-accepta-demisia-guvernului-condus-de-bart-de-wever-din-cauza-lipsei-unui-acord-pe-tema-bugetului-1922404612212026121623050643"
+        "title": "Dacian Cioloş a publicat raportul de campanie pentru obţinerea funcţiei de secretar general al Francofoniei / Patru rezultate strategice / 898.313 lei, fonduri publice alocate / Obiectivul de a obţine postul, pe agendă în 2027",
+        "link": "https://www.news.ro/politic-intern/dacian-ciolos-publicat-raportul-campanie-obtinerea-functiei-secretar-general-francofoniei-patru-rezultate-strategice-898-313-lei-fonduri-publice-alocate-obiectivul-obtine-postul-agenda-2027-1922405011002026122023049027"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Cheltuielile publice pentru campania României pentru funcția de secretar general al Francofoniei. Dacian Cioloș candidează și în anul 2027",
+        "link": "https://hotnews.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-dacian-ciolos-candideaza-si-in-anul-2027-2429725"
+      },
+      {
+        "source": "Digi24",
+        "title": "Cât a costat campania lui Dacian Cioloș pentru șefia Francofoniei și ce a obținut România din această investiție",
+        "link": "https://www.digi24.ro/stiri/actualitate/cat-a-costat-campania-lui-dacian-ciolos-pentru-sefia-francofoniei-si-ce-a-obtinut-romania-din-aceasta-investitie-4076151"
       }
     ],
-    "published_at": 1797080645,
-    "title_hu": "Bart De Wever a belga királynak készül benyújtani kormánya lemondását",
-    "lead_hu": "A belga miniszterelnök a kormány távozását tervezi, miután nem sikerült közös álláspontra jutni a költségvetési irányról. De Wever 2029-ig tízmilliárd eurós kiigazítást sürgetett az államháztartás helyzetének javítására.",
-    "content_hu": "• **Bart De Wever a tervek szerint szombaton felkeresi Philippe királyt**, hogy benyújtsa kormánya lemondását. A belga miniszterelnök arra jutott, hogy a koalíciós partnerek között nem alakítható ki megállapodás a költségvetés kívánatos irányáról.\n\n• **A távozás szándékáról kormányzati forrás is beszámolt.** A döntést több héten át tartó, eredménytelen egyeztetések előzték meg; a belga sajtó értesüléseit az AFP-nek megerősítették.\n\n• **De Wever 2029-ig tízmilliárd eurós költségvetési korrekciót javasolt.** Ennek célja az állami pénzügyek rendezése lenne, a koalíció tagjai azonban nem tudtak megegyezni a szükséges lépésekről.\n\n• **A király egy hónappal korábban még nem fogadta el a miniszterelnök lemondását.** Akkor az öt kormánypárt vezetői vállalták, hogy engedményeket tesznek a kompromisszum érdekében.\n\n• **A kabinetre egyszerre nehezednek pénzügyi és társadalmi nyomások.** Belgiumnak az uniós hiány- és adósságszabályok miatt jelentős megtakarításokra van szüksége, miközben a NATO-tervekhez igazodva növelné védelmi kiadásait. A tervezett megszorítások ellen lakossági és szakszervezeti tiltakozások is voltak.",
-    "title_ro": "Bart De Wever intenționează să îi prezinte regelui demisia guvernului belgian",
-    "lead_ro": "Premierul belgian intenționează să renunțe la mandat după ce coaliția nu a ajuns la o înțelegere privind orientarea bugetară. De Wever a susținut o ajustare de zece miliarde de euro până în 2029, pentru redresarea finanțelor publice.",
-    "content_ro": "• **Bart De Wever urma să se întâlnească sâmbătă cu regele Philippe**, căruia intenționa să îi prezinte demisia guvernului. Premierul a concluzionat că partenerii de coaliție nu pot conveni asupra direcției bugetare.\n\n• **O sursă guvernamentală a confirmat informația privind intenția premierului.** Demersul vine după săptămâni de negocieri dificile, iar relatarea a fost transmisă de AFP pe baza informațiilor din presa belgiană.\n\n• **De Wever a propus o corecție bugetară de zece miliarde de euro până în 2029.** Măsura ar urma să contribuie la redresarea finanțelor publice, însă partidele din coaliție nu au ajuns la un acord asupra pașilor necesari.\n\n• **Cu o lună înainte, regele nu acceptase demisia premierului.** Decizia de atunci a venit după ce conducătorii celor cinci formațiuni guvernamentale s-au angajat să facă concesii pentru a găsi o soluție comună.\n\n• **Guvernul se confruntă cu cerințe economice și sociale concurente.** Belgia trebuie să economisească pentru a respecta regulile Uniunii Europene privind deficitul și datoria, dar și să majoreze cheltuielile de apărare în acord cu planurile NATO. Măsurile de austeritate avute în vedere au provocat proteste ale populației și sindicatelor.",
+    "published_at": 1797016311,
+    "title_hu": "898 ezer lejbe került Cioloș frankofóniai kampánya, ösztöndíjprogramok is indultak",
+    "lead_hu": "Dacian Cioloș kampányjelentése szerint a nyolc hónapos diplomáciai munka 898 313 lej közpénzt használt fel, és Románia 2027-ben is versenybe száll a Frankofónia főtitkári tisztségéért. A beszámoló a politikai támogatás mellett afrikai és ázsiai fiataloknak szánt ösztöndíjprogramokat is eredményként sorol fel.",
+    "content_hu": "• **A közpénzből finanszírozott kampány 898 313 lejbe került.** Ebből az Elnöki Hivatal 438 746,12 lejt, a külügyminisztérium pedig 459 566,88 lejt biztosított. A nyolc hónapos diplomáciai munka költségkimutatása nem számolja hozzá a kampánytól független, rendszeres frankofóniai állami kiadásokat.\n\n• **Cioloș pályázata legalább 30 tagország nyílt támogatását kapta az 53 szavazati jogú tag közül.** A jelentés négy stratégiai eredményt emel ki: a politikai támogatás megszerzését, a román javaslatok nemzetközi bemutatását, az ország ismertségének és hitelességének növelését, valamint az afrikai és ázsiai kétoldalú kapcsolatok élénkítését.\n\n• **A román diplomácia a Frankofónia működésének megújítását is szorgalmazta.** A javaslatok között szerepelt a szervezet irányításának megreformálása, gazdasági szerepének erősítése és a fiatal generációk számára való vonzóbbá tétele. A jelentés szerint a tagok közötti politikai patthelyzet miatt nem alakult ki konszenzus a főtitkár személyéről.\n\n• **Akár 1709 afrikai fiatal tanulhat romániai egyetemeken ösztöndíjjal.** A programot a román egyetemek finanszírozzák, az Egyetemek Országos Tanácsának kezdeményezésére, az Afrikai Unióval együttműködésben. További 100 ösztöndíjat délkelet-ázsiai, karibi és óceániai fiatalok számára terveztek.\n\n• **Románia 2027-ben folytatja a főtitkári tisztségért indított kampányt.** A magánszektor ingyenes partnerségekkel és adományokkal támogatta a munkát: az OMA Vision kommunikációs és stratégiai tanácsadást nyújtott, az Arta Grafică promóciós anyagokat készített, az Apidava protokolltermékeket adott, Steluța Popescu pedig fotókat készített.",
+    "title_ro": "Campania lui Cioloș pentru șefia Francofoniei a costat 898.313 lei și a inclus programe de burse",
+    "lead_ro": "Raportul campaniei lui Dacian Cioloș arată că demersurile diplomatice desfășurate timp de opt luni au costat 898.313 lei din fonduri publice. România intenționează să continue candidatura pentru conducerea Francofoniei în 2027, iar documentul menționează și programe de burse pentru tineri din Africa și alte regiuni.",
+    "content_ro": "• **Campania finanțată din bani publici a costat 898.313 lei.** Administrația Prezidențială a alocat 438.746,12 lei, iar Ministerul Afacerilor Externe 459.566,88 lei. Calculul pentru cele opt luni de activitate diplomatică exclude cheltuielile obișnuite ale statului pentru Francofonie, care ar fi existat și fără candidatură.\n\n• **Candidatura lui Cioloș a primit sprijinul explicit a cel puțin 30 dintre cei 53 de membri cu drept de vot.** Raportul prezintă patru direcții de rezultat: obținerea susținerii politice, promovarea propunerilor României, sporirea vizibilității și credibilității țării și relansarea legăturilor bilaterale cu state din Africa și Asia.\n\n• **România a susținut schimbări în modul de funcționare al Francofoniei.** Printre ideile promovate s-au aflat reforma conducerii organizației, dezvoltarea componentei economice și creșterea relevanței sale pentru tineri. Potrivit raportului, divergențele politice dintre membri au împiedicat stabilirea unui consens asupra viitorului secretar general.\n\n• **Până la 1.709 de tineri africani ar putea primi burse pentru studii în România.** Finanțarea este asigurată de universitățile românești, la inițiativa Consiliului Național al Rectorilor și în colaborare cu Uniunea Africană. Un alt program prevede 100 de burse pentru tineri din Asia de Sud-Est, Caraibe și Oceania.\n\n• **România va relua campania pentru funcția de secretar general în 2027.** Inițiativa a fost sprijinită și de sectorul privat, prin contribuții gratuite: OMA Vision a oferit servicii de strategie și comunicare, Arta Grafică a realizat materiale promoționale, Apidava a furnizat produse pentru protocol, iar Steluța Popescu a realizat fotografii.",
     "importance_score": 50.0,
     "top_rank": 46,
     "is_top_hero": false,
@@ -5146,6 +5146,44 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_7f9369fe87",
+    "slug": "valeriu-gheorghita-nu-exista-legatura-intre-vaccin-7f9369",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "is_synthesized": false,
+    "sources_count": 3,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Valeriu Gheorghiţă: Nu există legătură între vaccinul anti-COVID şi apariţia cancerului. Un studiu realizat în Franţa timp de 4 ani, pe peste 20 de milioane de persoane, arată că mortalitatea nu a fost mare la cei care s-au vaccinat",
+        "link": "https://www.news.ro/social/valeriu-gheorghita-exista-legatura-intre-vaccinul-anti-covid-aparitia-cancerului-studiu-realizat-franta-timp-4-ani-peste-20-milioane-persoane-arata-mortalitatea-mare-cei-s-au-vaccinat-1922405112532026121523050565"
+      },
+      {
+        "source": "Digi24",
+        "title": "Valeriu Gheorghiţă: Nu există nicio legătură între vaccinul anti-COVID şi apariţia cancerului. Ce arată un studiu realizat în Franţa",
+        "link": "https://www.digi24.ro/stiri/actualitate/sanatate/valeriu-gheorghita-nu-exista-nicio-legatura-intre-vaccinul-anti-covid-si-aparitia-cancerului-ce-arata-un-studiu-realizat-in-franta-4076795"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Provoacă sau nu cancer vaccinul anti-Covid? Valeriu Gheorghiță vine cu explicații și invocă un studiu realizat pe 20 de milioane de oameni",
+        "link": "https://adevarul.ro/stiri-interne/sanatate/provoaca-sau-nu-cancer-vaccinul-anti-covid-2578570.html"
+      }
+    ],
+    "published_at": 1797083513,
+    "title_hu": "Valeriu Gheorghiţă: Nu există legătură între vaccinul anti-COVID şi apariţia cancerului. Un studiu realizat în Franţa timp de 4 ani, pe peste 20 de milioane de persoane, arată că mortalitatea nu a fost mare la cei care s-au vaccinat",
+    "lead_hu": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul ad…",
+    "content_hu": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul administrat în timpul pandemiei nu are nicio legătură cu apariţia cancerului.",
+    "title_ro": "Valeriu Gheorghiţă: Nu există legătură între vaccinul anti-COVID şi apariţia cancerului. Un studiu realizat în Franţa timp de 4 ani, pe peste 20 de milioane de persoane, arată că mortalitatea nu a fost mare la cei care s-au vaccinat",
+    "lead_ro": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul ad…",
+    "content_ro": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul administrat în timpul pandemiei nu are nicio legătură cu apariţia cancerului.",
+    "importance_score": 45.0,
+    "top_rank": 52,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_4549d300c9",
     "slug": "manifestatii-in-40-de-orase-din-germania-impotriva-4549d3",
     "tags": [
@@ -5179,7 +5217,7 @@
     "lead_ro": "Proteste sunt planificate sâmbătă în toată Germania în urma alegerii primului premier regional din partea partidului de extremă-dreapta Alternativa pentru Germania (AfD) în landul Saxonia-Anhalt.",
     "content_ro": "Proteste sunt planificate sâmbătă în toată Germania în urma alegerii primului premier regional din partea partidului de extremă-dreapta Alternativa pentru Germania (AfD) în landul Saxonia-Anhalt.",
     "importance_score": 45.0,
-    "top_rank": 52,
+    "top_rank": 53,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5226,7 +5264,7 @@
     "lead_ro": "Trei transporturi de porci fără documentele necesare au fost oprite sâmbătă în județele Arad și Bihor, potrivit autorității sanitar-veterinare. Cele 74 de animale au fost confiscate, în cadrul măsurilor de prevenire a răspândirii pestei porcine africane.",
     "content_ro": "• **Sâmbătă au fost depistate trei transporturi ilegale de porci** în județele Arad și Bihor, în timpul unor acțiuni de control. Polițiștii de frontieră au intervenit, iar verificările au urmărit prevenirea răspândirii pestei porcine africane și protejarea sănătății publice.\n\n• **Două transporturi au fost oprite în județul Arad, în zona frontierei de la Turnu.** Un vehicul transporta 24 de porci, iar celălalt 26. Animalele nu erau identificate, iar însoțitorii nu au prezentat documente care să ateste proveniența acestora.\n\n• **Al treilea caz a fost înregistrat în apropiere de Salonta, în județul Bihor.** În vehicul se aflau 24 de porci. O parte dintre animale erau identificate, însă altele nu, iar transportul nu avea documente sanitar-veterinare de însoțire.\n\n• **Autoritățile au confiscat toate cele 74 de animale.** Potrivit ANSVSA, au fost declanșate procedurile legale prevăzute de normele în vigoare. Direcțiile sanitar-veterinare și pentru siguranța alimentelor din Arad și Bihor au fost sesizate, iar la intervenții au participat și reprezentanți ai poliției județene.\n\n• **Transportul porcilor fără identificare și acte poate favoriza transmiterea pestei porcine africane.** În lipsa documentelor, starea de sănătate a animalelor nu poate fi verificată corespunzător. Încălcarea regulilor poate atrage amenzi și confiscarea animalelor, iar în anumite situații poate fi sesizată și urmărirea penală.",
     "importance_score": 45.0,
-    "top_rank": 53,
+    "top_rank": 54,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5264,7 +5302,7 @@
     "lead_ro": "Actriţa Natalie Ester precizează, referitor la recenta sa numire la Institutul Cultural Român (ICR), că este membru în consiliul de conducere al ICR, că nu este remunerată şi că nu i se schimbă locul …",
     "content_ro": "Actriţa Natalie Ester precizează, referitor la recenta sa numire la Institutul Cultural Român (ICR), că este membru în consiliul de conducere al ICR, că nu este remunerată şi că nu i se schimbă locul de muncă. Ea subliniază că acest nou statutnu are nicio legătură cu concursul pe care l-a susţinut pentru managementul Teatrului Evreiesc de Stat. Cultura la Dubă a relatat că acest concurs ar fi fost anulat în urma unor contestaţii şi că Natalie Ester s-ar fi situat pe primul loc ca punctaj.",
     "importance_score": 45.0,
-    "top_rank": 54,
+    "top_rank": 55,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5313,7 +5351,7 @@
     "lead_ro": "Explozii produse pe 12 decembrie la o fabrică din Barič, la aproximativ 30 de kilometri de Belgrad, s-au soldat, potrivit bilanțului preliminar, cu un mort și peste 1.000 de răniți. România a anunțat că poate transporta și trata o parte dintre victime.",
     "content_ro": "• **Exploziile au avut loc în dimineața zilei de 12 decembrie la fabrica Prva Iskra.** Unitatea se află în localitatea Barič, la circa 30 de kilometri de Belgrad. Potrivit informațiilor preliminare, deflagrațiile au început în jurul orei 3:30 și au durat aproximativ 25 de minute. Locuitorii din zonă au relatat că au auzit patru sau cinci explozii puternice.\n\n• **Bilanțul provizoriu indică un deces și peste 1.000 de persoane rănite.** Printre victime se află 60 de copii; 24 dintre aceștia au fost internați, iar unul este în stare gravă. Au fost raportate pagube și la locuințele din Barič. Serviciul sârb de transfuzie a cerut donări de sânge pentru a face față necesarului medical.\n\n• **Cauza deflagrațiilor nu a fost încă stabilită.** Ministrul interimar al apărării din Serbia s-a deplasat la locul incidentului și a spus că nu exclude ipoteza unui sabotaj. Echipele de intervenție continuă verificarea clădirilor afectate și evaluarea pagubelor.\n\n• **România a pus la dispoziție două aeronave și 11 locuri de spital.** Premierul Luca Niculescu a precizat că una dintre aeronave este un aparat SMURD destinat transportului pacienților care necesită terapie intensivă, iar cealaltă aparține Ministerului Apărării. Ministrul sănătății, Alexandru Rogobete, a anunțat că șase locuri sunt pregătite la Timișoara și cinci la București, cu posibilitatea suplimentării lor. Oferta a fost comunicată și centrului european de coordonare a răspunsului la situații de urgență.",
     "importance_score": 45.0,
-    "top_rank": 55,
+    "top_rank": 56,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5361,7 +5399,7 @@
     "lead_ro": "Președintele Karol Nawrocki a promulgat o lege care restricționează vânzarea de alcool în timpul nopții și limitează publicitatea și anumite promoții. Noile prevederi urmează să se aplice din iunie 2027.",
     "content_ro": "• **Magazinele nu vor mai putea vinde alcool între orele 22:00 și 06:00**, potrivit legii care intră în vigoare în iunie 2027. Restricția nu se aplică servirii în restaurante și baruri, iar aeroporturile sunt exceptate.\n\n• **Autoritățile locale vor putea stabili un interval mai lung de interdicție.** Dacă decid astfel, vânzarea în magazine poate fi oprită de la ora 21:00 până la ora 09:00.\n\n• **Legea introduce și restricții privind promovarea băuturilor alcoolice.** Publicitatea va fi interzisă, cu excepții pentru anumite magazine specializate, angrosiști și producători artizanali de bere. Unele manifestări de educație enologică și turism cultural pot beneficia, de asemenea, de derogări. Vor fi oprite și anumite promoții bazate pe cantitatea cumpărată.\n\n• **Mai multe orașe poloneze aplică deja măsuri similare în timpul nopții.** Printre acestea se numără Varșovia, Cracovia, Wrocław și Gdańsk. Datele citate pentru Cracovia și Wrocław arată că după introducerea restricțiilor au scăzut intervențiile poliției legate de incidente asociate consumului de alcool.\n\n• **Președintele a invocat consecințele consumului de alcool asupra sănătății și societății.** Estimările prezentate indică anual 15.000 de decese atribuite direct alcoolului și alte 35.000 asociate indirect. Numărul persoanelor dependente este evaluat la aproximativ 900.000, într-o țară cu 37 de milioane de locuitori.",
     "importance_score": 45.0,
-    "top_rank": 56,
+    "top_rank": 57,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5410,7 +5448,7 @@
     "lead_ro": "Mai multe explozii au avut loc în zorii zilei de 12 decembrie la fabrica Prva Iskra din Barič, la aproximativ 30 de kilometri de Belgrad. Distrugerile sunt extinse, bilanțurile privind răniții diferă, iar cauza deflagrațiilor nu a fost stabilită.",
     "content_ro": "• **Seria de deflagrații a lovit fabrica Prva Iskra în dimineața zilei de 12 decembrie.** Complexul industrial se află în localitatea sârbă Barič, la circa 30 de kilometri de Belgrad. Prima explozie a fost urmată de altele, mai puțin puternice; imaginile aeriene arată clădiri avariate și fum deasupra uzinei.\n\n• **Informațiile despre numărul răniților sunt diferite.** Șeful departamentului sârb pentru situații de urgență a anunțat 700 de răniți și un deces, în timp ce alte relatări au indicat aproximativ o mie sau chiar peste o mie de persoane rănite. Persoana decedată era un pompier aflat la intervenție.\n\n• **Ancheta nu a stabilit deocamdată cauza exploziilor.** Ministrul interimar al Apărării nu a exclus ipoteza unui sabotaj, însă nu a prezentat probe care să o susțină. În presa sârbă a fost menționată posibilitatea ca deflagrația inițială să fi pornit într-o clădire folosită pentru uscarea explozibililor și să fi declanșat apoi alte explozii.\n\n• **Locuitorii din Barič au fost evacuați din cauza riscului unor noi detonări.** Municipalitatea a dispus plecarea a aproximativ 7.000 de persoane, iar echipele de intervenție au verificat clădirile. Mai multe locuințe au fost avariate, unele cu acoperișuri, ferestre sau uși distruse.\n\n• **Autoritățile au impus măsuri de precauție privind apa și gazele.** În Barič, Mislodin și Obrenovac, apa din rețea a fost declarată nepotabilă, iar cisternele au asigurat o sursă alternativă. Alimentarea cu gaze a fost oprită pentru a reduce riscul unor incidente suplimentare, în timp ce pompierii continuau intervenția la fabrică.",
     "importance_score": 45.0,
-    "top_rank": 57,
+    "top_rank": 58,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5453,7 +5491,7 @@
     "lead_ro": "Lumea noastră a devenit mai săracă în bunătate, în lumină, în omenie, scrie pe Facebook cântăreaţa Paula Seling, după anunţul decesului lui Ducu Bertzi.",
     "content_ro": "Lumea noastră a devenit mai săracă în bunătate, în lumină, în omenie, scrie pe Facebook cântăreaţa Paula Seling, după anunţul decesului lui Ducu Bertzi.",
     "importance_score": 43.0,
-    "top_rank": 58,
+    "top_rank": 59,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5507,7 +5545,7 @@
     "lead_ro": "Pornirea motorului pentru încălzirea mașinii sau curățarea geamurilor nu constituie, singură, o abatere, dacă șoferul rămâne lângă vehicul și oprirea este regulamentară. Dacă se îndepărtează de mașina aflată pe drumul public, trebuie să respecte mai multe obligații, iar amenda poate ajunge la 1.081,25 lei.",
     "content_ro": "• **Motorul pornit nu reprezintă, prin el însuși, o încălcare.** Regulile din România nu interzic încălzirea autoturismului înainte de plecare sau îndepărtarea gheții de pe geamuri. Oprirea trebuie însă făcută legal, fără încălcarea altor restricții aplicabile locului.\n\n• **Șoferul aflat lângă mașină nu este sancționat doar pentru că motorul funcționează.** Dacă rămâne în vehicul ori curăță parbrizul în apropierea acestuia, simpla funcționare a motorului nu încalcă prevederea relevantă.\n\n• **Vehiculul lăsat pe drumul public trebuie asigurat, iar motorul oprit.** Potrivit articolului 141, alineatul (1), din regulamentul aprobat prin HG nr. 1391/2006, conducătorul care se îndepărtează trebuie să folosească frâna de parcare, să oprească motorul și să lase o treaptă inferioară cuplată sau poziția P la transmisia automată.\n\n• **Consecințele pot include amendă și trei puncte de penalizare.** În baza OUG nr. 195/2002, amenda este de patru sau cinci puncte-amendă; la valoarea de 216,25 lei pentru un punct, totalul variază între 865 și 1.081,25 lei. Legea nu stabilește o distanță exactă pentru a determina când șoferul s-a îndepărtat, astfel că împrejurările concrete pot conta.\n\n• **Obligațiile se aplică și în parcările private deschise circulației publice.** Situația diferă pentru curtea proprie, inaccesibilă publicului. Șoferii care pornesc la drum cu parbrizul încă acoperit de gheață se pot expune, la rândul lor, unor sancțiuni, iar vizibilitatea insuficientă poate afecta siguranța circulației.",
     "importance_score": 43.0,
-    "top_rank": 59,
+    "top_rank": 60,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5550,7 +5588,7 @@
     "lead_ro": "Advent harmadik vasárnapján az adventi koszorún fellobban az örömöt jelképező gyertya lángja is. A karácsony közeledtével egyre inkább előtérbe kerül az öröm megélése, amely nem csupán az ünnep várásá…",
     "content_ro": "Advent harmadik vasárnapján az adventi koszorún fellobban az örömöt jelképező gyertya lángja is. A karácsony közeledtével egyre inkább előtérbe kerül az öröm megélése, amely nem csupán az ünnep várásából fakad, hanem abból a hitből és bizalomból is, hogy Isten ígéretei beteljesednek az ember életében.",
     "importance_score": 40.0,
-    "top_rank": 60,
+    "top_rank": 61,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5604,7 +5642,7 @@
     "lead_ro": "Portarul francez a anunțat retragerea la 11 decembrie, după trei sezoane la Los Angeles FC. Campion mondial în 2018, Lloris deține recordul de apariții pentru naționala Franței, cu 145 de selecții.",
     "content_ro": "• **Lloris se retrage din activitate la 39 de ani.** El și-a făcut publică decizia pe 11 decembrie, cu două săptămâni înainte să împlinească 40 de ani. În Statele Unite a jucat timp de trei sezoane pentru Los Angeles FC.\n\n• **Cele 145 de selecții îl plasează pe primul loc în clasamentul all-time al naționalei Franței.** În 121 de partide a purtat banderola de căpitan, iar în 2018 a câștigat Cupa Mondială alături de echipă. Lloris s-a retras din reprezentativă în 2023.\n\n• **Cele mai multe apariții ale sale la un singur club au fost înregistrate la Tottenham.** Portarul a jucat de 447 de ori în cele unsprezece sezoane petrecute la formația londoneză. În stagiunea 2018–2019, Tottenham a ajuns în finala Ligii Campionilor, pierdută în fața lui Liverpool.\n\n• **La Los Angeles FC a strâns 132 de meciuri.** În 2024, echipa a câștigat cu Lloris în lotul său Cupa U.S. Open. Tot la acest club állította fel a kapusokra vonatkozó meccs-, győzelem- és kapott gól nélküli mérkőzésrekordot; utóbbi mutatója 47 volt.\n\n• **Pályafutása a Nice csapatában kezdődött, majd Franciaországban, Angliában és az Egyesült Államokban folytatódott.** Az Olympique Lyon után 2012-ben igazolt a Tottenhamhez, majd 2023-ban a Los Angeles FC-hez került. Profi karrierje így több mint két évtized után ért véget.",
     "importance_score": 40.0,
-    "top_rank": 61,
+    "top_rank": 62,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5659,7 +5697,7 @@
     "lead_ro": "Vineri, două mijloace de transport public din Zaporojie au fost lovite, iar bilanțul a ajuns la cel puțin 25 de civili uciși. Sursele au prezentat cifre diferite privind răniții din autobuz, iar autoritățile regionale au declarat sâmbătă zi de doliu.",
     "content_ro": "• **Atacul asupra autobuzului s-a soldat cu cel puțin 20 de morți.** Potrivit lui Mihailo Semikin, conducătorul administrației regionale, unsprezece persoane au fost rănite, inclusiv un copil. O altă relatare a indicat 16 răniți, astfel că informațiile publicate nu coincid în privința acestui bilanț.\n\n• **Un microbuz fusese lovit anterior, tot în Zaporojie.** Cinci persoane au murit, iar alte șapte au fost rănite în acel incident. Împreună, cele două atacuri au provocat moartea a cel puțin 25 de oameni.\n\n• **Autoritățile au declarat sâmbătă zi de doliu în oraș.** Măsura a fost anunțată în memoria civililor uciși, despre care oficialii au spus că își desfășurau activitățile obișnuite. Volodimir Zelenski a condamnat atacurile și le-a cerut aliaților Ucrainei să facă demersuri pentru ca Rusia să răspundă pentru acestea.\n\n• **O explozie produsă vineri la Kiev a ucis patru militari.** Printre victime s-a aflat generalul de brigadă Serhii Sirchenko. Procuratura ucraineană cercetează cazul ca posibil atac terorist, iar Serviciul de Securitate l-a asociat unei campanii ruse de destabilizare, fără să ofere alte detalii.",
     "importance_score": 40.0,
-    "top_rank": 62,
+    "top_rank": 63,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5693,7 +5731,7 @@
     "lead_ro": "Echipa engleză Watford, pregătită de Edi Iordănescu, a pierdut sâmbătă, în deplasare, scor 2-3, cu gruparea londoneză Queens Park Rangers, în etapa a 21-a din Championship....",
     "content_ro": "Echipa engleză Watford, pregătită de Edi Iordănescu, a pierdut sâmbătă, în deplasare, scor 2-3, cu gruparea londoneză Queens Park Rangers, în etapa a 21-a din Championship.",
     "importance_score": 35.0,
-    "top_rank": 63,
+    "top_rank": 64,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5727,7 +5765,7 @@
     "lead_ro": "Primăria Municipiului Bucureşti aunţă o premieră pentru Bucureşti, Capitala României fiind aleasă, după 34 de ani, să facă parte din Biroul Executiv al Asociaţiei Internaţionale a Primarilor Francofon...",
     "content_ro": "Primăria Municipiului Bucureşti aunţă o premieră pentru Bucureşti, Capitala României fiind aleasă, după 34 de ani, să facă parte din Biroul Executiv al Asociaţiei Internaţionale a Primarilor Francofoni (AIMF).",
     "importance_score": 35.0,
-    "top_rank": 64,
+    "top_rank": 65,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5769,39 +5807,6 @@
     "title_ro": "Camera funerară a faraonului Sahura a fost identificată în piramida sa",
     "lead_ro": "O echipă arheologică egipteano-germană a localizat la Abusir camera funerară a lui Sahura, conducător al Dinastiei a V-a, datând de aproximativ 4.500 de ani. În apropiere au fost găsite și fragmente din sarcofagul de bazalt al faraonului.",
     "content_ro": "• **Arheologii au localizat camera funerară originală a lui Sahura** în interiorul piramidei construite pentru faraon. Descoperirea a avut loc la Abusir, la sud de Cairo, în timpul cercetărilor desfășurate de o misiune comună egipteano-germană.\n\n• **Mormântul datează de aproximativ 4.500 de ani.** Investigația face parte dintr-un proiect care urmărește restaurarea piramidei și examinarea structurii sale interne. Sahura a fost un conducător al Dinastiei a V-a din Egiptul antic.\n\n• **Amplasarea încăperii funerare nu fusese stabilită de la începutul cercetărilor moderne.** Studiile asupra piramidei au început în secolul al XIX-lea, însă locul exact al mormântului faraonului a rămas neidentificat până la actuala intervenție arheologică.\n\n• **Lângă camera funerară au fost recuperate două fragmente mari dintr-un sarcofag de bazalt.** Șeful misiunii a precizat că o piesă provine din partea superioară, iar cealaltă din capac. Urmele observate indică faptul că încăperea a fost jefuită și deteriorată în trecut.\n\n• **Rezultatele oferă dovezi arheologice directe despre interiorul piramidei.** Potrivit autorităților egiptene pentru antichități, documentarea camerei contribuie la clarificarea structurii monumentului și la studiul practicilor funerare regale, precum și al tehnicilor de construcție din perioada Regatului Vechi.",
-    "importance_score": 35.0,
-    "top_rank": 65,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_7f9369fe87",
-    "slug": "valeriu-gheorghita-nu-exista-legatura-intre-vaccin-7f9369",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Valeriu Gheorghiţă: Nu există legătură între vaccinul anti-COVID şi apariţia cancerului. Un studiu realizat în Franţa timp de 4 ani, pe peste 20 de milioane de persoane, arată că mortalitatea nu a fost mare la cei care s-au vaccinat",
-        "link": "https://www.news.ro/social/valeriu-gheorghita-exista-legatura-intre-vaccinul-anti-covid-aparitia-cancerului-studiu-realizat-franta-timp-4-ani-peste-20-milioane-persoane-arata-mortalitatea-mare-cei-s-au-vaccinat-1922405112532026121523050565"
-      },
-      {
-        "source": "Digi24",
-        "title": "Valeriu Gheorghiţă: Nu există nicio legătură între vaccinul anti-COVID şi apariţia cancerului. Ce arată un studiu realizat în Franţa",
-        "link": "https://www.digi24.ro/stiri/actualitate/sanatate/valeriu-gheorghita-nu-exista-nicio-legatura-intre-vaccinul-anti-covid-si-aparitia-cancerului-ce-arata-un-studiu-realizat-in-franta-4076795"
-      }
-    ],
-    "published_at": 1797083513,
-    "title_hu": "Valeriu Gheorghiţă: Nu există legătură între vaccinul anti-COVID şi apariţia cancerului. Un studiu realizat în Franţa timp de 4 ani, pe peste 20 de milioane de persoane, arată că mortalitatea nu a fost mare la cei care s-au vaccinat",
-    "lead_hu": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul ad…",
-    "content_hu": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul administrat în timpul pandemiei nu are nicio legătură cu apariţia cancerului.",
-    "title_ro": "Valeriu Gheorghiţă: Nu există legătură între vaccinul anti-COVID şi apariţia cancerului. Un studiu realizat în Franţa timp de 4 ani, pe peste 20 de milioane de persoane, arată că mortalitatea nu a fost mare la cei care s-au vaccinat",
-    "lead_ro": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul ad…",
-    "content_ro": "Medicul Valeriu Gheorghiţă, fost coordonator al Campaniei Naţionale de Vaccinare Anti-COVID-19, afirmă că un studiu realizat pe o perioadă de patru ani, după pandemia de COVID-19, arată că vaccinul administrat în timpul pandemiei nu are nicio legătură cu apariţia cancerului.",
     "importance_score": 35.0,
     "top_rank": 66,
     "is_top_hero": false,
@@ -9129,6 +9134,64 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_32697464e5",
+    "slug": "cum-au-reusit-trei-medici-italieni-sa-i-pacaleasca-pe-nazisti-si-sa-salveze-45-d-326974",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDY4MF8zMTE0/NjgwX3Byb2ZpbWVkaWEtMDc5NzY4NjY0/NC5qcGcmaGFzaD1hNjY4MTk3NDRlNzkwNjQyNzZjNGFmMWIzZWE5ZDMxOQ==.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Cum au reușit trei medici italieni să-i păcălească pe naziști și să salveze 45 de evrei de la Holocaust inventând o boală mortală",
+        "link": "https://www.digi24.ro/stiri/externe/mapamond/cum-sa-reusit-trei-medici-italieni-sa-i-pacaleasca-pe-nazisti-si-au-salveze-45-de-evrei-de-la-holocaust-inventand-o-boala-mortala-4069361"
+      }
+    ],
+    "published_at": 1797087398,
+    "title_hu": "Cum au reușit trei medici italieni să-i păcălească pe naziști și să salveze 45 de evrei de la Holocaust inventând o boală mortală",
+    "lead_hu": "În timpul ocupației naziste a Romei, trei medici italieni au pus la cale un plan neobișnuit pentru a salva zeci de evrei de la deportare. I-au internat într-un spital și au pretins că suferă de o boal...",
+    "content_hu": "În timpul ocupației naziste a Romei, trei medici italieni au pus la cale un plan neobișnuit pentru a salva zeci de evrei de la deportare. I-au internat într-un spital și au pretins că suferă de o boală extrem de contagioasă, denumită „Sindromul K”. Când soldații germani au venit să percheziționeze clădirea, medicii i-au avertizat că pacienții ar putea transmite o infecție mortală. Militarii au renunțat să intre în salon, fără să știe că boala nu exista. Povestea, relatată de Upworthy și preluată de Yahoo News, arată cum personalul unui spital din Roma a reușit să salveze cel puțin 45 de evrei în timpul Holocaustului.",
+    "title_ro": "Cum au reușit trei medici italieni să-i păcălească pe naziști și să salveze 45 de evrei de la Holocaust inventând o boală mortală",
+    "lead_ro": "În timpul ocupației naziste a Romei, trei medici italieni au pus la cale un plan neobișnuit pentru a salva zeci de evrei de la deportare. I-au internat într-un spital și au pretins că suferă de o boal...",
+    "content_ro": "În timpul ocupației naziste a Romei, trei medici italieni au pus la cale un plan neobișnuit pentru a salva zeci de evrei de la deportare. I-au internat într-un spital și au pretins că suferă de o boală extrem de contagioasă, denumită „Sindromul K”. Când soldații germani au venit să percheziționeze clădirea, medicii i-au avertizat că pacienții ar putea transmite o infecție mortală. Militarii au renunțat să intre în salon, fără să știe că boala nu exista. Povestea, relatată de Upworthy și preluată de Yahoo News, arată cum personalul unui spital din Roma a reușit să salveze cel puțin 45 de evrei în timpul Holocaustului.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_f0e2c8ac95",
+    "slug": "gala-vinurilor-bihorene-la-sinagoga-sion-din-oradea-degustari-editii-limitate-si-f0e2c8",
+    "tags": [
+      "erdely"
+    ],
+    "category": "Erdély",
+    "image": "",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ebihoreanul (Nagyvárad/Bihar)",
+        "title": "Gala Vinurilor Bihorene, la Sinagoga Sion din Oradea: degustări, ediții limitate și întâlniri cu producătorii (FOTO)",
+        "link": "https://www.ebihoreanul.ro/stiri/gala-vinurilor-bihorene-la-sinagoga-sion-din-oradea-degustari-editii-limitate-si-intalniri-cu-producatorii-207316.html"
+      }
+    ],
+    "published_at": 1797087180,
+    "title_hu": "Gala Vinurilor Bihorene, la Sinagoga Sion din Oradea: degustări, ediții limitate și întâlniri cu producătorii (FOTO)",
+    "lead_hu": "Producători bihoreni de vinuri s-au întâlnit sâmbătă cu publicul la Sinagoga Neologă Sion din Oradea, la cea de-a treia ediție a Galei Vinurilor Bihorene. Evenimentul continuă și duminică, iar vizitat...",
+    "content_hu": "Producători bihoreni de vinuri s-au întâlnit sâmbătă cu publicul la Sinagoga Neologă Sion din Oradea, la cea de-a treia ediție a Galei Vinurilor Bihorene. Evenimentul continuă și duminică, iar vizitatorii pot degusta vinurile și discuta direct cu reprezentanții cramelor.",
+    "title_ro": "Gala Vinurilor Bihorene, la Sinagoga Sion din Oradea: degustări, ediții limitate și întâlniri cu producătorii (FOTO)",
+    "lead_ro": "Producători bihoreni de vinuri s-au întâlnit sâmbătă cu publicul la Sinagoga Neologă Sion din Oradea, la cea de-a treia ediție a Galei Vinurilor Bihorene. Evenimentul continuă și duminică, iar vizitat...",
+    "content_ro": "Producători bihoreni de vinuri s-au întâlnit sâmbătă cu publicul la Sinagoga Neologă Sion din Oradea, la cea de-a treia ediție a Galei Vinurilor Bihorene. Evenimentul continuă și duminică, iar vizitatorii pot degusta vinurile și discuta direct cu reprezentanții cramelor.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
     "group_id": "group_ca6553f11c",
     "slug": "harman-megserultek-ca6553",
     "tags": [
@@ -9181,6 +9244,35 @@
     "title_ro": "Szeszes italt és édességet tulajdonítottak el",
     "lead_ro": "A csíkszeredai központi parkban felállított faházikókba törtek be ismeretlen elkövetők az elmúlt napokban. A tettesek szeszes italokat és édességeket vittek el, az okozott kár értéke mintegy 1500 lej ...",
     "content_ro": "A csíkszeredai központi parkban felállított faházikókba törtek be ismeretlen elkövetők az elmúlt napokban. A tettesek szeszes italokat és édességeket vittek el, az okozott kár értéke mintegy 1500 lej – tájékoztatta lapunkat a Hargita Megyei Rendőr-főkapitányság.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_51afe6996a",
+    "slug": "nimeni-nu-se-astepta-csikszereda-farul-2-1-elevii-lui-sabau-au-cedat-in-fata-ult-51afe6",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-e/e3d33029-e7f2-4603-bd35-4d9b919612dc/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "Nimeni nu se aștepta! Csikszereda - Farul, 2-1. Elevii lui Sabău au cedat în fața ultimei clasate",
+        "link": "https://adevarul.ro/sport/nimeni-nu-se-astepta-csikszereda-farul-2-1-2578566.html"
+      }
+    ],
+    "published_at": 1797086943,
+    "title_hu": "Nimeni nu se aștepta! Csikszereda - Farul, 2-1. Elevii lui Sabău au cedat în fața ultimei clasate",
+    "lead_hu": "Csikszereda a obținut o victorie importantă în fața Farului, scor 2-1, și a bifat al doilea succes din actualul sezon al Superligii....",
+    "content_hu": "Csikszereda a obținut o victorie importantă în fața Farului, scor 2-1, și a bifat al doilea succes din actualul sezon al Superligii.",
+    "title_ro": "Nimeni nu se aștepta! Csikszereda - Farul, 2-1. Elevii lui Sabău au cedat în fața ultimei clasate",
+    "lead_ro": "Csikszereda a obținut o victorie importantă în fața Farului, scor 2-1, și a bifat al doilea succes din actualul sezon al Superligii....",
+    "content_ro": "Csikszereda a obținut o victorie importantă în fața Farului, scor 2-1, și a bifat al doilea succes din actualul sezon al Superligii.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -9976,6 +10068,35 @@
     "title_ro": "De ce nu este recomandat să mănânci chiar înainte de culcare. Ce se întâmplă în organism în timpul nopții",
     "lead_ro": "Fie că este vorba despre o masă târzie sau o gustare la miezul nopții, probabil ai auzit tot felul de sfaturi despre cât de bine sau de rău este să mănânci înainte de culcare.",
     "content_ro": "Fie că este vorba despre o masă târzie sau o gustare la miezul nopții, probabil ai auzit tot felul de sfaturi despre cât de bine sau de rău este să mănânci înainte de culcare.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_984da67ae2",
+    "slug": "egy-apro-erdelyi-falu-reg-bezart-iskolajaert-is-kifizetett-260-ezer-eurot-az-orb-984da6",
+    "tags": [
+      "politika"
+    ],
+    "category": "Politika",
+    "image": "https://assets.telex.hu/images/20261210/1796912968-temp-58grmujtgvob6hdjepo_cimlap-normal.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Transtelex",
+        "title": "Egy apró erdélyi falu rég bezárt iskolájáért is kifizetett 260 ezer eurót az Orbán-kormány ingatlanvásárló cége",
+        "link": "https://transtelex.ro/transtelex/2026/12/12/manevi-nagypesteny-hatszeg-erdely-ingatlanok-orban-kormany"
+      }
+    ],
+    "published_at": 1797082112,
+    "title_hu": "Egy apró erdélyi falu rég bezárt iskolájáért is kifizetett 260 ezer eurót az Orbán-kormány ingatlanvásárló cége",
+    "lead_hu": "Az épített örökség megőrzésének jegyében sorra kerültek erdélyi kastélyok, kúriák és patinás szállodák a Manevi Zrt. és romániai leányvállalata tulajdonába az előző kormány idején. Az ingatlanok közöt...",
+    "content_hu": "Az épített örökség megőrzésének jegyében sorra kerültek erdélyi kastélyok, kúriák és patinás szállodák a Manevi Zrt. és romániai leányvállalata tulajdonába az előző kormány idején. Az ingatlanok között akad egy kevésbé kézenfekvő szerzemény is.",
+    "title_ro": "Egy apró erdélyi falu rég bezárt iskolájáért is kifizetett 260 ezer eurót az Orbán-kormány ingatlanvásárló cége",
+    "lead_ro": "Az épített örökség megőrzésének jegyében sorra kerültek erdélyi kastélyok, kúriák és patinás szállodák a Manevi Zrt. és romániai leányvállalata tulajdonába az előző kormány idején. Az ingatlanok közöt...",
+    "content_ro": "Az épített örökség megőrzésének jegyében sorra kerültek erdélyi kastélyok, kúriák és patinás szállodák a Manevi Zrt. és romániai leányvállalata tulajdonába az előző kormány idején. Az ingatlanok között akad egy kevésbé kézenfekvő szerzemény is.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
@@ -23172,312 +23293,70 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_bd6ed07339",
-    "slug": "la-solicitarea-ehf-o-artista-din-romania-a-realiza-bd6ed0",
+    "group_id": "group_611bf0220a",
+    "slug": "harminc-napra-letartoztattak-a-rahovai-bantalmazas-harom-gyanusitottjat-611bf0",
     "tags": [
-      "sport"
+      "rahova",
+      "bucuresti",
+      "abuz-sexual",
+      "violenta-in-detentie"
     ],
-    "category": "Sport",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "La solicitarea EHF, o artistă din România a realizat tablouri pentru vedetele handbalului mondial: „Am descoperit o colecție de povești”",
-        "link": "https://www.gsp.ro/sporturi/handbal/ehf-serebe-tablouri-vedete-handbal-delgado-reistad-1008257.html"
-      }
-    ],
-    "published_at": 1797001038,
-    "title_hu": "La solicitarea EHF, o artistă din România a realizat tablouri pentru vedetele handbalului mondial: „Am descoperit o colecție de povești”",
-    "lead_hu": "Henny Reistad, Nora Mork, Danila So Delgado și Laura Glauser au primit niște tablouri din partea Federației Europene de Handbal, în care sunt înfățișate ca niște supereroine. GSP.ro a luat legătura cu…",
-    "content_hu": "Henny Reistad, Nora Mork, Danila So Delgado și Laura Glauser au primit niște tablouri din partea Federației Europene de Handbal, în care sunt înfățișate ca niște supereroine. GSP.ro a luat legătura cu Serebe, artista din România care a realizat desenele, și vă prezintă, pe scurt, povestea ei. ...",
-    "title_ro": "La solicitarea EHF, o artistă din România a realizat tablouri pentru vedetele handbalului mondial: „Am descoperit o colecție de povești”",
-    "lead_ro": "Henny Reistad, Nora Mork, Danila So Delgado și Laura Glauser au primit niște tablouri din partea Federației Europene de Handbal, în care sunt înfățișate ca niște supereroine. GSP.ro a luat legătura cu…",
-    "content_ro": "Henny Reistad, Nora Mork, Danila So Delgado și Laura Glauser au primit niște tablouri din partea Federației Europene de Handbal, în care sunt înfățișate ca niște supereroine. GSP.ro a luat legătura cu Serebe, artista din România care a realizat desenele, și vă prezintă, pe scurt, povestea ei. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_5cc2735574",
-    "slug": "studiu-aproape-8-din-10-romani-isi-doresc-sa-fie-m-5cc273",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Studiu: Aproape 8 din 10 români își doresc să fie mai activi în 2027. HONOR lansează în România trei noi smartwatch-uri dedicate unui stil de viață activ",
-        "link": "https://www.gsp.ro/comercial/comunicat/studiu-aproape-8-din-10-romani-isi-doresc-sa-fie-mai-activi-in-2027-honor-lanseaza-in-romania-trei-noi-smartwatch-uri-dedicate-unui-stil-de-viata-activ-1008256.html"
-      }
-    ],
-    "published_at": 1797001035,
-    "title_hu": "Studiu: Aproape 8 din 10 români își doresc să fie mai activi în 2027. HONOR lansează în România trei noi smartwatch-uri dedicate unui stil de viață activ",
-    "lead_hu": "La final de an, românii își propun să acorde mai multă atenție sănătății și activității fizice, însă ritmul cotidian, lipsa timpului și oboseala rămân principalele obstacole în adoptarea unui stil de …",
-    "content_hu": "La final de an, românii își propun să acorde mai multă atenție sănătății și activității fizice, însă ritmul cotidian, lipsa timpului și oboseala rămân principalele obstacole în adoptarea unui stil de viață activ. Potrivit studiului “Românii și stilul de viață activ” realizat de HONOR România împreună cu iVOX Research, 80,09% dintre respondenți își doresc să fie mai activi în următoarele 12 luni. ...",
-    "title_ro": "Studiu: Aproape 8 din 10 români își doresc să fie mai activi în 2027. HONOR lansează în România trei noi smartwatch-uri dedicate unui stil de viață activ",
-    "lead_ro": "La final de an, românii își propun să acorde mai multă atenție sănătății și activității fizice, însă ritmul cotidian, lipsa timpului și oboseala rămân principalele obstacole în adoptarea unui stil de …",
-    "content_ro": "La final de an, românii își propun să acorde mai multă atenție sănătății și activității fizice, însă ritmul cotidian, lipsa timpului și oboseala rămân principalele obstacole în adoptarea unui stil de viață activ. Potrivit studiului “Românii și stilul de viață activ” realizat de HONOR România împreună cu iVOX Research, 80,09% dintre respondenți își doresc să fie mai activi în următoarele 12 luni. ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_e3d999eecc",
-    "slug": "ovidiu-burca-mesaj-clar-inainte-de-fcsb-sepsi-ce-l-e3d999",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Ovidiu Burcă, mesaj clar înainte de FCSB – Sepsi: ce le cere jucătorilor săi",
-        "link": "https://hotnews.ro/ovidiu-burca-mesaj-clar-inainte-de-fcsb-sepsi-ce-le-cere-jucatorilor-sai-2429564"
-      }
-    ],
-    "published_at": 1797001002,
-    "title_hu": "Ovidiu Burcă, mesaj clar înainte de FCSB – Sepsi: ce le cere jucătorilor săi",
-    "lead_hu": "Ovidiu Burcă cere „un fotbal total” de la Sepsi înaintea meciului cu FCSB de pe Arena Națională, programat sâmbătă, 12 decembrie, de la ora 20:00, în etapa #19 din Superliga. Antrenorul lui Sepsi nu a…",
-    "content_hu": "Ovidiu Burcă cere „un fotbal total” de la Sepsi înaintea meciului cu FCSB de pe Arena Națională, programat sâmbătă, 12 decembrie, de la ora 20:00, în etapa #19 din Superliga. Antrenorul lui Sepsi nu a vorbit despre problemele financiare ale clubului, dar a spus clar că echipa nu poate merge la București doar ca să …",
-    "title_ro": "Ovidiu Burcă, mesaj clar înainte de FCSB – Sepsi: ce le cere jucătorilor săi",
-    "lead_ro": "Ovidiu Burcă cere „un fotbal total” de la Sepsi înaintea meciului cu FCSB de pe Arena Națională, programat sâmbătă, 12 decembrie, de la ora 20:00, în etapa #19 din Superliga. Antrenorul lui Sepsi nu a…",
-    "content_ro": "Ovidiu Burcă cere „un fotbal total” de la Sepsi înaintea meciului cu FCSB de pe Arena Națională, programat sâmbătă, 12 decembrie, de la ora 20:00, în etapa #19 din Superliga. Antrenorul lui Sepsi nu a vorbit despre problemele financiare ale clubului, dar a spus clar că echipa nu poate merge la București doar ca să …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_3b48a53df1",
-    "slug": "carbunaru-principala-grija-a-guvernului-a-fost-de--3b48a5",
-    "tags": [
-      "altalanos"
+    "fingerprint": "7d4d05a60a0dde45d1a6d7b2d87f4859",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/violenta-din-penitenciarele-romanesti-un-tanar-de-2578395.html",
+      "https://www.digi24.ro/stiri/tanar-de-18-ani-detinut-la-penitenciarul-rahova-a-fost-batut-violat-si-schingiuit-cu-sadism-iesit-din-comun-de-colegii-de-celula-4075405",
+      "https://www.g4media.ro/detinut-de-18-ani-batut-violat-si-schingiuit-de-colegii-de-celula-la-penitenciarul-rahova-agresorii-au-intre-19-si-20-de-ani-si-risca-15-ani-de-inchisoare-pentru-viol.html",
+      "https://www.news.ro/eveniment/tanar-18-ani-batut-bata-violat-trei-colegi-celula-penitenciarul-rahova-procurorii-vorbesc-calvar-prelungit-durata-8-ore-timp-victima-injosita-sistematic-numeroase-tratamente-degradante-1922402411452026121323048067",
+      "https://www.news.ro/justitie/tanar-18-ani-supus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346",
+      "https://www.news.ro/justitie/tanar-18-ani-suspus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346"
     ],
     "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Cărbunaru: Principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anul trecut, ar fi condus la dublare sau poate chiar la triplare",
-        "link": "https://www.news.ro/politic-intern/carbunaru-principala-grija-a-guvernului-a-fost-de-a-preveni-varianta-in-care-taxele-impozitele-locale-pe-baza-mecanismului-instaurat-anul-trecut-ar-fi-condus-la-dublare-sau-poate-chiar-la-triplare-1922405611002026121623048465"
-      }
-    ],
-    "published_at": 1797000960,
-    "title_hu": "Cărbunaru: Principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anul trecut, ar fi condus la dublare sau poate chiar la triplare",
-    "lead_hu": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a declarat vineri că principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anu…",
-    "content_hu": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a declarat vineri că principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anul trecut, ar fi condus la dublare sau poate chiar la triplare, lăsând astfel la latitudinea autorităţilor locale dacă vor indexa sau nu cu inflaţia aceste taxe şi impozite, anul viitor.",
-    "title_ro": "Cărbunaru: Principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anul trecut, ar fi condus la dublare sau poate chiar la triplare",
-    "lead_ro": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a declarat vineri că principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anu…",
-    "content_ro": "Purtătorul de cuvânt al Guvernului, Dan Cărbunaru, a declarat vineri că principala grijă a Guvernului a fost de a preveni varianta în care taxele, impozitele locale, pe baza mecanismului instaurat anul trecut, ar fi condus la dublare sau poate chiar la triplare, lăsând astfel la latitudinea autorităţilor locale dacă vor indexa sau nu cu inflaţia aceste taxe şi impozite, anul viitor.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_231c0f2490",
-    "slug": "trafic-blocat-pe-dn-55-dupa-un-impact-mortal-intre-231c0f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Trafic blocat pe DN 55 după un impact mortal între două mașini, pe carosabilul umed. Șoferii sunt deviați pe un drum comunal",
-        "link": "https://adevarul.ro/stiri-locale/craiova/trafic-blocat-pe-dn-55-dupa-un-impact-mortal-intre-2578378.html"
-      }
-    ],
-    "published_at": 1797000735,
-    "title_hu": "Trafic blocat pe DN 55 după un impact mortal între două mașini, pe carosabilul umed. Șoferii sunt deviați pe un drum comunal",
-    "lead_hu": "Un accident rutier grav s-a produs vineri, 11 decembrie, pe DN 55, la intrarea în localitatea Rojiște, județul Dolj, dinspre Craiova. Două autoturisme s-au ciocnit, iar în urma impactului o persoană a…",
-    "content_hu": "Un accident rutier grav s-a produs vineri, 11 decembrie, pe DN 55, la intrarea în localitatea Rojiște, județul Dolj, dinspre Craiova. Două autoturisme s-au ciocnit, iar în urma impactului o persoană a murit și alte trei au fost rănite.",
-    "title_ro": "Trafic blocat pe DN 55 după un impact mortal între două mașini, pe carosabilul umed. Șoferii sunt deviați pe un drum comunal",
-    "lead_ro": "Un accident rutier grav s-a produs vineri, 11 decembrie, pe DN 55, la intrarea în localitatea Rojiște, județul Dolj, dinspre Craiova. Două autoturisme s-au ciocnit, iar în urma impactului o persoană a…",
-    "content_ro": "Un accident rutier grav s-a produs vineri, 11 decembrie, pe DN 55, la intrarea în localitatea Rojiște, județul Dolj, dinspre Craiova. Două autoturisme s-au ciocnit, iar în urma impactului o persoană a murit și alte trei au fost rănite.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_7e82e47b04",
-    "slug": "barbati-care-urasc-femeile-cum-se-legitimeaza-miso-7e82e4",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Bărbați care urăsc femeile. Cum se legitimează misoginia în spațiul public și 5 cărți care o combat",
-        "link": "https://hotnews.ro/barbati-care-urasc-femeile-cum-se-legitimeaza-misoginia-in-spatiul-public-si-5-carti-care-o-combat-2429534"
-      }
-    ],
-    "published_at": 1797000721,
-    "title_hu": "Bărbați care urăsc femeile. Cum se legitimează misoginia în spațiul public și 5 cărți care o combat",
-    "lead_hu": "În săptămâna care tocmai a trecut, s-au întâmplat în spațiul public românesc două lucruri: unul care legitimează politic disprețul față de femei și unul care atestă faptul că amenințările cu violența …",
-    "content_hu": "În săptămâna care tocmai a trecut, s-au întâmplat în spațiul public românesc două lucruri: unul care legitimează politic disprețul față de femei și unul care atestă faptul că amenințările cu violența nu sunt sancționate. Ediția de duminică, 13 decembrie, a newsletterului HotBooks se uită spre misoginia așa-zis respectabilă și propune cinci cărți care o investighează, …",
-    "title_ro": "Bărbați care urăsc femeile. Cum se legitimează misoginia în spațiul public și 5 cărți care o combat",
-    "lead_ro": "În săptămâna care tocmai a trecut, s-au întâmplat în spațiul public românesc două lucruri: unul care legitimează politic disprețul față de femei și unul care atestă faptul că amenințările cu violența …",
-    "content_ro": "În săptămâna care tocmai a trecut, s-au întâmplat în spațiul public românesc două lucruri: unul care legitimează politic disprețul față de femei și unul care atestă faptul că amenințările cu violența nu sunt sancționate. Ediția de duminică, 13 decembrie, a newsletterului HotBooks se uită spre misoginia așa-zis respectabilă și propune cinci cărți care o investighează, …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_cd92ab05e0",
-    "slug": "leapmotor-b03x-a-primit-5-stele-la-testele-de-sigu-cd92ab",
-    "tags": [
-      "sport"
-    ],
-    "category": "Sport",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "GSP - Gazeta Sporturilor",
-        "title": "Leapmotor B03X a primit 5 stele la testele de siguranță Euro NCAP",
-        "link": "https://www.gsp.ro/comercial/comunicat/leapmotor-b03x-a-primit-5-stele-la-testele-de-siguranta-euro-ncap-1008255.html"
-      }
-    ],
-    "published_at": 1797000714,
-    "title_hu": "Leapmotor B03X a primit 5 stele la testele de siguranță Euro NCAP",
-    "lead_hu": "Noul Leapmotor B03X a obținut calificativul maxim de cinci stele în cadrul testelor de siguranță Euro NCAP, rezultat care confirmă nivelul ridicat de protecție oferit de model și eficiența tehnologiil…",
-    "content_hu": "Noul Leapmotor B03X a obținut calificativul maxim de cinci stele în cadrul testelor de siguranță Euro NCAP, rezultat care confirmă nivelul ridicat de protecție oferit de model și eficiența tehnologiilor sale de siguranță activă și pasivă. Modelul B03X s-a remarcat prin rezultatele foarte bune obținute la categoriile Protecție la impact (Crash Protection) și Siguranță post-coliziune (Post-Crash Safety). ...",
-    "title_ro": "Leapmotor B03X a primit 5 stele la testele de siguranță Euro NCAP",
-    "lead_ro": "Noul Leapmotor B03X a obținut calificativul maxim de cinci stele în cadrul testelor de siguranță Euro NCAP, rezultat care confirmă nivelul ridicat de protecție oferit de model și eficiența tehnologiil…",
-    "content_ro": "Noul Leapmotor B03X a obținut calificativul maxim de cinci stele în cadrul testelor de siguranță Euro NCAP, rezultat care confirmă nivelul ridicat de protecție oferit de model și eficiența tehnologiilor sale de siguranță activă și pasivă. Modelul B03X s-a remarcat prin rezultatele foarte bune obținute la categoriile Protecție la impact (Crash Protection) și Siguranță post-coliziune (Post-Crash Safety). ...",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_2dac7797d8",
-    "slug": "zeci-de-organizatii-si-redactii-cer-investigarea-c-2dac77",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "HotNews.ro",
-        "title": "Zeci de organizații și redacții cer investigarea celor care au amenințat-o pe cercetătoarea care a scris în ultimii ani despre filiera de promovare a lui Călin Georgescu",
-        "link": "https://hotnews.ro/zeci-de-organizatii-si-redactii-cer-investigarea-celor-care-au-amenintat-o-pe-cercetatoarea-care-a-scris-in-ultimii-ani-despre-filiera-de-promovare-a-lui-calin-georgescu-2429512"
-      }
-    ],
-    "published_at": 1797000690,
-    "title_hu": "Zeci de organizații și redacții cer investigarea celor care au amenințat-o pe cercetătoarea care a scris în ultimii ani despre filiera de promovare a lui Călin Georgescu",
-    "lead_hu": "Centrul pentru Jurnalism Independent, alături de zeci de organizații ale societății civile, redacții, cercetători și jurnaliști își exprimă solidaritatea cu cercetătoarea și activista civică Adina Mar…",
-    "content_hu": "Centrul pentru Jurnalism Independent, alături de zeci de organizații ale societății civile, redacții, cercetători și jurnaliști își exprimă solidaritatea cu cercetătoarea și activista civică Adina Marincea, supusă în ultimele săptămâni unei campanii de hărțuire și intimidare publică în mediul online, se arată într-un comunicat de presă. „Acest caz reprezintă un nou episod dintr-o serie alarmantă …",
-    "title_ro": "Zeci de organizații și redacții cer investigarea celor care au amenințat-o pe cercetătoarea care a scris în ultimii ani despre filiera de promovare a lui Călin Georgescu",
-    "lead_ro": "Centrul pentru Jurnalism Independent, alături de zeci de organizații ale societății civile, redacții, cercetători și jurnaliști își exprimă solidaritatea cu cercetătoarea și activista civică Adina Mar…",
-    "content_ro": "Centrul pentru Jurnalism Independent, alături de zeci de organizații ale societății civile, redacții, cercetători și jurnaliști își exprimă solidaritatea cu cercetătoarea și activista civică Adina Marincea, supusă în ultimele săptămâni unei campanii de hărțuire și intimidare publică în mediul online, se arată într-un comunicat de presă. „Acest caz reprezintă un nou episod dintr-o serie alarmantă …",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_970a8c8760",
-    "slug": "cluj-napoca-doi-barbati-arestati-preventiv-si-o-fe-970a8c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Cluj-Napoca: Doi bărbaţi arestaţi preventiv şi o femeie plasată în arest la domiciliu, într-un dosar de înşelăciune/ Cei trei sunt acuzaţi că înscenau accidente rutiere cu maşini de lux pentru a încasa asigurările auto",
-        "link": "https://www.news.ro/eveniment/cluj-napoca-doi-barbati-arestati-preventiv-femeie-plasata-arest-domiciliu-intr-dosar-inselaciune-cei-trei-acuzati-inscenau-accidente-rutiere-masini-lux-incasa-asigurarile-auto-1922405111092026121623048458"
-      }
-    ],
-    "published_at": 1797000669,
-    "title_hu": "Kolozsvár: Doi bărbaţi arestaţi preventiv şi o femeie plasată în arest la domiciliu, într-un dosar de înşelăciune/ Cei trei sunt acuzaţi că înscenau accidente rutiere cu maşini de lux pentru a încasa asigurările auto",
-    "lead_hu": "Doi bărbaţi au fost arestaţi preventiv, iar o femeie a fost plasată în arest la domiciliu, într-un dosar instrumentat de Parchetul de pe lângă Judecătoria Kolozsvár, în care aceştia sunt acuzaţi că au…",
-    "content_hu": "Doi bărbaţi au fost arestaţi preventiv, iar o femeie a fost plasată în arest la domiciliu, într-un dosar instrumentat de Parchetul de pe lângă Judecătoria Kolozsvár, în care aceştia sunt acuzaţi că au înscenat accidente rutiere cu maşini de lux pentru a încasa despăgubiri de la firmele de asigurări.",
-    "title_ro": "Cluj-Napoca: Doi bărbaţi arestaţi preventiv şi o femeie plasată în arest la domiciliu, într-un dosar de înşelăciune/ Cei trei sunt acuzaţi că înscenau accidente rutiere cu maşini de lux pentru a încasa asigurările auto",
-    "lead_ro": "Doi bărbaţi au fost arestaţi preventiv, iar o femeie a fost plasată în arest la domiciliu, într-un dosar instrumentat de Parchetul de pe lângă Judecătoria Kolozsvár, în care aceştia sunt acuzaţi că au…",
-    "content_ro": "Doi bărbaţi au fost arestaţi preventiv, iar o femeie a fost plasată în arest la domiciliu, într-un dosar instrumentat de Parchetul de pe lângă Judecătoria Kolozsvár, în care aceştia sunt acuzaţi că au înscenat accidente rutiere cu maşini de lux pentru a încasa despăgubiri de la firmele de asigurări.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_ff8cfed492",
-    "slug": "reactie-a-arb-in-dosarul-robor-ne-aflam-in-esenta--ff8cfe",
-    "tags": [
-      "gazdasag"
-    ],
-    "category": "Gazdaság",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Ziarul Financiar",
-        "title": "Reacţie a ARB în dosarul ROBOR: Ne aflăm, în esenţă, în faţa unui conflict instituţional care trebuie soluţionat, înainte de toate, la nivelul celor două autorităţi implicate – Consiliul Concurenţei şi BNR - pentru a evita retragerea băncilor din panelul de fixing ROBOR",
-        "link": "https://www.zf.ro/banci-si-asigurari/reactie-arb-dosarul-robor-ne-aflam-esenta-fata-unui-conflict-institutional-solutionat-inainte-toate-nivelul-celor-doua-autoritati-implicate-consiliul-concurentei-bnr-evita-retragerea-bancilor-23301960"
-      }
-    ],
-    "published_at": 1797000660,
-    "title_hu": "Reacţie a ARB în dosarul ROBOR: Ne aflăm, în esenţă, în faţa unui conflict instituţional care trebuie soluţionat, înainte de toate, la nivelul celor două autorităţi implicate – Consiliul Concurenţei şi BNR - pentru a evita retragerea băncilor din panelul de fixing ROBOR",
-    "lead_hu": "",
-    "content_hu": "",
-    "title_ro": "Reacţie a ARB în dosarul ROBOR: Ne aflăm, în esenţă, în faţa unui conflict instituţional care trebuie soluţionat, înainte de toate, la nivelul celor două autorităţi implicate – Consiliul Concurenţei şi BNR - pentru a evita retragerea băncilor din panelul de fixing ROBOR",
-    "lead_ro": "",
-    "content_ro": "",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_45300f856e",
-    "slug": "circulatia-pe-transalpina-pe-sectorul-dintre-obars-45300f",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 6,
     "sources": [
       {
         "source": "G4Media",
-        "title": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, va fi deschisă şi pe perioada iernii",
-        "link": "https://www.g4media.ro/circulatia-pe-transalpina-pe-sectorul-dintre-obarsia-lotrului-si-curpat-va-fi-deschisa-si-pe-perioada-iernii.html"
+        "title": "Deţinut de 18 ani, bătut, violat şi schingiuit de colegii de celulă la Penitenciarul Rahova / Agresorii au între 19 și 20 de ani și riscă 15 ani de închisoare pentru viol",
+        "link": "https://www.g4media.ro/detinut-de-18-ani-batut-violat-si-schingiuit-de-colegii-de-celula-la-penitenciarul-rahova-agresorii-au-intre-19-si-20-de-ani-si-risca-15-ani-de-inchisoare-pentru-viol.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Tânăr de 18 ani, deținut la Penitenciarul Rahova, a fost bătut, violat şi schingiuit cu „sadism ieşit din comun” de colegii de celulă",
+        "link": "https://www.digi24.ro/stiri/tanar-de-18-ani-detinut-la-penitenciarul-rahova-a-fost-batut-violat-si-schingiuit-cu-sadism-iesit-din-comun-de-colegii-de-celula-4075405"
+      },
+      {
+        "source": "News.ro",
+        "title": "Tânăr de 18 ani, bătut cu bâta şi violat de trei colegi de celulă, în Penitenciarul Rahova/ Procurorii vorbesc despre „calvar prelungit” pe durata a 8 ore, timp în care victima a fost „înjosită sistematic”, prin „numeroase tratamente degradante”",
+        "link": "https://www.news.ro/eveniment/tanar-18-ani-batut-bata-violat-trei-colegi-celula-penitenciarul-rahova-procurorii-vorbesc-calvar-prelungit-durata-8-ore-timp-victima-injosita-sistematic-numeroase-tratamente-degradante-1922402411452026121323048067"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Violența din penitenciarele românești. Un tânăr de numai 18 ani a fost supus unor abuzuri sexuale și torturat timp de opt ore de colegii de celulă",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/violenta-din-penitenciarele-romanesti-un-tanar-de-2578395.html"
+      },
+      {
+        "source": "News.ro",
+        "title": "Tânăr de 18 ani, suspus unui ”calvar prelungit”, timp de 8 ore, în Penitenciarul Rahova / A fost bătut, violat şi supus la tratamente degranante de către trei colegi de celulă / Agresorii ”au dat dovadă de un sadism ieşit din comun”",
+        "link": "https://www.news.ro/justitie/tanar-18-ani-suspus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346"
+      },
+      {
+        "source": "News.ro",
+        "title": "Tânăr de 18 ani, supus unui ”calvar prelungit”, timp de 8 ore, în Penitenciarul Rahova / A fost bătut, violat şi supus la tratamente degranante de către trei colegi de celulă / Agresorii ”au dat dovadă de un sadism ieşit din comun”",
+        "link": "https://www.news.ro/justitie/tanar-18-ani-supus-unui-calvar-prelungit-timp-8-ore-penitenciarul-rahova-batut-violat-supus-tratamente-degranante-catre-trei-colegi-celula-agresorii-au-dat-dovada-sadism-iesit-comun-1922400111002026122323049346"
       }
     ],
-    "published_at": 1797000625,
-    "title_hu": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, va fi deschisă şi pe perioada iernii",
-    "lead_hu": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, ar urma să fie deschisă şi pe perioada iernii, urmând ca deszăpezirea să fie asigurată de drumarii din Alba şi Vâlcea, potrivi…",
-    "content_hu": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, ar urma să fie deschisă şi pe perioada iernii, urmând ca deszăpezirea să fie asigurată de drumarii din Alba şi Vâlcea, potrivit unui comunicat transmis, vineri, Agerpres, de Instituţia Prefectului – Judeţul Alba. „Transalpina rămâne deschisă în această iarnă. Este o promisiune pe care am […] © G4Media.ro.",
-    "title_ro": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, va fi deschisă şi pe perioada iernii",
-    "lead_ro": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, ar urma să fie deschisă şi pe perioada iernii, urmând ca deszăpezirea să fie asigurată de drumarii din Alba şi Vâlcea, potrivi…",
-    "content_ro": "Circulaţia pe Transalpina, pe sectorul dintre Obârşia Lotrului şi Curpăt, ar urma să fie deschisă şi pe perioada iernii, urmând ca deszăpezirea să fie asigurată de drumarii din Alba şi Vâlcea, potrivit unui comunicat transmis, vineri, Agerpres, de Instituţia Prefectului – Judeţul Alba. „Transalpina rămâne deschisă în această iarnă. Este o promisiune pe care am […] © G4Media.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
+    "published_at": 1797022860,
+    "title_hu": "Harminc napra letartóztatták a rahovai bántalmazás három gyanúsítottját",
+    "lead_hu": "A bukaresti Rahova börtönben három, 19–20 éves fogvatartottat gyanúsítanak azzal, hogy 2026. január 17-ről 18-ra virradó éjjel bántalmaztak és szexuális cselekményekre kényszerítettek egy 18 éves rabot. Az ügyészség szerint a történtek mintegy nyolc órán át tartottak; a gyanúsítottakat 30 napra előzetes letartóztatásba helyezték.",
+    "content_hu": "• **Az eset január 17-ről 18-ra virradó éjjel történt** a bukaresti Rahova börtön egyik cellájában. A három, 19 és 20 év közötti gyanúsított cellatársa 18 éves volt, és először került börtönbe.\n\n• **A gyanú szerint a fiatal rabot ököllel, lábbal és egy fa bottal ütötték**, majd lefogták, és orális, illetve anális szexuális cselekmények elviselésére kényszerítették. A sértett több sérülést szenvedett, ezért orvosi ellátást kapott.\n\n• **Az ügyészség beszámolója szerint a bántalmazás körülbelül nyolc órán át tartott.** A fizikai és szexuális erőszak mellett a sértettet ismételten megalázó bánásmódnak tették ki; a hatóságok szerint a három gyanúsított együtt cselekedett, és közben szórakoztatónak találta a történteket.\n\n• **A közölt adatok szerint a támadásnak nem volt nyilvánvaló előzménye vagy indoka.** Az ügyészek a fizikai erőszakot és a megalázó bánásmódot a nemi erőszak gyanújával indult eljárás részeként értékelik, és ezek súlyosbíthatják a gyanúsítottak helyzetét.\n\n• **A három gyanúsítottat 30 napra előzetes letartóztatásba helyezték**, és bűnösségük megállapítása esetén akár 15 év szabadságvesztést is kaphatnak. Az ügyészség 2026. december 9-én indította meg ellenük a büntetőeljárást; a bűnösségről jogerős ítélet dönthet.",
+    "title_ro": "Cei trei suspecți din cazul de la Rahova, arestați preventiv pentru 30 de zile",
+    "lead_ro": "Trei deținuți cu vârste între 19 și 20 de ani sunt suspectați că au agresat și constrâns la acte sexuale un coleg de celulă de 18 ani, în noaptea de 17 spre 18 ianuarie 2026, la Penitenciarul Rahova din București. Potrivit procurorilor, abuzurile s-ar fi întins pe aproximativ opt ore, iar cei trei au fost arestați preventiv pentru 30 de zile.",
+    "content_ro": "• **Incidentul a avut loc în noaptea de 17 spre 18 ianuarie**, într-o cameră de deținere a Penitenciarului Rahova din București. Cei trei suspecți, cu vârste de 19 și 20 de ani, ar fi acționat împotriva unui coleg de celulă de 18 ani, aflat pentru prima dată în detenție.\n\n• **Potrivit anchetatorilor, tânărul a fost lovit cu pumnii, picioarele și o bâtă din lemn**, apoi imobilizat și constrâns să suporte acte sexuale orale și anale. Victima a suferit mai multe răni și a avut nevoie de îngrijiri medicale.\n\n• **Procurorii afirmă că agresiunile au durat circa opt ore.** Pe lângă violențele fizice și sexuale, victima ar fi fost supusă în mod repetat unor umilințe și tratamente degradante. Anchetatorii susțin că suspecții au acționat împreună și s-ar fi amuzat în timpul faptelor.\n\n• **Conform informațiilor comunicate, atacul nu ar fi avut un motiv aparent.** Procurorii includ violențele și tratamentele degradante în cauza instrumentată pentru viol, precizând că acestea pot agrava situația juridică a inculpaților.\n\n• **Cei trei au fost arestați preventiv pentru 30 de zile** și riscă pedepse de până la 15 ani de închisoare dacă vor fi găsiți vinovați. Parchetul a dispus începerea acțiunii penale la 9 decembrie 2026; vinovăția poate fi stabilită numai printr-o hotărâre definitivă.",
+    "importance_score": 60.0,
+    "top_rank": 147,
     "is_top_hero": false,
-    "is_top_list": false
+    "is_top_list": true
   },
   {
     "group_id": "group_a9c28bb16e",
@@ -23534,67 +23413,6 @@
     "lead_ro": "Senatul SUA a aprobat definitiv finanțarea temporară a guvernului federal cu câteva ore înainte de expirarea fondurilor, evitând întreruperea activității administrației. Măsura asigură bani până în martie, în timp ce discuțiile pentru un pachet legislativ mai amplu au ajuns în impas.",
     "content_ro": "• **Senatul a adoptat proiectul de finanțare înainte de termenul-limită.** Votul anterior, cu 85 la 14, permisese continuarea dezbaterilor, nu reprezenta aprobarea finală. Aceasta a venit cu câteva ore înainte ca fondurile să expire în jurul miezului nopții, prevenind oprirea activității guvernului federal.\n\n• **Măsura temporară asigură finanțarea majorității agențiilor până la 19 martie.** Proiectul susținut de Camera Reprezentanților nu oferă o soluție de durată pentru bugetul administrației. Textul urmează să fie promulgat de Donald Trump, care susținuse menținerea funcționării guvernului federal.\n\n• **Negocierile pentru un pachet legislativ mai cuprinzător nu au produs un acord.** Republicanii doreau să includă măsuri privind apărarea, resursele de apă și agricultura, precum și prelungirea unei autorizări în domeniul supravegherii. Propunerea agricolă ar fi acoperit cinci ani, iar discuțiile au vizat și fonduri suplimentare pentru Pentagon.\n\n• **Destinația banilor suplimentari pentru apărare a provocat divergențe.** Democrații au cerut ca aceștia să nu finanțeze operațiuni ofensive împotriva Iranului, iar negocierile s-au blocat. După adoptarea proiectului restrâns, a rămas incert dacă celelalte priorități legislative vor fi aprobate până la sfârșitul anului.\n\n• **John Thune a invocat schimbarea majorității din ianuarie.** Liderul republican din Senat a spus că apropiata preluare a controlului de către democrați ar putea diminua disponibilitatea acestora de a coopera, deși unele teme fuseseră negociate anterior între partide.\n\n• **Rick Scott a cerut și un vot privind renunțarea la schimbarea orei.** Senatorul republican de Florida susține păstrarea permanentă a orei de vară, idee sprijinită și de Trump. Inițiativa sa a întârziat avansarea proiectului de finanțare; Camera Reprezentanților aprobase pachetul cu 344 de voturi la 74.",
     "importance_score": 58.0,
-    "top_rank": 147,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_a49fbc7a04",
-    "slug": "898-ezer-lejbe-kerult-ciolos-frankofoniai-kampanya-sztndijprogramok-is-indultak-a49fbc",
-    "tags": [
-      "frankofonia",
-      "diplomacia",
-      "dacian-ciolos",
-      "afrika",
-      "oktatas"
-    ],
-    "fingerprint": "6bf5b855b5436c9bae4281511a294864",
-    "synth_links": [
-      "https://hotnews.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-dacian-ciolos-candideaza-si-in-anul-2027-2429725",
-      "https://www.digi24.ro/stiri/actualitate/cat-a-costat-campania-lui-dacian-ciolos-pentru-sefia-francofoniei-si-ce-a-obtinut-romania-din-aceasta-investitie-4076151",
-      "https://www.g4media.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-aproximativ-170-000-de-euro.html",
-      "https://www.mediafax.ro/politic/cat-a-cheltuit-romania-pentru-candidatura-lui-dacian-ciolos-la-conducerea-francofoniei-fostul-premier-a-publicat-raportul-de-campanie-23858456",
-      "https://www.news.ro/politic-intern/dacian-ciolos-publicat-raportul-campanie-obtinerea-functiei-secretar-general-francofoniei-patru-rezultate-strategice-898-313-lei-fonduri-publice-alocate-obiectivul-obtine-postul-agenda-2027-1922405011002026122023049027"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 5,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Cheltuielile publice pentru campania României pentru funcţia de Secretar general al Francofoniei – aproximativ 170.000 de euro",
-        "link": "https://www.g4media.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-aproximativ-170-000-de-euro.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Cât a cheltuit România pentru candidatura lui Dacian Cioloș la conducerea Francofoniei. Fostul premier a publicat raportul de campanie",
-        "link": "https://www.mediafax.ro/politic/cat-a-cheltuit-romania-pentru-candidatura-lui-dacian-ciolos-la-conducerea-francofoniei-fostul-premier-a-publicat-raportul-de-campanie-23858456"
-      },
-      {
-        "source": "News.ro",
-        "title": "Dacian Cioloş a publicat raportul de campanie pentru obţinerea funcţiei de secretar general al Francofoniei / Patru rezultate strategice / 898.313 lei, fonduri publice alocate / Obiectivul de a obţine postul, pe agendă în 2027",
-        "link": "https://www.news.ro/politic-intern/dacian-ciolos-publicat-raportul-campanie-obtinerea-functiei-secretar-general-francofoniei-patru-rezultate-strategice-898-313-lei-fonduri-publice-alocate-obiectivul-obtine-postul-agenda-2027-1922405011002026122023049027"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Cheltuielile publice pentru campania României pentru funcția de secretar general al Francofoniei. Dacian Cioloș candidează și în anul 2027",
-        "link": "https://hotnews.ro/cheltuielile-publice-pentru-campania-romaniei-pentru-functia-de-secretar-general-al-francofoniei-dacian-ciolos-candideaza-si-in-anul-2027-2429725"
-      },
-      {
-        "source": "Digi24",
-        "title": "Cât a costat campania lui Dacian Cioloș pentru șefia Francofoniei și ce a obținut România din această investiție",
-        "link": "https://www.digi24.ro/stiri/actualitate/cat-a-costat-campania-lui-dacian-ciolos-pentru-sefia-francofoniei-si-ce-a-obtinut-romania-din-aceasta-investitie-4076151"
-      }
-    ],
-    "published_at": 1797016311,
-    "title_hu": "898 ezer lejbe került Cioloș frankofóniai kampánya, ösztöndíjprogramok is indultak",
-    "lead_hu": "Dacian Cioloș kampányjelentése szerint a nyolc hónapos diplomáciai munka 898 313 lej közpénzt használt fel, és Románia 2027-ben is versenybe száll a Frankofónia főtitkári tisztségéért. A beszámoló a politikai támogatás mellett afrikai és ázsiai fiataloknak szánt ösztöndíjprogramokat is eredményként sorol fel.",
-    "content_hu": "• **A közpénzből finanszírozott kampány 898 313 lejbe került.** Ebből az Elnöki Hivatal 438 746,12 lejt, a külügyminisztérium pedig 459 566,88 lejt biztosított. A nyolc hónapos diplomáciai munka költségkimutatása nem számolja hozzá a kampánytól független, rendszeres frankofóniai állami kiadásokat.\n\n• **Cioloș pályázata legalább 30 tagország nyílt támogatását kapta az 53 szavazati jogú tag közül.** A jelentés négy stratégiai eredményt emel ki: a politikai támogatás megszerzését, a román javaslatok nemzetközi bemutatását, az ország ismertségének és hitelességének növelését, valamint az afrikai és ázsiai kétoldalú kapcsolatok élénkítését.\n\n• **A román diplomácia a Frankofónia működésének megújítását is szorgalmazta.** A javaslatok között szerepelt a szervezet irányításának megreformálása, gazdasági szerepének erősítése és a fiatal generációk számára való vonzóbbá tétele. A jelentés szerint a tagok közötti politikai patthelyzet miatt nem alakult ki konszenzus a főtitkár személyéről.\n\n• **Akár 1709 afrikai fiatal tanulhat romániai egyetemeken ösztöndíjjal.** A programot a román egyetemek finanszírozzák, az Egyetemek Országos Tanácsának kezdeményezésére, az Afrikai Unióval együttműködésben. További 100 ösztöndíjat délkelet-ázsiai, karibi és óceániai fiatalok számára terveztek.\n\n• **Románia 2027-ben folytatja a főtitkári tisztségért indított kampányt.** A magánszektor ingyenes partnerségekkel és adományokkal támogatta a munkát: az OMA Vision kommunikációs és stratégiai tanácsadást nyújtott, az Arta Grafică promóciós anyagokat készített, az Apidava protokolltermékeket adott, Steluța Popescu pedig fotókat készített.",
-    "title_ro": "Campania lui Cioloș pentru șefia Francofoniei a costat 898.313 lei și a inclus programe de burse",
-    "lead_ro": "Raportul campaniei lui Dacian Cioloș arată că demersurile diplomatice desfășurate timp de opt luni au costat 898.313 lei din fonduri publice. România intenționează să continue candidatura pentru conducerea Francofoniei în 2027, iar documentul menționează și programe de burse pentru tineri din Africa și alte regiuni.",
-    "content_ro": "• **Campania finanțată din bani publici a costat 898.313 lei.** Administrația Prezidențială a alocat 438.746,12 lei, iar Ministerul Afacerilor Externe 459.566,88 lei. Calculul pentru cele opt luni de activitate diplomatică exclude cheltuielile obișnuite ale statului pentru Francofonie, care ar fi existat și fără candidatură.\n\n• **Candidatura lui Cioloș a primit sprijinul explicit a cel puțin 30 dintre cei 53 de membri cu drept de vot.** Raportul prezintă patru direcții de rezultat: obținerea susținerii politice, promovarea propunerilor României, sporirea vizibilității și credibilității țării și relansarea legăturilor bilaterale cu state din Africa și Asia.\n\n• **România a susținut schimbări în modul de funcționare al Francofoniei.** Printre ideile promovate s-au aflat reforma conducerii organizației, dezvoltarea componentei economice și creșterea relevanței sale pentru tineri. Potrivit raportului, divergențele politice dintre membri au împiedicat stabilirea unui consens asupra viitorului secretar general.\n\n• **Până la 1.709 de tineri africani ar putea primi burse pentru studii în România.** Finanțarea este asigurată de universitățile românești, la inițiativa Consiliului Național al Rectorilor și în colaborare cu Uniunea Africană. Un alt program prevede 100 de burse pentru tineri din Asia de Sud-Est, Caraibe și Oceania.\n\n• **România va relua campania pentru funcția de secretar general în 2027.** Inițiativa a fost sprijinită și de sectorul privat, prin contribuții gratuite: OMA Vision a oferit servicii de strategie și comunicare, Arta Grafică a realizat materiale promoționale, Apidava a furnizat produse pentru protocol, iar Steluța Popescu a realizat fotografii.",
-    "importance_score": 50.0,
     "top_rank": 148,
     "is_top_hero": false,
     "is_top_list": true
