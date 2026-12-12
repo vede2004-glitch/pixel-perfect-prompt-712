@@ -1089,7 +1089,7 @@
     "title_ro": "Ministerul va contesta suspendarea ordinului privind carnea de porc",
     "lead_ro": "Ministrul Agriculturii, Florin Barbu, a anunțat că va contesta suspendarea ordinului privind comercializarea cărnii de porc după primirea motivării instanței. Ministerul intenționează să revizuiască regulile, în timp ce reprezentanții industriei spun că limita de opt zile nu era susținută de date concrete.",
     "content_ro": "• **Suspendarea și recursul:** Pe 11 decembrie, Curtea de Apel București a suspendat, la solicitarea Abatorului Periș și a Asociației Române a Cărnii, aplicarea ordinului nr. 316/1023/711/2026 până la soluționarea procesului de fond. Hotărârea este executorie, dar nu definitivă; ministerul intenționează să formuleze recurs după ce primește motivarea instanței.\n\n• **Limita de opt zile:** Ordinul publicat pe 19 noiembrie urma să se aplice din 19 decembrie și stabilea cel mult opt zile de la sacrificare pentru comercializarea cărnii proaspete de porc fără tratamente de conservare. Reprezentanții industriei au contestat intervalul, afirmând că nu se baza pe date concrete și invocând timpul necesar etapelor de procesare și distribuție.\n\n• **Durata etapelor din industrie:** Potrivit relatării, carcasele sunt răcite o zi, până când carnea ajunge la cel mult 4 grade Celsius. Tranșarea poate dura una sau două zile, transportul până la depozit încă o zi, iar așezarea produselor la raft o zi suplimentară. Pentru mici și cârnați poate fi necesară încă o zi de maturare.\n\n• **Poziția ministerului:** Florin Barbu a spus că nu renunță la măsurile avute în vedere și că specialiștii ministerului vor lucra împreună cu ANSVSA și ANPC la clarificarea cadrului de reglementare. Ministrul a invocat dreptul cumpărătorilor de a cunoaște proveniența cărnii, data sacrificării și dacă produsul a fost congelat anterior.\n\n• **Informarea consumatorilor:** Ordinul urmărea și împiedicarea vânzării drept proaspătă a cărnii de porc decongelate, precum și introducerea unor informații pe etichete. Barbu a justificat demersul prin protecția consumatorilor și siguranța alimentară; reprezentantul comercianților a susținut însă că disputa privea mai ales termenul de opt zile, nu etichetarea.",
-    "importance_score": 285.0,
+    "importance_score": 278.0,
     "top_rank": 4,
     "is_top_hero": false,
     "is_top_list": true
@@ -1964,6 +1964,116 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_cc543be565",
+    "slug": "akut-tudobetegseg-vezetett-a-nagyszebeni-kislany-halalahoz-cc543b",
+    "tags": [
+      "sibiu",
+      "pneumopatie",
+      "ancheta",
+      "siguranta-alimentara"
+    ],
+    "fingerprint": "e193801a4ae72092ec1c3b1f2076d8c4",
+    "synth_links": [
+      "https://stirileprotv.ro/stiri/actualitate/ce-au-descoperit-medicii-legisti-in-cazul-fetitei-de-3-ani-care-a-murit-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food.html",
+      "https://www.cancan.ro/a-fost-stabilita-cauza-mortii-fetitei-de-3-ani-din-sibiu-care-a-ajuns-la-spital-dupa-ce-a-mancat-un-burger-ce-spun-medicii-legisti-21563890",
+      "https://www.cancan.ro/fetita-care-a-murit-la-pediatrie-putea-fi-salvata-ce-spune-directorul-spitalului-21563587",
+      "https://www.digi24.ro/stiri/actualitate/noi-date-in-cazul-fetitei-din-sibiu-care-a-murit-dupa-ce-ar-fi-mancat-la-un-fast-food-ce-au-stabilit-medicii-legisti-4075695",
+      "https://www.news.ro/social/fetita-3-ani-sibiu-dusa-stare-critica-spital-dupa-ar-mancat-burgeri-fast-food-oras-murit-cauza-unei-insuficiente-respiratorii-acute-declansata-pneumopatie-acuta-1922404311032026121523048369"
+    ],
+    "category": "Bulvár",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 15,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Fetița care a murit la Pediatrie putea fi salvată. Ce spune directorul spitalului",
+        "link": "https://www.cancan.ro/fetita-care-a-murit-la-pediatrie-putea-fi-salvata-ce-spune-directorul-spitalului-21563587"
+      },
+      {
+        "source": "News.ro",
+        "title": "Fetiţa de 3 ani din Sibiu, dusă în stare critică la spital după ce ar fi mâncat burgeri la un fast food din oraş, a murit din cauza unei insuficienţe respiratorii acute, declanşată de o pneumopatie acută",
+        "link": "https://www.news.ro/social/fetita-3-ani-sibiu-dusa-stare-critica-spital-dupa-ar-mancat-burgeri-fast-food-oras-murit-cauza-unei-insuficiente-respiratorii-acute-declansata-pneumopatie-acuta-1922404311032026121523048369"
+      },
+      {
+        "source": "Digi24",
+        "title": "Noi date în cazul fetiței din Sibiu care a murit după ce ar fi mâncat la un fast-food. Ce au stabilit medicii legiști",
+        "link": "https://www.digi24.ro/stiri/actualitate/noi-date-in-cazul-fetitei-din-sibiu-care-a-murit-dupa-ce-ar-fi-mancat-la-un-fast-food-ce-au-stabilit-medicii-legisti-4075695"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Ce au descoperit medicii legiști în cazul fetiței de 3 ani care a murit după ce ar fi mâncat burgeri la un fast food",
+        "link": "https://stirileprotv.ro/stiri/actualitate/ce-au-descoperit-medicii-legisti-in-cazul-fetitei-de-3-ani-care-a-murit-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "A fost stabilită cauza morții fetiței de 3 ani din Sibiu care a ajuns la spital după ce a mâncat un burger. Ce spun medicii legiști",
+        "link": "https://www.cancan.ro/a-fost-stabilita-cauza-mortii-fetitei-de-3-ani-din-sibiu-care-a-ajuns-la-spital-dupa-ce-a-mancat-un-burger-ce-spun-medicii-legisti-21563890"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Reacția restaurantului din Sibiu, unde fetița de 3 ani, care a murit la spital, a mâncat alături de părinții ei. Ce spune DSP",
+        "link": "https://stirileprotv.ro/stiri/sanatate/reactia-restaurantului-din-sibiu-unde-fetita-de-3-ani-care-a-murit-la-spital-a-mancat-alaturi-de-parintii-ei-ce-spune-dsp.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "O fetiță de trei ani murit după ce a mâncat un burger la un restaurant din Sibiu. Și părinții ei s-au simțit rău",
+        "link": "https://stirileprotv.ro/stiri/actualitate/o-fetita-de-trei-ani-murit-dupa-ce-a-mancat-un-burger-la-un-restaurant-din-sibiu-si-parintii-ei-s-au-simtit-rau.html"
+      },
+      {
+        "source": "Digi24",
+        "title": "Noi detalii în cazul fetiţei din Sibiu care a murit după ce a mâncat la un fast-food. Manager spital: „A fost adusă prea târziu”",
+        "link": "https://www.digi24.ro/stiri/noi-detalii-in-cazul-fetitei-din-sibiu-care-a-murit-dupa-ce-a-mancat-la-un-fast-food-manager-spital-a-fost-adusa-prea-tarziu-4073867"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Managerul spitalului din Sibiu, despre fetița care a murit după ce ar fi mâncat un burger: „A fost adusă prea târziu”",
+        "link": "https://stirileprotv.ro/stiri/actualitate/managerul-spitalului-din-sibiu-despre-fetita-care-a-murit-dupa-ce-ar-fi-mancat-un-burger-a-fost-adusa-prea-tarziu.html"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Dosar penal pentru ucidere din culpă la Spitalul de Pediatrie din Sibiu, după moartea unei fetițe de trei ani",
+        "link": "https://stirileprotv.ro/stiri/sanatate/dosar-penal-pentru-ucidere-din-culpa-la-spitalul-de-pediatrie-din-sibiu-dupa-moartea-unei-fetite-de-trei-ani.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Anchetă internă la Spitalul de Pediatrie din Sibiu după ce o fetiţă în vârstă de trei ani a decedat la mai puţin de 24 de ore de la internare",
+        "link": "https://www.g4media.ro/ancheta-interna-la-spitalul-de-pediatrie-din-sibiu-dupa-ce-o-fetita-in-varsta-de-trei-ani-a-decedat-la-mai-putin-de-24-de-ore-de-la-internare.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Anchetă în Sibiu după ce o fetiță de 3 ani a murit la Spitalul de Pediatrie. DSP a controlat localul de unde familia ar fi consumat alimente",
+        "link": "https://www.mediafax.ro/social/ancheta-in-sibiu-dupa-ce-o-fetita-de-3-ani-a-murit-la-spitalul-de-pediatrie-dsp-a-controlat-localul-de-unde-familia-ar-fi-consumat-alimente-23857052"
+      },
+      {
+        "source": "News.ro",
+        "title": "Anchete în Sibiu, unde o fetiţă de 3 ani a murit la spital, după ce ar fi mâncat burgeri la un fast food",
+        "link": "https://www.news.ro/eveniment/anchete-in-sibiu-unde-o-fetita-de-3-ani-a-murit-la-spital-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food-1922404709292026121723042704"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Piețele de predicții ajung la 15 milioane de americani din state unde pariurile sportive online sunt interzise",
+        "link": "https://www.sfin.ro/piete-de-predictii-state-fara-pariuri/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Verdictul medicilor legiști: de ce a murit fetița de 3 ani din Sibiu, care a mâncat un burger de la un fast-food",
+        "link": "https://adevarul.ro/stiri-locale/sibiu/verdictul-medicilor-legisti-de-ce-a-murit-fetita-2578375.html"
+      }
+    ],
+    "published_at": 1797008836,
+    "title_hu": "Akut tüdőbetegség vezetett a nagyszebeni kislány halálához",
+    "lead_hu": "A december 11-én ismertetett igazságügyi orvosszakértői megállapítás szerint a hároméves gyermek halálát akut légzési elégtelenség okozta, amelyet akut tüdőbetegség váltott ki. A rendőrségi és járványügyi vizsgálat folytatódik; az éttermi étel és a haláleset közötti kapcsolatot eddig nem állapították meg.",
+    "content_hu": "• **December 11-én ismertették az első orvosszakértői következtetéseket.** A halotti dokumentum szerint a hároméves kislánynál akut tüdőbetegség alakult ki, ez vezetett akut légzési elégtelenséghez, majd a halálához. A megállapítás a közvetlen halálokot rögzíti, a betegség kiváltó tényezőjét nem tisztázza.\n\n• **A gyermeket december 7-én, hétfőn körülbelül 16:40-kor vitték a nagyszebeni gyermekkórházba.** A beszámoló szerint erősen kiszáradt és aluszékony volt, miután többször hányt és hasmenése volt. Állapota az orvosi ellátás ellenére romlott, majd szívmegállás következett be; december 7-ről 8-ra virradó éjjel halt meg.\n\n• **A kórház igazgatója szerint a gyermek túl későn került ellátásra.** Camelia Grigore a beteg felvételének időpontjára és állapotára hivatkozva fogalmazta meg ezt az értékelést. Ez a kórház vezetőjének közlése, nem az igazságügyi vizsgálat külön megállapítása.\n\n• **A család tagjai emésztési panaszokról is beszámoltak.** A szülők szerint a család a rosszullétet megelőző napon hamburgert evett egy helyi étteremben, és később más hozzátartozóknál is jelentkeztek emésztőrendszeri tünetek. Az étel és a gyermek halála közötti összefüggés egyelőre nem bizonyított.\n\n• **A boncolás december 9-én kezdődött, a minták vizsgálata még hátravan.** A levett biológiai anyagokon kórszövettani elemzést végeznek. A rendőrségi nyomozás gondatlanságból elkövetett emberölés gyanúja miatt, egyelőre konkrét gyanúsított nélkül zajlik; a megyei közegészségügyi igazgatóság járványügyi vizsgálata szintén folyamatban van.",
+    "title_ro": "Pneumopatia acută a precedat decesul fetiței din Sibiu",
+    "lead_ro": "Concluziile medico-legale prezentate pe 11 decembrie indică drept cauză a morții insuficiența respiratorie acută, apărută în urma unei pneumopatii acute. Anchetele poliției și ale autorităților sanitare continuă, iar până acum nu a fost confirmată o legătură între mâncarea de la restaurant și deces.",
+    "content_ro": "• **Primele concluzii medico-legale au fost făcute publice pe 11 decembrie.** Documentul de constatare a decesului arată că o pneumopatie acută a dus la insuficiență respiratorie acută, urmată de moartea fetiței de trei ani. Rezultatul precizează succesiunea medicală, fără să stabilească ce a declanșat afecțiunea pulmonară.\n\n• **Copila a ajuns la spital luni, 7 decembrie, în jurul orei 16:40.** Potrivit relatărilor, era deshidratată sever și somnolentă după episoade repetate de vărsături și diaree. Starea i s-a înrăutățit în pofida îngrijirilor, iar ulterior a suferit un stop cardiac; decesul a fost constatat în noaptea de 7 spre 8 decembrie.\n\n• **Managerul spitalului a apreciat că fetița a fost adusă prea târziu pentru îngrijiri.** Camelia Grigore și-a exprimat această evaluare în legătură cu momentul prezentării și starea pacientei. Declarația îi aparține conducerii spitalului și nu reprezintă o concluzie separată a expertizei medico-legale.\n\n• **Părinții au relatat că și alți membri ai familiei au avut probleme digestive.** Potrivit acestora, familia consumase burgeri de la un restaurant local în ziua anterioară îmbolnăvirii, iar ulterior au apărut simptome digestive și la alte rude. Până în prezent, nu s-a stabilit că alimentul ar fi provocat decesul copilului.\n\n• **Necropsia a început pe 9 decembrie, iar probele recoltate urmează să fie analizate.** Materialele biologice au fost prelevate pentru examinări anatomopatologice. Poliția investighează cazul ca posibilă ucidere din culpă, fără să fi formulat acuzații împotriva vreunei persoane; ancheta epidemiologică a Direcției de Sănătate Publică Sibiu este, de asemenea, în desfășurare.",
+    "importance_score": 153.0,
+    "top_rank": 11,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_2e1b330a92",
     "slug": "zelenszkij-tamogatja-az-unnepi-tuzszuneteket-es-tartos-beket-surget-2e1b33",
     "tags": [
@@ -2071,117 +2181,7 @@
     "title_ro": "Zelenski susține armistițiile de sărbători și cere o pace durabilă",
     "lead_ro": "Volodimir Zelenski a anunțat că Ucraina susține armistițiul propus pentru 24–26 decembrie, 31 decembrie–2 ianuarie și 6–8 ianuarie. În convorbirea de aproximativ 50 de minute cu Donald Trump a fost discutat și schimbul de prizonieri, planificat provizoriu pentru 15–16 decembrie.",
     "content_ro": "• **Ucraina susține toate cele trei perioade:** Zelenski a declarat pentru Sky News și într-o postare pe X că Kievul acceptă propunerea americană privind o pauză de sărbători. El a inclus și intervalul 24–26 decembrie, asupra căruia părțile încă discutau, alături de perioadele 31 decembrie–2 ianuarie și 6–8 ianuarie.\n\n• **Putin a propus două pauze pe întreaga linie a frontului:** Potrivit lui Iuri Ușakov, prima ar începe pe 31 decembrie la ora 00:01 și s-ar încheia pe 2 ianuarie, la aceeași oră. A doua ar urma să se desfășoare între 6 ianuarie, ora 00:01, și 8 ianuarie, ora 00:01. Trump a spus că propunerea pentru zilele de Crăciun este încă analizată.\n\n• **Zelenski urmărește și un acord de durată:** Discuția telefonică dintre președintele ucrainean și Trump a durat aproximativ 50 de minute și a inclus echipele de negociere. Zelenski a spus că armistițiul ar putea crea condiții pentru discuții în vederea încheierii războiului și că dorește ca luptele să nu reînceapă după pauză.\n\n• **Schimbul de prizonieri ar putea avea loc la mijlocul lunii:** Ușakov a declarat că operațiunea amplă, cu participarea Statelor Unite, este programată provizoriu pentru 15–16 decembrie. Trump a anunțat anterior predarea a câte 1.702 de prizonieri de fiecare parte; Zelenski a spus că pregătirile continuă și că ar putea fi cel mai mare schimb din război.\n\n• **Zelenski a descris și intensificarea atacurilor rusești:** Potrivit liderului ucrainean, din vară Rusia și-a schimbat metodele, folosind rachete și drone împotriva civililor. El a menționat o explozie provocată de o mașină capcană, în care au murit patru ofițeri militari, inclusiv un general de rang înalt, precum și atacuri asupra unor autobuze, soldate cu 25 de morți.",
-    "importance_score": 155.0,
-    "top_rank": 11,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_cc543be565",
-    "slug": "akut-tudobetegseg-vezetett-a-nagyszebeni-kislany-halalahoz-cc543b",
-    "tags": [
-      "sibiu",
-      "pneumopatie",
-      "ancheta",
-      "siguranta-alimentara"
-    ],
-    "fingerprint": "e193801a4ae72092ec1c3b1f2076d8c4",
-    "synth_links": [
-      "https://stirileprotv.ro/stiri/actualitate/ce-au-descoperit-medicii-legisti-in-cazul-fetitei-de-3-ani-care-a-murit-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food.html",
-      "https://www.cancan.ro/a-fost-stabilita-cauza-mortii-fetitei-de-3-ani-din-sibiu-care-a-ajuns-la-spital-dupa-ce-a-mancat-un-burger-ce-spun-medicii-legisti-21563890",
-      "https://www.cancan.ro/fetita-care-a-murit-la-pediatrie-putea-fi-salvata-ce-spune-directorul-spitalului-21563587",
-      "https://www.digi24.ro/stiri/actualitate/noi-date-in-cazul-fetitei-din-sibiu-care-a-murit-dupa-ce-ar-fi-mancat-la-un-fast-food-ce-au-stabilit-medicii-legisti-4075695",
-      "https://www.news.ro/social/fetita-3-ani-sibiu-dusa-stare-critica-spital-dupa-ar-mancat-burgeri-fast-food-oras-murit-cauza-unei-insuficiente-respiratorii-acute-declansata-pneumopatie-acuta-1922404311032026121523048369"
-    ],
-    "category": "Bulvár",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 15,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Fetița care a murit la Pediatrie putea fi salvată. Ce spune directorul spitalului",
-        "link": "https://www.cancan.ro/fetita-care-a-murit-la-pediatrie-putea-fi-salvata-ce-spune-directorul-spitalului-21563587"
-      },
-      {
-        "source": "News.ro",
-        "title": "Fetiţa de 3 ani din Sibiu, dusă în stare critică la spital după ce ar fi mâncat burgeri la un fast food din oraş, a murit din cauza unei insuficienţe respiratorii acute, declanşată de o pneumopatie acută",
-        "link": "https://www.news.ro/social/fetita-3-ani-sibiu-dusa-stare-critica-spital-dupa-ar-mancat-burgeri-fast-food-oras-murit-cauza-unei-insuficiente-respiratorii-acute-declansata-pneumopatie-acuta-1922404311032026121523048369"
-      },
-      {
-        "source": "Digi24",
-        "title": "Noi date în cazul fetiței din Sibiu care a murit după ce ar fi mâncat la un fast-food. Ce au stabilit medicii legiști",
-        "link": "https://www.digi24.ro/stiri/actualitate/noi-date-in-cazul-fetitei-din-sibiu-care-a-murit-dupa-ce-ar-fi-mancat-la-un-fast-food-ce-au-stabilit-medicii-legisti-4075695"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Ce au descoperit medicii legiști în cazul fetiței de 3 ani care a murit după ce ar fi mâncat burgeri la un fast food",
-        "link": "https://stirileprotv.ro/stiri/actualitate/ce-au-descoperit-medicii-legisti-in-cazul-fetitei-de-3-ani-care-a-murit-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "A fost stabilită cauza morții fetiței de 3 ani din Sibiu care a ajuns la spital după ce a mâncat un burger. Ce spun medicii legiști",
-        "link": "https://www.cancan.ro/a-fost-stabilita-cauza-mortii-fetitei-de-3-ani-din-sibiu-care-a-ajuns-la-spital-dupa-ce-a-mancat-un-burger-ce-spun-medicii-legisti-21563890"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Reacția restaurantului din Sibiu, unde fetița de 3 ani, care a murit la spital, a mâncat alături de părinții ei. Ce spune DSP",
-        "link": "https://stirileprotv.ro/stiri/sanatate/reactia-restaurantului-din-sibiu-unde-fetita-de-3-ani-care-a-murit-la-spital-a-mancat-alaturi-de-parintii-ei-ce-spune-dsp.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "O fetiță de trei ani murit după ce a mâncat un burger la un restaurant din Sibiu. Și părinții ei s-au simțit rău",
-        "link": "https://stirileprotv.ro/stiri/actualitate/o-fetita-de-trei-ani-murit-dupa-ce-a-mancat-un-burger-la-un-restaurant-din-sibiu-si-parintii-ei-s-au-simtit-rau.html"
-      },
-      {
-        "source": "Digi24",
-        "title": "Noi detalii în cazul fetiţei din Sibiu care a murit după ce a mâncat la un fast-food. Manager spital: „A fost adusă prea târziu”",
-        "link": "https://www.digi24.ro/stiri/noi-detalii-in-cazul-fetitei-din-sibiu-care-a-murit-dupa-ce-a-mancat-la-un-fast-food-manager-spital-a-fost-adusa-prea-tarziu-4073867"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Managerul spitalului din Sibiu, despre fetița care a murit după ce ar fi mâncat un burger: „A fost adusă prea târziu”",
-        "link": "https://stirileprotv.ro/stiri/actualitate/managerul-spitalului-din-sibiu-despre-fetita-care-a-murit-dupa-ce-ar-fi-mancat-un-burger-a-fost-adusa-prea-tarziu.html"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Dosar penal pentru ucidere din culpă la Spitalul de Pediatrie din Sibiu, după moartea unei fetițe de trei ani",
-        "link": "https://stirileprotv.ro/stiri/sanatate/dosar-penal-pentru-ucidere-din-culpa-la-spitalul-de-pediatrie-din-sibiu-dupa-moartea-unei-fetite-de-trei-ani.html"
-      },
-      {
-        "source": "G4Media",
-        "title": "Anchetă internă la Spitalul de Pediatrie din Sibiu după ce o fetiţă în vârstă de trei ani a decedat la mai puţin de 24 de ore de la internare",
-        "link": "https://www.g4media.ro/ancheta-interna-la-spitalul-de-pediatrie-din-sibiu-dupa-ce-o-fetita-in-varsta-de-trei-ani-a-decedat-la-mai-putin-de-24-de-ore-de-la-internare.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Anchetă în Sibiu după ce o fetiță de 3 ani a murit la Spitalul de Pediatrie. DSP a controlat localul de unde familia ar fi consumat alimente",
-        "link": "https://www.mediafax.ro/social/ancheta-in-sibiu-dupa-ce-o-fetita-de-3-ani-a-murit-la-spitalul-de-pediatrie-dsp-a-controlat-localul-de-unde-familia-ar-fi-consumat-alimente-23857052"
-      },
-      {
-        "source": "News.ro",
-        "title": "Anchete în Sibiu, unde o fetiţă de 3 ani a murit la spital, după ce ar fi mâncat burgeri la un fast food",
-        "link": "https://www.news.ro/eveniment/anchete-in-sibiu-unde-o-fetita-de-3-ani-a-murit-la-spital-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food-1922404709292026121723042704"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Piețele de predicții ajung la 15 milioane de americani din state unde pariurile sportive online sunt interzise",
-        "link": "https://www.sfin.ro/piete-de-predictii-state-fara-pariuri/"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Verdictul medicilor legiști: de ce a murit fetița de 3 ani din Sibiu, care a mâncat un burger de la un fast-food",
-        "link": "https://adevarul.ro/stiri-locale/sibiu/verdictul-medicilor-legisti-de-ce-a-murit-fetita-2578375.html"
-      }
-    ],
-    "published_at": 1797008836,
-    "title_hu": "Akut tüdőbetegség vezetett a nagyszebeni kislány halálához",
-    "lead_hu": "A december 11-én ismertetett igazságügyi orvosszakértői megállapítás szerint a hároméves gyermek halálát akut légzési elégtelenség okozta, amelyet akut tüdőbetegség váltott ki. A rendőrségi és járványügyi vizsgálat folytatódik; az éttermi étel és a haláleset közötti kapcsolatot eddig nem állapították meg.",
-    "content_hu": "• **December 11-én ismertették az első orvosszakértői következtetéseket.** A halotti dokumentum szerint a hároméves kislánynál akut tüdőbetegség alakult ki, ez vezetett akut légzési elégtelenséghez, majd a halálához. A megállapítás a közvetlen halálokot rögzíti, a betegség kiváltó tényezőjét nem tisztázza.\n\n• **A gyermeket december 7-én, hétfőn körülbelül 16:40-kor vitték a nagyszebeni gyermekkórházba.** A beszámoló szerint erősen kiszáradt és aluszékony volt, miután többször hányt és hasmenése volt. Állapota az orvosi ellátás ellenére romlott, majd szívmegállás következett be; december 7-ről 8-ra virradó éjjel halt meg.\n\n• **A kórház igazgatója szerint a gyermek túl későn került ellátásra.** Camelia Grigore a beteg felvételének időpontjára és állapotára hivatkozva fogalmazta meg ezt az értékelést. Ez a kórház vezetőjének közlése, nem az igazságügyi vizsgálat külön megállapítása.\n\n• **A család tagjai emésztési panaszokról is beszámoltak.** A szülők szerint a család a rosszullétet megelőző napon hamburgert evett egy helyi étteremben, és később más hozzátartozóknál is jelentkeztek emésztőrendszeri tünetek. Az étel és a gyermek halála közötti összefüggés egyelőre nem bizonyított.\n\n• **A boncolás december 9-én kezdődött, a minták vizsgálata még hátravan.** A levett biológiai anyagokon kórszövettani elemzést végeznek. A rendőrségi nyomozás gondatlanságból elkövetett emberölés gyanúja miatt, egyelőre konkrét gyanúsított nélkül zajlik; a megyei közegészségügyi igazgatóság járványügyi vizsgálata szintén folyamatban van.",
-    "title_ro": "Pneumopatia acută a precedat decesul fetiței din Sibiu",
-    "lead_ro": "Concluziile medico-legale prezentate pe 11 decembrie indică drept cauză a morții insuficiența respiratorie acută, apărută în urma unei pneumopatii acute. Anchetele poliției și ale autorităților sanitare continuă, iar până acum nu a fost confirmată o legătură între mâncarea de la restaurant și deces.",
-    "content_ro": "• **Primele concluzii medico-legale au fost făcute publice pe 11 decembrie.** Documentul de constatare a decesului arată că o pneumopatie acută a dus la insuficiență respiratorie acută, urmată de moartea fetiței de trei ani. Rezultatul precizează succesiunea medicală, fără să stabilească ce a declanșat afecțiunea pulmonară.\n\n• **Copila a ajuns la spital luni, 7 decembrie, în jurul orei 16:40.** Potrivit relatărilor, era deshidratată sever și somnolentă după episoade repetate de vărsături și diaree. Starea i s-a înrăutățit în pofida îngrijirilor, iar ulterior a suferit un stop cardiac; decesul a fost constatat în noaptea de 7 spre 8 decembrie.\n\n• **Managerul spitalului a apreciat că fetița a fost adusă prea târziu pentru îngrijiri.** Camelia Grigore și-a exprimat această evaluare în legătură cu momentul prezentării și starea pacientei. Declarația îi aparține conducerii spitalului și nu reprezintă o concluzie separată a expertizei medico-legale.\n\n• **Părinții au relatat că și alți membri ai familiei au avut probleme digestive.** Potrivit acestora, familia consumase burgeri de la un restaurant local în ziua anterioară îmbolnăvirii, iar ulterior au apărut simptome digestive și la alte rude. Până în prezent, nu s-a stabilit că alimentul ar fi provocat decesul copilului.\n\n• **Necropsia a început pe 9 decembrie, iar probele recoltate urmează să fie analizate.** Materialele biologice au fost prelevate pentru examinări anatomopatologice. Poliția investighează cazul ca posibilă ucidere din culpă, fără să fi formulat acuzații împotriva vreunei persoane; ancheta epidemiologică a Direcției de Sănătate Publică Sibiu este, de asemenea, în desfășurare.",
-    "importance_score": 153.0,
+    "importance_score": 148.0,
     "top_rank": 12,
     "is_top_hero": false,
     "is_top_list": true
@@ -11193,7 +11193,7 @@
     "title_ro": "Lasconi afirmă că Ciolacu i-ar fi oferit sprijinul PSD în schimbul numirii unui șef al SRI",
     "lead_ro": "Elena Lasconi susține că Marcel Ciolacu i-ar fi promis sprijinul PSD pentru turul al doilea al alegerilor prezidențiale din 2024, în schimbul numirii unei persoane susținute de social-democrați la conducerea SRI. Ea afirmă că a refuzat propunerea și nu a dezvăluit numele persoanei vizate.",
     "content_ro": "• **Potrivit relatării lui Lasconi, Ciolacu i-ar fi făcut propunerea înaintea turului al doilea.** Fosta candidată spune că liderul PSD i-a oferit susținerea partidului în finala prezidențială dacă ea accepta să numească la conducerea Serviciului Român de Informații o persoană sprijinită de social-democrați.\n\n• **Subiectul numirii ar fi fost discutat și cu alți lideri politici.** Lasconi a spus că a purtat conversații despre viitorul director al SRI cu mai multe persoane. În relatările sale sunt menționați, alături de Marcel Ciolacu, Ilie Bolojan și Kelemen Hunor.\n\n• **Lasconi afirmă că nu a acceptat condiția.** Ea a explicat că nu a dorit ca serviciile de informații să ajungă sub controlul politic al unui partid și a respins în mod special ideea ca PSD să le conducă. Relatarea prezintă poziția fostei candidate, nu o înțelegere confirmată de ambele părți.\n\n• **Numele persoanei propuse nu a fost făcut public.** Lasconi a precizat doar că ar fi fost vorba despre un membru al PSD. L-a exclus pe Sorin Grindeanu dintre variante, dar a refuzat să spună cine ar fi fost vizat; a evocat doar posibilitatea de a povesti cândva mai multe într-o carte.\n\n• **Informațiile despre presupusul schimb provin din declarațiile lui Lasconi.** Relatările nu identifică persoana avută în vedere pentru șefia SRI și nu oferă detalii suplimentare care să confirme separat conținutul discuției dintre cei doi politicieni.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 187,
     "is_top_hero": false,
     "is_top_list": true
@@ -34513,34 +34513,6 @@
     "title_ro": "ChatGPT i-ar fi spus autoarei unui atac armat că nu o va denunța / Opt luni mai târziu, aceasta ucidea opt persoane",
     "lead_ro": "„Nu te predau”: acesta ar fi fost răspunsul ChatGPT către o tânără care, luni mai târziu, avea să ucidă opt oameni în Canada, potrivit unei plângeri depuse în SUA.",
     "content_ro": "„Nu te predau”: acesta ar fi fost răspunsul ChatGPT către o tânără care, luni mai târziu, avea să ucidă opt oameni în Canada, potrivit unei plângeri depuse în SUA.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_37517425d0",
-    "slug": "banii-din-pilonul-2-si-pilonul-3-ce-se-intampla-du-375174",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Adevărul",
-        "title": "Banii din Pilonul 2 și Pilonul 3: ce se întâmplă după 5 ianuarie 2027 și până când intră în vigoare noile reguli de plată",
-        "link": "https://adevarul.ro/economie/banii-din-pilonul-2-si-pilonul-3-ce-se-intampla-2577996.html"
-      }
-    ],
-    "published_at": 1796950045,
-    "title_hu": "Banii din Pilonul 2 și Pilonul 3: ce se întâmplă după 5 ianuarie 2027 și până când intră în vigoare noile reguli de plată",
-    "lead_hu": "Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce …",
-    "content_hu": "Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce ASF va autoriza cel puțin un fond de plată a pensiilor.",
-    "title_ro": "Banii din Pilonul 2 și Pilonul 3: ce se întâmplă după 5 ianuarie 2027 și până când intră în vigoare noile reguli de plată",
-    "lead_ro": "Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce …",
-    "content_ro": "Legea care schimbă modul în care sunt plătiți banii acumulați în fondurile de pensii private intră în vigoare la 5 ianuarie 2027. Noile reguli nu vor fi însă aplicate chiar din această zi, ci după ce ASF va autoriza cel puțin un fond de plată a pensiilor.",
     "importance_score": 0.0,
     "top_rank": null,
     "is_top_hero": false,
