@@ -2274,6 +2274,79 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_1116307921",
+    "slug": "halalos-baleset-trtent-a-suceava-fele-vezeto-dn17-es-uton-111630",
+    "tags": [
+      "suceava",
+      "scheia",
+      "accident",
+      "dn17",
+      "siguranta-rutiera"
+    ],
+    "fingerprint": "48fbbc6dc65d6f6e1b4d55ac7c98b7fe",
+    "synth_links": [
+      "https://adevarul.ro/stiri-interne/evenimente/tragedie-cumplita-in-suceava-masina-transformata-2578611.html",
+      "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-murit-carbonizat-in-suceava-masina-in-care-se-afla-s-a-izbit-de-un-sens-giratoriu-si-a-luat-foc.html",
+      "https://www.cancan.ro/accident-mortal-in-suceava-un-sofer-a-murit-dupa-ce-masina-s-a-izbit-de-zidul-unui-sens-giratoriu-si-a-luat-foc-21564428",
+      "https://www.digi24.ro/stiri/actualitate/evenimente/un-barbat-a-murit-dupa-ce-s-a-izbit-cu-masina-de-o-amenajare-rutiera-aflata-intre-dn17-si-soseaua-de-centura-a-sucevei-4077077",
+      "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-1922401812252026122323051252",
+      "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-foto-1922401812002026122323051252",
+      "https://www.news.ro/eveniment/suceava-barbat-carbonizat-dupa-ce-masina-in-care-se-afla-s-a-izbit-violent-de-un-sens-giratoriu-si-a-luat-foc-1922403412032026122023051010"
+    ],
+    "category": "Általános",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 7,
+    "sources": [
+      {
+        "source": "News.ro",
+        "title": "Suceava: Bărbat carbonizat după ce maşina în care se afla s-a izbit violent de un sens giratoriu şi a luat foc",
+        "link": "https://www.news.ro/eveniment/suceava-barbat-carbonizat-dupa-ce-masina-in-care-se-afla-s-a-izbit-violent-de-un-sens-giratoriu-si-a-luat-foc-1922403412032026122023051010"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Un bărbat a murit carbonizat, în Suceava. Mașina în care se afla s-a izbit de un sens giratoriu și a luat foc",
+        "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-murit-carbonizat-in-suceava-masina-in-care-se-afla-s-a-izbit-de-un-sens-giratoriu-si-a-luat-foc.html"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Tragedie cumplită în Suceava. Mașină transformată în torță după impactul cu „Zidul Morții” din sensul giratoriu. Șoferul, găsit carbonizat",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/tragedie-cumplita-in-suceava-masina-transformata-2578611.html"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Accident mortal în Suceava. Un șofer a murit după ce mașina s-a izbit de zidul unui sens giratoriu și a luat foc",
+        "link": "https://www.cancan.ro/accident-mortal-in-suceava-un-sofer-a-murit-dupa-ce-masina-s-a-izbit-de-zidul-unui-sens-giratoriu-si-a-luat-foc-21564428"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accident la intrarea în municipiul Suceava. Un vehicul s-a ciocnit frontal cu amenajarea rutieră dintre DN17 şi şoseaua de centură şi a luat foc, şoferul decedând",
+        "link": "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-1922401812252026122323051252"
+      },
+      {
+        "source": "News.ro",
+        "title": "Accident la intrarea în municipiul Suceava. Un vehicul s-a ciocnit frontal cu amenajarea rutieră dintre DN17 şi şoseaua de centură şi a luat foc, şoferul decedând - FOTO",
+        "link": "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-foto-1922401812002026122323051252"
+      },
+      {
+        "source": "Digi24",
+        "title": "Un bărbat a murit după ce s-a izbit cu mașina de o amenajare rutieră aflată între DN17 și șoseaua de centură a Sucevei",
+        "link": "https://www.digi24.ro/stiri/actualitate/evenimente/un-barbat-a-murit-dupa-ce-s-a-izbit-cu-masina-de-o-amenajare-rutiera-aflata-intre-dn17-si-soseaua-de-centura-a-sucevei-4077077"
+      }
+    ],
+    "published_at": 1797115618,
+    "title_hu": "Halálos baleset történt a Suceava felé vezető DN17-es úton",
+    "lead_hu": "Szombat este egy autó a DN17 és a suceavai körgyűrű közötti útépítménynek ütközött, majd kigyulladt. A jármű egyedül utazó vezetője meghalt; a rendőrség előzetes megállapításai szerint a sebesség is szerepet játszhatott a balesetben.",
+    "content_hu": "• **A baleset helye és időpontja:** Szombaton 19:55-kor érkezett bejelentés a 112-es segélyhívóra egy e-Call rendszeren keresztül. A karambol a DN17-es úton, Suceava bejáratánál, a település és a körgyűrű közötti útépítménynél történt, Șcheia térségében.\n\n• **Az autó Gura Humorului felől tartott Suceava irányába:** A rendőrség előzetes vizsgálata szerint a jármű a DN17 és a körgyűrű csatlakozásánál frontálisan az út menti szerkezetnek ütközött, ezt követően kigyulladt. A helyszínt a helyiek a „Halál fala” néven is emlegetik.\n\n• **A sofőr egyedül volt az autóban, és életét vesztette:** A tüzet eloltó mentők a kiégett járműben találták meg a vezető holttestét. A rendőrségi ellenőrzések alapján az áldozat egy 25 éves, Marginea községből származó férfi lehet; személyazonosságának megerősítéséhez genetikai vizsgálatokat is végeznek.\n\n• **A sebesség szerepét is vizsgálják:** A hatóságok eddigi ellenőrzése szerint a megengedettnél nagyobb sebesség hozzájárulhatott az ütközéshez. Ez egyelőre előzetes megállapítás, a baleset pontos körülményeit továbbra is vizsgálják.\n\n• **Büntetőeljárás indult az ügyben:** A helyszínre két tűzoltóautó, műszaki mentőjármű, mobil intenzív terápiás SMURD-egység és két mentőszolgálati egység érkezett. A halált okozó gondatlan cselekmény gyanúja miatt büntetőügyet nyitottak; a nyomozás lezárása után az illetékes ügyészség dönt a további eljárásról.",
+    "title_ro": "Accident mortal pe DN17, la intrarea în Suceava",
+    "lead_ro": "Sâmbătă seară, o mașină a lovit amenajarea rutieră dintre DN17 și șoseaua de centură a Sucevei, apoi a luat foc. Șoferul, care se afla singur în autoturism, a murit; verificările preliminare ale poliției indică și viteza excesivă printre posibilele cauze.",
+    "content_ro": "• **Locul și ora accidentului:** Sâmbătă, la ora 19:55, serviciul 112 a primit o alertă prin sistemul e-Call. Coliziunea s-a produs pe DN17, la intrarea în Suceava, în zona amenajării rutiere dintre șoseaua națională și centură, în apropiere de Șcheia.\n\n• **Autoturismul se deplasa dinspre Gura Humorului spre Suceava:** Potrivit verificărilor preliminare ale poliției, mașina a lovit frontal amenajarea de la legătura dintre DN17 și șoseaua de centură, după care a izbucnit un incendiu. Localnicii numesc zona „Zidul morții”.\n\n• **Șoferul era singur în mașină și a murit:** După stingerea incendiului, salvatorii au găsit trupul conducătorului auto în vehiculul ars. Conform informațiilor preliminare ale poliției, victima ar fi un bărbat de 25 de ani din comuna Marginea; pentru confirmarea identității sunt prevăzute și expertize genetice.\n\n• **Poliția verifică rolul vitezei:** Primele constatări indică faptul că deplasarea cu viteză excesivă ar fi putut contribui la producerea impactului. Această concluzie este preliminară, iar circumstanțele exacte sunt încă cercetate.\n\n• **A fost deschis un dosar penal:** La intervenție au participat două autospeciale de pompieri, un vehicul de descarcerare, o ambulanță SMURD de terapie intensivă mobilă și două echipaje ale Serviciului de Ambulanță Județean. Cercetările vizează uciderea din culpă, iar după încheierea verificărilor, unitatea de parchet competentă va decide soluția procedurală.",
+    "importance_score": 90.0,
+    "top_rank": 16,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_f19824c7c0",
     "slug": "romania-1747-milliard-eurora-szamithat-a-pnrr-bol-f19824",
     "tags": [
@@ -2351,79 +2424,6 @@
     "title_ro": "România ar urma să încaseze 17,47 miliarde de euro prin PNRR",
     "lead_ro": "Evaluarea Comisiei Europene indică faptul că România ar putea primi 86,88% din alocarea finală de 20,11 miliarde de euro prin PNRR. Pentru clarificarea plăților suspendate, în valoare de 2,17 miliarde de euro, autoritățile au la dispoziție două luni; pierderea a 257 de milioane legate de legea salarizării este considerată sigură.",
     "content_ro": "• **România ar putea încasa 86,88% din alocarea finală.** Potrivit evaluării comunicate de Comisia Europeană, suma totală aferentă PNRR ar urma să fie de 17,47 miliarde de euro, dintr-un buget final de 20,11 miliarde. Plata de 4,26 miliarde de euro, estimată pentru decembrie, ar contribui la atingerea acestui total.\n\n• **Din cele 179 de jaloane și ținte, 150 au fost evaluate pozitiv.** Alte 29 nu au primit o confirmare completă, iar plata a 2,17 miliarde de euro a fost suspendată până la clarificarea situației. Suspendarea nu echivalează, în acest stadiu, cu o reducere definitivă a finanțării.\n\n• **Autoritățile române au două luni pentru a transmite explicații și documente.** Acestea pot răspunde constatărilor Comisiei și pot solicita deblocarea sumelor reținute. Îndeplinirea parțială a unor angajamente nu garantează, prin ea însăși, plata integrală.\n\n• **Pierderea a 257 de milioane de euro privind legea salarizării este considerată certă.** Jalonul vizat privește reforma salarizării personalului din sectorul public. Pentru alte angajamente neîndeplinite, inclusiv unele referitoare la conducerea companiilor de stat, continuă demersurile de clarificare.\n\n• **Alocarea finală a fost stabilită după mai multe revizuiri ale planului.** România avea inițial, în 2021, aproximativ 29,2 miliarde de euro, iar PNRR a fost renegociat în 2023, 2025 și 2026. Din actualul buget de 20,11 miliarde, circa 13,57 miliarde reprezintă granturi nerambursabile, iar aproximativ 6,54 miliarde sunt împrumuturi.",
-    "importance_score": 93.0,
-    "top_rank": 16,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_1116307921",
-    "slug": "halalos-baleset-trtent-a-suceava-fele-vezeto-dn17-es-uton-111630",
-    "tags": [
-      "suceava",
-      "scheia",
-      "accident",
-      "dn17",
-      "siguranta-rutiera"
-    ],
-    "fingerprint": "48fbbc6dc65d6f6e1b4d55ac7c98b7fe",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/tragedie-cumplita-in-suceava-masina-transformata-2578611.html",
-      "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-murit-carbonizat-in-suceava-masina-in-care-se-afla-s-a-izbit-de-un-sens-giratoriu-si-a-luat-foc.html",
-      "https://www.cancan.ro/accident-mortal-in-suceava-un-sofer-a-murit-dupa-ce-masina-s-a-izbit-de-zidul-unui-sens-giratoriu-si-a-luat-foc-21564428",
-      "https://www.digi24.ro/stiri/actualitate/evenimente/un-barbat-a-murit-dupa-ce-s-a-izbit-cu-masina-de-o-amenajare-rutiera-aflata-intre-dn17-si-soseaua-de-centura-a-sucevei-4077077",
-      "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-1922401812252026122323051252",
-      "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-foto-1922401812002026122323051252",
-      "https://www.news.ro/eveniment/suceava-barbat-carbonizat-dupa-ce-masina-in-care-se-afla-s-a-izbit-violent-de-un-sens-giratoriu-si-a-luat-foc-1922403412032026122023051010"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 7,
-    "sources": [
-      {
-        "source": "News.ro",
-        "title": "Suceava: Bărbat carbonizat după ce maşina în care se afla s-a izbit violent de un sens giratoriu şi a luat foc",
-        "link": "https://www.news.ro/eveniment/suceava-barbat-carbonizat-dupa-ce-masina-in-care-se-afla-s-a-izbit-violent-de-un-sens-giratoriu-si-a-luat-foc-1922403412032026122023051010"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Un bărbat a murit carbonizat, în Suceava. Mașina în care se afla s-a izbit de un sens giratoriu și a luat foc",
-        "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-murit-carbonizat-in-suceava-masina-in-care-se-afla-s-a-izbit-de-un-sens-giratoriu-si-a-luat-foc.html"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Tragedie cumplită în Suceava. Mașină transformată în torță după impactul cu „Zidul Morții” din sensul giratoriu. Șoferul, găsit carbonizat",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/tragedie-cumplita-in-suceava-masina-transformata-2578611.html"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Accident mortal în Suceava. Un șofer a murit după ce mașina s-a izbit de zidul unui sens giratoriu și a luat foc",
-        "link": "https://www.cancan.ro/accident-mortal-in-suceava-un-sofer-a-murit-dupa-ce-masina-s-a-izbit-de-zidul-unui-sens-giratoriu-si-a-luat-foc-21564428"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accident la intrarea în municipiul Suceava. Un vehicul s-a ciocnit frontal cu amenajarea rutieră dintre DN17 şi şoseaua de centură şi a luat foc, şoferul decedând",
-        "link": "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-1922401812252026122323051252"
-      },
-      {
-        "source": "News.ro",
-        "title": "Accident la intrarea în municipiul Suceava. Un vehicul s-a ciocnit frontal cu amenajarea rutieră dintre DN17 şi şoseaua de centură şi a luat foc, şoferul decedând - FOTO",
-        "link": "https://www.news.ro/eveniment/accident-la-intrarea-in-municipiul-suceava-un-vehicul-s-a-ciocnit-frontal-cu-amenajarea-rutiera-dintre-dn17-si-soseaua-de-centura-si-a-luat-foc-soferul-decedand-foto-1922401812002026122323051252"
-      },
-      {
-        "source": "Digi24",
-        "title": "Un bărbat a murit după ce s-a izbit cu mașina de o amenajare rutieră aflată între DN17 și șoseaua de centură a Sucevei",
-        "link": "https://www.digi24.ro/stiri/actualitate/evenimente/un-barbat-a-murit-dupa-ce-s-a-izbit-cu-masina-de-o-amenajare-rutiera-aflata-intre-dn17-si-soseaua-de-centura-a-sucevei-4077077"
-      }
-    ],
-    "published_at": 1797115618,
-    "title_hu": "Halálos baleset történt a Suceava felé vezető DN17-es úton",
-    "lead_hu": "Szombat este egy autó a DN17 és a suceavai körgyűrű közötti útépítménynek ütközött, majd kigyulladt. A jármű egyedül utazó vezetője meghalt; a rendőrség előzetes megállapításai szerint a sebesség is szerepet játszhatott a balesetben.",
-    "content_hu": "• **A baleset helye és időpontja:** Szombaton 19:55-kor érkezett bejelentés a 112-es segélyhívóra egy e-Call rendszeren keresztül. A karambol a DN17-es úton, Suceava bejáratánál, a település és a körgyűrű közötti útépítménynél történt, Șcheia térségében.\n\n• **Az autó Gura Humorului felől tartott Suceava irányába:** A rendőrség előzetes vizsgálata szerint a jármű a DN17 és a körgyűrű csatlakozásánál frontálisan az út menti szerkezetnek ütközött, ezt követően kigyulladt. A helyszínt a helyiek a „Halál fala” néven is emlegetik.\n\n• **A sofőr egyedül volt az autóban, és életét vesztette:** A tüzet eloltó mentők a kiégett járműben találták meg a vezető holttestét. A rendőrségi ellenőrzések alapján az áldozat egy 25 éves, Marginea községből származó férfi lehet; személyazonosságának megerősítéséhez genetikai vizsgálatokat is végeznek.\n\n• **A sebesség szerepét is vizsgálják:** A hatóságok eddigi ellenőrzése szerint a megengedettnél nagyobb sebesség hozzájárulhatott az ütközéshez. Ez egyelőre előzetes megállapítás, a baleset pontos körülményeit továbbra is vizsgálják.\n\n• **Büntetőeljárás indult az ügyben:** A helyszínre két tűzoltóautó, műszaki mentőjármű, mobil intenzív terápiás SMURD-egység és két mentőszolgálati egység érkezett. A halált okozó gondatlan cselekmény gyanúja miatt büntetőügyet nyitottak; a nyomozás lezárása után az illetékes ügyészség dönt a további eljárásról.",
-    "title_ro": "Accident mortal pe DN17, la intrarea în Suceava",
-    "lead_ro": "Sâmbătă seară, o mașină a lovit amenajarea rutieră dintre DN17 și șoseaua de centură a Sucevei, apoi a luat foc. Șoferul, care se afla singur în autoturism, a murit; verificările preliminare ale poliției indică și viteza excesivă printre posibilele cauze.",
-    "content_ro": "• **Locul și ora accidentului:** Sâmbătă, la ora 19:55, serviciul 112 a primit o alertă prin sistemul e-Call. Coliziunea s-a produs pe DN17, la intrarea în Suceava, în zona amenajării rutiere dintre șoseaua națională și centură, în apropiere de Șcheia.\n\n• **Autoturismul se deplasa dinspre Gura Humorului spre Suceava:** Potrivit verificărilor preliminare ale poliției, mașina a lovit frontal amenajarea de la legătura dintre DN17 și șoseaua de centură, după care a izbucnit un incendiu. Localnicii numesc zona „Zidul morții”.\n\n• **Șoferul era singur în mașină și a murit:** După stingerea incendiului, salvatorii au găsit trupul conducătorului auto în vehiculul ars. Conform informațiilor preliminare ale poliției, victima ar fi un bărbat de 25 de ani din comuna Marginea; pentru confirmarea identității sunt prevăzute și expertize genetice.\n\n• **Poliția verifică rolul vitezei:** Primele constatări indică faptul că deplasarea cu viteză excesivă ar fi putut contribui la producerea impactului. Această concluzie este preliminară, iar circumstanțele exacte sunt încă cercetate.\n\n• **A fost deschis un dosar penal:** La intervenție au participat două autospeciale de pompieri, un vehicul de descarcerare, o ambulanță SMURD de terapie intensivă mobilă și două echipaje ale Serviciului de Ambulanță Județean. Cercetările vizează uciderea din culpă, iar după încheierea verificărilor, unitatea de parchet competentă va decide soluția procedurală.",
     "importance_score": 90.0,
     "top_rank": 17,
     "is_top_hero": false,
@@ -5848,39 +5848,6 @@
     "is_top_list": true
   },
   {
-    "group_id": "group_c0f79f72a1",
-    "slug": "povestea-de-familie-care-spune-totul-despre-ducu-b-c0f79f",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "is_synthesized": false,
-    "sources_count": 2,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Povestea de familie care spune totul despre Ducu Bertzi! Cum a primit-o pe Maura în viața lui și a adoptat-o",
-        "link": "https://www.cancan.ro/povestea-de-familie-care-spune-totul-despre-ducu-bertzi-cum-a-primit-o-pe-maura-in-viata-lui-si-a-adoptat-o-21564376"
-      },
-      {
-        "source": "Cancan.ro",
-        "title": "Cine sunt moștenitorii lui Ducu Bertzi? Pe Maura a adoptat-o când avea doar 3 ani",
-        "link": "https://www.cancan.ro/cine-sunt-mostenitorii-lui-ducu-bertzi-pe-maura-a-adoptat-o-cand-avea-doar-3-ani-21564059"
-      }
-    ],
-    "published_at": 1797099827,
-    "title_hu": "Povestea de familie care spune totul despre Ducu Bertzi! Cum a primit-o pe Maura în viața lui și a adoptat-o",
-    "lead_hu": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, so…",
-    "content_hu": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, soț, frate și bunic, dedicat în totalitate familie sale. Ducu Bertzi s-a căsătorit cu Theodora, soția sa, în urmă […]",
-    "title_ro": "Povestea de familie care spune totul despre Ducu Bertzi! Cum a primit-o pe Maura în viața lui și a adoptat-o",
-    "lead_ro": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, so…",
-    "content_ro": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, soț, frate și bunic, dedicat în totalitate familie sale. Ducu Bertzi s-a căsătorit cu Theodora, soția sa, în urmă […]",
-    "importance_score": 28.0,
-    "top_rank": 83,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
     "group_id": "group_f1f52748d1",
     "slug": "galati-barbat-ranit-grav-intr-un-incendiu-care-i-a-f1f527",
     "tags": [
@@ -5909,7 +5876,7 @@
     "lead_ro": "Un bărbat din judeţul Galaţi a fost grav rănit, sâmbătă după amiază, într-un incendiu care a cuprins o locuinţă din localitatea Bereşti Meria. Pompierii care au stins focul au stabilit că, cel mai pro…",
     "content_ro": "Un bărbat din judeţul Galaţi a fost grav rănit, sâmbătă după amiază, într-un incendiu care a cuprins o locuinţă din localitatea Bereşti Meria. Pompierii care au stins focul au stabilit că, cel mai probabil, acesta a fost provocat de o ţigară uitată aprinsă.",
     "importance_score": 28.0,
-    "top_rank": 84,
+    "top_rank": 83,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5951,7 +5918,7 @@
     "lead_ro": "Un proiect de ordonanță prevede majorarea valorii voucherelor acordate angajaților din sectorul public, de la 800 la 1.235 de lei, începând cu 1 ianuarie. Și plafonul salarial net pentru eligibilitate ar putea urca la 6.500 de lei, însă măsurile sunt încă propuse, iar impactul bugetar nu a fost estimat.",
     "content_ro": "• **Proiectul ar ridica valoarea voucherului la 1.235 de lei de la 1 ianuarie.** Față de suma actuală de 800 de lei, beneficiarii eligibili ar primi cu 435 de lei mai mult. Modificarea apare într-o ordonanță guvernamentală aflată în stadiul de propunere, astfel că aplicarea ei depinde de adoptare.\n\n• **Limita de venit net pentru acordarea beneficiului ar putea crește de la 6.000 la 6.500 de lei.** Dacă noul prag va fi aprobat, accesul la vouchere s-ar putea extinde la angajați publici care depășesc plafonul actual, dar au venituri sub cel propus. Măsura ar urma să se aplice până la sfârșitul anului 2029.\n\n• **Executivul leagă majorarea de sprijinirea turismului din România.** Potrivit justificării prezentate, sectorul a pierdut clienți. Cheltuielile statului ar crește, însă documentul nu conține o evaluare cifrică a efectului bugetar al schimbării.\n\n• **În 2025, valoarea voucherelor a fost redusă de la 1.600 la 800 de lei.** Scăderea a făcut parte din măsurile de austeritate. Noua propunere ar inversa parțial acea reducere și ar putea include mai mulți angajați prin ridicarea plafonului de venit.",
     "importance_score": 28.0,
-    "top_rank": 85,
+    "top_rank": 84,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -5993,7 +5960,7 @@
     "lead_ro": "Sâmbătă, o mașină a ieșit de pe carosabil și a ajuns într-un șanț pe DN 2B, între Buzău și Brăila, în zona localității Gălbinași. Șoferul a murit, iar circulația a fost dirijată în timpul intervenției.",
     "content_ro": "• **Un accident mortal s-a produs sâmbătă pe DN 2B**, pe tronsonul dintre Buzău și Brăila, în apropierea localității Gălbinași din județul Buzău. Potrivit informațiilor transmise de poliția rutieră, un autoturism a ieșit de pe șosea și a ajuns în șanțul de pe marginea drumului.\n\n• **Conducătorul autoturismului a murit în urma incidentului.** Poliția Română a anunțat că șoferul a fost declarat decedat. Informațiile disponibile nu precizează motivul pentru care mașina a părăsit carosabilul și nici nu menționează alte persoane implicate.\n\n• **Circulația pe lângă locul accidentului s-a desfășurat sub dirijarea polițiștilor.** Centrul INFOTRAFIC a informat că traficul a fost gestionat de autorități cât timp s-au desfășurat operațiunile la fața locului. Șoferii care traversau zona trebuiau să respecte indicațiile primite.\n\n• **Reluarea circulației în condiții obișnuite era estimată după ora 18:30.** Acesta a fost un termen orientativ, iar informarea nu a oferit o confirmare ulterioară privind momentul exact în care s-a încheiat dirijarea traficului. Accidentul a afectat sectorul DN 2B din apropierea localității Gălbinași.",
     "importance_score": 28.0,
-    "top_rank": 86,
+    "top_rank": 85,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6036,7 +6003,7 @@
     "lead_ro": "Congresul american a aprobat o finanțare temporară, înlăturând riscul imediat al suspendării activității instituțiilor federale. Măsura acoperă majoritatea agențiilor până la 19 martie, dar negocierile pentru bugetul anual și confruntările politice sunt așteptate să continue.",
     "content_ro": "• **Congresul a votat soluția temporară înainte să expire finanțarea existentă.** După aprobarea Camerei Reprezentanților, Senatul, aflat încă sub control republican, a adoptat proiectul vineri seara, cu 82 de voturi pentru și 14 împotrivă. Donald Trump urma să îl semneze înainte de miezul nopții.\n\n• **Cea mai mare parte a instituțiilor federale primește fonduri până la 19 martie.** Alocări pentru întregul an au fost stabilite doar pentru câteva domenii, între care activitatea legislativă, construcțiile militare și serviciile destinate veteranilor. Prin urmare, bugetul anual nu este încă rezolvat în ansamblu.\n\n• **Un blocaj ar fi putut afecta serviciile publice și deplasările din perioada sărbătorilor.** Printre angajații expuși riscului de întrerupere a activității se numărau controlorii de trafic aerian și personalul aeroporturilor. În situații anterioare, lipsa de personal a contribuit la anularea unui număr mare de zboruri.\n\n• **Negocierile au inclus și propuneri legate de apărare, agricultură și informații.** John Thune, liderul republicanilor din Senat, a încercat să adauge legislația privind autorizarea apărării, fonduri suplimentare pentru Pentagon, ajutoare pentru fermieri și prelungirea unui program de supraveghere în scop informativ. Varianta care cuprindea aceste elemente a fost respinsă miercuri.\n\n• **Acordul nu încheie disputa privind finanțarea guvernului.** În anul următor, democrații urmează să preia majoritatea în Congres și să negocieze din opoziție cu administrația președintelui Donald Trump. Părțile ar putea reveni la confruntări privind prioritățile bugetare și alocările pentru instituțiile federale.",
     "importance_score": 28.0,
-    "top_rank": 87,
+    "top_rank": 86,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6078,7 +6045,7 @@
     "lead_ro": "O curte federală de apel din SUA a împiedicat administrația Trump să îl sancționeze pe senatorul democrat Mark Kelly. Acesta le-a transmis militarilor că trebuie să refuze ordinele ilegale.",
     "content_ro": "• **Instanța a suspendat deocamdată măsurile împotriva lui Kelly:** vineri, curtea federală de apel a menținut o hotărâre anterioară care oprește Departamentul Apărării să îl sancționeze ori să îl retrogradeze pe senator. Completul de trei judecători a decis cu două voturi la unu.\n\n• **Cazul a pornit de la mesajele publice ale lui Kelly:** senator democrat, fost astronaut și ofițer în rezervă al Marinei, acesta a apărut într-un videoclip în care le-a reamintit militarilor că pot refuza ordine contrare legii. Pentagonul a inițiat proceduri împotriva sa în urma declarațiilor.\n\n• **Kelly a invocat dreptul la exprimare în acțiunea depusă în instanță:** în ianuarie, el l-a dat în judecată pe secretarul apărării, Pete Hegseth, la o instanță federală din Washington. Senatorul a susținut că demersurile Pentagonului contravin garanțiilor prevăzute de Primul Amendament al Constituției SUA.\n\n• **Judecătorii majoritari au apreciat că sancționarea ar putea încălca protecția constituțională:** hotărârea menține blocarea măsurilor contestate, fără a încheia definitiv disputa. Astfel, administrația nu îl poate sancționa pe Kelly în baza procedurilor aflate în litigiu.\n\n• **Opinia instanței a fost împărțită, iar Departamentul Justiției a criticat rezultatul:** judecătoarea care a formulat opinia separată a susținut că autoritățile pot sancționa militarii care încurajează nesupunerea subordonaților. Ministerul a avertizat că hotărârea poate afecta ordinea și disciplina în armată.",
     "importance_score": 28.0,
-    "top_rank": 88,
+    "top_rank": 87,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6111,7 +6078,7 @@
     "lead_ro": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma eveniment…",
     "content_ro": "Un incendiu a izbucnit, sâmbătă, într-un campus al Universităţii din Suceava, situat în localitatea Moara. Autorităţile informează că nu există date potrivit cărora ar exista victime în urma evenimentului.",
     "importance_score": 25.0,
-    "top_rank": 89,
+    "top_rank": 88,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6153,7 +6120,7 @@
     "lead_ro": "Sâmbătă dimineață, o locuință din Szaszcsavas, județul Mureș, a fost cuprinsă de flăcări. Pompierii au găsit în casă trupul unui bărbat de 72 de ani, iar cauza incendiului nu a fost comunicată.",
     "content_ro": "• **Un incendiu a izbucnit sâmbătă dimineață într-o locuință din Szaszcsavas**, localitate care aparține comunei Mikefalău din județul Mureș. La intervenție au fost trimiși pompierii din Târnăveni.\n\n• **În interiorul casei a fost găsit trupul unui bărbat în vârstă de 72 de ani.** Potrivit informațiilor publicate, acesta suferise arsuri atât de grave, încât viața nu i-a mai putut fi salvată.\n\n• **La fața locului au ajuns două autospeciale de pompieri și o unitate SMURD.** Echipajele au intervenit pentru gestionarea incendiului și acordarea sprijinului necesar.\n\n• **Flăcările au afectat o suprafață de aproximativ 50 de metri pătrați.** Incendiul a fost localizat și ținut sub control, însă operațiunile de stingere continuau la momentul comunicării informațiilor.\n\n• **Cauza izbucnirii incendiului nu a fost precizată.** Informațiile disponibile nu oferă detalii despre împrejurările în care locuința a luat foc.",
     "importance_score": 25.0,
-    "top_rank": 90,
+    "top_rank": 89,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -6196,6 +6163,39 @@
     "lead_ro": "Tom Brown, cofondator al Anthropic, a anunțat că va oferi acțiuni din portofoliul personal copiilor din Statele Unite născuți între 2022 și 2026, prin conturile Trump Accounts. La cotația din ziua anunțului, donația este evaluată la aproximativ 2,4 miliarde de dolari.",
     "content_ro": "• **Tom Brown intenționează să ofere acțiuni Anthropic unui număr de aproape 20 de milioane de copii.** Cofondatorul companiei a făcut anunțul vineri, precizând că va folosi participația sa personală, iar acțiunile vor fi alocate prin conturile Trump Accounts.\n\n• **Beneficiarii vizați sunt copiii născuți în perioada 2022–2026.** Potrivit planului prezentat de Brown, fiecăruia îi va reveni câte o acțiune, depusă în contul de investiții deschis pe numele său.\n\n• **Valoarea estimată a transferului este de circa 2,4 miliarde de dolari.** Calculul se bazează pe prețul de vineri al unei acțiuni Anthropic, de 119,76 dolari. Scott Bessent, secretarul Trezoreriei SUA, anticipase încă din 20 noiembrie că un cofondator al companiei va contribui substanțial la program.\n\n• **Printre susținătorii cunoscuți ai inițiativei se află și lideri din mediul de afaceri.** Lista include SpaceX, prin directorul general Elon Musk și directoarea operațională Gwynne Shotwell, precum și pe Frank Bisignano, șeful administrației fiscale americane, IRS.\n\n• **Brown a fost implicat și în dialogul dintre Anthropic și administrația Trump.** Compania a avut divergențe publice cu departamentele Apărării și Comerțului în privința modelelor sale de inteligență artificială. Conform publicației Wired, Brown a coordonat discuțiile cu Departamentul Comerțului pentru eliminarea restricțiilor la export aplicate pentru două modele avansate, preluând această responsabilitate de la directorul general Dario Amodei.",
     "importance_score": 25.0,
+    "top_rank": 90,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
+    "group_id": "group_c0f79f72a1",
+    "slug": "povestea-de-familie-care-spune-totul-despre-ducu-b-c0f79f",
+    "tags": [
+      "bulvar"
+    ],
+    "category": "Bulvár",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Cancan.ro",
+        "title": "Povestea de familie care spune totul despre Ducu Bertzi! Cum a primit-o pe Maura în viața lui și a adoptat-o",
+        "link": "https://www.cancan.ro/povestea-de-familie-care-spune-totul-despre-ducu-bertzi-cum-a-primit-o-pe-maura-in-viata-lui-si-a-adoptat-o-21564376"
+      },
+      {
+        "source": "Cancan.ro",
+        "title": "Cine sunt moștenitorii lui Ducu Bertzi? Pe Maura a adoptat-o când avea doar 3 ani",
+        "link": "https://www.cancan.ro/cine-sunt-mostenitorii-lui-ducu-bertzi-pe-maura-a-adoptat-o-cand-avea-doar-3-ani-21564059"
+      }
+    ],
+    "published_at": 1797099827,
+    "title_hu": "Povestea de familie care spune totul despre Ducu Bertzi! Cum a primit-o pe Maura în viața lui și a adoptat-o",
+    "lead_hu": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, so…",
+    "content_hu": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, soț, frate și bunic, dedicat în totalitate familie sale. Ducu Bertzi s-a căsătorit cu Theodora, soția sa, în urmă […]",
+    "title_ro": "Povestea de familie care spune totul despre Ducu Bertzi! Cum a primit-o pe Maura în viața lui și a adoptat-o",
+    "lead_ro": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, so…",
+    "content_ro": "Ducu Bertzi a murit sâmbătă, 12 decembrie, la vârsta de 71 de ani. În spatele artistului iubit de generații întregi, fanii au avut rareori ocazia să afle povestea de viață a celui care a fost tată, soț, frate și bunic, dedicat în totalitate familie sale. Ducu Bertzi s-a căsătorit cu Theodora, soția sa, în urmă […]",
+    "importance_score": 23.0,
     "top_rank": 91,
     "is_top_hero": false,
     "is_top_list": true
@@ -7959,6 +7959,35 @@
     "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_9b19c428f6",
+    "slug": "zelenski-la-sky-news-nu-stiu-de-ce-presedintele-trump-are-incredere-in-putin-chi-9b19c4",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/8168711-hepta_mediafax_foto-dpa_hepta-1-1024x683.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "Zelenski la Sky News: „Nu știu de ce președintele Trump are încredere în Putin. Chiar nu știu”",
+        "link": "https://www.mediafax.ro/externe/zelenski-la-sky-news-nu-stiu-de-ce-presedintele-trump-are-incredere-in-putin-chiar-nu-stiu-23859032"
+      }
+    ],
+    "published_at": 1797121557,
+    "title_hu": "Zelenski la Sky News: „Nu știu de ce președintele Trump are încredere în Putin. Chiar nu știu”",
+    "lead_hu": "Președintele ucrainean Volodimir Zelenski i-a oferit un interviu corespondentului Sky News, Stuart Ramsay, în care a vorbit despre încălcarea de către Rusia a armistițiului umanitar din octombrie, pen...",
+    "content_hu": "Președintele ucrainean Volodimir Zelenski i-a oferit un interviu corespondentului Sky News, Stuart Ramsay, în care a vorbit despre încălcarea de către Rusia a armistițiului umanitar din octombrie, pentru evacuarea civililor din orașul ocupat Oleșki, despre relația dintre Trump și Putin și despre regretul că țara sa nu a fost invitată la reuniunea G20 de la MIami, care are loc între 14 și 15 decembrie 2026.",
+    "title_ro": "Zelenski la Sky News: „Nu știu de ce președintele Trump are încredere în Putin. Chiar nu știu”",
+    "lead_ro": "Președintele ucrainean Volodimir Zelenski i-a oferit un interviu corespondentului Sky News, Stuart Ramsay, în care a vorbit despre încălcarea de către Rusia a armistițiului umanitar din octombrie, pen...",
+    "content_ro": "Președintele ucrainean Volodimir Zelenski i-a oferit un interviu corespondentului Sky News, Stuart Ramsay, în care a vorbit despre încălcarea de către Rusia a armistițiului umanitar din octombrie, pentru evacuarea civililor din orașul ocupat Oleșki, despre relația dintre Trump și Putin și despre regretul că țara sa nu a fost invitată la reuniunea G20 de la MIami, care are loc între 14 și 15 decembrie 2026.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_94ed89871c",
