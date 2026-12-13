@@ -1566,7 +1566,7 @@
     "category": "Bulvár",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 12,
+    "sources_count": 13,
     "sources": [
       {
         "source": "Cancan.ro",
@@ -1627,6 +1627,11 @@
         "source": "Maszol",
         "title": "Hóvihar és viharos erejű szél várható hétfőig",
         "link": "https://maszol.ro/belfold/Hovihar-es-viharos-ereju-szel-varhato-hetfoig"
+      },
+      {
+        "source": "Maszol",
+        "title": "Havazás, ónos eső és szélvihar vasárnap – Kolozsváron hull a hó",
+        "link": "https://maszol.ro/belfold/Havazas-onos-eso-es-szelvihar-vasarnap-Kolozsvaron-hull-a-ho"
       }
     ],
     "published_at": 1797067341,
@@ -1636,7 +1641,7 @@
     "title_ro": "Ninsori și viscol până luni seară, cu strat de zăpadă de până la 30 de centimetri",
     "lead_ro": "ANM anunță precipitații mixte și risc de polei în jumătatea de nord a țării până luni, 14 decembrie, la ora 20:00, iar în sud și centru vântul se poate intensifica. La munte, stratul nou de zăpadă poate ajunge la 30 de centimetri, iar rafalele de pe creste se pot apropia de 100 km/h.",
     "content_ro": "• **De sâmbătă, ora 10:00, până luni, la ora 20:00,** jumătatea de nord a țării poate avea ploaie, lapoviță sau ninsoare, cu depuneri locale de polei. În sud și centru, vântul va atinge temporar 45–50 km/h.\n\n• **Sâmbătă, între orele 10:00 și 20:00,** cea mai mare parte a Carpaților Meridionali și Munții Apuseni intră sub atenționare. La peste 1.600 de metri, rafalele de 70–90 km/h pot viscoli ninsoarea, în condițiile unor precipitații de 5–10 l/mp.\n\n• **De sâmbătă seară până luni seară,** ninsorile de la munte pot forma un strat nou de 10–30 de centimetri. În Carpații Occidentali și în nordul și centrul Carpaților Orientali sunt estimate cantități de 20–40 l/mp, echivalent în apă; în alte zone montane, valorile pot fi de 5–15 l/mp.\n\n• **La altitudini mari sunt posibile episoade de viscol:** peste 1.500 de metri, vântul poate ajunge la 70–90 km/h, iar pe creste, în jur de 100 km/h. În zonele joase din județele Maramureș și Bistrița-Năsăud sunt prognozați 10–15 centimetri de zăpadă.\n\n• **În București, minimele nocturne pot coborî sub pragul înghețului.** Pentru nopțile de sâmbătă și duminică sunt estimate valori de -4…-2, respectiv -2…-1 grad. Maximele vor fi de aproximativ 4 grade sâmbătă, 5–6 duminică și 8–9 grade luni.",
-    "importance_score": 125.0,
+    "importance_score": 135.0,
     "top_rank": 8,
     "is_top_hero": false,
     "is_top_list": true
@@ -2105,6 +2110,85 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_c579ae678d",
+    "slug": "tizenegy-halottat-kvetelt-a-barii-robbanassorozat-c579ae",
+    "tags": [
+      "serbia",
+      "baric",
+      "prva-iskra",
+      "robbanas",
+      "nemzeti-gyasz"
+    ],
+    "fingerprint": "f5749d28275a3206909cef261eaed3c3",
+    "synth_links": [
+      "https://maszol.ro/kulfold/Haromnapos-gyaszt-hirdettek-Szerbiaban",
+      "https://stirileprotv.ro/stiri/international/serbia-in-doliu-national-dupa-exploziile-de-la-fabrica-din-baric-spitalele-sunt-coplesite-de-raniti-bilantul-tragediei.html",
+      "https://transtelex.ro/kulfold/2026/12/12/haromnapos-nemzeti-gyaszt-hirdettek-szerbiaban",
+      "https://www.digi24.ro/stiri/externe/ue/serbia-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-munitii-4077135",
+      "https://www.g4media.ro/serbia-intra-in-doliu-national-dupa-explozia-devastatoare-de-la-o-fabrica-de-explozibili.html",
+      "https://www.mediafax.ro/externe/serbia-a-intrat-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-explozibili-din-apropierea-belgradului-23859067",
+      "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713002026120423051483",
+      "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713422026120423051483"
+    ],
+    "category": "Politika",
+    "is_synthesized": true,
+    "rejected": false,
+    "sources_count": 8,
+    "sources": [
+      {
+        "source": "Maszol",
+        "title": "Háromnapos gyászt hirdettek Szerbiában",
+        "link": "https://maszol.ro/kulfold/Haromnapos-gyaszt-hirdettek-Szerbiaban"
+      },
+      {
+        "source": "Transtelex",
+        "title": "Háromnapos nemzeti gyászt hirdettek Szerbiában",
+        "link": "https://transtelex.ro/kulfold/2026/12/12/haromnapos-nemzeti-gyaszt-hirdettek-szerbiaban"
+      },
+      {
+        "source": "News.ro",
+        "title": "Serbia începe o perioadă de doliu naţional de trei zile, după exploziile devastatoare la o fabrică de muniţii",
+        "link": "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713422026120423051483"
+      },
+      {
+        "source": "News.ro",
+        "title": "Serbia începe o perioadă de doliu naţional de trei zile, după exploziile devastatoare la o fabrică de muniţii",
+        "link": "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713002026120423051483"
+      },
+      {
+        "source": "Digi24",
+        "title": "Serbia, în doliu naţional după exploziile devastatoare de la fabrica de muniţii",
+        "link": "https://www.digi24.ro/stiri/externe/ue/serbia-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-munitii-4077135"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Serbia, în doliu național după exploziile de la fabrica din Baric. Spitalele sunt copleșite de răniți. Bilanțul tragediei",
+        "link": "https://stirileprotv.ro/stiri/international/serbia-in-doliu-national-dupa-exploziile-de-la-fabrica-din-baric-spitalele-sunt-coplesite-de-raniti-bilantul-tragediei.html"
+      },
+      {
+        "source": "G4Media",
+        "title": "Serbia intră în doliu naţional după explozia devastatoare de fabrica de muniții din Barič",
+        "link": "https://www.g4media.ro/serbia-intra-in-doliu-national-dupa-explozia-devastatoare-de-la-o-fabrica-de-explozibili.html"
+      },
+      {
+        "source": "Mediafax",
+        "title": "Serbia a intrat în doliu național după exploziile devastatoare de la fabrica de explozibili din apropierea Belgradului",
+        "link": "https://www.mediafax.ro/externe/serbia-a-intrat-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-explozibili-din-apropierea-belgradului-23859067"
+      }
+    ],
+    "published_at": 1797143850,
+    "title_hu": "Tizenegy halottat követelt a bariči robbanássorozat",
+    "lead_hu": "Tizenegy ember meghalt, közel 1800-an megsérültek a Belgrád közelében működő Prva Iskra üzemben történt detonációkban. Szerbia december 13–15. között nemzeti gyászt tart; a robbanás okát vizsgálják, miközben a károk felmérése és a mentés folytatódik.",
+    "content_hu": "• **Szombat hajnali detonációk** rázták meg a Baričban, Belgrádtól mintegy 30 kilométerre délnyugatra található Prva Iskra robbanóanyaggyárat. A beszámolók szerint a robbanások nem sokkal helyi idő szerint 3 óra után kezdődtek; a szeizmológiai intézet 2,8-as erősségű rengésnek megfelelő mozgást mért. Az állami ellenőrzésű üzemben katonai és polgári célra is készülnek robbanóanyagok.\n\n• **A hatósági mérleg 11 halálos áldozatot és 1772 sérültet rögzített.** A halottak között tűzoltó és női csendőr is van, mintegy 180 sérültet kórházban kezeltek. A gyár körüli két vállalatnál húsznál több kínai dolgozó is megsebesült, de a szerbiai kínai nagykövetség szerint egyikük állapota sem kritikus.\n\n• **A robbanások épületeket rongáltak meg, és lakosok ezreit kellett biztonságba vinni.** A különböző beszámolók 6–7 ezer kitelepített emberről szólnak; Obrenovac területén rendkívüli állapotot rendeltek el az újabb detonációktól tartva. A helyi polgármester szerint Barič központja súlyosan károsodott. Egy tudósítói beszámoló láncreakcióról számolt be: az első robbanást követően más létesítményekben és egy teherautó-parkolóban is detonációk történtek.\n\n• **A mentők az esetleges további veszélyeket is igyekeztek elhárítani.** Több mint hatvan beavatkozó egység érkezett a helyszínre; a tűz továbbterjedését a robbanóanyag-raktárak irányába kellett megakadályozni. A házak átvizsgálása és az eltűntek keresése folytatódik, a károk között teljesen megsemmisült és súlyosan megrongálódott lakóingatlanok is vannak.\n\n• **A felelősség és a kiváltó ok még nem tisztázott.** A műszaki vagy technológiai hiba, az emberi mulasztás és a szabotázs lehetőségét is vizsgálják; a katonai biztonsági szolgálat vezetője egyelőre nem tudott állást foglalni. Az ügyet a szervezett bűnözés elleni ügyészség vizsgálja, a Nemzetbiztonsági Tanács vasárnapra ülést hívott össze. Szerbiában december 13–15. között nemzeti gyász van.",
+    "title_ro": "Unsprezece morți după exploziile de la Barič",
+    "lead_ro": "Exploziile de la fabrica Prva Iskra, din apropiere de Belgrad, au provocat 11 decese și aproape 1.800 de răniți. Serbia a decretat trei zile de doliu, între 13 și 15 decembrie, iar anchetatorii încearcă să stabilească originea deflagrațiilor.",
+    "content_ro": "• **Exploziile au început sâmbătă, după ora locală 03:00**, la fabrica Prva Iskra din Barič, aflată la circa 30 de kilometri sud-vest de Belgrad. Mișcarea produsă a fost înregistrată de institutul de seismologie ca având intensitatea unui cutremur de magnitudine 2,8. Unitatea, controlată public, produce explozibili pentru utilizări civile și militare.\n\n• **Bilanțul comunicat de autorități este de 11 morți și 1.772 de răniți.** Printre persoanele decedate se află un pompier și o femeie jandarm, iar aproximativ 180 de răniți au ajuns la spital. Au fost răniți și peste 20 de angajați chinezi de la două firme din vecinătate; ambasada Chinei a precizat că niciunul nu se află în stare critică.\n\n• **Mii de locuitori au fost evacuați, iar clădiri din zonă au fost avariate.** Estimările din relatări variază între 6.000 și 7.000 de persoane, evacuate din cauza riscului unor noi explozii; în municipalitatea Obrenovac a fost declarată stare de urgență. Primarul a afirmat că centrul localității Barič a suferit distrugeri majore. Potrivit unei relatări de la fața locului, deflagrația inițială a fost urmată de explozii în alte instalații și într-o parcare pentru camioane.\n\n• **Echipele de intervenție au lucrat pentru limitarea incendiului și verificarea locuințelor.** Peste 60 de echipe au fost mobilizate, iar pompierii au încercat să împiedice propagarea flăcărilor spre depozitele cu explozibili. Căutările și evaluarea pagubelor continuă; unele case au fost distruse complet, iar altele au suferit avarii grave.\n\n• **Cauza deflagrațiilor nu a fost încă stabilită.** Ancheta ia în calcul o problemă tehnică sau tehnologică, o eroare umană ori un posibil sabotaj, fără ca autoritățile să fi confirmat vreuna dintre ipoteze. Dosarul este instrumentat de parchetul specializat în combaterea criminalității organizate, iar Consiliul Național de Securitate a fost convocat pentru duminică. Serbia ține doliu național în perioada 13–15 decembrie.",
+    "importance_score": 95.0,
+    "top_rank": 14,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_4549d300c9",
     "slug": "tbb-mint-40-nemet-varosban-tuntettek-az-afd-ellen-4549d3",
     "tags": [
@@ -2181,87 +2265,92 @@
     "title_ro": "Proteste anti-AfD în peste 40 de orașe din Germania",
     "lead_ro": "La 12 decembrie au avut loc manifestații în peste 40 de orașe germane împotriva extremismului de dreapta și în apărarea democrației. Participanții au cerut examinarea condițiilor constituționale pentru interzicerea AfD, iar la Bremen un protest s-a încheiat mai devreme după incidente.",
     "content_ro": "• **Manifestațiile s-au desfășurat în peste 40 de localități.** La proteste au participat mii de persoane, iar organizarea a implicat alianța civică PRÜF, Campact, Fridays for Future, Omas gegen Rechts și inițiativa Gen Z regelt. Printre orașele vizate s-au numărat Berlin, Hamburg, München, Leipzig, Dresda, Düsseldorf, Erfurt și Magdeburg.\n\n• **Protestatarii au cerut analizarea constituționalității AfD.** Inițiatorii doresc ca instanța constituțională federală să examineze dacă există temeiuri legale pentru interzicerea formațiunii. Procedura poate fi solicitată de Bundestag, Bundesrat sau guvernul federal, iar hotărârea aparține Curții Constituționale.\n\n• **Estimările privind participarea au variat de la un oraș la altul.** La Hamburg, poliția a raportat aproximativ 28.000 de manifestanți, față de o estimare inițială de 20.000. Pentru Berlin, organizatorii au indicat 30.000 de persoane, în timp ce datele poliției au consemnat 1.600.\n\n• **La Bremen, folosirea materialelor pirotehnice a dus la încheierea anticipată a unui protest.** Manifestația, dedicată solidarității cu antifasciștii din Saxonia-Anhalt, a reunit circa 1.000 de persoane. Ulterior, aproximativ 25 de oameni au blocat intersecția Herdentor cu Am Wall; poliția a eliberat zona și a început o anchetă privind încălcarea normelor referitoare la materiale explozive.\n\n• **La Leipzig au avut loc două manifestații cu participare considerabilă.** Poliția a anunțat restricții de trafic în centrul orașului și a trimis efective suplimentare. Contextul protestelor îl reprezintă ascensiunea politică a AfD în Saxonia-Anhalt: Ulrich Siegmund a devenit primul premier de land provenit din partid, care a obținut 39 dintre cele 83 de mandate parlamentare.",
-    "importance_score": 98.0,
-    "top_rank": 14,
+    "importance_score": 93.0,
+    "top_rank": 15,
     "is_top_hero": false,
     "is_top_list": true
   },
   {
-    "group_id": "group_c579ae678d",
-    "slug": "tizenegy-halottat-kvetelt-a-barii-robbanassorozat-c579ae",
+    "group_id": "group_f2269de119",
+    "slug": "cristian-mungiu-moldovai-allampolgar-lett-a-fjord-negy-golden-globe-jellest-kapo-f2269d",
     "tags": [
-      "serbia",
-      "baric",
-      "prva-iskra",
-      "robbanas",
-      "nemzeti-gyasz"
+      "cristian-mungiu",
+      "moldova",
+      "cahul",
+      "film",
+      "globurile-de-aur"
     ],
-    "fingerprint": "f5749d28275a3206909cef261eaed3c3",
+    "fingerprint": "f92fe351e241373c67960dcd219ec4df",
     "synth_links": [
-      "https://maszol.ro/kulfold/Haromnapos-gyaszt-hirdettek-Szerbiaban",
-      "https://stirileprotv.ro/stiri/international/serbia-in-doliu-national-dupa-exploziile-de-la-fabrica-din-baric-spitalele-sunt-coplesite-de-raniti-bilantul-tragediei.html",
-      "https://transtelex.ro/kulfold/2026/12/12/haromnapos-nemzeti-gyaszt-hirdettek-szerbiaban",
-      "https://www.digi24.ro/stiri/externe/ue/serbia-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-munitii-4077135",
-      "https://www.g4media.ro/serbia-intra-in-doliu-national-dupa-explozia-devastatoare-de-la-o-fabrica-de-explozibili.html",
-      "https://www.mediafax.ro/externe/serbia-a-intrat-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-explozibili-din-apropierea-belgradului-23859067",
-      "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713002026120423051483",
-      "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713422026120423051483"
+      "https://adevarul.ro/stiri-interne/evenimente/cristian-mungiu-a-primit-cetatenia-republicii-2578594.html",
+      "https://hotnews.ro/maia-sandu-i-a-acordat-lui-cristian-mungiu-cetatenia-republicii-moldova-povestea-strabunicii-sale-ramasa-la-cahul-dupa-ocupatia-sovietica-din-iunie-1940-2430439",
+      "https://stirileprotv.ro/cultura/maia-sandu-i-a-acordat-cetatenia-republicii-moldova-regizorului-cristian-mungiu-foto.html",
+      "https://www.digi24.ro/stiri/regizorul-cristian-mungiu-a-primit-cetatenia-republicii-moldova-maia-sandu-bun-venit-acasa-4076911",
+      "https://www.g4media.ro/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova.html",
+      "https://www.mediafax.ro/stirile-zilei/cristian-mungiu-a-devenit-cetatean-al-republicii-moldova-maia-sandu-bun-venit-acasa-23858849",
+      "https://www.news.ro/cultura-media/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova-1922404912192026121823050823",
+      "https://www.sfin.ro/cetatenia-republicii-moldova-cristian-mungiu/"
     ],
-    "category": "Politika",
+    "category": "Általános",
     "is_synthesized": true,
     "rejected": false,
-    "sources_count": 8,
+    "sources_count": 9,
     "sources": [
       {
-        "source": "Maszol",
-        "title": "Háromnapos gyászt hirdettek Szerbiában",
-        "link": "https://maszol.ro/kulfold/Haromnapos-gyaszt-hirdettek-Szerbiaban"
-      },
-      {
-        "source": "Transtelex",
-        "title": "Háromnapos nemzeti gyászt hirdettek Szerbiában",
-        "link": "https://transtelex.ro/kulfold/2026/12/12/haromnapos-nemzeti-gyaszt-hirdettek-szerbiaban"
-      },
-      {
-        "source": "News.ro",
-        "title": "Serbia începe o perioadă de doliu naţional de trei zile, după exploziile devastatoare la o fabrică de muniţii",
-        "link": "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713422026120423051483"
-      },
-      {
-        "source": "News.ro",
-        "title": "Serbia începe o perioadă de doliu naţional de trei zile, după exploziile devastatoare la o fabrică de muniţii",
-        "link": "https://www.news.ro/externe/serbia-incepe-o-perioada-de-doliu-national-de-trei-zile-dupa-exploziile-devastatoare-la-o-fabrica-de-munitii-1922405713002026120423051483"
-      },
-      {
-        "source": "Digi24",
-        "title": "Serbia, în doliu naţional după exploziile devastatoare de la fabrica de muniţii",
-        "link": "https://www.digi24.ro/stiri/externe/ue/serbia-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-munitii-4077135"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Serbia, în doliu național după exploziile de la fabrica din Baric. Spitalele sunt copleșite de răniți. Bilanțul tragediei",
-        "link": "https://stirileprotv.ro/stiri/international/serbia-in-doliu-national-dupa-exploziile-de-la-fabrica-din-baric-spitalele-sunt-coplesite-de-raniti-bilantul-tragediei.html"
-      },
-      {
         "source": "G4Media",
-        "title": "Serbia intră în doliu naţional după explozia devastatoare de fabrica de muniții din Barič",
-        "link": "https://www.g4media.ro/serbia-intra-in-doliu-national-dupa-explozia-devastatoare-de-la-o-fabrica-de-explozibili.html"
+        "title": "Președinta Maia Sandu i-a acordat regizorului Cristian Mungiu cetățenia Republicii Moldova",
+        "link": "https://www.g4media.ro/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova.html"
       },
       {
         "source": "Mediafax",
-        "title": "Serbia a intrat în doliu național după exploziile devastatoare de la fabrica de explozibili din apropierea Belgradului",
-        "link": "https://www.mediafax.ro/externe/serbia-a-intrat-in-doliu-national-dupa-exploziile-devastatoare-de-la-fabrica-de-explozibili-din-apropierea-belgradului-23859067"
+        "title": "Cristian Mungiu a devenit cetățean al Republicii Moldova. Maia Sandu: Bun venit acasă!",
+        "link": "https://www.mediafax.ro/stirile-zilei/cristian-mungiu-a-devenit-cetatean-al-republicii-moldova-maia-sandu-bun-venit-acasa-23858849"
+      },
+      {
+        "source": "News.ro",
+        "title": "Preşedinta Maia Sandu i-a acordat regizorului Cristian Mungiu cetăţenia Republicii Moldova",
+        "link": "https://www.news.ro/cultura-media/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova-1922404912192026121823050823"
+      },
+      {
+        "source": "Digi24",
+        "title": "Regizorul Cristian Mungiu a primit cetăţenia Republicii Moldova. Maia Sandu: „Bun venit acasă”",
+        "link": "https://www.digi24.ro/stiri/regizorul-cristian-mungiu-a-primit-cetatenia-republicii-moldova-maia-sandu-bun-venit-acasa-4076911"
+      },
+      {
+        "source": "Săptămâna Financiară",
+        "title": "Cristian Mungiu a primit cetățenia Republicii Moldova. Maia Sandu: „Bun venit acasă!”",
+        "link": "https://www.sfin.ro/cetatenia-republicii-moldova-cristian-mungiu/"
+      },
+      {
+        "source": "Adevărul",
+        "title": "Cristian Mungiu a primit cetățenia Republicii Moldova. Maia Sandu: „Bun venit acasă!”",
+        "link": "https://adevarul.ro/stiri-interne/evenimente/cristian-mungiu-a-primit-cetatenia-republicii-2578594.html"
+      },
+      {
+        "source": "HotNews.ro",
+        "title": "Maia Sandu i-a acordat lui Cristian Mungiu cetățenia Republicii Moldova. Povestea străbunicii sale, rămasă la Cahul după ocupația sovietică din iunie 1940",
+        "link": "https://hotnews.ro/maia-sandu-i-a-acordat-lui-cristian-mungiu-cetatenia-republicii-moldova-povestea-strabunicii-sale-ramasa-la-cahul-dupa-ocupatia-sovietica-din-iunie-1940-2430439"
+      },
+      {
+        "source": "ProTV Stiri",
+        "title": "Maia Sandu i-a acordat cetățenia Republicii Moldova regizorului Cristian Mungiu | FOTO",
+        "link": "https://stirileprotv.ro/cultura/maia-sandu-i-a-acordat-cetatenia-republicii-moldova-regizorului-cristian-mungiu-foto.html"
+      },
+      {
+        "source": "RFI România",
+        "title": "Cristian Mungiu a obținut cetățenia R.Moldova. Maia Sandu: Mă bucur să îl avem printre concetățeni pe unul dintre marii cineaști ai Europei. Bun venit acasă",
+        "link": "https://www.rfi.fr/ro/republica-moldova/20261213-maia-sandu-i-a-acordat-lui-cristian-mungiu-cet%C4%83%C8%9Benia-r-moldova-m%C4%83-bucur-s%C4%83-%C3%AEl-avem-printre-concet%C4%83%C8%9Beni-pe-unul-dintre-marii-cinea%C8%99ti-ai-europei-bun-venit-acas%C4%83"
       }
     ],
-    "published_at": 1797143850,
-    "title_hu": "Tizenegy halottat követelt a bariči robbanássorozat",
-    "lead_hu": "Tizenegy ember meghalt, közel 1800-an megsérültek a Belgrád közelében működő Prva Iskra üzemben történt detonációkban. Szerbia december 13–15. között nemzeti gyászt tart; a robbanás okát vizsgálják, miközben a károk felmérése és a mentés folytatódik.",
-    "content_hu": "• **Szombat hajnali detonációk** rázták meg a Baričban, Belgrádtól mintegy 30 kilométerre délnyugatra található Prva Iskra robbanóanyaggyárat. A beszámolók szerint a robbanások nem sokkal helyi idő szerint 3 óra után kezdődtek; a szeizmológiai intézet 2,8-as erősségű rengésnek megfelelő mozgást mért. Az állami ellenőrzésű üzemben katonai és polgári célra is készülnek robbanóanyagok.\n\n• **A hatósági mérleg 11 halálos áldozatot és 1772 sérültet rögzített.** A halottak között tűzoltó és női csendőr is van, mintegy 180 sérültet kórházban kezeltek. A gyár körüli két vállalatnál húsznál több kínai dolgozó is megsebesült, de a szerbiai kínai nagykövetség szerint egyikük állapota sem kritikus.\n\n• **A robbanások épületeket rongáltak meg, és lakosok ezreit kellett biztonságba vinni.** A különböző beszámolók 6–7 ezer kitelepített emberről szólnak; Obrenovac területén rendkívüli állapotot rendeltek el az újabb detonációktól tartva. A helyi polgármester szerint Barič központja súlyosan károsodott. Egy tudósítói beszámoló láncreakcióról számolt be: az első robbanást követően más létesítményekben és egy teherautó-parkolóban is detonációk történtek.\n\n• **A mentők az esetleges további veszélyeket is igyekeztek elhárítani.** Több mint hatvan beavatkozó egység érkezett a helyszínre; a tűz továbbterjedését a robbanóanyag-raktárak irányába kellett megakadályozni. A házak átvizsgálása és az eltűntek keresése folytatódik, a károk között teljesen megsemmisült és súlyosan megrongálódott lakóingatlanok is vannak.\n\n• **A felelősség és a kiváltó ok még nem tisztázott.** A műszaki vagy technológiai hiba, az emberi mulasztás és a szabotázs lehetőségét is vizsgálják; a katonai biztonsági szolgálat vezetője egyelőre nem tudott állást foglalni. Az ügyet a szervezett bűnözés elleni ügyészség vizsgálja, a Nemzetbiztonsági Tanács vasárnapra ülést hívott össze. Szerbiában december 13–15. között nemzeti gyász van.",
-    "title_ro": "Unsprezece morți după exploziile de la Barič",
-    "lead_ro": "Exploziile de la fabrica Prva Iskra, din apropiere de Belgrad, au provocat 11 decese și aproape 1.800 de răniți. Serbia a decretat trei zile de doliu, între 13 și 15 decembrie, iar anchetatorii încearcă să stabilească originea deflagrațiilor.",
-    "content_ro": "• **Exploziile au început sâmbătă, după ora locală 03:00**, la fabrica Prva Iskra din Barič, aflată la circa 30 de kilometri sud-vest de Belgrad. Mișcarea produsă a fost înregistrată de institutul de seismologie ca având intensitatea unui cutremur de magnitudine 2,8. Unitatea, controlată public, produce explozibili pentru utilizări civile și militare.\n\n• **Bilanțul comunicat de autorități este de 11 morți și 1.772 de răniți.** Printre persoanele decedate se află un pompier și o femeie jandarm, iar aproximativ 180 de răniți au ajuns la spital. Au fost răniți și peste 20 de angajați chinezi de la două firme din vecinătate; ambasada Chinei a precizat că niciunul nu se află în stare critică.\n\n• **Mii de locuitori au fost evacuați, iar clădiri din zonă au fost avariate.** Estimările din relatări variază între 6.000 și 7.000 de persoane, evacuate din cauza riscului unor noi explozii; în municipalitatea Obrenovac a fost declarată stare de urgență. Primarul a afirmat că centrul localității Barič a suferit distrugeri majore. Potrivit unei relatări de la fața locului, deflagrația inițială a fost urmată de explozii în alte instalații și într-o parcare pentru camioane.\n\n• **Echipele de intervenție au lucrat pentru limitarea incendiului și verificarea locuințelor.** Peste 60 de echipe au fost mobilizate, iar pompierii au încercat să împiedice propagarea flăcărilor spre depozitele cu explozibili. Căutările și evaluarea pagubelor continuă; unele case au fost distruse complet, iar altele au suferit avarii grave.\n\n• **Cauza deflagrațiilor nu a fost încă stabilită.** Ancheta ia în calcul o problemă tehnică sau tehnologică, o eroare umană ori un posibil sabotaj, fără ca autoritățile să fi confirmat vreuna dintre ipoteze. Dosarul este instrumentat de parchetul specializat în combaterea criminalității organizate, iar Consiliul Național de Securitate a fost convocat pentru duminică. Serbia ține doliu național în perioada 13–15 decembrie.",
-    "importance_score": 95.0,
-    "top_rank": 15,
+    "published_at": 1797102061,
+    "title_hu": "Cristian Mungiu moldovai állampolgár lett, a Fjord négy Golden Globe-jelölést kapott",
+    "lead_hu": "Maia Sandu aláírta Cristian Mungiu moldovai honosításáról szóló rendeletét, majd átadta a rendező dédnagyanyjának levéltári iratait. Mungiu Fjord című filmje közben négy jelölést kapott a 2027-es Golden Globe-ra.",
+    "content_hu": "• **December 11-én megtörtént a honosítás:** Maia Sandu moldovai elnök aláírta a Cristian Mungiu állampolgárságát megadó rendeletet, majd a chișinăui elnöki hivatalban személyesen nyújtotta át az okmányokat. A rendező anyai családja Cahulból származik; az állampolgárság ezt a családi kötődést és Moldova kapcsolatát is elismeri.\n\n• **Mungiu családi elődei iránti kötelességként tekintett a döntésre:** Azt mondta, tudásával és lehetőségeivel támogatná, hogy a románok egy demokratikus, szabad és jólétet biztosító Európában éljenek. Az államfő a találkozón átadta neki dédnagyanyja, Elena Cepalo levéltári dossziéjának iratait is, amelyeket a Moldovai Nemzeti Levéltár őriz.\n\n• **Elena Cepalót 1940 után deportálták:** A Cahulban maradt asszonyt a szovjet megszállást követően az NKVD letartóztatta és kihallgatta, majd Szibériába küldte. Lánya, Tania Ionașcu – Mungiu nagyanyja, aki 1916-ban született Cahulban – néhány hónappal később Romániába menekült.\n\n• **A családtörténet könyvben is megjelent:** Mungiu 2023-ban, a Humanitasnál kiadott kötetében dolgozta fel a történetet; a könyvet 2024 márciusában mutatták be Cahulban. Sandu az esemény alkalmával Becsületrenddel tüntette ki a rendezőt.\n\n• **Mungiu két Arany Pálmát nyert, a Fjord pedig újabb elismerések előtt áll:** A 2007-es díjat a 4 hónap, 3 hét és 2 nap, a 2026-osat a Fjord hozta el. Utóbbi alkotás a 2027-es Golden Globe-díjra négy jelölést kapott.",
+    "title_ro": "Cristian Mungiu a devenit cetățean al Republicii Moldova; „Fjord” are patru nominalizări la Globurile de Aur",
+    "lead_ro": "Maia Sandu a semnat decretul de acordare a cetățeniei Republicii Moldova regizorului Cristian Mungiu și i-a înmânat documente din arhiva străbunicii sale. Între timp, filmul „Fjord” a obținut patru nominalizări la Globurile de Aur din 2027.",
+    "content_ro": "• **Naturalizarea a fost oficializată pe 11 decembrie:** Președinta Maia Sandu a semnat decretul privind cetățenia lui Cristian Mungiu și i-a înmânat actele la sediul Președinției de la Chișinău. Familia maternă a regizorului provine din Cahul, iar decizia recunoaște această legătură familială cu Republica Moldova.\n\n• **Regizorul a legat primirea cetățeniei de istoria familiei sale:** Mungiu a spus că ar dori să contribuie, prin ceea ce știe și poate, la un viitor european comun, democratic și prosper pentru români. La întâlnire, Sandu i-a oferit și acte din dosarul străbunicii sale, Elena Cepalo, păstrat de Agenția Națională a Arhivelor.\n\n• **Elena Cepalo a fost deportată după evenimentele din 1940:** Rămasă la Cahul după ocupația sovietică, a fost reținută și interogată de NKVD, apoi trimisă în Siberia. Fiica ei, Tania Ionașcu, bunica regizorului, se născuse la Cahul în 1916 și s-a refugiat în România câteva luni mai târziu.\n\n• **Povestea familiei a fost publicată în volum:** Mungiu a inclus-o într-o carte apărută la Humanitas în 2023, lansată la Cahul în martie 2024. Cu acea ocazie, Maia Sandu i-a acordat regizorului Ordinul de Onoare.\n\n• **Mungiu a câștigat două Palme d’Or, iar „Fjord” a primit patru nominalizări la Globurile de Aur:** Prima distincție de la Cannes a venit în 2007 pentru „4 luni, 3 săptămâni și 2 zile”, iar a doua în 2026, pentru „Fjord”. Filmul din urmă este nominalizat de patru ori la ediția din 2027 a Globurilor de Aur.",
+    "importance_score": 90.0,
+    "top_rank": 16,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2344,7 +2433,7 @@
     "lead_ro": "Sâmbătă, 12 decembrie, o porțiune de tavan a căzut peste o fată de 14 ani la Casa de Cultură din Drăgășani, județul Vâlcea. Potrivit poliției, adolescenta venise din județul Harghita pentru festivalul „Miracol de Crăciun”; cauzele incidentului sunt încă cercetate.",
     "content_ro": "• **Incidentul s-a petrecut pe 12 decembrie, în timpul festivalului „Miracol de Crăciun”.** Conform poliției, fata de 14 ani, venită din județul Harghita, intrase să se schimbe într-o încăpere aflată lângă toalete, când o parte a tavanului a căzut peste ea.\n\n• **Primele verificări au indicat desprinderea unui element de tavan fals.** Acesta era alcătuit din polistiren montat pe o structură de aluminiu. Anchetatorii iau în calcul, ca posibilă explicație, cedarea unei piese din instalația de ventilație, însă cauza nu este stabilită definitiv.\n\n• **Informarea inițială a pompierilor a descris și o altă împrejurare:** încăperea era folosită pentru repetiții de colinde de patru copii și un profesor, iar prăbușirea a afectat aproximativ șapte metri pătrați de tavan. Poliția a precizat că fata se schimba în acel moment, astfel că relatările nu lămuresc pe deplin succesiunea evenimentelor.\n\n• **Adolescenta a fost scoasă de sub dărâmături înainte de sosirea pompierilor.** După examinarea medicală de la fața locului, a fost dusă la unitatea de primiri urgențe a spitalului din Drăgășani. Profesorul și ceilalți trei copii nu au fost răniți.\n\n• **Polițiștii continuă cercetările pentru a stabili împrejurările incidentului.** Pompierii au intervenit și pentru securizarea elementelor de construcție desprinse. Informațiile publicate până acum nu oferă o concluzie finală privind responsabilitatea sau cauza exactă a prăbușirii.",
     "importance_score": 90.0,
-    "top_rank": 16,
+    "top_rank": 17,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2429,7 +2518,7 @@
     "lead_ro": "Datele clienților Ryanair, Wizz Air și Jet2 au fost accesate în incidente informatice distincte. Relatările publicate vineri indică peste 575.000 de pasageri afectați; în cazurile Ryanair și Jet2 este implicată și platforma externă de plăți APEXX.",
     "content_ro": "• **Incidentele raportate la trei companii aeriene vizează datele a peste 575.000 de pasageri.** În cazurile Ryanair și Jet2, problema a fost asociată platformei londoneze APEXX, care oferă servicii de procesare a plăților. Wizz Air a semnalat separat intrări neautorizate în conturile unor clienți.\n\n• **La Ryanair sunt afectate aproximativ 500.000 de persoane.** Din sistemul APEXX au devenit accesibile nume, date de contact și coduri de rezervare. Compania a precizat că informațiile de plată nu au fost expuse și că propriile sisteme informatice nu au fost compromise.\n\n• **Jet2 a indicat circa 75.000 de clienți afectați**, iar în 23 de cazuri ar fi fost accesate și date de plată. La momentul publicării relatărilor, reprezentanții Jet2 și APEXX nu oferiseră un răspuns, iar autorul atacului nu fusese identificat.\n\n• **Ryanair a informat clienții vizați și autoritățile pentru protecția datelor.** Compania urmărește rezervările afectate, iar APEXX nu îi mai procesează plățile pe durata verificărilor. Accesarea unor date de plată raportată la Jet2 este o informație distinctă de precizările Ryanair.\n\n• **Alte incidente legate de sistemul de rezervări Amadeus au fost semnalate în octombrie.** Acestea au vizat 53.000 de clienți Cathay Pacific și 92.000 de clienți Japan Airlines. Asiana Airlines din Coreea de Sud a fost, de asemenea, afectată, fără să comunice numărul pasagerilor. Wizz Air a detectat joi acces neautorizat în mai multe conturi: adresele de e-mail au fost expuse, însă parolele și datele cardurilor nu.",
     "importance_score": 90.0,
-    "top_rank": 17,
+    "top_rank": 18,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2507,7 +2596,7 @@
     "lead_ro": "Sâmbătă seară, o mașină a lovit amenajarea rutieră dintre DN17 și șoseaua de centură a Sucevei, apoi a luat foc. Șoferul, care se afla singur în autoturism, a murit; verificările preliminare ale poliției indică și viteza excesivă printre posibilele cauze.",
     "content_ro": "• **Locul și ora accidentului:** Sâmbătă, la ora 19:55, serviciul 112 a primit o alertă prin sistemul e-Call. Coliziunea s-a produs pe DN17, la intrarea în Suceava, în zona amenajării rutiere dintre șoseaua națională și centură, în apropiere de Șcheia.\n\n• **Autoturismul se deplasa dinspre Gura Humorului spre Suceava:** Potrivit verificărilor preliminare ale poliției, mașina a lovit frontal amenajarea de la legătura dintre DN17 și șoseaua de centură, după care a izbucnit un incendiu. Localnicii numesc zona „Zidul morții”.\n\n• **Șoferul era singur în mașină și a murit:** După stingerea incendiului, salvatorii au găsit trupul conducătorului auto în vehiculul ars. Conform informațiilor preliminare ale poliției, victima ar fi un bărbat de 25 de ani din comuna Marginea; pentru confirmarea identității sunt prevăzute și expertize genetice.\n\n• **Poliția verifică rolul vitezei:** Primele constatări indică faptul că deplasarea cu viteză excesivă ar fi putut contribui la producerea impactului. Această concluzie este preliminară, iar circumstanțele exacte sunt încă cercetate.\n\n• **A fost deschis un dosar penal:** La intervenție au participat două autospeciale de pompieri, un vehicul de descarcerare, o ambulanță SMURD de terapie intensivă mobilă și două echipaje ale Serviciului de Ambulanță Județean. Cercetările vizează uciderea din culpă, iar după încheierea verificărilor, unitatea de parchet competentă va decide soluția procedurală.",
     "importance_score": 88.0,
-    "top_rank": 18,
+    "top_rank": 19,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2586,7 +2675,7 @@
     "lead_ro": "Pe 12 decembrie, explozii au avut loc la fabrica de muniții Prva Iskra din Barič, în apropiere de Belgrad. Cel mai recent bilanț comunicat de autoritățile sârbe indică cel puțin 11 morți și peste 1.700 de răniți, iar România se declară pregătită să ofere sprijin medical și pentru transport.",
     "content_ro": "• **Exploziile de la fabrica din Barič s-au produs pe 12 decembrie.** Detonațiile de la uzina Prva Iskra, situată lângă Belgrad, ar fi fost auzite, potrivit unor relatări anterioare, și în vestul României, inclusiv la Timișoara. Cauza nu este cunoscută; ministrul sârb al apărării nu a exclus sabotajul, însă informațiile disponibile nu confirmă această ipoteză.\n\n• **Cel mai recent bilanț din Serbia menționează cel puțin 11 decese și peste 1.700 de răniți.** Informările precedente indicau un număr mai mic de victime, iar printre persoanele rănite s-ar afla și copii. Ulterior, un incendiu a izbucnit la o fabrică de armament din Kragujevac, fără să provoace victime.\n\n• **România poate acorda ajutor Serbiei dacă Belgradul îl solicită.** O aeronavă Spartan pregătită pentru evacuări medicale și echipată cu personal SMURD este disponibilă pentru intervenție. Sprijinul ar putea cuprinde locuri în spitalele românești și transportul răniților cu aeronave ale Ministerului Afacerilor Interne sau ale Ministerului Apărării; plecarea misiunii depinde de o solicitare oficială.\n\n• **Paza fabricilor de armament de stat din România este asigurată în prezent de firme private.** Ministrul Apărării, Radu Oprea, a spus că Ministerul Economiei a luat măsuri pentru sporirea securității, iar Jandarmeria poate prelua paza la cerere. Armata Română menține starea de alertă, cu atenție deosebită în județul Tulcea, unde sunt urmărite posibile incidente cu drone.\n\n• **Autoritățile române au investigat și suspiciuni de sabotaj legate de platforma Carfil din Brașov.** Oprea a făcut trimitere la o comunicare a SRI din octombrie, care a asociat un incendiu anterior cu o rețea coordonată din Rusia. Ministrul a afirmat că instituțiile statului cooperează pentru prevenirea amenințărilor la adresa obiectivelor industriale.",
     "importance_score": 88.0,
-    "top_rank": 19,
+    "top_rank": 20,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2664,7 +2753,7 @@
     "lead_ro": "Un incendiu izbucnit sâmbătă seară pe strada Zăgazului, în Sectorul 1 al Bucureștiului, a afectat o construcție de aproximativ 200 de metri pătrați și două autoturisme. Zece persoane au fost evacuate dintr-un bloc din apropiere; flăcările au fost ținute sub control, însă fumul și operațiunile de stingere au amânat revenirea locatarilor.",
     "content_ro": "• **Incendiul a izbucnit sâmbătă seară pe strada Zăgazului, în Sectorul 1.** A fost cuprinsă o construcție improvizată de circa 200 de metri pătrați, în care se aflau deșeuri și materiale din lemn. La sosirea echipajelor, focul producea flăcări puternice și fum abundent.\n\n• **Două autoturisme parcate lângă construcție au fost afectate.** Poziția focului crea pericol pentru clădirile din vecinătate, astfel că pompierii au urmărit să împiedice extinderea acestuia.\n\n• **Zece persoane au fost evacuate din imobilul de locuințe aflat în apropiere.** Măsura a fost luată preventiv, iar autoritățile nu au raportat victime. Locatarii urmau să poată reveni în apartamente după ce condițiile de siguranță permiteau acest lucru.\n\n• **Incendiul a fost oprit din a se extinde, dar intervenția nu se încheiase.** Nu mai erau flăcări deschise, însă fumul continua să se degaje, iar echipele căutau și stingeau focarele rămase. La acțiune au participat zece autospeciale de stingere, o autospecială de intervenție de la înălțime, una de descarcerare, salvatori specializați și două echipaje SMURD.\n\n• **Cauza izbucnirii incendiului nu a fost precizată în informările disponibile.** După localizarea focului, riscul ca acesta să ajungă la clădirile învecinate a fost înlăturat, iar pompierii au continuat lucrul pentru stingerea completă și prevenirea reaprinderii.",
     "importance_score": 85.0,
-    "top_rank": 20,
+    "top_rank": 21,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -2729,85 +2818,6 @@
     "title_ro": "Summitul G20 de la Miami: incertitudine privind participarea lui Putin",
     "lead_ro": "Liderii G20 se reunesc în 14 și 15 decembrie la Doral, lângă Miami, cu teme economice, energetice și legate de războiul din Ucraina pe agendă. Donald Trump a anunțat că Vladimir Putin va participa prin videoconferință, însă o altă relatare spune că liderul rus va lipsi, iar Rusia va fi reprezentată de Serghei Lavrov.",
     "content_ro": "• **Reuniunea este programată pentru 14 și 15 decembrie, la complexul Trump National Doral.** Liderii principalelor economii ale lumii vor discuta despre creșterea economică, reducerea birocrației pentru companii, energie și inovare.\n\n• **Informațiile privind participarea lui Vladimir Putin nu sunt concordante.** Donald Trump a spus că președintele rus se va conecta prin Zoom, în timp ce o altă relatare afirmă că Putin nu va lua parte la summit și că Rusia va fi reprezentată de ministrul de Externe, Serghei Lavrov. Trump nu a precizat cum ar urma să funcționeze participarea la distanță.\n\n• **Ucraina nu a fost invitată la reuniune.** Volodimir Zelenski a declarat că și-a exprimat dorința de a participa. Ucraina nu face parte din G20, deși reprezentanții săi au fost invitați la reuniuni anterioare. Liderii europeni intenționează să discute cu Washingtonul despre menținerea sprijinului pentru Kiev, care are nevoie de apărare antiaeriană și muniție.\n\n• **Războiul din Ucraina și relațiile comerciale dintre SUA și China se află printre subiectele importante.** Trump urmează să ia cina cu Xi Jinping la finalul summitului. Armistițiul comercial dintre Washington și Beijing expiră în ianuarie, însă oficiali americani au temperat așteptările privind obținerea unui rezultat concret sau anunțarea unui acord după întrevedere.\n\n• **Absența unor participanți ridică și întrebări diplomatice.** Zelenski a menționat excluderea Ucrainei, iar Africa de Sud nu a fost invitată. Trump a indicat că liderii vor aborda mai multe teme internaționale, pe lângă prioritățile economice ale reuniunii.",
-    "importance_score": 80.0,
-    "top_rank": 21,
-    "is_top_hero": false,
-    "is_top_list": true
-  },
-  {
-    "group_id": "group_f2269de119",
-    "slug": "cristian-mungiu-moldovai-allampolgar-lett-a-fjord-negy-golden-globe-jellest-kapo-f2269d",
-    "tags": [
-      "cristian-mungiu",
-      "moldova",
-      "cahul",
-      "film",
-      "globurile-de-aur"
-    ],
-    "fingerprint": "f92fe351e241373c67960dcd219ec4df",
-    "synth_links": [
-      "https://adevarul.ro/stiri-interne/evenimente/cristian-mungiu-a-primit-cetatenia-republicii-2578594.html",
-      "https://hotnews.ro/maia-sandu-i-a-acordat-lui-cristian-mungiu-cetatenia-republicii-moldova-povestea-strabunicii-sale-ramasa-la-cahul-dupa-ocupatia-sovietica-din-iunie-1940-2430439",
-      "https://stirileprotv.ro/cultura/maia-sandu-i-a-acordat-cetatenia-republicii-moldova-regizorului-cristian-mungiu-foto.html",
-      "https://www.digi24.ro/stiri/regizorul-cristian-mungiu-a-primit-cetatenia-republicii-moldova-maia-sandu-bun-venit-acasa-4076911",
-      "https://www.g4media.ro/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova.html",
-      "https://www.mediafax.ro/stirile-zilei/cristian-mungiu-a-devenit-cetatean-al-republicii-moldova-maia-sandu-bun-venit-acasa-23858849",
-      "https://www.news.ro/cultura-media/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova-1922404912192026121823050823",
-      "https://www.sfin.ro/cetatenia-republicii-moldova-cristian-mungiu/"
-    ],
-    "category": "Általános",
-    "is_synthesized": true,
-    "rejected": false,
-    "sources_count": 8,
-    "sources": [
-      {
-        "source": "G4Media",
-        "title": "Președinta Maia Sandu i-a acordat regizorului Cristian Mungiu cetățenia Republicii Moldova",
-        "link": "https://www.g4media.ro/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova.html"
-      },
-      {
-        "source": "Mediafax",
-        "title": "Cristian Mungiu a devenit cetățean al Republicii Moldova. Maia Sandu: Bun venit acasă!",
-        "link": "https://www.mediafax.ro/stirile-zilei/cristian-mungiu-a-devenit-cetatean-al-republicii-moldova-maia-sandu-bun-venit-acasa-23858849"
-      },
-      {
-        "source": "News.ro",
-        "title": "Preşedinta Maia Sandu i-a acordat regizorului Cristian Mungiu cetăţenia Republicii Moldova",
-        "link": "https://www.news.ro/cultura-media/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova-1922404912192026121823050823"
-      },
-      {
-        "source": "Digi24",
-        "title": "Regizorul Cristian Mungiu a primit cetăţenia Republicii Moldova. Maia Sandu: „Bun venit acasă”",
-        "link": "https://www.digi24.ro/stiri/regizorul-cristian-mungiu-a-primit-cetatenia-republicii-moldova-maia-sandu-bun-venit-acasa-4076911"
-      },
-      {
-        "source": "Săptămâna Financiară",
-        "title": "Cristian Mungiu a primit cetățenia Republicii Moldova. Maia Sandu: „Bun venit acasă!”",
-        "link": "https://www.sfin.ro/cetatenia-republicii-moldova-cristian-mungiu/"
-      },
-      {
-        "source": "Adevărul",
-        "title": "Cristian Mungiu a primit cetățenia Republicii Moldova. Maia Sandu: „Bun venit acasă!”",
-        "link": "https://adevarul.ro/stiri-interne/evenimente/cristian-mungiu-a-primit-cetatenia-republicii-2578594.html"
-      },
-      {
-        "source": "HotNews.ro",
-        "title": "Maia Sandu i-a acordat lui Cristian Mungiu cetățenia Republicii Moldova. Povestea străbunicii sale, rămasă la Cahul după ocupația sovietică din iunie 1940",
-        "link": "https://hotnews.ro/maia-sandu-i-a-acordat-lui-cristian-mungiu-cetatenia-republicii-moldova-povestea-strabunicii-sale-ramasa-la-cahul-dupa-ocupatia-sovietica-din-iunie-1940-2430439"
-      },
-      {
-        "source": "ProTV Stiri",
-        "title": "Maia Sandu i-a acordat cetățenia Republicii Moldova regizorului Cristian Mungiu | FOTO",
-        "link": "https://stirileprotv.ro/cultura/maia-sandu-i-a-acordat-cetatenia-republicii-moldova-regizorului-cristian-mungiu-foto.html"
-      }
-    ],
-    "published_at": 1797102061,
-    "title_hu": "Cristian Mungiu moldovai állampolgár lett, a Fjord négy Golden Globe-jelölést kapott",
-    "lead_hu": "Maia Sandu aláírta Cristian Mungiu moldovai honosításáról szóló rendeletét, majd átadta a rendező dédnagyanyjának levéltári iratait. Mungiu Fjord című filmje közben négy jelölést kapott a 2027-es Golden Globe-ra.",
-    "content_hu": "• **December 11-én megtörtént a honosítás:** Maia Sandu moldovai elnök aláírta a Cristian Mungiu állampolgárságát megadó rendeletet, majd a chișinăui elnöki hivatalban személyesen nyújtotta át az okmányokat. A rendező anyai családja Cahulból származik; az állampolgárság ezt a családi kötődést és Moldova kapcsolatát is elismeri.\n\n• **Mungiu családi elődei iránti kötelességként tekintett a döntésre:** Azt mondta, tudásával és lehetőségeivel támogatná, hogy a románok egy demokratikus, szabad és jólétet biztosító Európában éljenek. Az államfő a találkozón átadta neki dédnagyanyja, Elena Cepalo levéltári dossziéjának iratait is, amelyeket a Moldovai Nemzeti Levéltár őriz.\n\n• **Elena Cepalót 1940 után deportálták:** A Cahulban maradt asszonyt a szovjet megszállást követően az NKVD letartóztatta és kihallgatta, majd Szibériába küldte. Lánya, Tania Ionașcu – Mungiu nagyanyja, aki 1916-ban született Cahulban – néhány hónappal később Romániába menekült.\n\n• **A családtörténet könyvben is megjelent:** Mungiu 2023-ban, a Humanitasnál kiadott kötetében dolgozta fel a történetet; a könyvet 2024 márciusában mutatták be Cahulban. Sandu az esemény alkalmával Becsületrenddel tüntette ki a rendezőt.\n\n• **Mungiu két Arany Pálmát nyert, a Fjord pedig újabb elismerések előtt áll:** A 2007-es díjat a 4 hónap, 3 hét és 2 nap, a 2026-osat a Fjord hozta el. Utóbbi alkotás a 2027-es Golden Globe-díjra négy jelölést kapott.",
-    "title_ro": "Cristian Mungiu a devenit cetățean al Republicii Moldova; „Fjord” are patru nominalizări la Globurile de Aur",
-    "lead_ro": "Maia Sandu a semnat decretul de acordare a cetățeniei Republicii Moldova regizorului Cristian Mungiu și i-a înmânat documente din arhiva străbunicii sale. Între timp, filmul „Fjord” a obținut patru nominalizări la Globurile de Aur din 2027.",
-    "content_ro": "• **Naturalizarea a fost oficializată pe 11 decembrie:** Președinta Maia Sandu a semnat decretul privind cetățenia lui Cristian Mungiu și i-a înmânat actele la sediul Președinției de la Chișinău. Familia maternă a regizorului provine din Cahul, iar decizia recunoaște această legătură familială cu Republica Moldova.\n\n• **Regizorul a legat primirea cetățeniei de istoria familiei sale:** Mungiu a spus că ar dori să contribuie, prin ceea ce știe și poate, la un viitor european comun, democratic și prosper pentru români. La întâlnire, Sandu i-a oferit și acte din dosarul străbunicii sale, Elena Cepalo, păstrat de Agenția Națională a Arhivelor.\n\n• **Elena Cepalo a fost deportată după evenimentele din 1940:** Rămasă la Cahul după ocupația sovietică, a fost reținută și interogată de NKVD, apoi trimisă în Siberia. Fiica ei, Tania Ionașcu, bunica regizorului, se născuse la Cahul în 1916 și s-a refugiat în România câteva luni mai târziu.\n\n• **Povestea familiei a fost publicată în volum:** Mungiu a inclus-o într-o carte apărută la Humanitas în 2023, lansată la Cahul în martie 2024. Cu acea ocazie, Maia Sandu i-a acordat regizorului Ordinul de Onoare.\n\n• **Mungiu a câștigat două Palme d’Or, iar „Fjord” a primit patru nominalizări la Globurile de Aur:** Prima distincție de la Cannes a venit în 2007 pentru „4 luni, 3 săptămâni și 2 zile”, iar a doua în 2026, pentru „Fjord”. Filmul din urmă este nominalizat de patru ori la ediția din 2027 a Globurilor de Aur.",
     "importance_score": 80.0,
     "top_rank": 22,
     "is_top_hero": false,
@@ -6647,7 +6657,7 @@
     "title_ro": "Florin Barbu a verificat etichetarea cărnii în două magazine",
     "lead_ro": "Ministrul Agriculturii a inspectat produsele din vitrinele a două magazine. Potrivit relatării sale, a găsit carne congelată a cărei valabilitate expira în ziua controlului, etichete cu informații incomplete și produse fără data sacrificării.",
     "content_ro": "• **Florin Barbu, ministrul Agriculturii, a făcut verificări personale în două magazine.** El a examinat produsele expuse la vânzare, într-un demers privind informațiile disponibile cumpărătorilor despre carnea comercializată înaintea sărbătorilor.\n\n• **Printre produsele controlate s-a aflat carne congelată pentru care termenul de valabilitate ajungea la final chiar în ziua inspecției.** Barbu a mai semnalat că unele etichete nu cuprindeau toate informațiile necesare pentru identificarea produselor.\n\n• **Pentru anumite produse nu era indicată data sacrificării animalului.** În lipsa acestei mențiuni, cumpărătorii au mai puține date despre vechimea cărnii. Ministrul a susținut că oamenii trebuie să poată afla informațiile relevante despre produsele pe care le achiziționează.\n\n• **Barbu și-a reafirmat sprijinul pentru regulile de etichetare a cărnii de porc.** Aplicarea ordinului este contestată în instanță, însă ministrul a declarat că va continua să susțină demersul. El a invocat protecția consumatorilor și transparența comerțului alimentar, cu atât mai importante în perioada sărbătorilor.",
-    "importance_score": 23.0,
+    "importance_score": 20.0,
     "top_rank": 106,
     "is_top_hero": false,
     "is_top_list": true
@@ -7255,6 +7265,39 @@
     "is_top_list": true
   },
   {
+    "group_id": "group_2f072c7e8f",
+    "slug": "digistoria-cele-mai-importante-evenimente-petrecut-2f072c",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "is_synthesized": false,
+    "sources_count": 2,
+    "sources": [
+      {
+        "source": "Digi24",
+        "title": "Digistoria - cele mai importante evenimente petrecute pe 12 decembrie",
+        "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-12-decembrie-3-4076403"
+      },
+      {
+        "source": "Digi24",
+        "title": "Digistoria - cele mai importante evenimente petrecute pe 13 decembrie",
+        "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-13-decembrie-3-4077175"
+      }
+    ],
+    "published_at": 1797087156,
+    "title_hu": "Digistoria - cele mai importante evenimente petrecute pe 12 decembrie",
+    "lead_hu": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
+    "content_hu": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
+    "title_ro": "Digistoria - cele mai importante evenimente petrecute pe 12 decembrie",
+    "lead_ro": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
+    "content_ro": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
+    "importance_score": 20.0,
+    "top_rank": 123,
+    "is_top_hero": false,
+    "is_top_list": true
+  },
+  {
     "group_id": "group_cda1186573",
     "slug": "lezarult-a-dudu-georgescu-halalat-vizsgalo-kanadai-nyomozas-cda118",
     "tags": [
@@ -7292,7 +7335,7 @@
     "lead_ro": "Autoritățile canadiene au finalizat cercetările privind moartea lui Dudu Georgescu. Digi24, citând surse apropiate anchetei preluate de GSP.ro, a relatat că decesul fostului internațional român a fost stabilit ca sinucidere.",
     "content_ro": "• **Investigația din Canada a fost încheiată:** Autoritățile au finalizat cercetările referitoare la moartea lui Dudu Georgescu. Digi24 a transmis, pe baza unor informații obținute de GSP.ro de la surse apropiate anchetei, că aceasta a stabilit drept cauză sinuciderea.\n\n• **Decesul a avut loc la Toronto, pe 16 noiembrie:** Informația despre moartea fostului fotbalist a fost făcută publică abia pe 22 noiembrie. Potrivit relatării HotNews, Georgescu avea 76 de ani.\n\n• **Anchetatorii au luat în calcul mai multe variante:** Digi24 a relatat că, în primele etape, au fost examinate atât ipoteza unei crime, cât și cea a sinuciderii. Concluzia finală a fost prezentată de publicație pe baza surselor apropiate investigației.\n\n• **Georgescu a avut un bilanț remarcabil în campionatul României:** Născut în 1950, fostul internațional a înscris 252 de goluri în prima ligă. Potrivit datelor relatate, niciun alt fotbalist nu a depășit acest record de marcatori.\n\n• **Relatările au confirmat încheierea cercetărilor:** Informațiile publicate s-au concentrat asupra concluziei anchetei privind circumstanțele morții. Materialele disponibile nu au prezentat detalii suplimentare despre probele sau metodele folosite de autorități.",
     "importance_score": 20.0,
-    "top_rank": 123,
+    "top_rank": 124,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7334,7 +7377,7 @@
     "lead_ro": "Actrița Erzsi Pásztor, laureată a premiilor Kossuth și Jászai Mari, a murit în al 91-lea an de viață. Publicul o cunoștea și pentru personajul tanti Janka din serialul „Szomszédok”; decesul a fost anunțat agenției MTI de familie și de Tamás Bank, directorul teatrului Játékszín.",
     "content_ro": "• **Erzsi Pásztor a murit în al 91-lea an de viață.** Familia și Tamás Bank, directorul teatrului Játékszín, au transmis vestea agenției MTI sâmbătă. Actrița s-a născut la Budapesta în 1936 și a absolvit Universitatea de Artă Teatrală și Cinematografică în 1959.\n\n• **Și-a început cariera la Teatrul Csokonai din Debrețin.** De-a lungul anilor a jucat, între altele, la teatrele Petőfi, Szigligeti, Național din Pécs și Madách, iar mai târziu a apărut și în producții ale teatrelor Játékszín și Turay Ida.\n\n• **Repertoriul său a cuprins roluri comice și dramatice.** Una dintre interpretările cunoscute a fost Orbánné, din piesa „Macskajáték” de István Örkény. A jucat, de asemenea, în „Opera de trei parale” și în drama „Casa Bernardei Alba” de Federico García Lorca.\n\n• **Televiziunile au făcut-o cunoscută și prin personajul tanti Janka din „Szomszédok”.** Printre filmele în care a apărut se numără „Veri az ördög a feleségét”, „Angi Vera” și „Tűzoltó utca 25”. A activat și ca actriță de dublaj.\n\n• **Activitatea sa artistică a fost răsplătită cu numeroase distincții.** A primit premiul Jászai Mari în 1977, premiul Balázs Béla în 1980 și premiul Aase în 1992. În 2006 a fost desemnată artistă emerită, în 2012 a obținut premiul Kossuth, iar în 2022 a devenit membră pe viață a Societății Nemuritorilor.",
     "importance_score": 20.0,
-    "top_rank": 124,
+    "top_rank": 125,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7377,7 +7420,7 @@
     "lead_ro": "Nuno Campos a anunțat sâmbătă că patru fotbaliști nu vor putea evolua pentru Dinamo în partida cu FC Voluntari. Meciul din etapa a 19-a este programat duminică, de la ora 17:45, pe terenul ilfovenilor.",
     "content_ro": "• **Patru jucători lipsesc de la partida de duminică:** Matthias Verreth, Mamoudou Karamoko și Alaa Bellaarouch nu sunt disponibili, iar George Pușcaș nu este încă apt de joc. Campos nu a indicat un termen cert pentru revenirea celor trei jucători accidentați.\n\n• **Pușcaș nu este așteptat nici pentru următorul meci, cu Rapid:** atacantul se află în recuperare și lucrează atât la pregătirea fizică, cât și treptat cu mingea. Antrenorul lui Dinamo a transmis că revenirea sa pe teren mai necesită timp.\n\n• **Dinamo joacă în deplasare cu FC Voluntari în etapa a 19-a:** partida începe duminică la ora 17:45. Formația bucureșteană vine după victoria cu 3–0 în fața Oțelului Galați, obținută după o serie de patru înfrângeri consecutive; echipa se află la șase puncte de liderul Universitatea Craiova.\n\n• **Voluntari nu a câștigat în ultimele zece etape:** în acest interval, ilfovenii au acumulat trei puncte. În conferință a fost amintit și parcursul recent din Cupa României: Dinamo a fost eliminată, iar FC Voluntari a ajuns în sferturile competiției.\n\n• **Campos a cerut concentrarea asupra jocului, nu o revanșă:** tehnicianul consideră că echipa trebuie să-și îmbunătățească prestația, mai ales când adversarii se apără retras și limitează spațiile. El a subliniat și importanța atenției pe tot parcursul partidei.",
     "importance_score": 20.0,
-    "top_rank": 125,
+    "top_rank": 126,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7419,7 +7462,7 @@
     "lead_ro": "Fostul coordonator al campaniei naționale de vaccinare afirmă că teoriile conspirației existau înainte de COVID-19, însă pandemia le-a asociat cu persoane concrete. Gheorghiță consideră că oamenii cu convingeri radicalizate tind să caute confirmare, iar comunicarea insuficientă despre incertitudini a putut accentua neîncrederea.",
     "content_ro": "• **Teoriile conspirației nu au apărut odată cu COVID-19**, a declarat Valeriu Gheorghiță, fost responsabil de coordonarea campaniei naționale de vaccinare din România. În opinia sa, pandemia nu a creat aceste idei, ci le-a făcut mai vizibile și le-a asociat cu persoane concrete. El s-a referit inclusiv la sine și la colegi implicați în susținerea măsurilor de sănătate publică.\n\n• **Gheorghiță este sceptic că persoanele radicalizate își pot abandona cu ușurință convingerile.** El și-a bazat aprecierea pe discuțiile purtate cu astfel de oameni atât în timpul pandemiei, cât și după aceasta. Potrivit relatării sale, interlocutorii nu erau, de regulă, dispuși să ia în considerare puncte de vedere diferite și încercau mai curând să-și convingă ascultătorii.\n\n• **Persoanele respective invocau materiale despre subiecte diverse**, a mai spus medicul. Printre temele menționate se aflau atât pandemia, cât și infecția cu HIV. Gheorghiță a apreciat că acumularea de articole nu urmărea neapărat verificarea opiniilor, ci găsirea unor oameni care să împărtășească aceleași convingeri.\n\n• **Comunicarea instituțională din perioada pandemiei a fost prea rigidă**, a recunoscut fostul coordonator al campaniei de vaccinare. El a spus că autoritățile nu au știut să explice suficient nici incertitudinile, nici lucrurile care nu erau cunoscute la acel moment.\n\n• **Lipsa unei comunicări adecvate despre ceea ce rămânea neclar a alimentat neîncrederea**, potrivit lui Gheorghiță. Medicul a subliniat că experiența pandemiei a evidențiat această problemă. În declarațiile prezentate nu a indicat măsuri concrete pentru corectarea comunicării și nici un plan detaliat pentru abordarea adepților teoriilor conspirației.",
     "importance_score": 20.0,
-    "top_rank": 126,
+    "top_rank": 127,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7452,7 +7495,7 @@
     "lead_ro": "În 35 de județe, salariul mediu net este cu peste 2.000 de lei mai mic decât în București. Doar patru județe depășesc media națională, iar în 28 câștigul lunar rămâne sub 5.000 de lei. Ce explică dife…",
     "content_ro": "În 35 de județe, salariul mediu net este cu peste 2.000 de lei mai mic decât în București. Doar patru județe depășesc media națională, iar în 28 câștigul lunar rămâne sub 5.000 de lei. Ce explică diferențele salariale dintre regiunile României.",
     "importance_score": 20.0,
-    "top_rank": 127,
+    "top_rank": 128,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7494,7 +7537,7 @@
     "lead_ro": "Deflagrațiile de la fabrica de explozibili Prva Iskra, din localitatea Barič, s-au soldat cu cel puțin 11 morți și peste o mie de solicitări de asistență medicală. Sorin Grindeanu a transmis condoleanțe și a anunțat că România este pregătită să sprijine Serbia.",
     "content_ro": "• **Exploziile au avut loc la Barič, în apropiere de Belgrad.** Deflagrațiile s-au produs sâmbătă dimineață la fabrica de explozibili Prva Iskra. Bilanțul comunicat de autorități indică cel puțin 11 persoane decedate; printre acestea se află și un pompier venit să intervină la fața locului.\n\n• **Peste o mie de persoane au solicitat îngrijiri medicale după incident.** Aproximativ 1.300 de oameni au cerut asistență, iar 122 au fost internați în spitalele din Belgrad. Dintre pacienții spitalizați, 41 sunt copii.\n\n• **Sorin Grindeanu a transmis că România poate acorda ajutor Serbiei.** Liderul Partidului Social Democrat și președintele Camerei Deputaților a adresat condoleanțe familiilor îndoliate și le-a urat însănătoșire celor răniți. El a exprimat disponibilitatea României de a sprijini țara vecină.\n\n• **Grindeanu a invocat legăturile dintre comunitățile din Banat.** În Banatul sârbesc trăiesc români, iar în partea românească a regiunii există o comunitate sârbă. Relațiile dintre locuitorii celor două zone includ legături de familie și contacte păstrate de-a lungul timpului, a arătat oficialul român.\n\n• **Cauzele deflagrațiilor sunt în curs de stabilire.** Autoritățile sârbe nu au exclus posibilitatea unui act de sabotaj, iar procurorii investighează circumstanțele producerii exploziilor. Grindeanu a mulțumit pompierilor și echipelor de salvare implicate în intervenție.",
     "importance_score": 20.0,
-    "top_rank": 128,
+    "top_rank": 129,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7537,7 +7580,7 @@
     "lead_ro": "Pe 12 decembrie, o explozie s-a produs la o fabrică de explozibili din Barič, în apropiere de Belgrad; potrivit relatărilor, au fost rănite sute de persoane. Un analist militar a spus că sabotajul nu poate fi exclus, însă cauza incidentului trebuie stabilită prin anchetă.",
     "content_ro": "• **Explozia a avut loc sâmbătă, 12 decembrie, la Barič**, într-o unitate producătoare de explozibili aflată lângă capitala Serbiei. Informațiile publicate indică sute de răniți.\n\n• **O posibilă acțiune de sabotaj este luată în calcul, fără să existe o confirmare publică.** Analistul militar Sandu-Valentin Mateiu a declarat că implicarea Rusiei nu poate fi exclusă, dar a avertizat că ipotezele nu stabilesc cine se află în spatele exploziei.\n\n• **Contextul include disputa privind muniția sârbească ajunsă indirect în Ucraina.** În iunie, Rusia a criticat Belgradul pentru aceste exporturi prin intermediari. Autoritățile sârbe au promis atunci oprirea livrărilor, iar ulterior au fost menționate și obligațiile contractuale față de parteneri europeni.\n\n• **Legăturile dintre Serbia și Rusia nu constituie, prin ele însele, dovezi despre incident.** Analistul a invocat schimbările de conducere de la Belgrad și intenția exprimată de a păstra cooperarea cu Moscova. El a menționat și centrul ruso-sârb de la Niš, precizând că existența acestuia nu demonstrează o implicare în explozie.\n\n• **Rămân deschise și explicațiile accidentale sau cele legate de neglijență.** La fabrica respectivă s-a mai produs anterior un incident de amploare mai redusă. Ancheta trebuie să clarifice cauza deflagrației și eventualele responsabilități, fără a exclude dinainte niciuna dintre piste.",
     "importance_score": 20.0,
-    "top_rank": 129,
+    "top_rank": 130,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7579,7 +7622,7 @@
     "lead_ro": "Patru femei din Canada au rezervat pe Airbnb un apartament cu trei camere în București, însă la adresa indicată au găsit o clădire părăsită. Au ajuns să se cazeze la un hotel de lux, unde au plătit 4.249 de dolari canadieni pentru cinci nopți.",
     "content_ro": "• **Cele patru turiste nu au găsit locuința rezervată când au ajuns la adresă.** Dina Jugurnauth și trei prietene aleseseră pe Airbnb un apartament cu trei camere, prezentat ca renovat și situat central. Anunțul menționa balcoane cu vedere spre Bulevardul Magheru și zona Pieței Romane.\n\n• **La locul indicat se afla o clădire abandonată.** Ferestrele erau acoperite, iar coridoarele întunecate; femeile nu au putut intra în spațiul descris în anunț.\n\n• **Gazda nu a răspuns mesajelor despre întârzierea sosirii.** Zborul grupului, plecat din Toronto, fusese redirecționat, iar pasagerele au încercat să anunțe că vor ajunge mai târziu. În timpul escalei din Atena au contactat Airbnb. Li s-a recomandat să verifice adresa, iar dacă nu găsesc cazarea să își caute singure o alternativă.\n\n• **Au ajuns cu taxiul în jurul orei 21 și au căutat rapid un alt loc de dormit.** Fără cartele SIM locale, au folosit conexiunea Wi-Fi din recepțiile hotelurilor pentru a găsi camere disponibile.\n\n• **În cele din urmă, au închiriat două camere la hotelul Marmorosch Bucharest pentru cinci nopți.** Costul total a fost de 4.249 de dolari canadieni, aproape de patru ori mai mare decât prețul cazării rezervate inițial, potrivit relatării.",
     "importance_score": 20.0,
-    "top_rank": 130,
+    "top_rank": 131,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7621,7 +7664,7 @@
     "lead_ro": "Anchetatorii DIICOT au prins un bărbat de 40 de ani la Arad, după ce acesta a preluat un colet expediat din Spania. În dosar au fost reținute alte trei persoane și au avut loc 19 percheziții.",
     "content_ro": "• **Un bărbat de 40 de ani a fost prins la Arad după preluarea unui colet.** Pachetul fusese trimis din Spania printr-o firmă de curierat, iar în interior se aflau aproape 60 de kilograme de cannabis și hașiș. Potrivit anchetatorilor, substanțele erau destinate vânzării.\n\n• **Cercetările îi vizează și pe alți trei suspecți.** Doi bărbați, ambii în vârstă de 32 de ani, sunt suspectați că ar fi procurat și deținut droguri pentru comercializare. O femeie de 37 de ani este anchetată pentru că a pus la dispoziție imobilul în care a avut loc prinderea în flagrant.\n\n• **Polițiștii au efectuat 19 percheziții în mai multe zone ale țării.** Acțiunile au avut loc în Arad, Caransebeș, Sibiu și București, precum și în alte localități din județele Arad și Caraș-Severin. Au fost descoperite aproximativ 3.000 de comprimate de ecstasy și cantități diferite de cocaină.\n\n• **În urma descinderilor au fost ridicate și obiecte care ar putea constitui probe.** Printre acestea se numără cântare de precizie și dispozitive pentru stocarea datelor, alături de substanțele interzise găsite de anchetatori.\n\n• **Cei trei bărbați și femeia au fost reținuți.** La 12 decembrie, procurorii DIICOT au solicitat Tribunalului Mureș arestarea preventivă a celor patru pentru 30 de zile. Măsura urmează să fie decisă de judecător.",
     "importance_score": 20.0,
-    "top_rank": 131,
+    "top_rank": 132,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7654,7 +7697,7 @@
     "lead_ro": "Muzicianul Gotye a dat-o în judecată pe Doechii pentru încălcarea drepturilor de autor, susţinând că nu a „primit niciun dolar” de la rapperiţa al cărei hit „Anxiety” conţine părţi din piesa sa „Someb...",
     "content_ro": "Muzicianul Gotye a dat-o în judecată pe Doechii pentru încălcarea drepturilor de autor, susţinând că nu a „primit niciun dolar” de la rapperiţa al cărei hit „Anxiety” conţine părţi din piesa sa „Somebody That I Used To Know”.",
     "importance_score": 20.0,
-    "top_rank": 132,
+    "top_rank": 133,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7696,7 +7739,7 @@
     "lead_ro": "Ministrul Investițiilor și Proiectelor Europene, Alexandru-Mihai Ghigiu, a declarat că viitoarea finanțare europeană ar putea favoriza investițiile cu efect în mai multe localități. Agențiile pentru Dezvoltare Regională își vor păstra rolul, iar ministerul s-ar concentra pe coordonare și proiecte de importanță națională.",
     "content_ro": "• **Investițiile care se extind dincolo de o singură localitate ar putea fi avantaja­te** în alocarea viitoarelor fonduri europene, a declarat sâmbătă Alexandru-Mihai Ghigiu, ministrul Investițiilor și Proiectelor Europene. Direcția anunțată pune accent pe inițiative de anvergură, cu efect la nivelul unei regiuni.\n\n• **Agențiile pentru Dezvoltare Regională vor continua să conteze în pregătirea noului cadru bugetar european.** Potrivit ministrului, acestea pot identifica nevoile specifice ale regiunilor și pot contribui la susținerea proiectelor care răspund acestor priorități.\n\n• **Accesul la finanțare nu ar urma să depindă de regionalizarea administrativă.** Ghigiu a precizat că proiectele care implică mai multe unități administrativ-teritoriale ar putea ocupa poziții mai bune în ierarhia finanțării. Autoritățile locale mai mici vor putea depune în continuare proiecte, însă șansele lor vor depinde de ordinea priorităților stabilite.\n\n• **Ministerul ar urma să se ocupe mai ales de coordonare și de investițiile strategice pentru România.** În această împărțire a responsabilităților, agențiilor regionale le-ar reveni un rol central în gestionarea inițiativelor legate de necesitățile locale și regionale.\n\n• **Amploarea efectelor unui proiect va fi un criteriu important de selecție.** Declarațiile ministrului indică faptul că proiectele comune mai multor localități ar putea fi plasate înaintea celor cu beneficii restrânse la o singură unitate. Posibilitatea depunerii unor candidaturi locale nu este însă eliminată.",
     "importance_score": 20.0,
-    "top_rank": 133,
+    "top_rank": 134,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7738,7 +7781,7 @@
     "lead_ro": "Polițiștii de frontieră din Giurgiu au găsit 2.369 de produse cu însemne de marcă în vehicule care circulau din Turcia spre România, în timpul unor controale desfășurate între 7 și 12 decembrie. Valoarea estimată a mărfurilor, raportată la prețul unor produse de marcă, este de 561.550 de lei, iar în cauză au fost întocmite acte penale.",
     "content_ro": "• **Verificările au avut loc pe DN5, între 7 și 12 decembrie.** Acțiunea a fost desfășurată de polițiștii de frontieră din cadrul structurii teritoriale Giurgiu, cu obiective legate de combaterea migrației ilegale și a faptelor infracționale transfrontaliere.\n\n• **Au fost controlate și vehicule care circulau din Turcia spre România.** În compartimentele acestora și în spații amenajate pentru ascundere, agenții au găsit 2.369 de articole: îmbrăcăminte, încălțăminte, produse din piele, cosmetice și parfumuri.\n\n• **Produsele aveau însemne ale unor mărci protejate, existând suspiciunea că sunt contrafăcute.** Bunurile aparțineau unor șoferi cetățeni turci și bulgari, cu vârste între 19 și 68 de ani. Aceștia nu au prezentat documente care să ateste proveniența sau autenticitatea articolelor.\n\n• **Valoarea estimată a lotului este de 561.550 de lei, calculată ca pentru produse de marcă.** Mărfurile au fost ridicate și depozitate de autorități ca probe. Evaluarea menționată nu reprezintă neapărat prețul efectiv al articolelor găsite.\n\n• **Polițiștii au întocmit acte în cadrul unei cercetări penale privind folosirea neautorizată a unei mărci înregistrate.** Ancheta urmează să fie finalizată, iar măsurile legale vor fi stabilite ulterior, în funcție de concluziile cercetărilor.",
     "importance_score": 20.0,
-    "top_rank": 134,
+    "top_rank": 135,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7771,7 +7814,7 @@
     "lead_ro": "Mircea Baniciu şi Nicu Alifantis deplâng moartea lui Ducu Bertzi, unul dintre reprezentanţii de vârf ai folkului românesc.",
     "content_ro": "Mircea Baniciu şi Nicu Alifantis deplâng moartea lui Ducu Bertzi, unul dintre reprezentanţii de vârf ai folkului românesc.",
     "importance_score": 20.0,
-    "top_rank": 135,
+    "top_rank": 136,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7814,7 +7857,7 @@
     "lead_ro": "Valeriu Gheorghiță, managerul Spitalului Clinic de Urgență Agrippa Ionescu, spune că unitatea este un spital public accesibil și pacienților civili, nu doar angajaților SRI. În 2025, peste trei sferturi dintre pacienți au fost civili fără legături cu sistemul de apărare.",
     "content_ro": "• **Spitalul Agrippa Ionescu nu este rezervat personalului SRI:** Valeriu Gheorghiță a explicat, în emisiunea „În fața ta” de la Digi24, că unitatea funcționează ca spital public clinic de urgență și poate primi pacienți din întreaga comunitate. Gheorghiță, care a coordonat intervenția din timpul pandemiei de Covid, conduce în prezent spitalul.\n\n• **Peste 77% dintre pacienții din 2025 au fost civili:** Potrivit datelor prezentate de manager, acești oameni nu aveau legături nici cu angajații Serviciului Român de Informații, nici cu familiile acestora. Astfel, majoritatea pacienților menționați proveneau din afara sistemului de apărare.\n\n• **Planurile pentru o nouă clădire existau de cel puțin zece ani:** Proiectul urmărea reunirea serviciilor medicale într-un singur sediu. A început efectiv în vara lui 2022, iar Compania Națională de Investiții a organizat procedurile de atribuire și a selectat constructorul.\n\n• **Lucrările au demarat în vara anului 2023, iar finanțarea prin PNRR a fost aprobată în decembrie:** Accesul la această linie de granturi europene a susținut derularea proiectului. Gheorghiță a afirmat că edificarea spitalului a fost încheiată în decurs de trei ani.\n\n• **Cea mai mare parte a investiției a fost acoperită din fonduri europene nerambursabile:** Managerul a precizat că finanțarea construcției a provenit aproape integral din astfel de resurse.",
     "importance_score": 20.0,
-    "top_rank": 136,
+    "top_rank": 137,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7856,7 +7899,7 @@
     "lead_ro": "Ambasadorii statelor UE au ajuns la un acord privind al 22-lea pachet de sancțiuni împotriva Rusiei. Maria Zaharova, purtătoarea de cuvânt a diplomației ruse, a criticat-o dur pe Ursula von der Leyen, în timp ce măsurile propuse vizează sportul, sectorul financiar și durata sancțiunilor economice.",
     "content_ro": "• **Ambasadorii statelor membre au convenit asupra celui de-al 22-lea pachet de sancțiuni al UE împotriva Rusiei.** Una dintre măsurile propuse ar împiedica sportivii și echipele ruse să participe sub drapel național la competiții organizate pe teritoriul Uniunii. Pentru adoptare este necesară aprobarea oficială a miniștrilor de Externe ai statelor membre, programată pentru 14 decembrie.\n\n• **Maria Zaharova a criticat-o pe președinta Comisiei Europene, Ursula von der Leyen, după anunțarea acordului.** Într-o declarație pentru agenția rusă TASS, reprezentanta Ministerului rus de Externe a susținut că politicile acesteia ar putea avea efecte grave asupra Uniunii și că europenii le-ar resimți și în viitor. Zaharova a folosit calificări radicale la adresa restricțiilor propuse.\n\n• **Von der Leyen a legat interdicția din sport de războiul Rusiei împotriva Ucrainei.** Potrivit poziției sale, simbolurile naționale ruse nu ar trebui afișate la competiții desfășurate în UE în timp ce Moscova continuă operațiunile militare pe continent. Declarațiile purtătoarei de cuvânt ruse au vizat și această justificare.\n\n• **Pachetul ar modifica și măsurile economice și financiare aplicate Rusiei.** Proiectul prevede prelungirea cu 36 de luni a sancțiunilor economice și introducerea unor restricții suplimentare pentru sectorul financiar rus. Acordul ambasadorilor reprezintă o etapă a procesului, nu aprobarea finală a noilor reguli.",
     "importance_score": 20.0,
-    "top_rank": 137,
+    "top_rank": 138,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7898,7 +7941,7 @@
     "lead_ro": "Sobele și centralele pe lemne trebuie alimentate numai cu combustibili potriviți pentru caracteristicile lor tehnice. Arderea deșeurilor este interzisă în România, iar încălcarea regulii poate atrage amenzi de până la 45.000 de lei.",
     "content_ro": "• **Combustibilul folosit trebuie să fie compatibil cu soba sau centrala.** Printre variantele adecvate se numără lemnul uscat, nevopsit și netratat chimic, brichetele realizate din rumeguș natural și peleții, dacă instalația este concepută pentru acest tip de combustibil.\n\n• **Este recomandat ca lemnul de foc să aibă o umiditate de cel mult 20%.** Arderea lemnului umed poate produce mai mult fum și încălzire mai puțin eficientă. În plus, favorizează depunerile în coșul de evacuare, ceea ce poate spori pericolul unui incendiu de coș.\n\n• **OUG nr. 92/2021 interzice incendierea deșeurilor la articolul 20, alineatul 5.** Regula se aplică și atunci când arderea are loc pe proprietatea celui care deține deșeurile; folosirea unei sobe sau a unei centrale pe lemne nu transformă materialele aruncate în combustibil permis.\n\n• **Mobilierul vechi și resturile provenite din renovări nu trebuie folosite pentru încălzire.** Exemplele menționate includ obiecte din PAL sau MDF, parchet laminat, lemn vopsit ori tratat chimic, ambalaje din plastic, anvelope, haine uzate și resturi de polistiren. Potrivit informațiilor publicate, arderea unor astfel de deșeuri se poate sancționa cu amenzi de până la 45.000 de lei.",
     "importance_score": 20.0,
-    "top_rank": 138,
+    "top_rank": 139,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7941,7 +7984,7 @@
     "lead_ro": "Arabia Saudită a deschis stadionul Aramco din Al Khobar, prima arenă nouă finalizată pentru Campionatul Mondial de fotbal din 2034. Stadionul are 47.000 de locuri și a găzduit deja primul său meci oficial.",
     "content_ro": "• **Aramco Stadium este primul stadion nou terminat pentru turneul din 2034.** Arena se află în orașul saudit Al Khobar, iar Arabia Saudită va găzdui competiția peste opt ani. Stadionul face parte dintre locațiile prevăzute pentru meciurile Cupei Mondiale.\n\n• **Capacitatea arenei este de 47.000 de spectatori.** Pentru concerte, complexul poate primi până la 55.000 de persoane. Stadionul va fi folosit și de clubul local Al-Qadsiah.\n\n• **Prima partidă oficială s-a disputat în seara inaugurării.** Al-Qadsiah a întâlnit echipa Al-Fateh și s-a impus cu scorul de 2–1.\n\n• **Valoarea estimată a investiției este de un miliard de dolari.** Lucrările au durat puțin peste doi ani și jumătate. Proiectul a fost realizat de firma internațională Populous, iar forma exterioară evocă mișcarea apei de-a lungul coastei.\n\n• **Stadionul a fost proiectat cu sisteme de răcire adaptate temperaturilor ridicate.** Arena face parte dintr-un proiect mai amplu, care include facilități sportive și de divertisment, spații comerciale și zone pentru comunitate. Aici sunt programate și meciuri din Cupa Asiei din 2027.",
     "importance_score": 20.0,
-    "top_rank": 139,
+    "top_rank": 140,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -7983,7 +8026,7 @@
     "lead_ro": "Noel Servigon, ambasadorul Filipinelor la București, vizează refacerea legăturilor diplomatice și economice dintre cele două țări. Printre obiectivele sale se numără redeschiderea reprezentanței filipineze închise în 2012 și dezvoltarea schimburilor comerciale.",
     "content_ro": "• **Noel Servigon urmărește consolidarea relațiilor bilaterale:** Ambasadorul Filipinelor în România are responsabilități diplomatice și în Bulgaria și Republica Moldova. Unul dintre obiectivele misiunii sale la București este redeschiderea reprezentanței filipineze, care și-a încetat activitatea în 2012.\n\n• **Schimburile comerciale ar putea crește în sectorul alimentar:** Servigon a identificat alimentele, fructele și produsele congelate drept categorii în care oferta românească și cea filipineză s-ar putea completa. El consideră importantă promovarea produselor ambelor state și apreciază că firmele din România ar putea găsi oportunități comerciale în Filipine.\n\n• **Diplomatul a remarcat și legături între cele două comunități:** În opinia sa, căsătoriile dintre cetățeni români și filipinezi reflectă apropierea dintre cele două popoare. Ambasadorul a asociat această compatibilitate cu optimismul și cu felul asemănător de a privi viitorul. El a menționat, de asemenea, utilizarea limbii engleze în Filipine și influențele spaniole păstrate în vocabularul filipinez.\n\n• **Gastronomia și personalitățile au fost alte teme ale discuției:** Servigon a amintit lechonul, preparat din porc fript întreg, și sisigul, realizat din obraz de porc. Despre România a vorbit și prin referirea la Nadia Comăneci, pe care ar dori să o invite la Manila.\n\n• **Manila oferă atracții dincolo de turismul de plajă:** Ambasadorul le-a recomandat românilor fortificația Intramuros, asociată perioadei spaniole. Capitala Filipinelor reunește restaurante cu influențe asiatice și europene și un peisaj urban divers, care poate completa imaginea obișnuită a destinației.",
     "importance_score": 20.0,
-    "top_rank": 140,
+    "top_rank": 141,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -8016,9 +8059,183 @@
     "lead_ro": "",
     "content_ro": "",
     "importance_score": 20.0,
-    "top_rank": 141,
+    "top_rank": 142,
     "is_top_hero": false,
     "is_top_list": true
+  },
+  {
+    "group_id": "group_d198510490",
+    "slug": "anm-cod-portocaliu-de-ninsoare-si-vant-puternic-in-zona-montana-a-judetului-cluj-d19851",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/7307483-mediafax_foto-dan_tautan-1200x799.jpg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Mediafax",
+        "title": "ANM: Cod portocaliu de ninsoare și vânt puternic în zona montană a județului Cluj",
+        "link": "https://www.mediafax.ro/meteo/anm-cod-portocaliu-de-ninsoare-si-vant-puternic-in-zona-montana-a-judetului-cluj-23859088"
+      }
+    ],
+    "published_at": 1797147932,
+    "title_hu": "ANM: Cod portocaliu de ninsoare și vânt puternic în zona montană a județului Cluj",
+    "lead_hu": "Administrația Națională de Meteorologie (ANM) a emis, duminică dimineață, o avertizare Cod portocaliu de viscol pentru zona montană a județului Cluj....",
+    "content_hu": "Administrația Națională de Meteorologie (ANM) a emis, duminică dimineață, o avertizare Cod portocaliu de viscol pentru zona montană a județului Cluj.",
+    "title_ro": "ANM: Cod portocaliu de ninsoare și vânt puternic în zona montană a județului Cluj",
+    "lead_ro": "Administrația Națională de Meteorologie (ANM) a emis, duminică dimineață, o avertizare Cod portocaliu de viscol pentru zona montană a județului Cluj....",
+    "content_ro": "Administrația Națională de Meteorologie (ANM) a emis, duminică dimineață, o avertizare Cod portocaliu de viscol pentru zona montană a județului Cluj.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_a45cc0fed5",
+    "slug": "a-cumparat-o-casa-superba-in-spania-dar-30-de-persoane-i-au-ocupat-o-si-i-au-cer-a45cc0",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://cdn.adh.reperio.news/image-4/4f2f4c1b-cbe5-4fe1-bab0-db6c7f423692/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Adevărul",
+        "title": "A cumpărat o casă superbă în Spania, dar 30 de persoane i-au ocupat-o și i-au cerut 12.000 de euro ca să plece. De ce primăria îi interzice acum să o renoveze",
+        "link": "https://adevarul.ro/stiri-externe/europa/a-cumparat-o-casa-superba-in-spania-dar-30-de-2578638.html"
+      }
+    ],
+    "published_at": 1797147892,
+    "title_hu": "A cumpărat o casă superbă în Spania, dar 30 de persoane i-au ocupat-o și i-au cerut 12.000 de euro ca să plece. De ce primăria îi interzice acum să o renoveze",
+    "lead_hu": "Un bărbat a cumpărat o casă cu elemente moderniste într-un cartier celebru din Barcelona a ajuns într-o situație greu de imaginat. La scurt timp după achiziție, aproximativ 30 de persoane i-au ocupat ...",
+    "content_hu": "Un bărbat a cumpărat o casă cu elemente moderniste într-un cartier celebru din Barcelona a ajuns într-o situație greu de imaginat. La scurt timp după achiziție, aproximativ 30 de persoane i-au ocupat proprietatea și i-au cerut 12.000 de euro pentru a pleca.",
+    "title_ro": "A cumpărat o casă superbă în Spania, dar 30 de persoane i-au ocupat-o și i-au cerut 12.000 de euro ca să plece. De ce primăria îi interzice acum să o renoveze",
+    "lead_ro": "Un bărbat a cumpărat o casă cu elemente moderniste într-un cartier celebru din Barcelona a ajuns într-o situație greu de imaginat. La scurt timp după achiziție, aproximativ 30 de persoane i-au ocupat ...",
+    "content_ro": "Un bărbat a cumpărat o casă cu elemente moderniste într-un cartier celebru din Barcelona a ajuns într-o situație greu de imaginat. La scurt timp după achiziție, aproximativ 30 de persoane i-au ocupat proprietatea și i-au cerut 12.000 de euro pentru a pleca.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_13195fc184",
+    "slug": "marturia-unei-femei-care-si-a-scos-sotul-nevazator-de-sub-ruine-dupa-exploziile--13195f",
+    "tags": [
+      "altalanos"
+    ],
+    "category": "Általános",
+    "image": "https://stirileprotv.ro/img/2026/12/13/074358/serbia.jpg?fm=jpg&q=80&fit=crop&crop=3240%2C2160%2C0%2C0&w=1280",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "ProTV Stiri",
+        "title": "Mărturia unei femei care și-a scos soțul nevăzător de sub ruine, după exploziile de la Barič: „Era în stare de șoc”",
+        "link": "https://stirileprotv.ro/stiri/international/marturia-unei-femei-care-si-a-scos-sotul-nevazator-de-sub-ruine-dupa-exploziile-de-la-baric-era-in-stare-de-soc.html"
+      }
+    ],
+    "published_at": 1797147878,
+    "title_hu": "Mărturia unei femei care și-a scos soțul nevăzător de sub ruine, după exploziile de la Barič: „Era în stare de șoc”",
+    "lead_hu": "O tragedie cumplită s-a petrecut sâmbătă dimineață devreme în Barič, unde au avut loc mai multe explozii la fabrica „Prva Iskra”....",
+    "content_hu": "O tragedie cumplită s-a petrecut sâmbătă dimineață devreme în Barič, unde au avut loc mai multe explozii la fabrica „Prva Iskra”.",
+    "title_ro": "Mărturia unei femei care și-a scos soțul nevăzător de sub ruine, după exploziile de la Barič: „Era în stare de șoc”",
+    "lead_ro": "O tragedie cumplită s-a petrecut sâmbătă dimineață devreme în Barič, unde au avut loc mai multe explozii la fabrica „Prva Iskra”....",
+    "content_ro": "O tragedie cumplită s-a petrecut sâmbătă dimineață devreme în Barič, unde au avut loc mai multe explozii la fabrica „Prva Iskra”.",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_33e66b5bc1",
+    "slug": "record-pentru-apartamentele-vechi-din-bucuresti-un-3-camere-a-ajuns-la-145000-de-33e66b",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/21328/23302880/1/8-apartamente.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Record pentru apartamentele vechi din Bucureşti: un 3 camere a ajuns la 145.000 de euro. În Militari preţul s-a dublat din 2019",
+        "link": "https://www.zf.ro/constructii-imobiliare/record-pentru-apartamentele-vechi-din-bucuresti-un-3-camere-a-ajuns-la-145-000-de-euro-in-militari-pretul-s-a-dublat-din-2019-23302880"
+      }
+    ],
+    "published_at": 1797147870,
+    "title_hu": "Record pentru apartamentele vechi din Bucureşti: un 3 camere a ajuns la 145.000 de euro. În Militari preţul s-a dublat din 2019",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Record pentru apartamentele vechi din Bucureşti: un 3 camere a ajuns la 145.000 de euro. În Militari preţul s-a dublat din 2019",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_c5002c2428",
+    "slug": "se-termina-suprataxarea-part-time-ului-de-la-1-ianuarie-cas-si-cass-se-platesc-p-c5002c",
+    "tags": [
+      "gazdasag"
+    ],
+    "category": "Gazdaság",
+    "image": "http://storage0.dms.mpinteractiv.ro/media/1/1481/25326/23302878/1/3-ilustratie-stire-concordia.jpg?width=700",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "Ziarul Financiar",
+        "title": "Se termină suprataxarea part-time-ului: de la 1 ianuarie, CAS şi CASS se plătesc pe venitul real, nu pe salariul minim",
+        "link": "https://www.zf.ro/profesii/se-termina-suprataxarea-part-time-ului-de-la-1-ianuarie-cas-si-cass-se-platesc-pe-venitul-real-nu-pe-salariul-minim-23302878"
+      }
+    ],
+    "published_at": 1797147739,
+    "title_hu": "Se termină suprataxarea part-time-ului: de la 1 ianuarie, CAS şi CASS se plătesc pe venitul real, nu pe salariul minim",
+    "lead_hu": "",
+    "content_hu": "",
+    "title_ro": "Se termină suprataxarea part-time-ului: de la 1 ianuarie, CAS şi CASS se plătesc pe venitul real, nu pe salariul minim",
+    "lead_ro": "",
+    "content_ro": "",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
+  },
+  {
+    "group_id": "group_ba3aeb80ee",
+    "slug": "a-cazut-dupa-20-de-ani-jucatoarea-din-liga-florilor-a-spulberat-recordul-de-la-c-ba3aeb",
+    "tags": [
+      "sport"
+    ],
+    "category": "Sport",
+    "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/13122026/ad16627f-6a4c-4eec-a6eb-2d73b98a6788.jpg?width=290&height=208",
+    "is_synthesized": false,
+    "sources_count": 1,
+    "sources": [
+      {
+        "source": "GSP - Gazeta Sporturilor",
+        "title": "A căzut după 20 de ani! Jucătoarea din Liga Florilor a spulberat recordul de la Campionatul European de handbal",
+        "link": "https://www.gsp.ro/sporturi/handbal/danila-so-delgado-golgheter-recorduri-campionatul-european-handbal-feminin-1008726.html"
+      }
+    ],
+    "published_at": 1797147673,
+    "title_hu": "A căzut după 20 de ani! Jucătoarea din Liga Florilor a spulberat recordul de la Campionatul European de handbal",
+    "lead_hu": "Danila So Delgado (25 de ani), interul stânga al Gloriei Bistrița, a reușit o performanță istorică la începutul acestei săptămâni în tricoul Spaniei, când a marcat nu mai puțin de 22 de goluri în vict...",
+    "content_hu": "Danila So Delgado (25 de ani), interul stânga al Gloriei Bistrița, a reușit o performanță istorică la începutul acestei săptămâni în tricoul Spaniei, când a marcat nu mai puțin de 22 de goluri în victoria cu Turcia, scor 40-12, doborând recordul de goluri reușite într-o singură partidă la Campionatul European de handbal feminin. ...",
+    "title_ro": "A căzut după 20 de ani! Jucătoarea din Liga Florilor a spulberat recordul de la Campionatul European de handbal",
+    "lead_ro": "Danila So Delgado (25 de ani), interul stânga al Gloriei Bistrița, a reușit o performanță istorică la începutul acestei săptămâni în tricoul Spaniei, când a marcat nu mai puțin de 22 de goluri în vict...",
+    "content_ro": "Danila So Delgado (25 de ani), interul stânga al Gloriei Bistrița, a reușit o performanță istorică la începutul acestei săptămâni în tricoul Spaniei, când a marcat nu mai puțin de 22 de goluri în victoria cu Turcia, scor 40-12, doborând recordul de goluri reușite într-o singură partidă la Campionatul European de handbal feminin. ...",
+    "importance_score": 0.0,
+    "top_rank": null,
+    "is_top_hero": false,
+    "is_top_list": false
   },
   {
     "group_id": "group_e0b18ec30b",
@@ -14874,34 +15091,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_2f072c7e8f",
-    "slug": "digistoria-cele-mai-importante-evenimente-petrecut-2f072c",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Digistoria - cele mai importante evenimente petrecute pe 12 decembrie",
-        "link": "https://www.digi24.ro/digistoria/digistoria-cele-mai-importante-evenimente-petrecute-pe-12-decembrie-3-4076403"
-      }
-    ],
-    "published_at": 1797087156,
-    "title_hu": "Digistoria - cele mai importante evenimente petrecute pe 12 decembrie",
-    "lead_hu": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
-    "content_hu": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
-    "title_ro": "Digistoria - cele mai importante evenimente petrecute pe 12 decembrie",
-    "lead_ro": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
-    "content_ro": "„Saturday Night Fever” debuta pe ecranele cinematografelor din SUA, fiind un hit instant. John Travolta a hipnotizat publicul cu mișcările de dans disco.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_51afe6996a",
     "slug": "nimeni-nu-se-astepta-csikszereda-farul-2-1-elevii--51afe6",
     "tags": [
@@ -20310,90 +20499,6 @@
     "is_top_list": false
   },
   {
-    "group_id": "group_dbebc71947",
-    "slug": "pastele-ortodox-si-cel-catolic-vor-fi-din-nou-in-a-dbebc7",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Digi24",
-        "title": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-        "link": "https://www.digi24.ro/magazin/pastele-ortodox-si-cel-catolic-vor-fi-din-nou-in-aceeasi-duminica-in-ce-an-va-coincide-data-invierii-domnului-in-calendar-4073921"
-      }
-    ],
-    "published_at": 1797061726,
-    "title_hu": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-    "lead_hu": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-    "content_hu": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-    "title_ro": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-    "lead_ro": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-    "content_ro": "Paștele ortodox și cel catolic vor fi din nou în aceeași duminică. În ce an va coincide data Învierii Domnului în calendar",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_38413d21fa",
-    "slug": "antena-1-i-a-sters-din-show-dar-noi-am-aflat-adeva-38413d",
-    "tags": [
-      "bulvar"
-    ],
-    "category": "Bulvár",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "Cancan.ro",
-        "title": "Antena 1 i-a „șters” din show, dar noi am aflat adevărul. Mai sunt sau nu împreună Ian și Mira acum, la 8 luni după Insula Iubirii",
-        "link": "https://www.cancan.ro/antena-1-i-a-sters-din-show-dar-noi-am-aflat-adevarul-mai-sunt-sau-nu-impreuna-ian-si-mira-acum-la-8-luni-dupa-insula-iubirii-21564023"
-      }
-    ],
-    "published_at": 1797061721,
-    "title_hu": "Antena 1 i-a „șters” din show, dar noi am aflat adevărul. Mai sunt sau nu împreună Ian și Mira acum, la 8 luni după Insula Iubirii",
-    "lead_hu": "Ian Boitași și Mira Corbu au avut una dintre cele mai scurte apariții din sezonul 10 Insula Iubirii. Cei doi au ajuns în Thailanda în locul lui Marcel și al Arminei, care au decis să plece acasă. Ian …",
-    "content_hu": "Ian Boitași și Mira Corbu au avut una dintre cele mai scurte apariții din sezonul 10 Insula Iubirii. Cei doi au ajuns în Thailanda în locul lui Marcel și al Arminei, care au decis să plece acasă. Ian și Mira au intrat în forță la Insula Iubirii, însă parcursul lor a fost unul scurt. După […]",
-    "title_ro": "Antena 1 i-a „șters” din show, dar noi am aflat adevărul. Mai sunt sau nu împreună Ian și Mira acum, la 8 luni după Insula Iubirii",
-    "lead_ro": "Ian Boitași și Mira Corbu au avut una dintre cele mai scurte apariții din sezonul 10 Insula Iubirii. Cei doi au ajuns în Thailanda în locul lui Marcel și al Arminei, care au decis să plece acasă. Ian …",
-    "content_ro": "Ian Boitași și Mira Corbu au avut una dintre cele mai scurte apariții din sezonul 10 Insula Iubirii. Cei doi au ajuns în Thailanda în locul lui Marcel și al Arminei, care au decis să plece acasă. Ian și Mira au intrat în forță la Insula Iubirii, însă parcursul lor a fost unul scurt. După […]",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
-    "group_id": "group_78af1e9af8",
-    "slug": "xiv-leo-a-meheszekhez-egy-letfontossagu-egyensuly--78af1e",
-    "tags": [
-      "altalanos"
-    ],
-    "category": "Általános",
-    "is_synthesized": false,
-    "sources_count": 1,
-    "sources": [
-      {
-        "source": "RomKat",
-        "title": "XIV. Leó a méhészekhez: Egy létfontosságú egyensúly csendes őrzői vagytok",
-        "link": "https://romkat.ro/2026/12/12/xiv-leo-a-meheszekhez-egy-letfontossagu-egyensuly-csendes-orzoi-vagytok/"
-      }
-    ],
-    "published_at": 1797061500,
-    "title_hu": "XIV. Leó a méhészekhez: Egy létfontosságú egyensúly csendes őrzői vagytok",
-    "lead_hu": "December 11-én, pénteken Leó pápa a világ ötven országából érkezett méhészeket fogadott a Vatikánban. Beszédében kiemelte a méhek nélkülözhetetlen szerepét a biológiai sokféleség megőrzésében, az élel…",
-    "content_hu": "December 11-én, pénteken Leó pápa a világ ötven országából érkezett méhészeket fogadott a Vatikánban. Beszédében kiemelte a méhek nélkülözhetetlen szerepét a biológiai sokféleség megőrzésében, az élelmiszer-termelésben és az… The post XIV. Leó a méhészekhez: Egy létfontosságú egyensúly csendes őrzői vagytok appeared first on RomKat.ro.",
-    "title_ro": "XIV. Leó a méhészekhez: Egy létfontosságú egyensúly csendes őrzői vagytok",
-    "lead_ro": "December 11-én, pénteken Leó pápa a világ ötven országából érkezett méhészeket fogadott a Vatikánban. Beszédében kiemelte a méhek nélkülözhetetlen szerepét a biológiai sokféleség megőrzésében, az élel…",
-    "content_ro": "December 11-én, pénteken Leó pápa a világ ötven országából érkezett méhészeket fogadott a Vatikánban. Beszédében kiemelte a méhek nélkülözhetetlen szerepét a biológiai sokféleség megőrzésében, az élelmiszer-termelésben és az… The post XIV. Leó a méhészekhez: Egy létfontosságú egyensúly csendes őrzői vagytok appeared first on RomKat.ro.",
-    "importance_score": 0.0,
-    "top_rank": null,
-    "is_top_hero": false,
-    "is_top_list": false
-  },
-  {
     "group_id": "group_e9dee484c7",
     "slug": "15-400-cigarettat-talaltak-egy-vietnami-utas-poggyaszaban-otopenin-e9dee4",
     "tags": [
@@ -20449,7 +20554,7 @@
     "lead_ro": "Autoritățile au reținut 15.400 de țigarete descoperite în bagajele unei pasagere sosite din Istanbul pe aeroportul Henri Coandă. Femeia, în vârstă de 43 de ani, este cercetată pentru contrabandă.",
     "content_ro": "• **Verificarea a avut loc pe 11 decembrie**, la punctul de trecere a frontierei de pe Aeroportul Internațional Henri Coandă. Pasagera, o cetățeană vietnameză de 43 de ani, venise din Istanbul și își recuperase bagajele de cală.\n\n• **Controlul detaliat a fost decis după o analiză de risc.** Femeia se îndrepta spre ieșire pe culoarul verde, destinat călătorilor fără bunuri de declarat, când polițiștii de frontieră și inspectorii vamali au verificat conținutul bagajelor.\n\n• **În bagaje au fost găsite 15.400 de țigarete ascunse.** Produsele erau plasate în mai multe cutii în care se aflau cafea, scutece și medicamente, potrivit informațiilor comunicate de autorități.\n\n• **Întreaga cantitate a fost reținută.** Autoritățile nu au precizat în relatările publicate marca țigaretelor sau valoarea estimată a acestora.\n\n• **Femeia este cercetată pentru contrabandă.** Ancheta urmează să stabilească împrejurările transportului și eventuala răspundere penală; informațiile disponibile nu indică o hotărâre judecătorească în acest caz.",
     "importance_score": 50.0,
-    "top_rank": 142,
+    "top_rank": 143,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -20508,7 +20613,7 @@
     "lead_ro": "Pornirea motorului pentru încălzirea mașinii sau curățarea geamurilor nu constituie, singură, o abatere, dacă șoferul rămâne lângă vehicul și oprirea este regulamentară. Dacă se îndepărtează de mașina aflată pe drumul public, trebuie să respecte mai multe obligații, iar amenda poate ajunge la 1.081,25 lei.",
     "content_ro": "• **Motorul pornit nu reprezintă, prin el însuși, o încălcare.** Regulile din România nu interzic încălzirea autoturismului înainte de plecare sau îndepărtarea gheții de pe geamuri. Oprirea trebuie însă făcută legal, fără încălcarea altor restricții aplicabile locului.\n\n• **Șoferul aflat lângă mașină nu este sancționat doar pentru că motorul funcționează.** Dacă rămâne în vehicul ori curăță parbrizul în apropierea acestuia, simpla funcționare a motorului nu încalcă prevederea relevantă.\n\n• **Vehiculul lăsat pe drumul public trebuie asigurat, iar motorul oprit.** Potrivit articolului 141, alineatul (1), din regulamentul aprobat prin HG nr. 1391/2006, conducătorul care se îndepărtează trebuie să folosească frâna de parcare, să oprească motorul și să lase o treaptă inferioară cuplată sau poziția P la transmisia automată.\n\n• **Consecințele pot include amendă și trei puncte de penalizare.** În baza OUG nr. 195/2002, amenda este de patru sau cinci puncte-amendă; la valoarea de 216,25 lei pentru un punct, totalul variază între 865 și 1.081,25 lei. Legea nu stabilește o distanță exactă pentru a determina când șoferul s-a îndepărtat, astfel că împrejurările concrete pot conta.\n\n• **Obligațiile se aplică și în parcările private deschise circulației publice.** Situația diferă pentru curtea proprie, inaccesibilă publicului. Șoferii care pornesc la drum cu parbrizul încă acoperit de gheață se pot expune, la rândul lor, unor sancțiuni, iar vizibilitatea insuficientă poate afecta siguranța circulației.",
     "importance_score": 50.0,
-    "top_rank": 143,
+    "top_rank": 144,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -20552,7 +20657,7 @@
     "lead_ro": "Noul ministru al Energiei Cristian Buşoi depune duminică jurământul, la Palatul Cotroceni....",
     "content_ro": "Noul ministru al Energiei Cristian Buşoi depune duminică jurământul, la Palatul Cotroceni.",
     "importance_score": 48.0,
-    "top_rank": 144,
+    "top_rank": 145,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -20595,7 +20700,7 @@
     "lead_ro": "Donald Trump a declarat că administrația sa nu ia în calcul, în prezent, o acțiune militară iminentă în Cuba, dar a descris situația insulei drept gravă. În paralel, relatări de presă au menționat discuții despre exilul unor lideri cubanezi și posibile pregătiri pentru o intervenție.",
     "content_ro": "• **Donald Trump a spus că nu analizează deocamdată o intervenție militară apropiată în Cuba**, într-o declarație din 13 decembrie. Președintele american a descris situația de pe insulă ca fiind gravă și a anticipat că ar putea avea loc evoluții în perioada următoare.\n\n• **Criza energetică este un element important al situației cubaneze**, iar embargoul petrolier american contribuie la presiunea asupra aprovizionării. Washingtonul a înăsprit în acest an măsurile împotriva Cubei; potrivit relatărilor, au fost vizate nave care transportă petrol, iar furnizorii au fost avertizați cu privire la posibile tarife.\n\n• **The New York Times a relatat că oficiali americani au sugerat unor lideri cubanezi posibilitatea exilului în Turcia.** Publicația a indicat cel puțin trei persoane și posibil până la șase, menționându-i pe președintele Miguel Díaz-Canel și pe fostul șef al statului, Raúl Castro.\n\n• **The Atlantic a scris că o posibilă intervenție ar putea avea loc înainte de încheierea anului.** Articolul, bazat pe informații de la șase persoane familiarizate cu pregătirile, susținea că planul ar necesita aprobarea lui Donald Trump și a lui Marco Rubio. Relatarea nu reprezintă însă o confirmare a unei decizii prezidențiale.\n\n• **Potrivit New York Times, liderii cubanezi se opun presiunilor de a pleca în exil.** Conform publicației, aceștia consideră puțin credibilă amenințarea militară și se îndoiesc că Washingtonul dispune de voința și sprijinul politic necesare unei operațiuni. Articolul mai afirma că SUA nu au informații sigure despre persoanele care ar putea prelua conducerea Cubei după o eventuală intervenție.",
     "importance_score": 40.0,
-    "top_rank": 145,
+    "top_rank": 146,
     "is_top_hero": false,
     "is_top_list": true
   },
@@ -20638,7 +20743,7 @@
     "lead_ro": "Al-Nassr a învins-o cu 2-1 pe Al-Shabab, în etapa a 15-a a campionatului saudit. Cristiano Ronaldo a egalat și a pasat decisiv la golul victoriei, ajungând la 989 de reușite în carieră.",
     "content_ro": "• **Al-Nassr s-a impus cu 2-1 în fața echipei Al-Shabab**, sâmbătă seara, în etapa a 15-a din campionatul Arabiei Saudite. Partida s-a disputat pe terenul formației din Riad, la Al-Awwal Park.\n\n• **Oaspeții au deschis scorul în minutul 28**, când Daniel Podence a trimis mingea în poartă. Al-Nassr a revenit în repriza secundă și a întors rezultatul.\n\n• **Cristiano Ronaldo a restabilit egalitatea în minutul 58**, reușind al 989-lea gol al carierei sale. Atacantul portughez se apropie astfel de pragul de 1.000 de goluri.\n\n• **Samu Costa a înscris golul decisiv în minutul 84**, după pasa lui Ronaldo. Pe lângă golul egalizator, portughezul a contribuit la succesul echipei și prin assistul pentru reușita victoriei.\n\n• **Al-Nassr ocupă locul al doilea, cu 37 de puncte**, după această victorie. Liderul Al-Hilal are același număr de puncte, însă a disputat cu un meci mai puțin.",
     "importance_score": 35.0,
-    "top_rank": 146,
+    "top_rank": 147,
     "is_top_hero": false,
     "is_top_list": true
   },
